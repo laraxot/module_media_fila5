@@ -11,15 +11,12 @@ use Mockery\Expectation;
 use Mockery\MockInterface;
 use Modules\Media\Providers\MediaServiceProvider;
 use Modules\User\Providers\UserServiceProvider;
-use Modules\Xot\Providers\XotServiceProvider;
 use Modules\Xot\Tests\XotBasePest;
 use Modules\Xot\Tests\XotBaseTestCase;
 use PHPUnit\Framework\Assert;
+use PHPUnit\Framework\MockObject\MockObject;
 use ReflectionClass;
-use Spatie\MediaLibrary\HasMedia;
 use Spatie\QueueableAction\QueueableAction;
-
-use function Safe\file_get_contents;
 
 /**
  * Base test case for Media module.
@@ -41,6 +38,33 @@ abstract class TestCase extends XotBaseTestCase
     }
 
     use DatabaseTransactions;
+
+    /**
+     * Le connessioni che la transazione di test deve coprire.
+     *
+     * `DatabaseTransactions` da solo avvolge **soltanto la connessione
+     * predefinita**: tutto cio' che un test scrive sulle altre viene
+     * **committato** e resta per la corsa successiva. Il sintomo e'
+     * `UniqueConstraintViolationException` su un test che il giorno prima
+     * passava — il modo peggiore di fallire, perche' sembra una regressione del
+     * codice e invece e' sporcizia della corsa precedente. Nel modulo Tenant
+     * erano 20 fallimenti su 62 (base_quaeris_fila5#228).
+     *
+     * Solo le connessioni su cui il modulo scrive, non tutte le 27 configurate:
+     * avvolgerle tutte vorrebbe dire transazioni parallele sulle stesse righe,
+     * cioe' attese di lock fra connessioni dello stesso test.
+     *
+     * Se un test nuovo scrive su un'altra connessione e lascia righe dietro, va
+     * aggiunta qui.
+     *
+     * @var list<string>
+     */
+    protected $connectionsToTransact = [
+        'mysql',
+        'media',
+        'user',
+        'quaeris_data',
+    ];
 
     public static function mockExpectation(MockInterface $mock, string $method): Expectation
     {
@@ -124,7 +148,7 @@ abstract class TestCase extends XotBaseTestCase
      * @template T of object
      *
      * @param  class-string<T>  $class
-     * @return T&\PHPUnit\Framework\MockObject\MockObject
+     * @return T&MockObject
      */
     public function makeTestMock(string $class): object
     {
