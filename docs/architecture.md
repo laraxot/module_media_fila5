@@ -5,6 +5,7 @@ type: architecture
 tags: [architecture, structure]
 created: 2026-07-14
 updated: 2026-08-04
+qmd: "architecture architettura media"
 ---
 
 # Architettura Modulo Media

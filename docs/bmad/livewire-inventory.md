@@ -16,6 +16,7 @@ related:
   - ./livewire-widget-tech-spec.md
   - ./livewire-widget-ux.md
   - ../stories/12.1.media-clip-not-widget.story.md
+qmd: "livewire inventory inventario httplivewire filament widget"
 ---
 
 # Inventario: Livewire HTTP → Filament widget, modulo Media

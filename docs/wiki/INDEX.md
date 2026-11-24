@@ -1,6 +1,7 @@
 ---
 title: "Media Wiki Index"
 module: "Media"
+qmd: "media wiki"
 ---
 
 # Media Module Wiki

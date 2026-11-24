@@ -4,6 +4,7 @@ canonical: ./livewire-inventory.md
 superseded: true
 related:
   - ./livewire-inventory.md
+qmd: "livewire widget conversion puntatore media filament"
 ---
 
 # Media module — Livewire → Filament widget (superato)
