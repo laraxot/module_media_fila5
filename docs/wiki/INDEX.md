@@ -6,11 +6,6 @@ module: "Media"
 # Media Module Wiki
 
 ## Indices
-- [Rules](rules/INDEX.md)
-- [Skills](skills/INDEX.md)
-- [Commands](commands/INDEX.md)
-- [Memories](memories/INDEX.md)
-- [Concepts](concepts/INDEX.md)
 
 ## On-Demand Workflow
 
