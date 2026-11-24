@@ -1,38 +1,29 @@
 ---
-title: "Contratti"
+title: "Contratti del modulo Media"
 type: index
-tags: [contracts, actions, interfaces]
+module: Media
+status: active
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-11-24
+qmd: "media contracts readme azioni invarianti pest group upload percorsi"
 ---
 
-# Contratti
+# Contratti del modulo Media
 
-## Metodo Harness
+Un contract descrive il comportamento promesso da una Action che gestisce upload, percorsi di storage o dati personali nei file (es. GPS nelle immagini).
+Standard: `Modules/Xot/docs/contracts/contract-authoring-standard.md`; governance: `Modules/Xot/docs/adr/0012-behavioral-contract-governance.md`.
 
-Un contratto descrive una singola operazione pubblica con effetti collaterali, chiamate esterne o invarianti di dominio. Documenta il comportamento osservabile, inclusi errori e non-goals, senza trasformare ogni metodo interno in un contratto.
+## Formato
 
-Ogni invariante ha un ID stabile nel formato `MEDIA-INV-N`; il test Pest corrispondente usa lo stesso ID come group. La classe implementatrice deve contenere `@contract docs/contracts/<file>.md`; contratto, codice e test cambiano nello stesso commit.
+- Frontmatter con `type: contract` e `action: "Modules\\Media\\Actions\\..."`.
+- Sezioni nell'ordine: `## Input`, `## Output`, `## Invarianti`, `## Effetti collaterali`, `## Errori`, `## Non fa`.
+- Invarianti con ID `MEDIA-<AREA>-INV-<N>`, ciascuno con test Pest `->group('<ID>')`.
 
-Cosa promette la superficie pubblica di questo pacchetto: le Action che scrivono dati, chiamano servizi esterni o hanno
-effetti collaterali, e le interfacce (`app/Contracts`). Regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`.
+## File presenti
 
-## Contratto di comportamento di un'Action
+- [generate-temporary-upload-path-action.md](generate-temporary-upload-path-action.md) (`MEDIA-PATH-INV-1..4`)
+- [strip-image-metadata-action.md](strip-image-metadata-action.md) (`MEDIA-STRIP-INV-1..3`)
+- [path-generator.md](path-generator.md): documento legacy (`type: concept`, 2026-07-14) sull'interfaccia `PathGenerator`; non segue il formato a sei sezioni e non ha invarianti con ID. Non riscritto.
+- `_template.md`: modello per i nuovi contract.
 
-Un file per Action, nome in kebab-case della classe (`create-ticket-action.md`), frontmatter `type: contract` e
-`action: <FQCN>`, e queste sei sezioni nell'ordine:
-
-```markdown
-## Input
-## Output
-## Invarianti
-## Effetti collaterali
-## Errori
-## Non fa
-```
-
-Il docblock dell'Action rimanda al file con la riga `Contratto di comportamento: docs/contracts/<file>.md`.
-Chi cambia il comportamento aggiorna il contratto nello stesso commit.
-
-## Contratti
-
+Copertura e backlog: [INDEX.md](INDEX.md).

@@ -1,18 +1,18 @@
-# Media ADR index
+---
+title: "INDEX ADR — Media"
+type: index
+module: Media
+status: active
+created: 2026-11-23
+updated: 2026-11-24
+qmd: "Media adr index stato decisioni"
+---
 
-This is the machine-readable inventory of architecture decisions owned by the **Media** module.
+# Indice ADR — Media
 
-An ADR records a difficult-to-reverse or surprising choice with a real trade-off. It states context, decision drivers, considered options, consequences, and a repeatable confirmation. A new decision supersedes an old one; it does not silently rewrite history.
+Stato letto dalla frontmatter di ciascun file. Formato e regole: [README.md](README.md).
 
-## Decisions
-
-- [0001-upload-temporanei-con-percorso-scopato-e-policy](0001-upload-temporanei-con-percorso-scopato-e-policy.md)
-- [media-visibility-follows-owner](media-visibility-follows-owner.md)
-
-## Authoring
-
-<<<<<<< .merge_file_auat72
-Policy trasversale obbligatoria: [dati sacri e test isolati](../../Xot/docs/adr/0013-data-sacred-testing.md).
-=======
->>>>>>> .merge_file_pSV6Ng
-Use the shared template and rules in [Xot ADR standards](../../Xot/docs/adr/README.md). Do not create an ADR for a local implementation detail or an unverified hypothesis.
+| ADR | Stato | Titolo |
+|---|---|---|
+| [0001-upload-temporanei-con-percorso-scopato-e-policy](0001-upload-temporanei-con-percorso-scopato-e-policy.md) | accepted | Upload temporanei con percorso scoped e policy |
+| [media-visibility-follows-owner](media-visibility-follows-owner.md) | accepted | La visibilita' dei media segue il record owner |
