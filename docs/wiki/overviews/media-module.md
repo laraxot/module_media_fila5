@@ -9,7 +9,7 @@ type: overview
 module: Media
 sources:
   - ../../../philosophy.md
-  - ../../../file-management-architecture.md
+  - ../../file-management-architecture-2.md
   - ../../../business-logic-overview.md
   - ../../../configuration.md
 confidence: high
@@ -155,7 +155,7 @@ class Ticket extends XotBaseModel implements HasMedia {
 ## Raw Sources Prioritari
 
 - `philosophy.md` — design principles, zen, domain-driven approach
-- `file-management-architecture.md` — multi-layer stack, TemporaryUpload, S3
+- `file-management-architecture-2.md` — multi-layer stack, TemporaryUpload, S3
 - `business-logic-overview.md` — logica upload, processing, access control
 - `configuration.md` — disk, S3, conversioni
 - `ffmpeg.md` — video encoding, pattern FFmpeg

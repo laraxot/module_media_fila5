@@ -58,7 +58,7 @@ Le decisioni vanno verificate contro codice e test correnti. Una modifica sostan
 precedente come `superseded` o `deprecated`.
 
 Il nome del file e' l'argomento in kebab-case, senza date ne' numeri (la data sta nella frontmatter). Questo README e' l'unico
-indice della cartella: ogni ADR compare qui come `[titolo](file.md)`; lo stato di ciascuno e' in [INDEX.md](INDEX.md).
+indice della cartella: ogni ADR compare qui come `[titolo](file.md)`; lo stato di ciascuno e' in [index.md](index.md).
 
 Regola canonica del formato: [action-behavioral-contract](../../../Xot/docs/rules/action-behavioral-contract.md); standard
 condivisi: [Xot ADR](../../../Xot/docs/adr/README.md); template: [0000-template.md](0000-template.md). Guard:

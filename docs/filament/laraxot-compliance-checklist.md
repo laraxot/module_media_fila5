@@ -233,7 +233,7 @@ class ExamplePage extends XotBasePage
 =======
 >>>>>>> .merge_file_AYRlNs
 - [Laraxot Best Practices](../../../../../docs/laraxot-best-practices.md)
-- [PHPStan Guidelines](../../../../../docs/phpstan-guidelines.md)
+- [PHPStan Guidelines](../../../Xot/docs/consolidated/phpstan/phpstan-guidelines-2.md)
 
 ---
 

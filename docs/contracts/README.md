@@ -43,7 +43,7 @@ updated: 2026-11-24
 <<<<<<< .merge_file_ukJYHZ
 Cosa promettono le Action di `app/Actions` e le interfacce di `app/Contracts`. Ogni Action ha il suo contratto e porta nel
 docblock il marker `@contract docs/contracts/<file>.md`: il controllo e' in
-`Modules/Xot/tests/Unit/Docs/ActionContractsAreCompleteTest.php`. Elenco con copertura Pest: [INDEX.md](INDEX.md).
+`Modules/Xot/tests/Unit/Docs/ActionContractsAreCompleteTest.php`. Elenco con copertura Pest: [index.md](index.md).
 
 Leggili prima di chiamare o imitare il salvataggio degli allegati, il trattamento delle foto o le diagnostiche AWS/S3:
 «Non fa» dice cosa l'Action lascia ad altri (validazione, conversioni, transazioni).
@@ -61,7 +61,7 @@ Standard: [contract-authoring-standard](../../../Xot/docs/contracts/contract-aut
 ## Formato di un contratto di Action
 
 Un file per Action, nome in kebab-case della classe (`create-ticket-action.md`), frontmatter `type: contract` e
-`action: <FQCN>`, e queste sei sezioni nell'ordine (scheletro: [_template.md](_template.md)):
+`action: <FQCN>`, e queste sei sezioni nell'ordine (scheletro: [template.md](template.md)):
 =======
 =======
 >>>>>>> .merge_file_QfkWd5
@@ -165,8 +165,8 @@ contratto nello stesso commit.
 
 ## Indice e template
 
-- [INDEX](INDEX.md) — tabella operativa contratto, classe, invarianti e copertura Pest, per tutte le Action.
-- [Template di contratto](_template.md) — scheletro con le sei sezioni e la tabella degli invarianti, da copiare per una nuova Action.
+- [INDEX](index.md) — tabella operativa contratto, classe, invarianti e copertura Pest, per tutte le Action.
+- [Template di contratto](template.md) — scheletro con le sei sezioni e la tabella degli invarianti, da copiare per una nuova Action.
 =======
 =======
 >>>>>>> .merge_file_QfkWd5
@@ -176,8 +176,8 @@ contratto nello stesso commit.
 
 ## Indice e template
 
-- [INDEX](INDEX.md) — tabella operativa operazione, contratto, classe, invarianti; è un elenco precedente a questo README e descrive solo `path-generator.md`.
-- [Template di contratto](_template.md) — scheletro con le sei sezioni e la tabella degli invarianti, da copiare per una nuova Action.
+- [INDEX](index.md) — tabella operativa operazione, contratto, classe, invarianti; è un elenco precedente a questo README e descrive solo `path-generator.md`.
+- [Template di contratto](template.md) — scheletro con le sei sezioni e la tabella degli invarianti, da copiare per una nuova Action.
 >>>>>>> laraxot/dev
 <<<<<<< .merge_file_t7Epvh
 >>>>>>> .merge_file_6UDUmi

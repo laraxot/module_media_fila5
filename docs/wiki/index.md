@@ -57,10 +57,10 @@ module: "Media"
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
-- [Skills](skills/INDEX.md)
-- [Commands](commands/INDEX.md)
-- [Memories](memories/INDEX.md)
-- [Concepts](concepts/INDEX.md)
+- [Skills](skills/index-2.md)
+- [Commands](commands/index-2.md)
+- [Memories](memories/index-2.md)
+- [Concepts](concepts/index-2.md)
 =======
 =======
 >>>>>>> laraxot/dev

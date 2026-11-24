@@ -14,5 +14,5 @@
 
 ## References
 - Media/docs/architecture.md
-- Media/docs/INDEX.md
+- Media/docs/index-2.md
 - Media/Assets pipeline configuration

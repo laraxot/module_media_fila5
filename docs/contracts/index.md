@@ -87,7 +87,7 @@ updated: 2026-11-23
 decision-makers: []
 ---
 
-<!-- File: docs/contracts/INDEX.md · formato MADR breve. -->
+<!-- File: docs/contracts/index.md · formato MADR breve. -->
 
 # <!-- Titolo: indice operativo Media -->
 

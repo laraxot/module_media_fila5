@@ -122,7 +122,7 @@ Logica in Spatie Queueable Action, nessun Service, estensione di `XotBaseResourc
 
 ## Affermazioni della versione precedente non riscontrate nel codice (2026-11-16)
 
-La vecchia architettura (fusa con `ARCHITECTURE.md`) dichiarava anche: streaming HLS/DASH, watermark automatico,
+La vecchia architettura (fusa con `architecture-2.md`) dichiarava anche: streaming HLS/DASH, watermark automatico,
 storage con isolamento per tenant, dipendenza da Tenant e User, uso da Activity, Lang e generazione PDF, «97 file PHP».
 Nel codice: nessuna occorrenza di HLS/DASH; `Actions/Image/Merge.php` fa solo una sovrapposizione «tipo watermark»,
 non automatica; 0 `use Modules\Tenant` e 0 `use Modules\User` in `app/`; i consumatori reali sono quelli elencati in

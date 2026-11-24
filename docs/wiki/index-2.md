@@ -24,7 +24,7 @@ module: "Media"
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 <<<<<<< .merge_file_p3coFV
-- [Rules](rules/INDEX.md)
+- [Rules](rules/index-2.md)
 =======
 - [Rules](rules/index.md)
 >>>>>>> .merge_file_IqaYa2

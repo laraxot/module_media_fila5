@@ -164,9 +164,9 @@ protected function getFormSchema(): array
 >>>>>>> .merge_file_cM6J43
 =======
 >>>>>>> .merge_file_dKtGPl
-- [Filament Best Practices](../../../../docs/filament-best-practices.md)
+- [Filament Best Practices](../../../Xot/docs/consolidated/filament-best-practices-2.md)
 - [Translation Rules](../../../../docs/translation-rules.md)
-- [PHPStan Guidelines](../../../../docs/phpstan-guidelines.md)
+- [PHPStan Guidelines](../../../Xot/docs/consolidated/phpstan/phpstan-guidelines-2.md)
 
 ## 📊 **Metriche Miglioramento**
 

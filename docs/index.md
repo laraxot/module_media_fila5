@@ -34,7 +34,7 @@ Vedi anche: [.agents/docs/critical-rules.md](../../../.agents/docs/critical-rule
 ## Collegamenti Correlati
 - [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../docs/collegamenti-documentazione.md)
-- [Standard di Documentazione](../../../../../docs/documentation_standards.md)
+- [Standard di Documentazione](../../../../../docs/documentation-standards-2.md)
 - [Modulo Xot](../../Xot/docs/README.md)
 - [Modulo Lang](../../Lang/docs/readme.md)
 - [Modulo UI](../../UI/docs/README.md)
@@ -109,24 +109,24 @@ Vedi anche: [.agents/docs/critical-rules.md](../../../.agents/docs/critical-rule
 
 ### Filament UI
 - [Risorse Filament](./filament-resources.md) - Componenti Filament Resources
-- [Pagine Filament](./filament-pages.md) - Componenti Filament Pages
+- [Pagine Filament](../../Notify/docs/filament-pages-2.md) - Componenti Filament Pages
 - [Azioni Filament](./filament-actions.md) - Azioni personalizzate
-- [Convenzioni Filament](./filament_extension_pattern.md) - Pattern di estensione per Filament
+- [Convenzioni Filament](../../Notify/docs/filament-extension-pattern-2.md) - Pattern di estensione per Filament
 
 ### API e Integrazione
-- [API RESTful](./api.md) - API per la gestione media
+- [API RESTful](../../User/docs/api-2.md) - API per la gestione media
 - [Integrazione CDN](./cdn-integration.md) - Integrazione con Content Delivery Network
 - [Servizi Esterni](./external-services.md) - Integrazione con servizi esterni
 
 ### Configurazione
-- [Struttura Config](./config_structure.md) - Struttura dei file di configurazione
+- [Struttura Config](../../Notify/docs/config-structure-2.md) - Struttura dei file di configurazione
 - [Configurazione Upload](./upload-config.md) - Configurazione sistema upload
-- [Principi di Configurazione](./configurations_usage_principles.md) - Principi per l'utilizzo delle configurazioni
+- [Principi di Configurazione](../../Notify/docs/configurations-usage-principles-2.md) - Principi per l'utilizzo delle configurazioni
 
 ### Pattern e Architettura
-- [Pattern Factory](./factory_pattern_analysis.md) - Analisi del pattern Factory
-- [Risoluzione Dinamica delle Classi](./dynamic_class_resolution.md) - Pattern di risoluzione dinamica delle classi
-- [Queueable Actions](./queueable-action.md) - Utilizzo di Spatie Queueable Actions
+- [Pattern Factory](../../Notify/docs/factory-pattern-analysis-2.md) - Analisi del pattern Factory
+- [Risoluzione Dinamica delle Classi](../../Notify/docs/dynamic-class-resolution-2.md) - Pattern di risoluzione dinamica delle classi
+- [Queueable Actions](../../Notify/docs/queueable-action-2.md) - Utilizzo di Spatie Queueable Actions
 
 ### Standard e Traduzioni
 - [Convenzioni di Naming](./naming_conventions.md) - Standard per i nomi di file e classi
@@ -273,7 +273,7 @@ Questo documento serve come indice centrale per il modulo Media, fornendo una gu
 ## Collegamenti Correlati
 - [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../docs/collegamenti-documentazione.md)
-- [Standard di Documentazione](../../../../../docs/documentation_standards.md)
+- [Standard di Documentazione](../../../../../docs/documentation-standards-2.md)
 - [Modulo Xot](../../Xot/docs/README.md)
 - [Modulo Lang](../../Lang/docs/readme.md)
 - [Modulo UI](../../UI/docs/README.md)
@@ -309,24 +309,24 @@ Questo documento serve come indice centrale per il modulo Media, fornendo una gu
 
 ### Filament UI
 - [Risorse Filament](./filament-resources.md) - Componenti Filament Resources
-- [Pagine Filament](./filament-pages.md) - Componenti Filament Pages
+- [Pagine Filament](../../Notify/docs/filament-pages-2.md) - Componenti Filament Pages
 - [Azioni Filament](./filament-actions.md) - Azioni personalizzate
-- [Convenzioni Filament](./filament_extension_pattern.md) - Pattern di estensione per Filament
+- [Convenzioni Filament](../../Notify/docs/filament-extension-pattern-2.md) - Pattern di estensione per Filament
 
 ### API e Integrazione
-- [API RESTful](./api.md) - API per la gestione media
+- [API RESTful](../../User/docs/api-2.md) - API per la gestione media
 - [Integrazione CDN](./cdn-integration.md) - Integrazione con Content Delivery Network
 - [Servizi Esterni](./external-services.md) - Integrazione con servizi esterni
 
 ### Configurazione
-- [Struttura Config](./config_structure.md) - Struttura dei file di configurazione
+- [Struttura Config](../../Notify/docs/config-structure-2.md) - Struttura dei file di configurazione
 - [Configurazione Upload](./upload-config.md) - Configurazione sistema upload
-- [Principi di Configurazione](./configurations_usage_principles.md) - Principi per l'utilizzo delle configurazioni
+- [Principi di Configurazione](../../Notify/docs/configurations-usage-principles-2.md) - Principi per l'utilizzo delle configurazioni
 
 ### Pattern e Architettura
-- [Pattern Factory](./factory_pattern_analysis.md) - Analisi del pattern Factory
-- [Risoluzione Dinamica delle Classi](./dynamic_class_resolution.md) - Pattern di risoluzione dinamica delle classi
-- [Queueable Actions](./queueable-action.md) - Utilizzo di Spatie Queueable Actions
+- [Pattern Factory](../../Notify/docs/factory-pattern-analysis-2.md) - Analisi del pattern Factory
+- [Risoluzione Dinamica delle Classi](../../Notify/docs/dynamic-class-resolution-2.md) - Pattern di risoluzione dinamica delle classi
+- [Queueable Actions](../../Notify/docs/queueable-action-2.md) - Utilizzo di Spatie Queueable Actions
 
 ### Standard e Traduzioni
 - [Convenzioni di Naming](./naming_conventions.md) - Standard per i nomi di file e classi
@@ -380,7 +380,7 @@ Le cartelle di import grezzo (`raw/`, `_integration/`), immagini, log e parchegg
 =======
 =======
 >>>>>>> .merge_file_tFsau9
-- [phpstan_level10_fixes.md](./phpstan_level10_fixes.md) / [phpstan-report.md](./phpstan-report.md)
+- [phpstan_level10_fixes.md](./phpstan_level10_fixes.md) / [phpstan-report-2.md](../../Geo/docs/raw/history/phpstan-report-2.md)
 - [testing.md](./testing.md)
 - [troubleshooting.md](./troubleshooting.md)
 - [wiki/index.md](./wiki/index.md)

@@ -11,17 +11,17 @@ topic: METODI_DUPLICATI_ANALISI
 tags: [metodi-duplicati, refactoring]
 <<<<<<< .merge_file_QnTcRt
 <<<<<<< .merge_file_8iadew
-canonical: ../../../Themes/One/docs/shared-components/metodi_duplicati_analisi.md
+canonical: ../../../Themes/One/docs/shared-components/metodi-duplicati-analisi-2.md
 =======
 =======
 >>>>>>> .merge_file_9kYCZE
 <<<<<<< HEAD
-canonical: ../../../Themes/One/docs/shared-components/metodi_duplicati_analisi.md
+canonical: ../../../Themes/One/docs/shared-components/metodi-duplicati-analisi-2.md
 =======
 <<<<<<< HEAD
-canonical: ../../../Themes/One/docs/shared-components/METODI_DUPLICATI_ANALISI.md
+canonical: metodi-duplicati-analisi-2.md
 =======
-canonical: ../../../Themes/One/docs/shared-components/metodi_duplicati_analisi.md
+canonical: ../../../Themes/One/docs/shared-components/metodi-duplicati-analisi-2.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 <<<<<<< .merge_file_QnTcRt

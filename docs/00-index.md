@@ -77,16 +77,16 @@ related:
 | File | Scopo |
 |------|-------|
 | PRD.md | Product Requirements |
-| product_roadmap.md | Roadmap |
-| product_strategy.md | Strategy |
-| product_launch_plan.md | Launch Plan |
+| product-roadmap-2.md | Roadmap |
+| product-strategy-2.md | Strategy |
+| product-launch-plan-2.md | Launch Plan |
 
 ### Development
 | File | Scopo |
 |------|-------|
-| gsd_workflow.md | GSD Workflow |
-| sprint_planning.md | Sprint Planning |
-| user_research.md | User Research |
+| gsd-workflow-3.md | GSD Workflow |
+| sprint-planning-2.md | Sprint Planning |
+| user-research-2.md | User Research |
 
 ## 🔗 Riferimenti
 

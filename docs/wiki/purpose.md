@@ -83,16 +83,16 @@ percorso di caricamento. Va scritto in `docs/security.md`: e' il tipo di requisi
 =======
 >>>>>>> .merge_file_P5QJbl
 <<<<<<< HEAD
-percorso di caricamento. Va scritto in `docs/SECURITY.md`: e' il tipo di requisito che
+percorso di caricamento. Va scritto in `../../../Geo/docs/root-md-files/security-2.md`: e' il tipo di requisito che
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 percorso di caricamento. Va scritto in `docs/security.md`: e' il tipo di requisito che
 =======
-percorso di caricamento. Va scritto in `docs/SECURITY.md`: e' il tipo di requisito che
+percorso di caricamento. Va scritto in `../../../Geo/docs/root-md-files/security-2.md`: e' il tipo di requisito che
 >>>>>>> laraxot/dev
 =======
-percorso di caricamento. Va scritto in `docs/SECURITY.md`: e' il tipo di requisito che
+percorso di caricamento. Va scritto in `../../../Geo/docs/root-md-files/security-2.md`: e' il tipo di requisito che
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 <<<<<<< .merge_file_4awWGW
