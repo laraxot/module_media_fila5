@@ -17,7 +17,7 @@ related:
 ## 🎯 **Lettura Essenziale**
 1. [README.md](README.md) - Panoramica completa, Upload e Processing.
 2. [roadmap.md](./roadmap.md) - Obiettivi di trasformazione e AI 2026.
-3. [philosophy.md](./philosophy.md) - "Il file come entità": la nostra visione del media.
+3. [philosophy-3.md](../../../Lang/docs/philosophy-3.md) - "Il file come entità": la nostra visione del media.
 
 ## 🎞️ **Video & Image Processing**
 - 🎥 **[FFmpeg Integration](./ffmpeg-integration.md)** - Guida alla gestione video e codec.
@@ -30,7 +30,7 @@ related:
 - 📄 **[Responsive Images](./webm.md)** - Gestione formati moderni (WebP, AVIF).
 
 ## 🎨 **Filament & UI**
-- 🖼️ **[Media Library](./filament.md)** - La libreria media in Filament.
+- 🖼️ **[Media Library](../../../Activity/docs/filament-3.md)** - La libreria media in Filament.
 - 🛠️ **[Table Actions](./filament-table-actions.md)** - Azioni di massa su file e directory.
 
 ## 🧪 **Qualità e Sviluppo**

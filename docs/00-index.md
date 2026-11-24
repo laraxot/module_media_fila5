@@ -22,11 +22,7 @@ related:
 3. [philosophy.md](./philosophy.md) - "Il file come entità": la nostra visione del media.
 
 ## 🎞️ **Video & Image Processing**
-<<<<<<< HEAD
 - 🎥 **[FFmpeg Integration](./ffmpeg-integration.md)** - Guida alla gestione video e codec.
-=======
-- 🎥 **[FFmpeg Integration](wiki/integrations/ffmpeg-integration.md)** - Guida alla gestione video e codec.
->>>>>>> laraxot/dev
 - 🖼️ **[Image Optimization](./file-management-architecture.md)** - Architettura di trasformazione immagini.
 - 🔄 **[Auto Conversions](./conversione-media.md)** - Logic per preview e watermark.
 
@@ -36,7 +32,7 @@ related:
 - 📄 **[Responsive Images](./webm.md)** - Gestione formati moderni (WebP, AVIF).
 
 ## 🎨 **Filament & UI**
-- 🖼️ **[Media Library](./filament.md)** - La libreria media in Filament.
+- 🖼️ **[Media Library](../../Activity/docs/filament-3.md)** - La libreria media in Filament.
 - 🛠️ **[Table Actions](./filament-table-actions.md)** - Azioni di massa su file e directory.
 
 ## 🧪 **Qualità e Sviluppo**
@@ -96,3 +92,4 @@ related:
 ---
 
 **Ultimo Aggiornamento**: 2026-03-24
+
