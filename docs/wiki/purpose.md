@@ -76,12 +76,8 @@ Un modulo che accetta caricamenti da utenti e' una superficie d'attacco. L'esten
 la sceglie chi carica.
 
 **Azione:** validazione MIME reale, dimensione massima, e nessuna esecuzione dal
-<<<<<<< HEAD
 percorso di caricamento. Va scritto in `docs/security.md`: e' il tipo di requisito che
 percorso di caricamento. Va scritto in `docs/SECURITY.md`: e' il tipo di requisito che
-=======
-percorso di caricamento. Va scritto in `../../../Geo/docs/root-md-files/security-2.md`: e' il tipo di requisito che
->>>>>>> laraxot/dev
 si da' per scontato finche' non viene disatteso.
 
 ### 5. 49 Action vogliono un catalogo
@@ -98,5 +94,5 @@ duplicato della 12esima.
 
 ## Collegamenti
 
-- `docs/wiki/memories/public-path-is-public-html.md` — il vincolo dei percorsi
+- `bashscripts/ai/wiki/memories/frontend-themes-css.md#public-path-is-public-html` — il vincolo dei percorsi
 - `laravel/Modules/Job/docs/purpose.md` — conversioni accodate

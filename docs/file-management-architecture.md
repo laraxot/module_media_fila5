@@ -1160,11 +1160,7 @@ Il modulo Media rappresenta un componente critico per user experience e richiede
 
 ---
 
-<<<<<<< HEAD
 <!-- Merged from FILE_MANAGEMENT_ARCHITECTURE.md, which collided with this file on case-insensitive filesystems. -->
-=======
-<!-- Merged from file-management-architecture-2.md, which collided with this file on case-insensitive filesystems. -->
->>>>>>> laraxot/dev
 
 ---
 title: "Media Module - File Management Architecture"

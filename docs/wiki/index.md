@@ -24,14 +24,5 @@ qmd search "Media <topic>" --limit 5
 
 ## Composer / nwidart
 
-<<<<<<< HEAD
 - [composer-root-minimal-nwidart](concepts/composer-root-minimal-nwidart.md) — root skeleton nwidart (modello laraxot)
 
-=======
-- [composer-root-minimal-nwidart](concepts/composer-root-minimal-nwidart.md) — root skeleton nwidart (modello ptv)
-
----
-
-
-<!-- Second copy merged from index.md (case-collision) removed: identical wiki index with duplicate -2 links. -->
->>>>>>> laraxot/dev

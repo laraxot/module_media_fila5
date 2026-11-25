@@ -5,10 +5,7 @@ status: review
 updated: 2026-11-16
 module: Media
 qmd: "piano miglioramento Media P0 P1 P2 BMAD guard diagnostica prunable cast id cancellazione logica codice morto sequenza criteri"
-<<<<<<< HEAD
 qmd: "piano miglioramento Media P0 P1 P2 BMAD guard diagnostica prunable cast id cancellazione logica codice morto sequenza criteri"
-=======
->>>>>>> laraxot/dev
 qmd: "piano miglioramento Media P1 P2 guard diagnostica prunable cast id cancellazione logica codice morto sequenza criteri"
 related:
   - ./audits/media-audit.md
@@ -18,10 +15,7 @@ related:
 
 # Piano di miglioramento — Media
 
-<<<<<<< HEAD
 =======
-=======
->>>>>>> laraxot/dev
 Derivato dall'[audit](./audits/media-audit.md).
 
 ## P0
@@ -94,11 +88,7 @@ Derivato dall'[audit profondo](./audits/media-audit.md). Epic e AC: [epics.md](.
 - [ ] PHPStan `Modules/Media` = 0
 - [ ] Pest osservabile o skip motivato
 - [ ] ECC `00-index` aggiornato con gli esiti
-<<<<<<< HEAD
 - [ ] Pest osservabile o skip motivato
 - [ ] ECC `00-index` aggiornato con gli esiti
 - [ ] Pest osservabile o skip motivato
 - [ ] ECC `00-index` aggiornato con gli esiti
-=======
-
->>>>>>> laraxot/dev

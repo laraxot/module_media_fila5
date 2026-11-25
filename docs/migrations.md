@@ -155,9 +155,9 @@ $this->tableCreate(function (Blueprint $table): void {
 ## References
 
 - **XotBaseMigration class**: `laravel/Modules/Xot/app/Database/Migrations/XotBaseMigration.php`
-- **Pattern documentation**: `docs/wiki/patterns/migration-xot-base-pattern.md`
-- **Naming standard**: `bashscripts/ai/.agents/rules/migration-naming-standard.md`
-- **Migration standard**: `bashscripts/ai/.agents/rules/migration-xot-base-standard.md`
+- **Pattern documentation**: `bashscripts/ai/wiki/patterns/patterns.md#migration-xot-base-pattern`
+- **Naming standard**: `bashscripts/ai/.agents/rules/migrations.md`
+- **Migration standard**: `bashscripts/ai/.agents/rules/migrations.md`
 
 ## Status
 

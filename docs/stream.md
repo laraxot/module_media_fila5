@@ -32,7 +32,4 @@ Http::sink($tmpPath)->throw()->get($videoUrl->toString());
 // Cleanup the temporary file
 $tmpFile->delete();
 
-<<<<<<< HEAD
 ----------------------------------------------------------------------------
-=======
->>>>>>> laraxot/dev

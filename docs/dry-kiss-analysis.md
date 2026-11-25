@@ -34,43 +34,6 @@ Models: 4 (`app/Models/*.php`, incluso `BaseModel`) | Resources: 3 | Services: 0
 Resources refactoring (2 giorni)
 
 **Status:** 🟢 BUONO
-<<<<<<< HEAD
-**Status:** 🟢 BUONO
-=======
->>>>>>> laraxot/dev
-
----
-
-## Contenuto unito da `dry-kiss-analysis.md`
-
-# DRY & KISS Analysis - Modulo Media
-
-**Data:** 15 Ottobre 2025
-**DRY Score:** ✅ 97%
-**KISS Score:** ✅ 93%
-
-## ✅ Stato Attuale
-
-### BaseModel Minimale
-```php
-abstract class BaseModel extends XotBaseModel
-{
-    protected $connection = 'media';  // SOLO questo!
-}
-```
-
-**Righe:** 6
-**DRY Level:** ✅ 99%
-
-## 🎯 Raccomandazioni
-- ✅ BaseModel: Perfetto, mantenere
-- ✅ TemporaryUpload: Corretto, usa BaseModel
-- 🔄 ServiceProvider: Auto-detect nome
-
----
-[DRY/KISS Global](../../../docs/dry_kiss_analysis_2025-10-15.md)
-<<<<<<< HEAD
-**Status:** 🟢 BUONO
 **Status:** 🟢 BUONO
 
 ---
@@ -103,6 +66,36 @@ abstract class BaseModel extends XotBaseModel
 
 ---
 [DRY/KISS Global](../../../docs/dry_kiss_analysis_2025-10-15.md)
-=======
+**Status:** 🟢 BUONO
+**Status:** 🟢 BUONO
 
->>>>>>> laraxot/dev
+---
+
+## Contenuto unito da `dry-kiss-analysis.md`
+
+# DRY & KISS Analysis - Modulo Media
+
+**Data:** 15 Ottobre 2025
+**DRY Score:** ✅ 97%
+**KISS Score:** ✅ 93%
+
+## ✅ Stato Attuale
+
+### BaseModel Minimale
+```php
+abstract class BaseModel extends XotBaseModel
+{
+    protected $connection = 'media';  // SOLO questo!
+}
+```
+
+**Righe:** 6
+**DRY Level:** ✅ 99%
+
+## 🎯 Raccomandazioni
+- ✅ BaseModel: Perfetto, mantenere
+- ✅ TemporaryUpload: Corretto, usa BaseModel
+- 🔄 ServiceProvider: Auto-detect nome
+
+---
+[DRY/KISS Global](../../../docs/dry_kiss_analysis_2025-10-15.md)

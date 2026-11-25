@@ -93,7 +93,3 @@ class CustomMediaRelationManager extends MediaRelationManager
 * [media-relation-manager.md](../filament/relation-managers/media-relation-manager.md)
 * [media-relation-manager.md](media-relation-manager.md)
 * [media-relation-manager.md](media-relation-manager.md)
-<<<<<<< HEAD
-=======
-
->>>>>>> laraxot/dev

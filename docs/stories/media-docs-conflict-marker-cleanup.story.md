@@ -55,7 +55,3 @@ grep -rl '^<<<<<<< \|^=======$\|^>>>>>>> ' docs/ --include='*.md'
 ```
 
 Commit: `61140006a7697a142cfa7f92834553ca544dfda3`.
-<<<<<<< HEAD
-=======
-
->>>>>>> laraxot/dev

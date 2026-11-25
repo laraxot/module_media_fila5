@@ -107,5 +107,5 @@ Riferimenti: [Audit](./audit.md) · [Architettura](./architecture.md) · [Decisi
 
 ## Collegamenti
 
-- `docs/wiki/memories/public-path-is-public-html.md` — il vincolo dei percorsi
+- `bashscripts/ai/wiki/memories/frontend-themes-css.md#public-path-is-public-html` — il vincolo dei percorsi
 - `laravel/Modules/Job/docs/purpose.md` — conversioni accodate

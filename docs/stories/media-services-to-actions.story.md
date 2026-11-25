@@ -18,7 +18,7 @@ created_at: '2026-09-04'
 updated_at: '2026-09-04'
 tags: [bmad, story, queueable-action, no-services-rule, media]
 related:
-  - ../../../../bashscripts/ai/wiki/rules/no-services-rule.md
+  - ../../../../bashscripts/ai/wiki/rules/actions-business-logic.md
   - ../../../Tenant/docs/concepts/tenant-service-to-actions-migration.md
 ---
 
@@ -29,7 +29,7 @@ related:
 Regola di progetto (RELIGION, no eccezioni): nessuna classe `app/Services/*Service`
 per business logic, tutto sotto `app/Actions/` come `Spatie\QueueableAction\QueueableAction`
 con un solo entrypoint `execute(...)`. Vedi
-`bashscripts/ai/wiki/rules/no-services-rule.md`.
+`bashscripts/ai/wiki/rules/actions-business-logic.md`.
 
 `Modules/Media/app/Services/` conteneva 2 file (piu' 2 `.bak` orfani, mai in
 uso, cancellati insieme agli originali):

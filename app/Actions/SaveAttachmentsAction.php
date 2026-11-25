@@ -14,14 +14,9 @@ use function Safe\tempnam;
 use function Safe\unlink;
 
 /**
-<<<<<<< HEAD
- * @see docs/contracts/save-attachments-action.md
-=======
  * Copia gli allegati caricati nelle collezioni Media Library del record e ne salva i percorsi sul record.
  *
- * @see Modules/Media/docs/contracts/save-attachments-action.md
- *
->>>>>>> laraxot/dev
+ * @see docs/contracts/save-attachments-action.md
  * @contract docs/contracts/save-attachments-action.md
  */
 class SaveAttachmentsAction

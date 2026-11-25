@@ -11,7 +11,7 @@ qmd: "media VideoStream SubtitleService residui StreamVideoAction ParseSubtitleX
 related:
   - ./media-services-to-actions.story.md
   - ../../../../bmad-output/epic-code-standards-services-mixed-const.md
-  - ../../../../bashscripts/ai/wiki/rules/no-services-rule.md
+  - ../../../../bashscripts/ai/wiki/rules/actions-business-logic.md
 ---
 
 # Services -> Actions nel modulo Media

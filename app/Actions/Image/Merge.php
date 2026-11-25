@@ -17,13 +17,8 @@ use Spatie\QueueableAction\QueueableAction;
  * Perché: chart e conversioni generano più PNG da accorpare in un unico asset pubblico;
  * Intervention v4 espone ImageManager tipizzato (decodePath/createImage/insert/save) senza
  * facade legacy v2.
-<<<<<<< HEAD
+ *
  * @see docs/contracts/merge.md
-=======
- *
- * @see Modules/Media/docs/contracts/merge.md
- *
->>>>>>> laraxot/dev
  * @contract docs/contracts/merge.md
  */
 class Merge

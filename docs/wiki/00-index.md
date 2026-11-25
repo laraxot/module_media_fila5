@@ -17,7 +17,6 @@ related:
 ## 🎯 **Lettura Essenziale**
 1. [README.md](README.md) - Panoramica completa, Upload e Processing.
 2. [roadmap.md](./roadmap.md) - Obiettivi di trasformazione e AI 2026.
-<<<<<<< HEAD
 3. [philosophy.md](./philosophy.md) - "Il file come entità": la nostra visione del media.
 
 ## 🎞️ **Video & Image Processing**
@@ -27,26 +26,11 @@ related:
 
 ## ☁️ **Cloud & Storage**
 - ☁️ **[S3 Integration](./s3test-corrections.md)** - Guida alla configurazione AWS S3/Minio.
-=======
-3. [philosophy-3.md](../../../Lang/docs/philosophy-3.md) - "Il file come entità": la nostra visione del media.
-
-## 🎞️ **Video & Image Processing**
-- 🎥 **[FFmpeg Integration](./ffmpeg-integration.md)** - Guida alla gestione video e codec.
-- 🖼️ **[Image Optimization](../file-management-architecture-2.md)** - Architettura di trasformazione immagini.
-- 🔄 **[Auto Conversions](./conversione-media.md)** - Logic per preview e watermark.
-
-## ☁️ **Cloud & Storage**
-- ☁️ **[S3 Integration](../s3test-corrections-2.md)** - Guida alla configurazione AWS S3/Minio.
->>>>>>> laraxot/dev
 - 📁 **[File Management](./file-management.md)** - Organizzazione directory e disk strategy.
 - 📄 **[Responsive Images](./webm.md)** - Gestione formati moderni (WebP, AVIF).
 
 ## 🎨 **Filament & UI**
-<<<<<<< HEAD
 - 🖼️ **[Media Library](./filament.md)** - La libreria media in Filament.
-=======
-- 🖼️ **[Media Library](../../../Activity/docs/filament-3.md)** - La libreria media in Filament.
->>>>>>> laraxot/dev
 - 🛠️ **[Table Actions](./filament-table-actions.md)** - Azioni di massa su file e directory.
 
 ## 🧪 **Qualità e Sviluppo**
@@ -55,7 +39,7 @@ related:
 - 🧹 **[PHPMD Analysis](./cyclomatic-complexity-report.md)** - Pulizia degli algoritmi di conversione.
 
 ## 📦 **Pacchetti Composer**
-- [Riferimento completo](../../../../docs/composer-packages-reference.md) | [Inventario 312 pacchetti](../../../../docs/architecture/composer-packages-full-inventory.md)
+- [Riferimento completo](../../../../../bashscripts/ai/wiki/memories/migrations-composer-modules.md) | [Inventario 312 pacchetti](../../../../docs/architecture/composer-packages-full-inventory.md)
 - `pbmedia/laravel-ffmpeg` - Elaborazione video
 - `intervention/image` - Elaborazione immagini
 
@@ -86,37 +70,21 @@ related:
 | File | Scopo |
 |------|-------|
 | PRD.md | Product Requirements |
-<<<<<<< HEAD
 | product_roadmap.md | Roadmap |
 | product_strategy.md | Strategy |
 | product_launch_plan.md | Launch Plan |
-=======
-| product-roadmap-2.md | Roadmap |
-| product-strategy-2.md | Strategy |
-| product-launch-plan-2.md | Launch Plan |
->>>>>>> laraxot/dev
 
 ### Development
 | File | Scopo |
 |------|-------|
-<<<<<<< HEAD
 | gsd_workflow.md | GSD Workflow |
 | sprint_planning.md | Sprint Planning |
 | user_research.md | User Research |
-=======
-| gsd-workflow-3.md | GSD Workflow |
-| sprint-planning-2.md | Sprint Planning |
-| user-research-2.md | User Research |
->>>>>>> laraxot/dev
 
 ## 🔗 Riferimenti
 
 - [Xot Module](../Xot/docs/00-index.md) - Base classes
-<<<<<<< HEAD
 - [AGENTS.md](../../../../AGENTS.md) - Project guidelines
-=======
-- [agents-2.md](../../../../agents-2.md) - Project guidelines
->>>>>>> laraxot/dev
 
 ---
 

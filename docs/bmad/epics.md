@@ -53,7 +53,3 @@ Sostituisce il template. Ogni epic nasce da un finding dell'[audit](./audits/med
 - AC2: stringhe letterali di `AwsTest`/`ConvertAction` in `lang/it`; 2 `@phpstan-ignore` risolti.
 - AC3: junk rimosso (`BaseModel.php.backup-…`, `.to_xot`, `Commands/_components.json`); `print_r` tolto.
 - AC4: 5 file «coverage» sostituiti da test di comportamento; 2 `->todo()` chiusi.
-<<<<<<< HEAD
-=======
-
->>>>>>> laraxot/dev

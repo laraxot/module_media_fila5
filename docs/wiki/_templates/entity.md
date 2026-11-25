@@ -6,13 +6,8 @@ title: "Entity Name"
 type: entity
 sources: ["raw/articles/source-filename.md"]
 confidence: high
-<<<<<<< HEAD
-created: {{date}}
-updated: {{date}}
-=======
 created: "{{date}}"
 updated: "{{date}}"
->>>>>>> laraxot/dev
 tags: [person, organization, module]
 related: []
 ---

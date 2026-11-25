@@ -11,8 +11,4 @@ qmd: "redundancy analysis"
 related:
   - "./webm.md"
 ---
-<<<<<<< HEAD
 Redundancy analysis available: docs/analysis/redundancies/summary.md
-=======
-Redundancy analysis available: ../../Notify/docs/bugs/summary-2.md
->>>>>>> laraxot/dev

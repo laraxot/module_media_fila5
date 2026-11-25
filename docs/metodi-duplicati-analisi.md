@@ -9,13 +9,8 @@ discussions: []
 module: Media
 topic: METODI_DUPLICATI_ANALISI
 tags: [metodi-duplicati, refactoring]
-<<<<<<< HEAD
 canonical: ../../../Themes/One/docs/shared-components/metodi_duplicati_analisi.md
 canonical: ../../../Themes/One/docs/shared-components/metodi_duplicati_analisi.md
-=======
-canonical: ../../../Themes/One/docs/shared-components/metodi-duplicati-analisi-2.md
-canonical: metodi-duplicati-analisi-2.md
->>>>>>> laraxot/dev
 ---
 # 🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION
 
@@ -992,8 +987,4 @@ public function getTableFilters(): array
 3. Kick-off Fase 1
 4. Implementazione ColumnBuilder
 
-<<<<<<< HEAD
 **Domande?** Chiedi alla Super Mucca! 🐄⚡
-=======
-**Domande?** Chiedi alla Super Mucca! 🐄⚡
->>>>>>> laraxot/dev

@@ -323,7 +323,7 @@ find Modules/Media/docs -name '*.md'  -print0 | xargs -0 cat | wc -l  # 34337
 ## Collegamenti
 
 - [README.md](../README.md) — badge e stato misurato del modulo
-- [public-path-is-public-html](../../../../docs/wiki/memories/public-path-is-public-html.md) — perché `public_path()` è `public_html/`
-- [no-services-rule](../../../../bashscripts/ai/wiki/rules/no-services-rule.md) — perché `app/Services` non deve esistere
+- [public-path-is-public-html](../../../../bashscripts/ai/wiki/memories/frontend-themes-css.md#public-path-is-public-html) — perché `public_path()` è `public_html/`
+- [no-services-rule](../../../../bashscripts/ai/wiki/rules/actions-business-logic.md) — perché `app/Services` non deve esistere
 - [migration-filename-from-model-name](../../../../docs/wiki/rules/migration-filename-from-model-name.md) — la regola che qui è rispettata
 - [Sigma/docs/scopo.md](../../Sigma/docs/scopo.md) — il modello di questo documento

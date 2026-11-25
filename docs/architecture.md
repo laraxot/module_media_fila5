@@ -149,11 +149,7 @@ Il modulo utilizza l'inversion of control tramite:
 > Attenzione: questa sezione cita classi che nel codice non esistono (`UploadMediaAction`, `ProcessMediaAction`,
 > `DeleteMediaAction`, `MediaCollections`, `MediaItem`, `CollectionResource`). L'architettura verificata sul codice sta in
 > [bmad/architecture.md](bmad/architecture.md).
-<<<<<<< HEAD
 <!-- Merged from architecture.md, which collided with this file on case-insensitive filesystems. -->
-=======
-<!-- Merged from ARCHITECTURE.md, which collided with this file on case-insensitive filesystems. -->
->>>>>>> laraxot/dev
 
 ---
 title: "Architecture: Media Module"
@@ -200,7 +196,3 @@ Media module provides file handling, storage, and processing infrastructure for 
 ## Quality Gates
 - **PHPStan L10**: Pending verification
 - **Storage**: Tested with local/S3 drivers
-<<<<<<< HEAD
-=======
-
->>>>>>> laraxot/dev
