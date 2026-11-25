@@ -89,3 +89,17 @@ Di seguito la classifica dei metodi più frequenti (solo quelli con più di una 
 ## Allegati
 - `docs/duplicate_methods_report.md` (questo file)
 - Script di ricerca (`find_duplicate_methods.sh`) disponibile in `bashscripts/` per replicare l’analisi.
+
+## Contenuto fuso da `duplicate-methods-report.md`
+
+## Allegati
+- `docs/duplicate-methods-report-2.md` (questo file)
+---
+- Script di ricerca (`find_duplicate_methods.sh`) disponibile in `bashscripts/` per replicare l’analisi.
+
+## Contenuto fuso da `duplicate-methods-report.md`
+
+## Allegati
+- `docs/duplicate_methods_report.md` (questo file)
+---
+- Script di ricerca (`find_duplicate_methods.sh`) disponibile in `bashscripts/` per replicare l’analisi.

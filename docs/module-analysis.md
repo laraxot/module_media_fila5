@@ -109,3 +109,7 @@ The Media module provides comprehensive media file management:
 ---
 - Performance optimization
 - Performance optimization
+
+## Contenuto fuso da `module-analysis.md`
+
+See canonical documentation: ../../../../Themes/docs/shared-components/MODULE_ANALYSIS-Modules.md

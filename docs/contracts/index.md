@@ -94,3 +94,6 @@ Elenco operativo dei contract comportamentali del modulo Media.
 
 (End of file - total 16 lines)
 
+## Contenuto fuso da `index.md`
+
+<!-- File: docs/contracts/INDEX.md · formato MADR breve. -->

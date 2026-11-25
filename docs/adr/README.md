@@ -4,6 +4,7 @@ type: index
 tags: [adr, decisioni]
 created: 2026-11-18
 updated: 2026-11-18
+qmd: "media architecture decision records formato adr decisione contesto alternative scartate conseguenze decisioni readme"
 ---
 
 # Architecture Decision Records

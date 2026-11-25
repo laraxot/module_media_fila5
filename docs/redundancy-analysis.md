@@ -12,3 +12,7 @@ related:
   - "./webm.md"
 ---
 Redundancy analysis available: docs/analysis/redundancies/summary.md
+
+## Contenuto fuso da `redundancy-analysis.md`
+
+Redundancy analysis available: ../../Notify/docs/bugs/summary-2.md

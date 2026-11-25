@@ -384,7 +384,7 @@ jobs:
 
 ## 🔗 **Collegamenti**
 
-- [Correzioni S3Test.php](s3test_corrections.md)
+- [Correzioni S3Test.php](s3test-corrections.md)
 - [PHPStan Fixes](phpstan_level10_fixes.md)
 - [Translation Standards](translations.md)
 - [Architecture Guidelines](../../docs/architecture.md)
@@ -395,3 +395,17 @@ jobs:
 **📦 Versione**: 3.1.0  
 **🎯 Obiettivo**: Prevenzione completa problemi futuri  
 **✅ Status**: Linee guida implementate e testate
+
+## Contenuto fuso da `prevention-guidelines.md`
+
+- [Correzioni S3Test.php](s3test-corrections.md)
+- [PHPStan Fixes](phpstan_level10_fixes.md)
+- [Translation Standards](translations.md)
+- [Architecture Guidelines](../docs/architecture.md)
+
+## Contenuto fuso da `prevention-guidelines.md`
+
+- [Correzioni S3Test.php](s3test-corrections.md)
+- [PHPStan Fixes](phpstan_level10_fixes.md)
+- [Translation Standards](translations.md)
+- [Architecture Guidelines](../docs/architecture.md)

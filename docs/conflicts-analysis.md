@@ -21,3 +21,7 @@ related:
 
 ## Collegamenti correlati
 - [[conflicts_overview]]
+
+## Contenuto fuso da `conflicts-analysis.md`
+
+See canonical documentation: ../../../../Themes/docs/shared-components/conflicts-analysis.md

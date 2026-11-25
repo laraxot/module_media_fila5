@@ -827,7 +827,7 @@ class Gallery extends Model
 Implementando queste soluzioni, il modulo Media potrà superare i principali colli di bottiglia e migliorare significativamente le performance dell'applicazione. È consigliabile implementare le soluzioni in modo incrementale, misurando l'impatto di ciascuna modifica per garantire miglioramenti effettivi.
 
 ## Collegamenti
-- [Roadmap Principale](./roadmap.md)
+- [Roadmap Principale](development/roadmap.md)
 - [Sintesi Colli di Bottiglia](../../../docs/performance_bottlenecks.md)
 - [Best Practices](../xot/docs/best-practices.md)
 - [Struttura Moduli](../xot/docs/module_structure.md)

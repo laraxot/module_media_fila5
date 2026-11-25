@@ -8,12 +8,6 @@ tags: [contract, action, media, immagini, exif, gps, privacy]
 created: 2026-11-24
 updated: 2026-11-24
 qmd: "contract StripImageMetadataAction media exif gps privacy immagine MEDIA-STRIP-INV"
-title: "Contratto — StripImageMetadataAction"
-type: contract
-action: "Modules\Media\Actions\Image\StripImageMetadataAction"
-tags: [contract, action, media, privacy, exif, gps]
-created: 2026-11-24
-updated: 2026-11-24
 ---
 
 # StripImageMetadataAction

@@ -8,12 +8,6 @@ tags: [contract, action, media, allegati]
 created: 2026-11-24
 updated: 2026-11-24
 qmd: "SaveAttachmentsAction salva allegati media library addMedia record update percorso relativo disco"
-title: "Contratto — SaveAttachmentsAction"
-type: contract
-action: "Modules\Media\Actions\SaveAttachmentsAction"
-tags: [contract, action, media, allegati]
-created: 2026-11-24
-updated: 2026-11-24
 ---
 
 # SaveAttachmentsAction
