@@ -19,6 +19,7 @@ use Spatie\QueueableAction\QueueableAction;
  * facade legacy v2.
  *
  * @see docs/contracts/merge.md
+ *
  * @contract docs/contracts/merge.md
  */
 class Merge

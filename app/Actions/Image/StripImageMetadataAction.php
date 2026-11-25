@@ -19,6 +19,7 @@ use Spatie\QueueableAction\QueueableAction;
  * writes a new file that carries pixels only. Any other mime type (PDF, ...) is left untouched. Updates `size` on the media row.
  *
  * @see docs/contracts/strip-image-metadata-action.md
+ *
  * @contract docs/contracts/strip-image-metadata-action.md
  */
 final class StripImageMetadataAction

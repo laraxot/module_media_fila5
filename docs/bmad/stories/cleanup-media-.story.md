@@ -1,25 +1,12 @@
 ---
-title: "Story: Cleanup Media Module"
-qmd: "media bmad stories cleanup media story md"
-type: note
-tags: [documentation]
+title: "cleanup-media-.story.md (alias)"
+status: superseded
+superseded_by: "./cleanup-media.story.md"
+type: alias
+updated: 2026-11-25
+qmd: "cleanup-media-.story alias superseded near-dup"
 ---
 
-# Story: Cleanup Media Module
+# Alias (superseded)
 
-## BMAD Method Applied
-- **Scale**: Feature/module (Media)
-- **Impact**: Media module, assets pipeline, Image, Video, Audio handling
-- **Quality Gates**: PHPStan, Pint, Media-specific quality checks
-
-## Tasks
-1. **Understand** — Review Media module structure, assets pipeline, image/video handling
-2. **Plan** — Identify and fix duplicate assets, missing metadata, optimize pipeline
-3. **Implement** — Clean up unused assets, fix metadata, optimize caching
-4. **Verify** — Run `phpstan analyse Modules/Media`, `pint`, `phpmd`
-5. **Document** — Update sprint-status.yaml, add to docs/bmad-stories
-
-## References
-- Media/docs/architecture.md
-- Media/docs/INDEX.md
-- Media/Assets pipeline configuration
+Canonico: [`./cleanup-media.story.md`](./cleanup-media.story.md).
