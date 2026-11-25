@@ -230,3 +230,9 @@ tests/coverage-*.*
 # screenshot di comparazione visiva (artefatti locali)
 docs/project/visual-comparison/
 docs/visual-comparison/
+
+# fila5-guard: mai nel repo di un modulo/tema
+/laravel/
+/tests/coverage/
+/tests/coverage.xml/
+/tests/*coverage*.xml
