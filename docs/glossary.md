@@ -40,3 +40,7 @@ Percorsi relativi a `laravel/Modules/Media/`.
 | Termine | Significato | Nel codice |
 |---|---|---|
 | <!-- termine --> | <!-- cosa vuol dire per il business, con unità e stati se servono --> | <!-- classe, colonna, rotta --> |
+<<<<<<< HEAD
+=======
+
+>>>>>>> laraxot/dev

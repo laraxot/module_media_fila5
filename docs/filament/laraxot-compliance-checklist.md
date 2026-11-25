@@ -209,12 +209,22 @@ class ExamplePage extends XotBasePage
 ## 🔗 **Collegamenti Documentazione**
 
 - [S3Test Refactoring Analysis](s3test-refactoring-analysis.md)
+<<<<<<< HEAD
 - [Media Module README](../readme.md)
 - [Media Module README](../README.md)
 - [Laraxot Best Practices](../../../../../docs/laraxot-best-practices.md)
 - [PHPStan Guidelines](../../../../../docs/phpstan-guidelines.md)
+=======
+- [Media Module README](../../README.md)
+- [Laraxot Best Practices](../../../../../docs/laraxot-best-practices.md)
+- [PHPStan Guidelines](../../../Xot/docs/consolidated/phpstan/phpstan-guidelines-2.md)
+>>>>>>> laraxot/dev
 
 ---
 
 **Versione**: 1.0
+<<<<<<< HEAD
 **Applicabilità**: Tutti i file Filament del modulo Media
+=======
+**Applicabilità**: Tutti i file Filament del modulo Media
+>>>>>>> laraxot/dev

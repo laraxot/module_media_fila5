@@ -1,7 +1,11 @@
 ---
 issues: []
 discussions: []
+<<<<<<< HEAD
 title: "Media — mai Filament\\*, sempre XotBase*"
+=======
+title: "Media — mai Filament\*, sempre XotBase*"
+>>>>>>> laraxot/dev
 type: concept
 module: Media
 tags: [media, filament, xotbase, architecture]

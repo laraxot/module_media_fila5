@@ -19,5 +19,9 @@ qmd: "cleanup media story"
 
 ## References
 - Media/docs/architecture.md
+<<<<<<< HEAD
 - Media/docs/INDEX.md
+=======
+- Media/docs/index-2.md
+>>>>>>> laraxot/dev
 - Media/Assets pipeline configuration

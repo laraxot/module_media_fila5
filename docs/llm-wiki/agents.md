@@ -149,12 +149,20 @@ Related:
 ## Related Documentation
 
 - [Project Wiki Integration](../../docs/wiki/README.md)
+<<<<<<< HEAD
 - [Project Wiki Agent Instructions](../../docs/wiki/AGENTS.md)
+=======
+- [Project Wiki Agent Instructions](../../docs/wiki/agents-2.md)
+>>>>>>> laraxot/dev
 - [Module Documentation](../README.md)
 
 ---
 
+<<<<<<< HEAD
 <!-- Merged from AGENTS.md, which collided with this file on case-insensitive filesystems. -->
+=======
+<!-- Merged from agents-2.md, which collided with this file on case-insensitive filesystems. -->
+>>>>>>> laraxot/dev
 
 ---
 title: "Agent instructions"
@@ -307,5 +315,9 @@ Related:
 ## Related Documentation
 
 - [Project Wiki Integration](../../docs/wiki/README.md)
+<<<<<<< HEAD
 - [Project Wiki Agent Instructions](../../docs/wiki/AGENTS.md)
+=======
+- [Project Wiki Agent Instructions](../../docs/wiki/agents-2.md)
+>>>>>>> laraxot/dev
 - [Module Documentation](../README.md)

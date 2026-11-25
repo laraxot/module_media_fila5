@@ -34,7 +34,11 @@ Vedi anche: [.agents/docs/critical-rules.md](../../../.agents/docs/critical-rule
 ## Collegamenti Correlati
 - [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../docs/collegamenti-documentazione.md)
+<<<<<<< HEAD
 - [Standard di Documentazione](../../../../../docs/documentation_standards.md)
+=======
+- [Standard di Documentazione](../../../../../docs/documentation-standards-2.md)
+>>>>>>> laraxot/dev
 - [Modulo Xot](../../Xot/docs/README.md)
 - [Modulo Lang](../../Lang/docs/readme.md)
 - [Modulo UI](../../UI/docs/README.md)
@@ -57,6 +61,7 @@ Vedi anche: [.agents/docs/critical-rules.md](../../../.agents/docs/critical-rule
 - [Gestione Sottotitoli](./subtitle-management.md) - Elaborazione sottotitoli
 
 ### Filament UI
+<<<<<<< HEAD
 - [Risorse Filament](./filament-resources.md) - Componenti Filament Resources
 - [Pagine Filament](./filament-pages.md) - Componenti Filament Pages
 - [Azioni Filament](./filament-actions.md) - Azioni personalizzate
@@ -64,10 +69,20 @@ Vedi anche: [.agents/docs/critical-rules.md](../../../.agents/docs/critical-rule
 
 ### API e Integrazione
 - [API RESTful](./api.md) - API per la gestione media
+=======
+- [Risorse Filament](../../Activity/docs/filament-resources-3.md) - Componenti Filament Resources
+- [Pagine Filament](../../Notify/docs/filament-pages-2.md) - Componenti Filament Pages
+- [Azioni Filament](./filament-actions.md) - Azioni personalizzate
+- [Convenzioni Filament](../../Notify/docs/filament-extension-pattern-2.md) - Pattern di estensione per Filament
+
+### API e Integrazione
+- [API RESTful](../../User/docs/api-2.md) - API per la gestione media
+>>>>>>> laraxot/dev
 - [Integrazione CDN](./cdn-integration.md) - Integrazione con Content Delivery Network
 - [Servizi Esterni](./external-services.md) - Integrazione con servizi esterni
 
 ### Configurazione
+<<<<<<< HEAD
 - [Struttura Config](./config_structure.md) - Struttura dei file di configurazione
 - [Configurazione Upload](./upload-config.md) - Configurazione sistema upload
 - [Principi di Configurazione](./configurations_usage_principles.md) - Principi per l'utilizzo delle configurazioni
@@ -76,11 +91,25 @@ Vedi anche: [.agents/docs/critical-rules.md](../../../.agents/docs/critical-rule
 - [Pattern Factory](./factory_pattern_analysis.md) - Analisi del pattern Factory
 - [Risoluzione Dinamica delle Classi](./dynamic_class_resolution.md) - Pattern di risoluzione dinamica delle classi
 - [Queueable Actions](./queueable-action.md) - Utilizzo di Spatie Queueable Actions
+=======
+- [Struttura Config](../../Notify/docs/config-structure-2.md) - Struttura dei file di configurazione
+- [Configurazione Upload](./upload-config.md) - Configurazione sistema upload
+- [Principi di Configurazione](../../Notify/docs/configurations-usage-principles-2.md) - Principi per l'utilizzo delle configurazioni
+
+### Pattern e Architettura
+- [Pattern Factory](../../Notify/docs/factory-pattern-analysis-2.md) - Analisi del pattern Factory
+- [Risoluzione Dinamica delle Classi](../../Notify/docs/dynamic-class-resolution-2.md) - Pattern di risoluzione dinamica delle classi
+- [Queueable Actions](../../Notify/docs/queueable-action-2.md) - Utilizzo di Spatie Queueable Actions
+>>>>>>> laraxot/dev
 
 ### Standard e Traduzioni
 - [Convenzioni di Naming](./naming_conventions.md) - Standard per i nomi di file e classi
 - [Traduzioni](./translations.md) - Sistema di traduzioni
+<<<<<<< HEAD
 - [Standard Traduzioni](./translation_standards.md) - Standard per le chiavi di traduzione
+=======
+- [Standard Traduzioni](../../Lang/docs/translation-standards-3.md) - Standard per le chiavi di traduzione
+>>>>>>> laraxot/dev
 
 ### Testing e Qualità
 - [PHPStan Level 10](./phpstan_level10_fixes.md) - Correzioni per PHPStan Level 10
@@ -167,6 +196,7 @@ Questa documentazione viene aggiornata regolarmente. Prima di apportare modifich
 - Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
+<<<<<<< HEAD
 ---
 title: "index"
 type: note
@@ -275,3 +305,14 @@ Doc verificati e presenti in `docs/` utili per approfondimenti puntuali (non un 
 - [testing.md](./testing.md)
 - [troubleshooting.md](./troubleshooting.md)
 - [wiki/index.md](./wiki/index.md)
+=======
+## Approfondimenti puntuali
+
+Doc verificati e presenti in `docs/` (non un indice esaustivo):
+- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
+- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
+
+---
+
+> Rimossi frammenti di merge residuali: una seconda copia "index" (case-collision) e una "Documentation Index" auto-generata con la mappa delle cartelle ripetuta e troncata. L'indice curato e aggiornato e' in [index-2.md](index-2.md) e [00-index.md](00-index.md).
+>>>>>>> laraxot/dev

@@ -40,9 +40,15 @@ Tool: `bashscripts/tools/resolve-merge-markers.sh`.
 | `git status --porcelain` post-apply | 4 (3 restored + untracked preesistente) |
 
 Dettaglio restore:
+<<<<<<< HEAD
 - `docs/copilot-redundancy-audit-2026-05-25.md` ← `b5c0652d` (commits_reverted=3)
 - `docs/redundancy-audit-2026-05-21.md` ← `0f56cdc0` (commits_reverted=3)
 - `docs/wiki/troubleshooting/git-merge-conflict-inventory-2026-04-28.md` ← `0f56cdc0` (commits_reverted=1)
+=======
+- `docs/copilot-redundancy-audit.md` ← `b5c0652d` (commits_reverted=3)
+- `docs/redundancy-audit.md` ← `0f56cdc0` (commits_reverted=3)
+- `docs/wiki/troubleshooting/git-merge-conflict-inventory.md` ← `0f56cdc0` (commits_reverted=1)
+>>>>>>> laraxot/dev
 
 ## MANUAL irrisolti
 
@@ -56,3 +62,7 @@ Nessuno.
 ## Pest
 
 Skip: intervento solo su file documentazione (`.md`).
+<<<<<<< HEAD
+=======
+
+>>>>>>> laraxot/dev

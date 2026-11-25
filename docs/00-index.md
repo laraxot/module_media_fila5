@@ -32,7 +32,11 @@ related:
 - 📄 **[Responsive Images](./webm.md)** - Gestione formati moderni (WebP, AVIF).
 
 ## 🎨 **Filament & UI**
+<<<<<<< HEAD
 - 🖼️ **[Media Library](./filament.md)** - La libreria media in Filament.
+=======
+- 🖼️ **[Media Library](../../Activity/docs/filament-3.md)** - La libreria media in Filament.
+>>>>>>> laraxot/dev
 - 🛠️ **[Table Actions](./filament-table-actions.md)** - Azioni di massa su file e directory.
 
 ## 🧪 **Qualità e Sviluppo**
@@ -73,16 +77,28 @@ related:
 | File | Scopo |
 |------|-------|
 | PRD.md | Product Requirements |
+<<<<<<< HEAD
 | product_roadmap.md | Roadmap |
 | product_strategy.md | Strategy |
 | product_launch_plan.md | Launch Plan |
+=======
+| product-roadmap-2.md | Roadmap |
+| product-strategy-2.md | Strategy |
+| product-launch-plan-2.md | Launch Plan |
+>>>>>>> laraxot/dev
 
 ### Development
 | File | Scopo |
 |------|-------|
+<<<<<<< HEAD
 | gsd_workflow.md | GSD Workflow |
 | sprint_planning.md | Sprint Planning |
 | user_research.md | User Research |
+=======
+| gsd-workflow-3.md | GSD Workflow |
+| sprint-planning-2.md | Sprint Planning |
+| user-research-2.md | User Research |
+>>>>>>> laraxot/dev
 
 ## 🔗 Riferimenti
 
@@ -92,3 +108,7 @@ related:
 ---
 
 **Ultimo Aggiornamento**: 2026-03-24
+<<<<<<< HEAD
+=======
+
+>>>>>>> laraxot/dev

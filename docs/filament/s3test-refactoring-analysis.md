@@ -141,11 +141,18 @@ protected function getFormSchema(): array
 
 ## 🔗 **Collegamenti Documentazione**
 
+<<<<<<< HEAD
 - [Media Module README](../readme.md)
 - [Media Module README](../README.md)
 - [Filament Best Practices](../../../../docs/filament-best-practices.md)
 - [Translation Rules](../../../../docs/translation-rules.md)
 - [PHPStan Guidelines](../../../../docs/phpstan-guidelines.md)
+=======
+- [Media Module README](../../README.md)
+- [Filament Best Practices](../../../Xot/docs/consolidated/filament-best-practices-2.md)
+- [Translation Rules](../../../../docs/translation-rules.md)
+- [PHPStan Guidelines](../../../Xot/docs/consolidated/phpstan/phpstan-guidelines-2.md)
+>>>>>>> laraxot/dev
 
 ## 📊 **Metriche Miglioramento**
 
@@ -158,4 +165,8 @@ protected function getFormSchema(): array
 
 **Data Refactoring**: 2025-08-07
 **Versione PHPStan**: Livello 9
+<<<<<<< HEAD
 **Status**: ✅ Completato e Validato
+=======
+**Status**: ✅ Completato e Validato
+>>>>>>> laraxot/dev

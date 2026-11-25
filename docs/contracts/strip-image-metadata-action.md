@@ -67,3 +67,7 @@ Nessun chiamante in questo repo: la usa il modulo del progetto ospite dopo il sa
 - Non converte formati (HEIC, WEBP restano come sono: il mime non e' gestito).
 - Non conserva una copia dell'originale con i metadati: la posizione e' persa per sempre, ed e' voluto.
 - JPEG ri-codificato a qualita' 90: non e' una copia lossless.
+<<<<<<< HEAD
+=======
+
+>>>>>>> laraxot/dev

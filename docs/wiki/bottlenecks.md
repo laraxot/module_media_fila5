@@ -827,8 +827,13 @@ Implementando queste soluzioni, il modulo Media potrà superare i principali col
 ## Collegamenti
 - [Roadmap Principale](./roadmap.md)
 - [Sintesi Colli di Bottiglia](../../../docs/performance_bottlenecks.md)
+<<<<<<< HEAD
 - [Best Practices](../xot/docs/best-practices.md)
 - [Struttura Moduli](../xot/docs/module_structure.md)
+=======
+- [Best Practices](../../../Activity/docs/best-practices-3.md)
+- [Struttura Moduli](../xot/docs/module-structure-2.md)
+>>>>>>> laraxot/dev
 
 ## Collegamenti tra versioni di BOTTLENECKS.md
 * [BOTTLENECKS.md](../../../xot/docs/bottlenecks.md)
@@ -856,4 +861,8 @@ Implementando queste soluzioni, il modulo Media potrà superare i principali col
 * [bottlenecks.md](performance/bottlenecks.md)
 * [bottlenecks.md](../../activity/docs/bottlenecks.md)
 * [bottlenecks.md](../../patient/docs/roadmap/bottlenecks.md)
+<<<<<<< HEAD
 * [bottlenecks.md](../../cms/docs/bottlenecks.md)
+=======
+* [bottlenecks.md](../../cms/docs/bottlenecks.md)
+>>>>>>> laraxot/dev

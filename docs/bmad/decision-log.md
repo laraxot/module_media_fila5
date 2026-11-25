@@ -69,3 +69,7 @@ Stati ammessi: PROPOSTA, APERTA, APPROVATA, RIFIUTATA, OBSOLETA; ogni voce dichi
 | B. Collection «documentale» protetta | protegge solo ciò che è prova | serve classificare le collection esistenti |
 
 Raccomandazione: B (più piccola, aderente allo scopo). Decide il committente.
+<<<<<<< HEAD
+=======
+
+>>>>>>> laraxot/dev

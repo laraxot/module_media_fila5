@@ -14,7 +14,11 @@ updated: 2026-09-23
 tags: [bmad, story, phpstan, quality-gate, media, phpstan-swarm]
 related:
   - ./cleanup-media-2026-09-22.story.md
+<<<<<<< HEAD
   - ../../stories/01.Media-phpstan-fix.story.md
+=======
+  - ../../stories/01.media-phpstan-fix.story.md
+>>>>>>> laraxot/dev
   - ../../stories/media-phpstan-swarm-2026-09-15-pest-uses-group.story.md
   - ../../stories/media-quality-gate-2026-09-04.story.md
 qmd: "quality gates phpstan swarm story 20260923"
@@ -99,3 +103,7 @@ Nessun pattern nuovo da segnalare: run di verifica pulita, coerente con le
 tre story precedenti che avevano gia' azzerato gli errori. Utile solo come
 conferma di non-regressione a distanza di ~2-8 settimane dalle fix
 originali, con dataset di riferimento per un futuro controllo di deriva.
+<<<<<<< HEAD
+=======
+
+>>>>>>> laraxot/dev

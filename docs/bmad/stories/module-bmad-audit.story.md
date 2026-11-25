@@ -44,3 +44,7 @@ Audit source-first del modulo che custodisce i file-prova e le loro conversioni 
 ## Esito
 
 Baseline audit aggiornata: PHPStan `Modules/Media` a 0; Pest parziale. 0 P0 dimostrati, 6 P1, P2 elencati. Il primo da chiudere è E1 (guard sulle pagine di diagnostica S3), poi E2 (prune).
+<<<<<<< HEAD
+=======
+
+>>>>>>> laraxot/dev
