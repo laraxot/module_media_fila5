@@ -19,7 +19,7 @@ Verifica il permesso di listare il bucket con `listObjectsV2` (`MaxKeys=1`). Cod
 ## Output
 
 - Successo: `status=success`, `details` con `ListObjects=OK` e `Bucket`.
-- `AwsException`: `status=error`, `message` = `S3 permissions error: <codice>`, `Solution` da `ResolveAwsS3ErrorSolutionAction`.
+- `AwsException`: `status=error`, `message` = `S3 permissions error: <codice>`, `Solution` da `GetAwsS3ErrorSolutionAction`.
 
 ## Invarianti
 

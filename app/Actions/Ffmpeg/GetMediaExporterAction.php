@@ -13,7 +13,7 @@ use Spatie\QueueableAction\QueueableAction;
  *
  * @contract docs/contracts/resolve-media-exporter-action.md
  */
-final class ResolveMediaExporterAction
+final class GetMediaExporterAction
 {
     use QueueableAction;
 

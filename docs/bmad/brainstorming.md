@@ -33,7 +33,7 @@ related:
 | Connessione DB `media` separata, fissata in `BaseModel` | approvata | `app/Models/BaseModel.php` |
 | `Media` estende `SpatieMedia` | approvata | `app/Models/Media.php` |
 | `TemporaryUpload` implementa `HasMedia` | approvata | `app/Models/TemporaryUpload.php` |
-| Conversioni FFmpeg orchestrate da `ResolveMediaExporterAction` | approvata | `app/Actions/Ffmpeg/ResolveMediaExporterAction.php` |
+| Conversioni FFmpeg orchestrate da `GetMediaExporterAction` | approvata | `app/Actions/Ffmpeg/GetMediaExporterAction.php` |
 | Diagnostica AWS in `app/Actions/Diagnostic/` | approvata | `app/Actions/Diagnostic/` |
 
 ## Domande aperte

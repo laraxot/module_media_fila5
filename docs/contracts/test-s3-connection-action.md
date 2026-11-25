@@ -19,7 +19,7 @@ Verifica la raggiungibilità del bucket con `headBucket`. Codice: `app/Actions/D
 ## Output
 
 - Successo: `status=success`, `message` fisso, `details` con `Bucket` e `Region` (dalla config).
-- `AwsException`: `status=error`, `message` = solo il codice AWS (non il prefisso usato dalle altre diagnostiche), `details` con `Error` e `Solution` (da `ResolveAwsS3ErrorSolutionAction`).
+- `AwsException`: `status=error`, `message` = solo il codice AWS (non il prefisso usato dalle altre diagnostiche), `details` con `Error` e `Solution` (da `GetAwsS3ErrorSolutionAction`).
 
 ## Invarianti
 

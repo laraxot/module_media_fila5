@@ -1,16 +1,16 @@
 ---
-title: "ResolveAwsS3ErrorSolutionAction — contratto"
+title: "GetAwsS3ErrorSolutionAction — contratto"
 type: contract
 owner: Media
 status: accepted
 updated: 2026-11-24
-action: "Modules\\Media\\Actions\\Diagnostic\\Aws\\ResolveAwsS3ErrorSolutionAction"
-qmd: "ResolveAwsS3ErrorSolutionAction codice errore AWS S3 soluzione suggerita diagnostica"
+action: "Modules\\Media\\Actions\\Diagnostic\\Aws\\GetAwsS3ErrorSolutionAction"
+qmd: "GetAwsS3ErrorSolutionAction codice errore AWS S3 soluzione suggerita diagnostica"
 ---
 
-# ResolveAwsS3ErrorSolutionAction
+# GetAwsS3ErrorSolutionAction
 
-Traduce un codice di errore AWS S3 in un suggerimento testuale. Codice: `app/Actions/Diagnostic/Aws/ResolveAwsS3ErrorSolutionAction.php:13-28`.
+Traduce un codice di errore AWS S3 in un suggerimento testuale. Codice: `app/Actions/Diagnostic/Aws/GetAwsS3ErrorSolutionAction.php:13-28`.
 
 ## Input
 

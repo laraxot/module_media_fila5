@@ -1,16 +1,16 @@
 ---
-title: "ResolveMediaExporterAction — contratto"
+title: "GetMediaExporterAction — contratto"
 type: contract
 owner: Media
 status: accepted
 updated: 2026-11-24
-action: "Modules\\Media\\Actions\\Ffmpeg\\ResolveMediaExporterAction"
-qmd: "ResolveMediaExporterAction FFmpeg MediaExporter normalizza catena fluent eccezione RuntimeException"
+action: "Modules\\Media\\Actions\\Ffmpeg\\GetMediaExporterAction"
+qmd: "GetMediaExporterAction FFmpeg MediaExporter normalizza catena fluent eccezione RuntimeException"
 ---
 
-# ResolveMediaExporterAction
+# GetMediaExporterAction
 
-Verifica che il valore prodotto da una catena fluent FFmpeg sia un `MediaExporter` e lo restituisce invariato. Codice: `app/Actions/Ffmpeg/ResolveMediaExporterAction.php:18-29`.
+Verifica che il valore prodotto da una catena fluent FFmpeg sia un `MediaExporter` e lo restituisce invariato. Codice: `app/Actions/Ffmpeg/GetMediaExporterAction.php:18-29`.
 
 ## Input
 

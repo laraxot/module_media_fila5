@@ -11,7 +11,7 @@ use Spatie\QueueableAction\QueueableAction;
  *
  * @contract docs/contracts/resolve-aws-s3-error-solution-action.md
  */
-class ResolveAwsS3ErrorSolutionAction
+class GetAwsS3ErrorSolutionAction
 {
     use QueueableAction;
 

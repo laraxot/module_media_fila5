@@ -35,7 +35,7 @@ Converte un video su un disco in X264 a 1000 kbps e restituisce l'URL del file p
 
 ## Errori
 
-- Le eccezioni di FFmpeg si propagano. `ResolveMediaExporterAction` lancia `RuntimeException` se la catena non restituisce un exporter.
+- Le eccezioni di FFmpeg si propagano. `GetMediaExporterAction` lancia `RuntimeException` se la catena non restituisce un exporter.
 
 ## Non fa
 
