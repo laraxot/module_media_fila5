@@ -1,3 +1,8 @@
+---
+title: "Story: Cleanup Media Module"
+type: story
+qmd: "cleanup media 22 story"
+---
 # Story: Cleanup Media Module
 
 ## BMAD Method Applied

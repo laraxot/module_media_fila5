@@ -1,6 +1,7 @@
 ---
 status: accepted
 module: Media
+qmd: "media visibility follows owner visibilità segue"
 ---
 
 # La visibilità dei media segue il record owner

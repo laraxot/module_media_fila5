@@ -47,6 +47,9 @@ related:
 - `intervention/image` ^4.4 - Elaborazione immagini (API v4 tipizzata; vedi [story](./stories/intervention-image-phpstan.md))
 
 ## 🔗 **Moduli Correlati**
+- [Xot](../../Xot/docs/README.md) - Base framework e Trait `HasMedia`.
+- [CloudStorage](../../CloudStorage/docs/README.md) - Astrazione per provider cloud.
+- [Cms](../../Cms/docs/README.md) - Integrazione media nei blocchi di contenuto.
 
 ---
 *Documentazione conforme agli standard Laraxot - DRY + KISS + SOLID*

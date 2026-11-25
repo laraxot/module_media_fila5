@@ -1,4 +1,6 @@
 ---
+qmd: "media bmad stories quality gates phpstan swarm story md"
+qmd: "media bmad stories quality gates phpstan swarm story md"
 id: quality-gates-phpstan-swarm-2026-09-23
 slug: media-phpstan-swarm-2026-09-23-verify-clean
 title: "PHPStan swarm 2026-09-23: verifica Modules/Media, 0 errori confermati"
@@ -15,6 +17,7 @@ related:
   - ../../stories/01.Media-phpstan-fix.story.md
   - ../../stories/media-phpstan-swarm-2026-09-15-pest-uses-group.story.md
   - ../../stories/media-quality-gate-2026-09-04.story.md
+qmd: "quality gates phpstan swarm story 20260923"
 ---
 
 # PHPStan swarm 2026-09-23: verifica Modules/Media

@@ -44,6 +44,9 @@ related:
 - `intervention/image` - Elaborazione immagini
 
 ## 🔗 **Moduli Correlati**
+- [Xot](../../xot/docs/README.md) - Base framework e Trait `HasMedia`.
+- [CloudStorage](../../cloudstorage/docs/README.md) - Astrazione per provider cloud.
+- [Cms](../../cms/docs/README.md) - Integrazione media nei blocchi di contenuto.
 
 ---
 *Documentazione conforme agli standard Laraxot - DRY + KISS + SOLID*

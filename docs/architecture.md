@@ -5,6 +5,7 @@ type: architecture
 tags: [architecture, structure]
 created: 2026-07-14
 updated: 2026-08-04
+qmd: "architecture architettura media"
 ---
 
 # Architettura Modulo Media
@@ -142,6 +143,13 @@ Il modulo utilizza l'inversion of control tramite:
 ---
 
 <!-- Merged from ARCHITECTURE.md, which collided with this file on case-insensitive filesystems. -->
+
+## Media Module — Architecture (testo unito da ARCHITECTURE.md)
+
+> Attenzione: questa sezione cita classi che nel codice non esistono (`UploadMediaAction`, `ProcessMediaAction`,
+> `DeleteMediaAction`, `MediaCollections`, `MediaItem`, `CollectionResource`). L'architettura verificata sul codice sta in
+> [bmad/architecture.md](bmad/architecture.md).
+<!-- Merged from architecture.md, which collided with this file on case-insensitive filesystems. -->
 
 ---
 title: "Architecture: Media Module"

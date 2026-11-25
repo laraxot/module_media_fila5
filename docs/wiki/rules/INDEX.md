@@ -1,3 +1,8 @@
+---
+title: "Media Module - rules Index"
+type: rule
+qmd: "media rules"
+---
 # Media Module - rules Index
 
 ## Purpose

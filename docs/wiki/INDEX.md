@@ -1,11 +1,19 @@
 ---
 title: "Media Wiki Index"
 module: "Media"
+qmd: "media wiki"
 ---
 
 # Media Module Wiki
 
 ## Indices
+- [Rules](rules/index.md)
+- [Rules](rules/index.md)
+- [Rules](rules/INDEX.md)
+- [Skills](skills/index.md)
+- [Commands](commands/index.md)
+- [Memories](memories/index.md)
+- [Concepts](concepts/index.md)
 
 ## On-Demand Workflow
 

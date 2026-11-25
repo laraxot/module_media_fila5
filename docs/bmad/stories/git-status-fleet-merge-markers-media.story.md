@@ -8,6 +8,7 @@ status: done
 track: quality/fleet
 related:
   - ../../../Xot/docs/bmad/stories/merge-marker-fleet-residue.story.md
+qmd: "git status fleet merge markers media"
 ---
 
 # git-status-fleet-merge-markers-media
