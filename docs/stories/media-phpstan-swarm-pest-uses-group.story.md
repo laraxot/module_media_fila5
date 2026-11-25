@@ -19,8 +19,25 @@ tags: [bmad, story, phpstan, pest, media, phpstan-swarm]
 related:
   - ./media-quality-gate-2026-09-04.story.md
 ---
-
 # Fix swarm PHPStan 2026-09-15: falsi positivi uses()/describe()->group() nei test Pest
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Fase BMAD: Build
 
@@ -163,3 +180,13 @@ coordinatore — nessuno spostamento necessario.
 
 34 file in `Modules/Media/tests/Unit/**` (vedi commit). Nessun file in
 `app/`, `docs/stories/` root o `docs/sprint-status.yaml` root toccato.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

@@ -14,7 +14,7 @@ qmd: "contract StripImageMetadataAction media exif gps privacy immagine MEDIA-ST
 
 Riscrive l'originale JPEG o PNG di un media senza metadati (EXIF, posizione GPS, fotocamera, XMP, chunk di testo).
 Contratto di comportamento (regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`).
-Sorgente: `app/Actions/Image/StripImageMetadataAction.php`. Perche': [ADR](../adr/strip-image-metadata-server-side.md).
+Sorgente: `app/Actions/Image/StripImageMetadataAction.php`. Perche': [ADR](../adr/0005-strip-image-metadata-server-side.md).
 
 > Nessun chiamante nel modulo ne' in questo progetto (`rg StripImageMetadataAction` trova solo la definizione e il test): la
 > richiama il codice del progetto ospite che la adotta, dopo il salvataggio di una foto allegata (vedi
@@ -24,7 +24,7 @@ Sorgente: `app/Actions/Image/StripImageMetadataAction.php`. Perche': [ADR](../ad
 
 - `Spatie\MediaLibrary\MediaCollections\Models\Media $media` gia' salvato, con il file sul suo `disk`: usa `mime_type`, `disk`, `getPathRelativeToRoot()`.
 Contratto di comportamento (regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`).
-Sorgente: `app/Actions/Image/StripImageMetadataAction.php`. Perche': [ADR](../adr/strip-image-metadata-server-side.md).
+Sorgente: `app/Actions/Image/StripImageMetadataAction.php`. Perche': [ADR](../adr/0005-strip-image-metadata-server-side.md).
 Nessun chiamante in questo repo: la usa il modulo del progetto ospite dopo il salvataggio di una foto allegata (vedi `../stories/media-mobile-camera-upload.story.md`).
 
 ## Input

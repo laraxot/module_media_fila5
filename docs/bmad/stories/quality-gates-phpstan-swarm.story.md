@@ -19,8 +19,25 @@ related:
   - ../../stories/media-quality-gate-2026-09-04.story.md
 qmd: "quality gates phpstan swarm story 20260923"
 ---
-
 # PHPStan swarm 2026-09-23: verifica Modules/Media
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Fase BMAD: Measure (verifica, nessun fix necessario)
 
@@ -99,3 +116,18 @@ Nessun pattern nuovo da segnalare: run di verifica pulita, coerente con le
 tre story precedenti che avevano gia' azzerato gli errori. Utile solo come
 conferma di non-regressione a distanza di ~2-8 settimane dalle fix
 originali, con dataset di riferimento per un futuro controllo di deriva.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Stesso comando rieseguito a fine task per confermare stabilita':
+
+```
+cd laravel && ./vendor/bin/phpstan analyse Modules/Media --no-progress --memory-limit=-1
+ [OK] No errors
+```

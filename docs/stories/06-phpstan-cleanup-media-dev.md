@@ -9,8 +9,25 @@ updated: 2026-10-06
 tags: [phpstan, cleanup, bmad, media]
 qmd: "06 phpstan cleanup media dev"
 ---
-
 # [DEV] PHPStan cleanup — Media
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Technical Plan
 
@@ -57,3 +74,19 @@ Esito: 0 errori sui 9 moduli del gruppo (anche con run completo `./vendor/bin/ph
 - Se una pagina Filament contiene una copia di una Action esistente, la pagina deve delegare: elimina l'errore e la duplicazione insieme.
 - Il codice duplicato per copia (due `setName`, due `save`, due `AddAttachmentAction`) e' un segnale di refactor meccanico incompleto: leggere il git log prima di scegliere quale copia tenere.
 - Duplicati lasciati intatti: i due `AddAttachmentAction`; esistono anche gli equivalenti inline in `S3Test` per altre sonde (connection, cloudfront, file upload) che hanno gia' un'Action in `Actions/Diagnostic/S3/`.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+```bash
+cd laravel && ./vendor/bin/phpstan analyse Modules/Tenant Modules/Activity Modules/Media Modules/AI Modules/UI Modules/Job Modules/Gdpr Modules/TechPlanner Modules/Seo --memory-limit=-1 --no-progress
+php -l <file toccati>
+
+```
+
+Esito: 0 errori sui 9 moduli del gruppo (anche con run completo `./vendor/bin/phpstan analyse` senza argomenti).

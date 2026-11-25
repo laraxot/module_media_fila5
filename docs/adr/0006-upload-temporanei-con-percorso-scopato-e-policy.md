@@ -1,12 +1,14 @@
----
-title: "ADR — Upload temporanei con percorso scoping e policy"
+---title: "ADR — Upload temporanei con percorso scoping e policy"
 type: decision
-status: accepted
+status: superseded by 0001-upload-temporanei-con-percorso-scopato-e-policy.md
 created: 2026-11-23
 updated: 2026-11-23
 module: Media
 qmd: "upload temporanei percorso scopato policy scoping"
 ---
+
+Superseded da [0001-upload-temporanei-con-percorso-scopato-e-policy.md](0001-upload-temporanei-con-percorso-scopato-e-policy.md).
+
 
 # ADR: upload temporanei con percorso scoped e policy
 

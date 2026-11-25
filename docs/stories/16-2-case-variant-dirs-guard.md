@@ -31,8 +31,42 @@ github:
   issues: https://github.com/laraxot/module_media_fila5/issues
   discussions: https://github.com/laraxot/module_media_fila5/discussions
 ---
-
 # STORY-162 — Guard sulle directory case-variant e bonifica `Media/tests`
+
+## Context and Problem Statement
+
+Su filesystem case-sensitive, `Factories/` e `factories/` sono due directory
+reali distinte. Se entrambe contengono classi con lo stesso namespace PSR-4 e
+lo stesso nome, autoloader e PHPStan ne risolvono **una sola**. L'altra non
+viene mai analizzata.
+
+Prova raccolta il 2026-08-06 in `Modules/Cms/database/`:
+
+- `Factories/` e `factories/` con 8 classi omonime
+- 6 coppie su 8 con contenuto **divergente**
+- nella copia non analizzata sopravviveva `$faker->boolean(80)` — variabile
+  non definita, errore fatale a runtime — con PHPStan a zero errori
+
+Il caso Cms e' stato consolidato durante quella sessione. Ne resta uno:
+
+```
+laravel/Modules/Media/tests/Feature
+laravel/Modules/Media/tests/feature
+```
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 Status: `ready-for-dev` · Scope: `module:Media` · Epic: 16
 
@@ -136,3 +170,13 @@ gh issue create --repo laraxot/module_media_fila5 \
   --title "STORY-162 — Guard sulle directory case-variant e bonifica Media/tests" --body-file 16-2-case-variant-dirs-guard.md
 gh api repos/laraxot/module_media_fila5/discussions -f title="STORY-162 — Guard sulle directory case-variant e bonifica Media/tests" -f body="vedi la story"
 ```
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

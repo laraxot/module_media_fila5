@@ -32,8 +32,39 @@ github:
   issues: https://github.com/laraxot/module_media_fila5/issues
   discussions: https://github.com/laraxot/module_media_fila5/discussions
 ---
-
 # STORY-164 — Consolidamento delle coppie case-variant in Media
+
+## Context and Problem Statement
+
+I due `MediaBusinessLogicTest.php` **non sono lo stesso test in due copie**:
+
+| | `tests/feature/` | `tests/Feature/` |
+|---|---|---|
+| Framework asserzioni | `expect()` di Pest | `PHPUnit\Framework\Assert` |
+| Cast dei valori | `SafeIntCastAction::cast()` | helper locale `mediaIntegerish()` |
+
+Sono **due test diversi con lo stesso nome pienamente qualificato**
+(`Modules\Media\Tests\Feature\MediaBusinessLogicTest`). PHPStan li analizza
+entrambi e resta verde. L'autoloader ne carica uno solo: l'altro non e' mai
+stato eseguito, quindi non c'e' alcuna garanzia che passi.
+
+Scegliere per data e' l'errore da non fare. La copia in `tests/feature/` e'
+piu' recente (2026-08-06 21:39) perche' e' stata modificata durante la
+sessione di fix PHPStan — non perche' sia la versione buona.
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 Status: `ready-for-dev` · Scope: `module:Media` · Epic: 16
 Blocca: 16.2 (il guard non puo' entrare finche' Media e' rosso)
@@ -122,3 +153,13 @@ gh issue create --repo laraxot/module_media_fila5 \
   --title "STORY-164 — Consolidamento delle coppie case-variant nel modulo Media" --body-file 16-4-media-case-variant-consolidation.md
 gh api repos/laraxot/module_media_fila5/discussions -f title="STORY-164 — Consolidamento delle coppie case-variant nel modulo Media" -f body="vedi la story"
 ```
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

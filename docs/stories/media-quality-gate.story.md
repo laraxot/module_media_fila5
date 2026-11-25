@@ -23,8 +23,25 @@ related:
   - ../coverage.md
   - ../../../../docs/chat/xot-blade-component-bootstrap-crash-wip.md
 ---
-
 # Chiusura quality-gate modulo Media (phpmd + pest + coverage baseline)
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Fase BMAD: Build + Measure
 
@@ -177,3 +194,13 @@ miei edit: `dev` in sync con `laraxot/dev` (0 ahead, 0 behind). Aggiunti
 solo i 3 file intenzionalmente modificati piu' `docs/coverage.md` e questa
 story; **non** aggiunto nient'altro dei 122 file di drift pre-esistente.
 Commit e push: vedi output strutturato finale per SHA e conferma remote.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

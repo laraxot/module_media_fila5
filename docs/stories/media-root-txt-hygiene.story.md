@@ -10,8 +10,25 @@ tags: [root, hygiene, txt, docs]
 created: 2026-09-07
 updated: 2026-09-07
 ---
-
 # Story: Media root .txt hygiene
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Contesto
 
@@ -59,3 +76,18 @@ find laravel/Modules/Media -maxdepth 1 -iname '*.md' | wc -l
   cartella `docs/root-txt-files/` per normalizzazioni precedenti (0 file al
   momento). Per questi due file, trattandosi di output di tool effimeri, si è
   scelto `docs/archived/` come da procedura assegnata.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+```
+find laravel/Modules/Media -maxdepth 1 -iname '*.txt' | wc -l
+# => 0
+find laravel/Modules/Media -maxdepth 1 -iname '*.md' | wc -l
+# => 3 (invariato, sotto soglia 6)
+```

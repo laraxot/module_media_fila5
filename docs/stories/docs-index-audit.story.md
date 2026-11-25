@@ -18,11 +18,38 @@ created_at: '2026-09-03'
 updated_at: '2026-09-03'
 tags: [bmad, story, docs, index, media]
 ---
-
 # Audit indice documentazione Modules/Media/docs
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 - Contesto: `docs/index.md`, `docs/00-index.md` e `docs/README.md` erano disallineati e linkavano file inesistenti; 479 file `.md` totali (256 in radice) mai indicizzati per intero.
 - Fatto: riscritto `docs/index.md` con sezioni per argomento (panoramica, media/ffmpeg, storage, Filament, migrazioni, qualita/PHPStan, conflitti Git, prodotto/roadmap, regole), indice completo delle sottocartelle (`actions/`, `roadmap/`, `wiki/`, ecc.) e sezione "Storico / da consolidare" per `archive/`, `legacy/`, `raw/`, `root-md-files/`, `_integration/` e i cluster di duplicati (maiuscole/underscore/suffisso `-1`).
 - Nessun file esistente rinominato, spostato o cancellato.
 - Verifica: script di confronto tra link generati e lista completa `find docs -name "*.md"` conferma copertura 100% (479/479).
 - Follow-up proposto (non eseguito qui): story di consolidamento dedicata per i ~80 cluster di duplicati/cartelle storiche elencati nell'indice.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

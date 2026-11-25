@@ -21,8 +21,25 @@ related:
   - ../../../../bashscripts/ai/wiki/rules/actions-business-logic.md
   - ../../../Tenant/docs/concepts/tenant-service-to-actions-migration.md
 ---
-
 # Conversione app/Services in QueueableAction nel modulo Media
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Contesto
 
@@ -142,3 +159,31 @@ gruppo).
 
 Nessun altro modulo referenziava le classi Service di Media: nessun commit
 cross-modulo necessario.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+- **PHPStan**: baseline vera (`clear-result-cache` + `analyse Modules/Media
+  --no-progress --error-format=table`) → `[OK] No errors` prima e dopo.
+- **PHPMD**: scoped sui 2 file di test toccati
+  (`./tools/phpmd.sh Modules/Media/tests/Unit/MediaHighestMissCoverageTest.php text ../docs/phpmd.ruleset.xml`
+  e l'analogo per `MediaCoverage100RemainingTest.php`) → nessun warning.
+  Non rilanciato sull'intero modulo: crash noto e pre-esistente
+  (`No node to visit provided for visitAnonymousClass`), vedi memoria
+  `quality-tooling-real-commands`.
+- **Pest**: `./vendor/bin/pest Modules/Media/tests -c Modules/Media/phpunit.xml
+  --no-coverage` → 288 passed, 6 failed, 1 risky, 4 skipped. I 6 fallimenti
+  sono su `Modules/Media/tests/Unit/Models/MediaModelTest.php`,
+  `MediaTest.php` e `MediaFilamentAndActionsTest.php` — tutti relativi a cast
+  del model `Media` (`id`/`uuid`/`user_id`) e a conteggi su query DB
+  (`toHaveCount`), nessuno tocca `SubtitleService`, `VideoStream`,
+  `StreamVideoAction` o le Actions `Subtitle/*`; nessuno di questi file e'
+  stato toccato in questa story. Rilancio mirato dei soli file toccati
+  (`MediaHighestMissCoverageTest.php`, `MediaCoverage100RemainingTest.php`,
+  `Actions/Subtitle/ParseSubtitleXmlActionTest.php`,
+  `MediaGapAttackCoverageTest.php`) → 24 passed, 0 failed.

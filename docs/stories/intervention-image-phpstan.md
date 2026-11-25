@@ -10,8 +10,25 @@ related:
   - ../philosophy.md
   - ../00-index.md
 ---
-
 # PHPStan zero — Intervention Image v4
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Scopo (perché)
 
@@ -61,3 +78,13 @@ Target: **0** errori sul modulo Media.
 - `@phpstan-ignore` / baseline / abbassare level
 - Tornare all’API Intervention v2 (`Image::make`, facade)
 - Silenziare con `mixed` ove l’interfaccia v4 espone tipi concreti
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

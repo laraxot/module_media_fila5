@@ -13,8 +13,25 @@ related:
   - ../../../../bmad-output/epic-code-standards-services-mixed-const.md
   - ../../../../bashscripts/ai/wiki/rules/actions-business-logic.md
 ---
-
 # Services -> Actions nel modulo Media
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Richiesta
 
@@ -90,3 +107,27 @@ Nessuna `const` nel perimetro.
   `exit` per chiudere la risposta).
 - I test `MediaHighestMissCoverageTest` e simili restano in parte sweep di coverage con `try/catch Throwable`; non toccati
   (fuori perimetro).
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+- `rg` su `VideoStream`, `SubtitleService`, `Modules\Media\Services` in `Modules`, `Themes`, `app`, `config`,
+  `routes`, `resources`, `tests` (esclusi docs/vendor): zero risultati nel codice.
+- Pest senza DB (`group no-media-db`): `Modules/Media/tests/Unit/Actions/Subtitle` 7 passed (la suite
+  `ParseSubtitleXmlActionTest` esistente piu' i due file nuovi).
+- PHPStan (`nice -n 10 vendor/bin/phpstan analyse` da `laravel/`, config `phpstan.neon`, un'unica esecuzione per i cinque
+  moduli) su: `Media/app/Actions/{Subtitle,Stream}`, `Media/tests/Unit/Actions/Subtitle`, i due test Media modificati,
+  `Seo/app/Adapters/MetatagFacadeAdapter.php`, `Job/app/Actions`, `Lang/app/Adapters`, `UI/app/Adapters`:
+  `[OK] No errors`. Alla prima esecuzione un errore `argument.type` nel mio test nuovo (mock Mockery passato come
+  `Model`): risolto con una classe anonima che estende `Model`, non con un'asserzione.
+- `php -l` pulito su tutti i PHP modificati.
+- Pest (host senza accesso al MySQL di test): le suite `no-media-db` girano. `MediaCoverage100RemainingTest`:
+  5 passed. `MediaHighestMissCoverageTest`: 12 passed, 3 failed (`resources expose model pages and form`, `list pages
+  expose table columns`, `ViewMedia infolist schema`: chiavi Filament `file`, `file_name`, `media_grid` assenti).
+  Non riguardano le classi eliminate (non le referenziano); non ho potuto provare il prima senza stash/checkout, quindi
+  li dichiaro come limite, non come verde.

@@ -32,7 +32,7 @@ Domanda: quale numero mostrare e far rispettare a campi e impostazioni?
 - Si chiama dentro la richiesta web: oggi `Filament/Pages/SettingPage.php` la usa come `maxValue` della dimensione massima
   degli allegati, cosi' un super-admin non puo' impostare piu' di quanto il server accetti.
 - Nginx `client_max_body_size` non e' visibile da PHP: per le foto resta la riduzione nel browser
-  (ADR [camera-photo-browser-resize-opt-in](camera-photo-browser-resize-opt-in.md)).
+  (ADR [camera-photo-browser-resize-opt-in](0002-camera-photo-browser-resize-opt-in.md)).
 
 ## Alternative scartate
 

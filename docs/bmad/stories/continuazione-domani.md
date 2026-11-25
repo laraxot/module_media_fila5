@@ -12,8 +12,25 @@ related:
   - ../../../Xot/docs/bmad/stories/cleanup-all-modules.story.md
 qmd: "continuazione domani bmad media"
 ---
-
 # Media — Continuazione Domani
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Stato verificato ora (sessione 2026-09-22)
 
@@ -84,3 +101,13 @@ ripulito. Nessuna story BMAD copre questo file.
 
 `qmd query` su "Media Webm dddx conversion RuntimeException removed" prima di
 riprendere; `qmd update` dopo ogni chiusura.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

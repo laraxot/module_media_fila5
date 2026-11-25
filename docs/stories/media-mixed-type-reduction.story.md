@@ -18,8 +18,25 @@ created_at: '2026-09-04'
 updated_at: '2026-09-04'
 tags: [bmad, story, phpstan, mixed, type-safety, media]
 ---
-
 # Riduzione uso di mixed nel modulo Media
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Contesto
 
@@ -83,3 +100,21 @@ momento di iniziare questo task, in parte sulla stessa campagna mixed/PHPStan.
 Non toccati per evitare sovrascritture; segnalazione lasciata al coordinatore
 (fuori scope diretto modificare `docs/chat/` per istruzione esplicita del
 task).
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+- PHPStan: `./vendor/bin/phpstan analyse Modules/Media --no-progress
+  --error-format=table` → `[OK] No errors` prima e dopo i 3 edit (nessuna
+  regressione).
+- PHPMD: crash noto su tutto il modulo (`visitAnonymousClass`); scoped sui 3
+  file toccati → pulito su 2, 3 warning di stile pre-esistenti (variabili non
+  camelCase) su `ParseSubtitleXmlAction.php`, non legati al diff.
+- Pest: `./vendor/bin/pest Modules/Media/tests -c Modules/Media/phpunit.xml
+  --no-coverage` lanciato con timeout 180s: nessun output, terminato per
+  timeout senza risultati. Non ritentato; dettagli in `docs/coverage.md`.

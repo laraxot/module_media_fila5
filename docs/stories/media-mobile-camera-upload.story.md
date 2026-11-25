@@ -13,8 +13,25 @@ related:
   - ../../../Fixcity/resources/views/filament/forms/components/dc-file-upload.blade.php
   - ../../../../Themes/Sixteen/resources/js/components/camera-upload.js
 ---
-
 # Media: foto da fotocamera mobile, scelta galleria e riduzione nel browser
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 Fase BMAD: Analisi, Solutioning, Dev, Verifica.
 
@@ -143,3 +160,24 @@ Il commit `354ef7b492` (componente `CameraPhotoUpload`) ha incluso per errore la
 `Themes/Sixteen/resources/js/components/camera-upload.js` fatta da questa story. Working tree invariato (il file era gia' cancellato
 su disco), ma in git la cancellazione precede l'aggiunta di `Modules/Media/resources/js/camera-image.js`, ancora non tracciato.
 Forward-only: nessun revert. Va chiuso committando `camera-image.js` con il resto di questa story.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+- Render reale del widget (`Livewire::test(CreateTicketWizardWidget::class)->html()` via tinker, app di produzione, sola lettura):
+  input fotocamera `capture=environment`, `accept=image/*`, senza `multiple`; input file `accept=image/jpeg,image/png,application/pdf`, `multiple`;
+  entrambi `tabindex=-1`; gruppo `role=group` con `aria-labelledby`; testi "Scatta una foto" e "Scegli file"; aiuto invariato.
+- Campo admin: `contain`, `2048`, `2048`, upscale `false` (getter Filament).
+- `camera-image.js` in Chrome headless 155, profilo iPhone 13: JPEG 4000x3000 rumore da 11,28 MB con EXIF Orientation=6 diventa
+  1,61 MB, 1536x2048, `image/jpeg`, riquadro rosso in alto a destra (rotazione corretta), 2,9 s. PDF restituito intatto. `a.HEIC` riconosciuto.
+- Build del tema (`npm run build`): `window.MediaCameraImage` in `app-*.js`; `heic2any` solo in `vendor-image-conversion-*.js`,
+  import dinamico (manifest: `dynamicImports`).
+- PHPStan sui 4 file PHP toccati: 0 errori. Pint: passed. `php -l` sulle 4 traduzioni: ok.
+- Pest **non eseguibile** su questo server (`.env.testing` usa l'utente DB `marco` della macchina dev, `SQLSTATE[HY000] [1045]`): 14 test falliscono
+  al bootstrap, prima delle asserzioni. Test aggiornati per CI: `CreateTicketWizardDataStepTest`, `WizardUploadHelpTextTest`, `TicketFormImagesUploadTypesTest`.
+- Non verificato: prova su iPhone e Android reali (menu della fotocamera e della galleria), HEIC reale.

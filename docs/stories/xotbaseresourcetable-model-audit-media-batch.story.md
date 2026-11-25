@@ -33,8 +33,25 @@ related:
   - "app/Filament/Resources/TemporaryUploadResource.php"
   - "app/Filament/Resources/HasMediaResource/RelationManagers/MediaRelationManager.php"
 ---
-
 # XotBaseResourceTable: dichiarare $model esplicito e verificare colonne reali
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Story
 
@@ -252,3 +269,28 @@ sopra.
 - `docs/coverage.md` aggiornato con numeri reali della run.
 
 Risultati riportati nel commit di questo follow-up.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Colonne reali (via `Schema::getColumnListing`, sola lettura):
+
+- `media`: `id,model_type,model_id,uuid,collection_name,name,file_name,mime_type,disk,conversions_disk,size,manipulations,custom_properties,generated_conversions,responsive_images,order_column,created_at,updated_at,created_by,updated_by,user_id,deleted_at,deleted_by`
+- `media_converts`: `id,media_id,format,codec_video,codec_audio,preset,bitrate,width,height,threads,speed,percentage,remaining,rate,execution_time,created_at,updated_at,updated_by,created_by,deleted_at,deleted_by`
+- `temporary_uploads`: `id,session_id,created_at,created_by,updated_at,updated_by,user_id,file_name,file_size,mime_type,status`
+
+Esito per file:
+
+- `HasMediasTable.php`: chiavi `id`, `name`, `created_at` — tutte presenti in `media`. OK.
+- `MediaTable.php`: chiavi `id, name, file_name, mime_type, collection_name, disk, size, order_column, model_type, model_id, created_at, updated_at` — tutte presenti in `media`. OK.
+- `MediasTable.php`: chiavi `id, model_type, model_id, collection_name, name, file_name, mime_type, disk, size, created_at` — tutte presenti in `media`. OK.
+- `MediaConvertsTable.php`: chiavi dirette tutte presenti in `media_converts`. `media.file_name` e' una relazione (punto), saltata come da istruzioni.
+- `TemporaryUploadsTable.php`: chiavi `file_name, mime_type, file_size, status, created_at` — tutte presenti in `temporary_uploads`. OK.
+
+Nessuna colonna sospetta/rimossa trovata. Nessun `git log -S` necessario:
+tutte le chiavi dirette hanno riscontro diretto nello schema.
