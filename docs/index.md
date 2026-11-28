@@ -34,17 +34,13 @@ sottotitoli e integrazione Filament.
 
 ## Archivio
 
-<<<<<<< .merge_file_ZoHyPh
 ## Categorie Principali
 
 ### Architettura e Struttura
-<<<<<<< .merge_file_m7XdVg
 - [README](README.md) - Panoramica generale del modulo
 - [Architettura](./architecture/readme.md) - Architettura generale del modulo
-=======
 - [README](./README.md) - Panoramica generale del modulo
 - [Architettura](./architecture/README.md) - Architettura generale del modulo
->>>>>>> .merge_file_hap6zq
 - [Struttura](./structure.md) - Struttura delle directory e dei componenti
 - [Modelli](./data-models.md) - Documentazione dei modelli Eloquent
 - [Eventi](./events.md) - Eventi e listeners
@@ -303,8 +299,6 @@ Le cartelle di import grezzo (`raw/`, `root-*-files/`), immagini e log sono escl
 | [`stories/`](stories/) | 28 |
 | [`support/`](support/) | 2 |
 | [`wiki/`](wiki/index.md) | 87 |
-=======
 La documentazione storica, generata e di sessione e' archiviata fuori da `docs/`:
 `archive/docs-legacy/` (wiki, bmad, roadmap, integrazione, report e appunti).
 Vedi `archive/docs-legacy/README.md`.
->>>>>>> .merge_file_B441lM

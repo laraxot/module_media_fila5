@@ -173,22 +173,16 @@ yarn.lock
 *:Zone.Identifier
 
 # Laraxot — app/Application forbidden (belongs to laravel/app/, not module app/)
-<<<<<<< .merge_file_2Kuy1Q
 app/Application
 /.docs-archive/
-<<<<<<< .merge_file_Qmh3px
 
 # screenshot di comparazione visiva (artefatti locali)
 docs/project/visual-comparison/
 docs/visual-comparison/
-=======
 tests/coverage-*.*
 docs/screenshots/
->>>>>>> .merge_file_mvctc1
-=======
 
 # screenshot di comparazione visiva (artefatti locali)
 
 # Indice vettoriale locale (non versionare)
 ruvector.db
->>>>>>> .merge_file_4CTogl

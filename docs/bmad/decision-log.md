@@ -16,8 +16,6 @@ related:
 
 # Decision log — Media
 
-<<<<<<< .merge_file_TBaz6Q
-<<<<<<< .merge_file_Nvx0tX
 ## Formato
 
 - **Data:** YYYY-MM-DD
@@ -51,12 +49,6 @@ related:
 **Conseguenze:** 
 - Migliore leggibilità e gestione dei conflitti in git
 - Necessità di refactor esistente
-=======
->>>>>>> .merge_file_qzJqb1
-=======
-## Formato
-
->>>>>>> .merge_file_fRDjqN
 Le voci di esempio del template precedente sono state rimosse: non descrivevano il modulo.
 Stati ammessi: PROPOSTA, APERTA, APPROVATA, RIFIUTATA, OBSOLETA; ogni voce dichiara il perché e l'evidenza nel codice.
 
