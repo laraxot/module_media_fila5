@@ -6,14 +6,11 @@ namespace Modules\Media\Actions\Diagnostic\Aws;
 
 use Spatie\QueueableAction\QueueableAction;
 
-<<<<<<< HEAD
-=======
 /**
  * @see docs/contracts/get-aws-config-snapshot-action.md
  *
  * @contract docs/contracts/get-aws-config-snapshot-action.md
  */
->>>>>>> laraxot/dev
 class GetAwsConfigSnapshotAction
 {
     use QueueableAction;

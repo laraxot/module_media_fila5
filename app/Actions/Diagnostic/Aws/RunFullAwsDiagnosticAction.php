@@ -6,14 +6,11 @@ namespace Modules\Media\Actions\Diagnostic\Aws;
 
 use Spatie\QueueableAction\QueueableAction;
 
-<<<<<<< HEAD
-=======
 /**
  * @see docs/contracts/run-full-aws-diagnostic-action.md
  *
  * @contract docs/contracts/run-full-aws-diagnostic-action.md
  */
->>>>>>> laraxot/dev
 class RunFullAwsDiagnosticAction
 {
     use QueueableAction;

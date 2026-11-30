@@ -13,14 +13,11 @@ use function Safe\filesize;
 use function Safe\fopen;
 use function Safe\mime_content_type;
 
-<<<<<<< HEAD
-=======
 /**
  * @see docs/contracts/upload-file-action.md
  *
  * @contract docs/contracts/upload-file-action.md
  */
->>>>>>> laraxot/dev
 class UploadFileAction extends BaseS3Action
 {
     use QueueableAction;

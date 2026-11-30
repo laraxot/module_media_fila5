@@ -50,8 +50,6 @@ class ConvertData extends Data implements Wireable
         return Storage::disk($this->disk)->exists($this->file);
     }
 
-<<<<<<< HEAD
-=======
     /**
      * Il formato di uscita descritto da questo DTO: codec, bitrate e preset.
      *
@@ -61,19 +59,15 @@ class ConvertData extends Data implements Wireable
      *
      * @see Modules/Media/docs/contracts/convert-video-by-convert-data-action.md
      */
->>>>>>> laraxot/dev
     public function getFFMpegFormat(): DefaultVideo
     {
         $format = new WebM($this->codec_audio, $this->codec_video);
         $format = $format->setKiloBitrate((int) $this->bitrate);
         Assert::isInstanceOf($format, DefaultVideo::class);
 
-<<<<<<< HEAD
-=======
         // php-ffmpeg non dichiara il tipo di ritorno di setAdditionalParameters(): si usa `$format`, non il suo ritorno.
         $format->setAdditionalParameters(['-preset', $this->preset]);
 
->>>>>>> laraxot/dev
         return $format;
     }
 

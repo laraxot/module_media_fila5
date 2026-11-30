@@ -229,12 +229,6 @@ The **Media module** is in **excellent condition** with PHPStan Level 10 complia
 ---
 
 **Documentation**: Comprehensive (63 docs files)
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-**Test Coverage**: Integration tests available
-=======
->>>>>>> laraxot/dev
 **Test Coverage**: Integration tests available
 
 ---
@@ -459,7 +453,3 @@ The **Media module** is in **excellent condition** with PHPStan Level 10 complia
 **Next Review**: After high-priority refactoring (Q1 2025)
 **Documentation**: Comprehensive (63 docs files)
 **Test Coverage**: Integration tests available
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev

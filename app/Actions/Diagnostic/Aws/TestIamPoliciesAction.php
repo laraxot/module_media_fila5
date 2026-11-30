@@ -7,14 +7,11 @@ namespace Modules\Media\Actions\Diagnostic\Aws;
 use Aws\Exception\AwsException;
 use Spatie\QueueableAction\QueueableAction;
 
-<<<<<<< HEAD
-=======
 /**
  * @see docs/contracts/test-iam-policies-action.md
  *
  * @contract docs/contracts/test-iam-policies-action.md
  */
->>>>>>> laraxot/dev
 class TestIamPoliciesAction
 {
     use QueueableAction;

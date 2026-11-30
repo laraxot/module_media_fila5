@@ -3,11 +3,6 @@
 declare(strict_types=1);
 
 return [
-<<<<<<< HEAD
-    'navigation' => ['label' => 'Caricamento temporaneo', 'group' => 'Caricamento temporaneo', 'icon' => 'Caricamento temporaneo', 'sort' => 96],
-    'label' => 'Temporary Upload',
-    'plural_label' => 'Temporary Upload (Plurale)',
-=======
     'navigation' => [
         'label' => 'Caricamento temporaneo',
         'group' => 'Caricamento temporaneo',
@@ -16,7 +11,6 @@ return [
     ],
     'label' => 'Caricamento temporaneo',
     'plural_label' => 'Caricamenti temporanei',
->>>>>>> laraxot/dev
     'fields' => [
         'id' => [
             'label' => 'Identificativo',
@@ -36,18 +30,6 @@ return [
             'helper_text' => '',
             'description' => '',
         ],
-<<<<<<< HEAD
-    ],
-    'actions' => [
-        'create' => [
-            'label' => 'Crea Temporary Upload',
-        ],
-        'edit' => [
-            'label' => 'Modifica Temporary Upload',
-        ],
-        'delete' => [
-            'label' => 'Elimina Temporary Upload',
-=======
         'value' => [
             'label' => 'value',
         ],
@@ -88,7 +70,6 @@ return [
         ],
         'resetColumnManager' => [
             'label' => 'resetColumnManager',
->>>>>>> laraxot/dev
         ],
     ],
 ];

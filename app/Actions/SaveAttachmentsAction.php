@@ -16,11 +16,8 @@ use function Safe\unlink;
 /**
  * Copia gli allegati caricati nelle collezioni Media Library del record e ne salva i percorsi sul record.
  *
-<<<<<<< HEAD
-=======
  * @see docs/contracts/save-attachments-action.md
  *
->>>>>>> laraxot/dev
  * @contract docs/contracts/save-attachments-action.md
  */
 class SaveAttachmentsAction

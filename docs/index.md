@@ -1,53 +1,17 @@
 ---
-<<<<<<< HEAD
-title: "index"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "index"
-issues: []
-discussions: []
-=======
 title: "Media Module Documentation"
 type: index
 status: active
+created: 2026-09-26
 updated: 2026-11-16
 module: Media
->>>>>>> laraxot/dev
+qmd: "index"
+issues: []
+discussions: []
 ---
 
 # Media Module Documentation
 
-<<<<<<< HEAD
-**Last Update**: Feb 2026
-**Status**: Active Development
-
-## Quick Start
-
-- [README.md](./README.md) - Panoramica modulo
-
-## Core Features
-
-- **Multi-format Files**: Immagini, video, documenti, audio
-- **Upload**: Drag-and-drop, multi-upload
-- **Media Library**: Gestione file (spatie/laravel-medialibrary)
-- **Image Processing**: Ottimizzazione immagini (intervention/image)
-- **Video Conversion**: Conversione video (FFmpeg)
-- **CDN Integration**: Integrazione CDN
-
-## Standards
-
-Vedi anche: [.agents/docs/critical-rules.md](../../../.agents/docs/critical-rules.md)
-
-## Collegamenti Correlati
-- [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
-- [Collegamenti Documentazione](../../../../../docs/collegamenti-documentazione.md)
-- [Standard di Documentazione](../../../../../docs/documentation_standards.md)
-- [Modulo Xot](../../Xot/docs/README.md)
-- [Modulo Lang](../../Lang/docs/readme.md)
-- [Modulo UI](../../UI/docs/README.md)
-=======
 Modulo Media: upload, storage (locale/S3), conversione video FFmpeg, streaming,
 sottotitoli e integrazione Filament.
 
@@ -73,36 +37,12 @@ sottotitoli e integrazione Filament.
 - [Story attive](./stories/) — solo story in corso; le story chiuse sono in `archive/docs-legacy/stories/`
 
 ## Archivio
->>>>>>> laraxot/dev
 
 ## Categorie Principali
 
 ### Architettura e Struttura
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
 - [README](./README.md) - Panoramica generale del modulo
 - [Architettura](./architecture/README.md) - Architettura generale del modulo
-=======
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_m7XdVg
-- [README](README.md) - Panoramica generale del modulo
-- [Architettura](./architecture/readme.md) - Architettura generale del modulo
-=======
-- [README](./README.md) - Panoramica generale del modulo
-- [Architettura](./architecture/README.md) - Architettura generale del modulo
->>>>>>> .merge_file_hap6zq
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- [README](README.md) - Panoramica generale del modulo
-- [Architettura](./architecture/readme.md) - Architettura generale del modulo
-- [README](./README.md) - Panoramica generale del modulo
-- [Architettura](./architecture/README.md) - Architettura generale del modulo
->>>>>>> laraxot/dev
 - [Struttura](./structure.md) - Struttura delle directory e dei componenti
 - [Modelli](./data-models.md) - Documentazione dei modelli Eloquent
 - [Eventi](./events.md) - Eventi e listeners
@@ -223,19 +163,7 @@ Questa documentazione viene aggiornata regolarmente. Prima di apportare modifich
 - **Gennaio 2025**: Risoluzione sistematica di tutti i conflitti Git nei file di documentazione
 - Il file `lang/it/media_theme.php` è stato risolto manualmente mantenendo PSR-12, strict_types, array short syntax e solo chiavi effettive, come richiesto dagli standard PHPStan livello 10
 - **Filosofia di risoluzione**: Approccio olistico con analisi manuale approfondita, mantenimento integrità architetturale, documentazione bidirezionale aggiornata
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/readme.md)
-=======
 - Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
->>>>>>> laraxot/dev
-=======
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
->>>>>>> laraxot/dev
-=======
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
->>>>>>> laraxot/dev
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
 ---
@@ -279,19 +207,7 @@ Questo documento serve come indice centrale per il modulo Media, fornendo una gu
 
 ### Architettura e Struttura
 - [README](README.md) - Panoramica generale del modulo
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-- [Architettura](./architecture/readme.md) - Architettura generale del modulo
-=======
 - [Architettura](./architecture/README.md) - Architettura generale del modulo
->>>>>>> laraxot/dev
-=======
-- [Architettura](./architecture/README.md) - Architettura generale del modulo
->>>>>>> laraxot/dev
-=======
-- [Architettura](./architecture/README.md) - Architettura generale del modulo
->>>>>>> laraxot/dev
 - [Struttura](./structure.md) - Struttura delle directory e dei componenti
 - [Modelli](./data-models.md) - Documentazione dei modelli Eloquent
 - [Eventi](./events.md) - Eventi e listeners
@@ -358,14 +274,6 @@ Doc verificati e presenti in `docs/` utili per approfondimenti puntuali (non un 
 - [testing.md](./testing.md)
 - [troubleshooting.md](./troubleshooting.md)
 - [wiki/index.md](./wiki/index.md)
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
 
 ## Mappa delle cartelle
 
@@ -393,13 +301,6 @@ Le cartelle di import grezzo (`raw/`, `root-*-files/`), immagini e log sono escl
 | [`stories/`](stories/) | 28 |
 | [`support/`](support/) | 2 |
 | [`wiki/`](wiki/index.md) | 87 |
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
 La documentazione storica, generata e di sessione e' archiviata fuori da `docs/`:
 `archive/docs-legacy/` (wiki, bmad, roadmap, integrazione, report e appunti).
 Vedi `archive/docs-legacy/README.md`.
->>>>>>> laraxot/dev

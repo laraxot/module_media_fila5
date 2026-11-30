@@ -23,8 +23,6 @@ return [
             'label' => 'Codec audio',
         ],
     ],
-<<<<<<< HEAD
-=======
     'actions' => [
         'create' => [
             'label' => 'create',
@@ -45,5 +43,4 @@ return [
             'label' => 'delete',
         ],
     ],
->>>>>>> laraxot/dev
 ];

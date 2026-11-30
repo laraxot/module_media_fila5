@@ -8,14 +8,11 @@ use Spatie\QueueableAction\QueueableAction;
 
 use function Safe\json_encode;
 
-<<<<<<< HEAD
-=======
 /**
  * @see docs/contracts/format-debug-output-action.md
  *
  * @contract docs/contracts/format-debug-output-action.md
  */
->>>>>>> laraxot/dev
 class FormatDebugOutputAction
 {
     use QueueableAction;

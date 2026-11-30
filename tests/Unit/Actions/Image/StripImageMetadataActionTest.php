@@ -10,14 +10,9 @@ use Modules\Media\Actions\Image\StripImageMetadataAction;
 use Modules\Media\Models\Media;
 use Modules\Media\Tests\TestCase;
 use PHPUnit\Framework\Assert;
-<<<<<<< HEAD
-use function Safe\file_put_contents;
-=======
+use RuntimeException;
 
 use function Safe\file_put_contents;
-use function Safe\getimagesizefromstring;
-use function Safe\imagecolorallocate;
->>>>>>> laraxot/dev
 use function Safe\imagecolorat;
 use function Safe\imagecreatefromstring;
 use function Safe\imagecreatetruecolor;
@@ -52,12 +47,42 @@ afterEach(function (): void {
     $GLOBALS['stripActionTempFiles'] = [];
 });
 
+/** Larghezza e altezza in pixel: la fixture e' in memoria, quindi getimagesizefromstring (Safe non lo copre: lavora su file).
+ *
+ * @return array{0: int, 1: int}
+ */
+function stripActionImageSize(string $bytes): array
+{
+    $size = getimagesizefromstring($bytes);
+    if (! is_array($size)) {
+        throw new RuntimeException('Impossibile leggere le dimensioni dell\'immagine di test.');
+    }
+
+    return [$size[0], $size[1]];
+}
+
+/** Colore pieno: imagecolorallocate restituisce false solo se il colore e' gia' nella tavolozza piena.
+ *
+ * @param  int<0, 255>  $red
+ * @param  int<0, 255>  $green
+ * @param  int<0, 255>  $blue
+ */
+function stripActionColor(\GdImage $image, int $red, int $green, int $blue): int
+{
+    $color = imagecolorallocate($image, $red, $green, $blue);
+    if ($color === false) {
+        throw new RuntimeException('Impossibile allocare il colore di test.');
+    }
+
+    return $color;
+}
+
 /** JPEG 64x48 con un quadrato rosso 20x20 in alto a sinistra su fondo blu: la rotazione si vede dal pixel. */
 function stripActionPlainJpeg(): string
 {
     $image = imagecreatetruecolor(64, 48);
-    imagefill($image, 0, 0, (int) imagecolorallocate($image, 0, 0, 255));
-    imagefilledrectangle($image, 0, 0, 19, 19, (int) imagecolorallocate($image, 255, 0, 0));
+    imagefill($image, 0, 0, stripActionColor($image, 0, 0, 255));
+    imagefilledrectangle($image, 0, 0, 19, 19, stripActionColor($image, 255, 0, 0));
     ob_start();
     imagejpeg($image, null, 95);
 
@@ -121,7 +146,7 @@ function stripActionExif(string $bytes): array|false
 function stripActionPngWithText(): string
 {
     $image = imagecreatetruecolor(32, 32);
-    imagefill($image, 0, 0, (int) imagecolorallocate($image, 10, 120, 200));
+    imagefill($image, 0, 0, stripActionColor($image, 10, 120, 200));
     ob_start();
     imagepng($image);
     $png = (string) ob_get_clean();
@@ -168,7 +193,7 @@ it('removes GPS and Exif from a JPEG, applies its orientation and updates the st
     Assert::assertIsArray($before);
     Assert::assertSame(['45/1', '27/1', '51/1'], $before['GPS']['GPSLatitude'] ?? null, 'La fixture non ha il GPS.');
     Assert::assertSame(6, $before['IFD0']['Orientation'] ?? null, 'La fixture non ha Orientation=6.');
-    Assert::assertSame([64, 48], array_slice((array) getimagesizefromstring($original), 0, 2));
+    Assert::assertSame([64, 48], stripActionImageSize($original));
 
     $media = stripActionMedia($original, 'foto.jpg', 'image/jpeg');
     $path = $media->getPathRelativeToRoot();
@@ -182,7 +207,7 @@ it('removes GPS and Exif from a JPEG, applies its orientation and updates the st
     Assert::assertStringNotContainsString("Exif\0\0", $clean);
 
     // Orientation=6: larghezza e altezza scambiate, e il quadrato rosso (in alto a sinistra) finisce in alto a destra
-    Assert::assertSame([48, 64], array_slice((array) getimagesizefromstring($clean), 0, 2));
+    Assert::assertSame([48, 64], stripActionImageSize($clean));
     $decoded = imagecreatefromstring($clean);
     $topRight = imagecolorat($decoded, 44, 3);
     Assert::assertGreaterThan(180, ($topRight >> 16) & 0xFF, 'Il quadrato rosso non e\' in alto a destra: orientamento non applicato.');
@@ -199,7 +224,7 @@ it('removes text and XMP chunks from a PNG and keeps the picture', function (): 
     Assert::assertStringContainsString('tEXt', $original);
     Assert::assertStringContainsString('posizione segreta', $original);
     Assert::assertStringContainsString('segreto-xmp', $original);
-    Assert::assertSame([32, 32], array_slice((array) getimagesizefromstring($original), 0, 2), 'Il PNG di partenza non e\' valido.');
+    Assert::assertSame([32, 32], stripActionImageSize($original), 'Il PNG di partenza non e\' valido.');
 
     $media = stripActionMedia($original, 'foto.png', 'image/png');
 
@@ -211,7 +236,7 @@ it('removes text and XMP chunks from a PNG and keeps the picture', function (): 
     Assert::assertStringNotContainsString('iTXt', $clean);
     Assert::assertStringNotContainsString('posizione segreta', $clean);
     Assert::assertStringNotContainsString('segreto-xmp', $clean);
-    Assert::assertSame([32, 32], array_slice((array) getimagesizefromstring($clean), 0, 2));
+    Assert::assertSame([32, 32], stripActionImageSize($clean));
     $media->refresh();
     Assert::assertSame(strlen($clean), (int) $media->size);
 })->group('MEDIA-STRIP-INV-2', 'MEDIA-STRIP-INV-4');

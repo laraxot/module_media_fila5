@@ -10,8 +10,6 @@ return [
         'logout' => [
             'tooltip' => '',
             'icon' => 'logout',
-<<<<<<< HEAD
-=======
             'label' => 'logout',
         ],
         'profile' => [
@@ -34,7 +32,6 @@ return [
         ],
         'resetColumnManager' => [
             'label' => 'resetColumnManager',
->>>>>>> laraxot/dev
         ],
     ],
     'fields' => [
@@ -101,12 +98,9 @@ return [
             'helper_text' => '',
             'description' => '',
         ],
-<<<<<<< HEAD
-=======
         'value' => [
             'label' => 'value',
         ],
->>>>>>> laraxot/dev
     ],
     'label' => 'Medium',
     'plural_label' => 'Medium (Plurale)',

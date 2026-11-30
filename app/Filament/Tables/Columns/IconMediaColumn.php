@@ -21,10 +21,7 @@ class IconMediaColumn extends XotBaseIconColumn
             if (is_object($record) && method_exists($record, 'getFirstMedia')) {
                 return $record->getFirstMedia($attachment);
             }
-<<<<<<< HEAD
 
-=======
->>>>>>> laraxot/dev
         })
             ->icon('heroicon-o-document-text')
             ->color(static function (?Model $record) use ($attachment): string {

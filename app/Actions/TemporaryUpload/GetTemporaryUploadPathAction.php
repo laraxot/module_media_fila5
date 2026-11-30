@@ -10,13 +10,10 @@ use Webmozart\Assert\Assert;
 
 /**
  * Genera il path per l'upload temporaneo originale di un media.
-<<<<<<< HEAD
-=======
  *
  * @see docs/contracts/get-temporary-upload-path-action.md
  *
  * @contract docs/contracts/get-temporary-upload-path-action.md
->>>>>>> laraxot/dev
  */
 final class GetTemporaryUploadPathAction
 {

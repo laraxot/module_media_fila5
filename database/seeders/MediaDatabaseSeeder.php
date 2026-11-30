@@ -14,13 +14,9 @@ class MediaDatabaseSeeder extends Seeder
     public function run(): void
     {
         if ($this->command !== null) {
-<<<<<<< HEAD
 
             $this->command->info('MediaDatabaseSeeder: entity seeders…');
 
-=======
-            $this->command->info('MediaDatabaseSeeder: entity seeders…');
->>>>>>> laraxot/dev
         }
 
         $this->call([
@@ -30,13 +26,9 @@ class MediaDatabaseSeeder extends Seeder
         ]);
 
         if ($this->command !== null) {
-<<<<<<< HEAD
 
             $this->command->info('MediaDatabaseSeeder: completato.');
 
-=======
-            $this->command->info('MediaDatabaseSeeder: completato.');
->>>>>>> laraxot/dev
         }
     }
 }

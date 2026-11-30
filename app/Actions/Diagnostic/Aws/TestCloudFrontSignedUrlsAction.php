@@ -7,14 +7,11 @@ namespace Modules\Media\Actions\Diagnostic\Aws;
 use Exception;
 use Spatie\QueueableAction\QueueableAction;
 
-<<<<<<< HEAD
-=======
 /**
  * @see docs/contracts/test-cloud-front-signed-urls-action.md
  *
  * @contract docs/contracts/test-cloud-front-signed-urls-action.md
  */
->>>>>>> laraxot/dev
 class TestCloudFrontSignedUrlsAction
 {
     use QueueableAction;

@@ -8,11 +8,7 @@ use FFMpeg\Format\Video\WebM;
 use Filament\Notifications\Notification;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
-<<<<<<< HEAD
 use Modules\Media\Actions\Ffmpeg\ResolveMediaExporterAction;
-=======
-use Modules\Media\Actions\Ffmpeg\GetMediaExporterAction;
->>>>>>> laraxot/dev
 use Modules\Media\Filament\Resources\MediaResource;
 use Modules\Media\Models\Media;
 use Modules\Xot\Filament\Widgets\XotBaseWidget;
@@ -76,11 +72,7 @@ class ConvertWidget extends XotBaseWidget
                 ->send();
         });
 
-<<<<<<< HEAD
         $formattedMedia = app(ResolveMediaExporterAction::class)->execute(
-=======
-        $formattedMedia = app(GetMediaExporterAction::class)->execute(
->>>>>>> laraxot/dev
             $exportedMedia->toDisk($disk_mp4)
         )->inFormat($format);
         $formattedMedia->save($file_new);

@@ -4,10 +4,7 @@ declare(strict_types=1);
 
 namespace Modules\Media\Tests;
 
-<<<<<<< HEAD
-=======
 use Illuminate\Database\DatabaseManager;
->>>>>>> laraxot/dev
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
 use Illuminate\Support\Facades\Schema;
@@ -70,8 +67,6 @@ abstract class TestCase extends XotBaseTestCase
         'quaeris_data',
     ];
 
-<<<<<<< HEAD
-=======
     /**
      * Le connessioni dell'elenco che questo progetto configura davvero, una sola volta per istanza.
      *
@@ -113,7 +108,6 @@ abstract class TestCase extends XotBaseTestCase
         return $names;
     }
 
->>>>>>> laraxot/dev
     public static function mockExpectation(MockInterface $mock, string $method): Expectation
     {
         return self::singleExpectation($mock, $method);

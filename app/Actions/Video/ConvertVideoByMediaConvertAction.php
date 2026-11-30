@@ -16,27 +16,20 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * Classe per convertire video utilizzando MediaConvert e tenere traccia del progresso.
-<<<<<<< HEAD
-=======
  *
  * @see docs/contracts/convert-video-by-media-convert-action.md
  *
  * @contract docs/contracts/convert-video-by-media-convert-action.md
->>>>>>> laraxot/dev
  */
 class ConvertVideoByMediaConvertAction
 {
     use QueueableAction;
 
     /**
-<<<<<<< HEAD
-     * Execute the action.
-=======
      * Converte il video nel formato di `ConvertData`, aggiorna il progresso sul record e ne
      * registra la fine (`percentage` = 100).
      *
      * @see Modules/Media/docs/contracts/convert-video-by-media-convert-action.md
->>>>>>> laraxot/dev
      */
     public function execute(ConvertData $data, MediaConvert $record): string
     {
@@ -51,14 +44,8 @@ class ConvertVideoByMediaConvertAction
             throw new Exception('Il nome del file convertito non è stato specificato');
         }
 
-<<<<<<< HEAD
-        // Instanziamo il formato prima di usarlo
-        $formatInstance = new $format;
-
-=======
         // Il formato (codec, bitrate, preset) e' gia' quello del DTO: va applicato con inFormat().
         // `save()` accetta solo il percorso; `new $format` ricreava il formato senza i parametri scelti.
->>>>>>> laraxot/dev
         FFMpeg::fromDisk($data->disk)
             ->open($data->file)
             ->export()
@@ -69,23 +56,12 @@ class ConvertVideoByMediaConvertAction
                     'rate' => $rate,
                 ]);
             })
-<<<<<<< HEAD
-            ->addFilter('-preset', 'ultrafast')
-            // Utilizziamo il formato istanziato come parametro
-            // @phpstan-ignore-next-line method.notFound
-            ->save($file_new, $formatInstance);
-
-        $record->update([
-            'status' => 'completed',
-        ]);
-=======
             ->inFormat($format)
             ->save($file_new);
 
         // `onProgress` non scatta mai a 100 e `media_converts` non ha una colonna `status`
         // (il vecchio `update(['status' => 'completed'])` non scriveva nulla): la fine si registra in `percentage`.
         $record->update(['percentage' => 100]);
->>>>>>> laraxot/dev
 
         return $file_new;
     }

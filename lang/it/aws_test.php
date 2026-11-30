@@ -38,14 +38,11 @@ return [
         'delete' => [
             'label' => 'Elimina Aws Test',
         ],
-<<<<<<< HEAD
-=======
         'profile' => [
             'label' => 'profile',
         ],
         'logout' => [
             'label' => 'logout',
         ],
->>>>>>> laraxot/dev
     ],
 ];

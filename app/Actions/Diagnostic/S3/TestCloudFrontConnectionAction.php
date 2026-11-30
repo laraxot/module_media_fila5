@@ -8,14 +8,11 @@ use Exception;
 use Modules\Media\Actions\CloudFront\GetCloudFrontSignedUrlAction;
 use Spatie\QueueableAction\QueueableAction;
 
-<<<<<<< HEAD
-=======
 /**
  * @see docs/contracts/test-cloud-front-connection-action.md
  *
  * @contract docs/contracts/test-cloud-front-connection-action.md
  */
->>>>>>> laraxot/dev
 class TestCloudFrontConnectionAction
 {
     use QueueableAction;

@@ -10,13 +10,10 @@ use Webmozart\Assert\Assert;
 
 /**
  * Genera il path per le immagini responsive di un upload temporaneo.
-<<<<<<< HEAD
-=======
  *
  * @see docs/contracts/get-temporary-upload-responsive-path-action.md
  *
  * @contract docs/contracts/get-temporary-upload-responsive-path-action.md
->>>>>>> laraxot/dev
  */
 final class GetTemporaryUploadResponsivePathAction
 {

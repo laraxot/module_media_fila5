@@ -6,14 +6,11 @@ namespace Modules\Media\Actions\Diagnostic\S3;
 
 use Spatie\QueueableAction\QueueableAction;
 
-<<<<<<< HEAD
-=======
 /**
  * @see docs/contracts/build-config-debug-data-action.md
  *
  * @contract docs/contracts/build-config-debug-data-action.md
  */
->>>>>>> laraxot/dev
 class BuildConfigDebugDataAction
 {
     use QueueableAction;

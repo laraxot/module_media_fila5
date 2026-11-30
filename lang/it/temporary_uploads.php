@@ -16,8 +16,6 @@ return [
         'folder' => [
             'label' => 'Cartella',
         ],
-<<<<<<< HEAD
-=======
         'file_name' => [
             'label' => 'Nome file',
         ],
@@ -47,6 +45,5 @@ return [
         'delete' => [
             'label' => 'delete',
         ],
->>>>>>> laraxot/dev
     ],
 ];

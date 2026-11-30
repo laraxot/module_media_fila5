@@ -7,14 +7,11 @@ namespace Modules\Media\Actions\Diagnostic\Aws;
 use Aws\Exception\AwsException;
 use Spatie\QueueableAction\QueueableAction;
 
-<<<<<<< HEAD
-=======
 /**
  * @see docs/contracts/test-s3-permissions-action.md
  *
  * @contract docs/contracts/test-s3-permissions-action.md
  */
->>>>>>> laraxot/dev
 class TestS3PermissionsAction
 {
     use QueueableAction;
@@ -46,11 +43,7 @@ class TestS3PermissionsAction
                 'message' => 'S3 permissions error: '.$errorCode,
                 'details' => [
                     'Error' => $exception->getMessage(),
-<<<<<<< HEAD
                     'Solution' => app(ResolveAwsS3ErrorSolutionAction::class)->execute($errorCode),
-=======
-                    'Solution' => app(GetAwsS3ErrorSolutionAction::class)->execute($errorCode),
->>>>>>> laraxot/dev
                 ],
             ];
         }

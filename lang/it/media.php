@@ -139,8 +139,6 @@ return [
         'delete' => [
             'tooltip' => '',
             'icon' => 'delete',
-<<<<<<< HEAD
-=======
             'label' => 'delete',
         ],
         'convert' => [
@@ -172,16 +170,11 @@ return [
         ],
         'download_attachment' => [
             'label' => 'Scarica',
->>>>>>> laraxot/dev
         ],
     ],
     'model' => [
         'label' => 'media.model',
     ],
     'label' => 'Media',
-<<<<<<< HEAD
-    'plural_label' => 'Media (Plurale)',
-=======
     'plural_label' => 'Media',
->>>>>>> laraxot/dev
 ];

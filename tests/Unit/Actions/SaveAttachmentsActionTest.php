@@ -46,11 +46,7 @@ it('executes save attachments successfully', function (): void {
 
     expect(Storage::disk('attachments')->exists('temp/invoice.pdf'))->toBeTrue();
     expect(Storage::disk('attachments')->exists('temp/contract.pdf'))->toBeTrue();
-<<<<<<< HEAD
-});
-=======
 })->group('MEDIA-ATTACH-INV-4');
->>>>>>> laraxot/dev
 
 it('handles empty attachments', function (): void {
     $action = new SaveAttachmentsAction;
@@ -90,11 +86,7 @@ it('handles storage errors gracefully', function (): void {
 
     expect(fn () => $action->execute($record, $attachments, $data, 'attachments'))
         ->toThrow(Exception::class, 'Storage error');
-<<<<<<< HEAD
-});
-=======
 })->group('MEDIA-ATTACH-INV-5');
->>>>>>> laraxot/dev
 
 it('uses correct disk', function (): void {
     $action = new SaveAttachmentsAction;
@@ -182,8 +174,4 @@ it('handles multiple attachments', function (): void {
     expect(Storage::disk('attachments')->exists('temp/invoice.pdf'))->toBeTrue();
     expect(Storage::disk('attachments')->exists('temp/contract.pdf'))->toBeTrue();
     expect(Storage::disk('attachments')->exists('temp/receipt.pdf'))->toBeTrue();
-<<<<<<< HEAD
-});
-=======
 })->group('MEDIA-ATTACH-INV-4');
->>>>>>> laraxot/dev

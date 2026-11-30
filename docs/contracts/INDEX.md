@@ -1,25 +1,3 @@
-<<<<<<< HEAD
----
-title: "INDEX — Media"
-type: index
-status: active
-created: 2026-11-23
-updated: 2026-11-23
-decision-makers: []
----
-
-<!-- File: docs/contracts/INDEX.md · formato MADR breve. -->
-
-# <!-- Titolo: indice operativo Media -->
-
-Elenco operativo dei contract comportamentali del modulo Media.
-
-| Operazione | Contract | Classe | Invarianti |
-|---|---|---|---|
-| Generazione percorso file | [path-generator](path-generator.md) | `PathGenerator` | MEDIA-INV-1, MEDIA-INV-2, MEDIA-INV-3 |
-
-(End of file - total 16 lines)
-=======
 # Media behavioral contract index
 
 This is the machine-readable inventory of behavioral contracts owned by the **Media** module.
@@ -86,4 +64,3 @@ Copertura e backlog: [README.md](README.md).
 ## Authoring
 
 Use [Xot contract authoring standard](../../../Xot/docs/contracts/contract-authoring-standard.md) and the shared template. Legacy behavior is documented as-is and is not a model for new code.
->>>>>>> laraxot/dev

@@ -10,13 +10,10 @@ use Modules\Media\Models\Media;
  * Interface PathGenerator
  *
  * Definisce i metodi necessari per la generazione dei percorsi dei file media.
-<<<<<<< HEAD
-=======
  *
  * @see docs/contracts/path-generator.md
  *
  * @contract docs/contracts/path-generator.md
->>>>>>> laraxot/dev
  */
 interface PathGenerator
 {

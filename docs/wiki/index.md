@@ -34,35 +34,19 @@ title: "Media Wiki Index"
 module: "Media"
 ---
 
-<<<<<<< HEAD
 ---
 title: "Media Wiki Index"
 module: "Media"
 ---
 
-=======
->>>>>>> laraxot/dev
 # Media Module Wiki
 
 ## Indices
 - [Rules](rules/index.md)
-<<<<<<< HEAD
-<<<<<<< HEAD
-- [Skills](skills/INDEX.md)
-- [Commands](commands/INDEX.md)
-- [Memories](memories/INDEX.md)
-- [Concepts](concepts/INDEX.md)
-=======
-=======
->>>>>>> laraxot/dev
 - [Skills](skills/index.md)
 - [Commands](commands/index.md)
 - [Memories](memories/index.md)
 - [Concepts](concepts/index.md)
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
 
 ## On-Demand Workflow
 

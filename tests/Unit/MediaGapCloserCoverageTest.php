@@ -8,11 +8,7 @@ use Illuminate\Contracts\Translation\Translator;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Translation\PotentiallyTranslatedString;
 use Mockery;
-<<<<<<< HEAD
 use Modules\Media\Actions\Ffmpeg\ResolveMediaExporterAction;
-=======
-use Modules\Media\Actions\Ffmpeg\GetMediaExporterAction;
->>>>>>> laraxot/dev
 use Modules\Media\Actions\GenerateTemporaryUploadPathAction;
 use Modules\Media\Filament\RelationManagers\MediaRelationManager;
 use Modules\Media\Filament\Resources\HasMediaResource\RelationManagers\MediaRelationManager as HasMediaRelationManager;
@@ -83,17 +79,10 @@ describe('Media gap closer — statement coverage', function (): void {
     });
 
     test('MediaExporterResolver and ConvertController instantiate', function (): void {
-<<<<<<< HEAD
         Assert::assertTrue(class_exists(ResolveMediaExporterAction::class));
         try {
             $resolver = app(ResolveMediaExporterAction::class);
             Assert::assertInstanceOf(ResolveMediaExporterAction::class, $resolver);
-=======
-        Assert::assertTrue(class_exists(GetMediaExporterAction::class));
-        try {
-            $resolver = app(GetMediaExporterAction::class);
-            Assert::assertInstanceOf(GetMediaExporterAction::class, $resolver);
->>>>>>> laraxot/dev
         } catch (\Throwable $e) {
             Assert::assertNotSame('', $e->getMessage());
         }
