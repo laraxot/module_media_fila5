@@ -14,15 +14,11 @@ tags: [media, files, images, video, storage]
 </p>
 
 <p align="center">
-  <a href="https://img.shields.io/badge/PHP-8.2%2B-777BB4?logo=php&logoColor=white"><img src="https://img.shields.io/badge/PHP-8.2%2B-777BB4?logo=php&logoColor=white" alt="PHP 8.2+"></a>
+  <a href="https://www.php.net/"><img src="https://img.shields.io/badge/PHP-%5E8.2-777BB4?logo=php&logoColor=white" alt="PHP ^8.2"></a>
   <a href="https://laravel.com/"><img src="https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel&logoColor=white" alt="Laravel 13"></a>
   <a href="https://filamentphp.com/"><img src="https://img.shields.io/badge/Filament-5-ffab00?logo=laravel&logoColor=white" alt="Filament 5"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License MIT"></a>
   <a href="https://github.com/laraxot/module_media_fila5/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/laraxot/module_media_fila5/dev/docs/screenshots/event-detail-page.png" width="880" alt="Pagina dettaglio con media nel front office">
 </p>
 
 Modulo Composer standalone per la gestione dei media nelle applicazioni Laravel
@@ -46,7 +42,7 @@ configurazione.
 ## Documentazione
 
 - [Indice documentazione](docs/index.md) · [Configurazione](docs/configuration.md)
-- [FFmpeg](docs/ffmpeg.md) · [Gestione file](docs/file-management.md) · [Performance](docs/performance-optimization.md)
+- [FFmpeg](docs/ffmpeg.md) · [Gestione file](docs/file-management.md) · [Best practice](docs/best-practices.md)
 - [Contratti](docs/contracts/) · [ADR](docs/adr/) · [Story](docs/stories/)
 - [Changelog](CHANGELOG.md) · [Rilasci](.releaserc.json) (semantic release)
 
