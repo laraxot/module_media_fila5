@@ -12,6 +12,8 @@ use Modules\Media\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
 use function Safe\file_put_contents;
+use function Safe\getimagesizefromstring;
+use function Safe\imagecolorallocate;
 use function Safe\imagecolorat;
 use function Safe\imagecreatefromstring;
 use function Safe\imagecreatetruecolor;
