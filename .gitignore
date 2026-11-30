@@ -225,3 +225,7 @@ app/Application
 /.docs-archive/
 tests/coverage-*.*
 docs/screenshots/
+
+# screenshot di comparazione visiva (artefatti locali)
+docs/project/visual-comparison/
+docs/visual-comparison/
