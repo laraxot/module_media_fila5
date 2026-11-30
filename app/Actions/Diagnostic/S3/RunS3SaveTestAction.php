@@ -9,6 +9,14 @@ use Illuminate\Support\Facades\Storage;
 use Modules\Media\Actions\CloudFront\GetCloudFrontSignedUrlAction;
 use Spatie\QueueableAction\QueueableAction;
 
+<<<<<<< HEAD
+=======
+/**
+ * @see docs/contracts/run-s3-save-test-action.md
+ *
+ * @contract docs/contracts/run-s3-save-test-action.md
+ */
+>>>>>>> laraxot/dev
 class RunS3SaveTestAction
 {
     use QueueableAction;

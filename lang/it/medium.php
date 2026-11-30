@@ -10,6 +10,31 @@ return [
         'logout' => [
             'tooltip' => '',
             'icon' => 'logout',
+<<<<<<< HEAD
+=======
+            'label' => 'logout',
+        ],
+        'profile' => [
+            'label' => 'profile',
+        ],
+        'applyFilters' => [
+            'label' => 'applyFilters',
+        ],
+        'resetFilters' => [
+            'label' => 'resetFilters',
+        ],
+        'reorderRecords' => [
+            'label' => 'reorderRecords',
+        ],
+        'applyTableColumnManager' => [
+            'label' => 'applyTableColumnManager',
+        ],
+        'openColumnManager' => [
+            'label' => 'openColumnManager',
+        ],
+        'resetColumnManager' => [
+            'label' => 'resetColumnManager',
+>>>>>>> laraxot/dev
         ],
     ],
     'fields' => [
@@ -76,6 +101,12 @@ return [
             'helper_text' => '',
             'description' => '',
         ],
+<<<<<<< HEAD
+=======
+        'value' => [
+            'label' => 'value',
+        ],
+>>>>>>> laraxot/dev
     ],
     'label' => 'Medium',
     'plural_label' => 'Medium (Plurale)',

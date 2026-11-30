@@ -11,6 +11,14 @@ use Modules\Media\Datas\MediaConfigData;
 use Spatie\QueueableAction\QueueableAction;
 use Webmozart\Assert\Assert;
 
+<<<<<<< HEAD
+=======
+/**
+ * @see docs/contracts/get-attachments-schema-action.md
+ *
+ * @contract docs/contracts/get-attachments-schema-action.md
+ */
+>>>>>>> laraxot/dev
 class GetAttachmentsSchemaAction
 {
     use QueueableAction;
@@ -57,7 +65,10 @@ class GetAttachmentsSchemaAction
                     Assert::string($attachment, 'Attachment must be string');
                     $set($attachment, $sessionFiles);
                 });
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
         }
 
         return $form;

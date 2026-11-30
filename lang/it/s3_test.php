@@ -53,6 +53,15 @@ return [
         'test01' => [
             'label' => 'Test 01',
         ],
+<<<<<<< HEAD
+=======
+        'profile' => [
+            'label' => 'profile',
+        ],
+        'logout' => [
+            'label' => 'logout',
+        ],
+>>>>>>> laraxot/dev
     ],
     'label' => 'S3 Test',
     'plural_label' => 'S3 Test (Plurale)',

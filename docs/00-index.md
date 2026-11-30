@@ -23,7 +23,11 @@ related:
 
 ## 🎞️ **Video & Image Processing**
 <<<<<<< HEAD
+<<<<<<< HEAD
 - 🎥 **[FFmpeg Integration](./ffmpeg-integration.md)** - Guida alla gestione video e codec.
+=======
+- 🎥 **[FFmpeg Integration](wiki/integrations/ffmpeg-integration.md)** - Guida alla gestione video e codec.
+>>>>>>> laraxot/dev
 =======
 - 🎥 **[FFmpeg Integration](wiki/integrations/ffmpeg-integration.md)** - Guida alla gestione video e codec.
 >>>>>>> laraxot/dev

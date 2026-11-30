@@ -16,6 +16,10 @@ related:
 
 # Epics — Media
 
+<<<<<<< HEAD
+=======
+## Epics
+>>>>>>> laraxot/dev
 Sostituisce il template. Ogni epic nasce da un finding dell'[audit](./audits/media-audit.md); formato: obiettivo, Acceptance (AC), task.
 
 ## E1 — Guard sulle pagine di diagnostica (P1-1, D-4)
@@ -45,6 +49,7 @@ Sostituisce il template. Ogni epic nasce da un finding dell'[audit](./audits/med
 - AC2: se cablato, Pest: utente non autenticato → 401/403 sullo streaming.
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
@@ -58,6 +63,11 @@ Sostituisce il template. Ogni epic nasce da un finding dell'[audit](./audits/med
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+**Task:**
+- [ ] Task 1
+- [ ] Task 2
 >>>>>>> laraxot/dev
 ## E6 — Docs e debito (P1-6, P2)
 

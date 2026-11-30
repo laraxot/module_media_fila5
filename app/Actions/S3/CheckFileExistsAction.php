@@ -7,6 +7,14 @@ namespace Modules\Media\Actions\S3;
 use Aws\S3\Exception\S3Exception;
 use Spatie\QueueableAction\QueueableAction;
 
+<<<<<<< HEAD
+=======
+/**
+ * @see docs/contracts/check-file-exists-action.md
+ *
+ * @contract docs/contracts/check-file-exists-action.md
+ */
+>>>>>>> laraxot/dev
 class CheckFileExistsAction extends BaseS3Action
 {
     use QueueableAction;

@@ -10,6 +10,13 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * Action per la traduzione di elementi di una collezione.
+<<<<<<< HEAD
+=======
+ *
+ * @see docs/contracts/get-cloud-front-signed-url-action.md
+ *
+ * @contract docs/contracts/get-cloud-front-signed-url-action.md
+>>>>>>> laraxot/dev
  */
 class GetCloudFrontSignedUrlAction
 {

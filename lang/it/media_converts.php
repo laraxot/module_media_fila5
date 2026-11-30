@@ -23,4 +23,27 @@ return [
             'label' => 'Codec audio',
         ],
     ],
+<<<<<<< HEAD
+=======
+    'actions' => [
+        'create' => [
+            'label' => 'create',
+        ],
+        'layout' => [
+            'label' => 'layout',
+        ],
+        'view' => [
+            'label' => 'view',
+        ],
+        'edit' => [
+            'label' => 'edit',
+        ],
+        'convert' => [
+            'label' => 'Converti',
+        ],
+        'delete' => [
+            'label' => 'delete',
+        ],
+    ],
+>>>>>>> laraxot/dev
 ];

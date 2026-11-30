@@ -10,7 +10,14 @@ use Modules\Media\Actions\Image\StripImageMetadataAction;
 use Modules\Media\Models\Media;
 use Modules\Media\Tests\TestCase;
 use PHPUnit\Framework\Assert;
+<<<<<<< HEAD
 use function Safe\file_put_contents;
+=======
+
+use function Safe\file_put_contents;
+use function Safe\getimagesizefromstring;
+use function Safe\imagecolorallocate;
+>>>>>>> laraxot/dev
 use function Safe\imagecolorat;
 use function Safe\imagecreatefromstring;
 use function Safe\imagecreatetruecolor;

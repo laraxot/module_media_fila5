@@ -11,6 +11,14 @@ use Spatie\QueueableAction\QueueableAction;
 use function Safe\file_put_contents;
 use function Safe\unlink;
 
+<<<<<<< HEAD
+=======
+/**
+ * @see docs/contracts/test-file-upload-download-action.md
+ *
+ * @contract docs/contracts/test-file-upload-download-action.md
+ */
+>>>>>>> laraxot/dev
 class TestFileUploadDownloadAction
 {
     use QueueableAction;

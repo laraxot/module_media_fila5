@@ -1,4 +1,5 @@
 ---
+<<<<<<< HEAD
 title: "index"
 type: note
 tags: [documentation]
@@ -7,10 +8,18 @@ updated: 2026-09-26
 qmd: "index"
 issues: []
 discussions: []
+=======
+title: "Media Module Documentation"
+type: index
+status: active
+updated: 2026-11-16
+module: Media
+>>>>>>> laraxot/dev
 ---
 
 # Media Module Documentation
 
+<<<<<<< HEAD
 **Last Update**: Feb 2026
 **Status**: Active Development
 
@@ -38,10 +47,38 @@ Vedi anche: [.agents/docs/critical-rules.md](../../../.agents/docs/critical-rule
 - [Modulo Xot](../../Xot/docs/README.md)
 - [Modulo Lang](../../Lang/docs/readme.md)
 - [Modulo UI](../../UI/docs/README.md)
+=======
+Modulo Media: upload, storage (locale/S3), conversione video FFmpeg, streaming,
+sottotitoli e integrazione Filament.
+
+## Indice
+
+- [Scopo](./purpose.md)
+- [Modulo](./module-media.md)
+- [Architettura](./architecture.md) · [regole architetturali](./architecture-rules.md)
+- [Struttura progetto](./project-structure.md)
+- [Modelli dati](./data-models.md) · [dipendenze](./dependencies.md) · [configurazione](./configuration.md)
+- [Best practices](./best-practices.md) · [bad practices](./bad-practices.md)
+- [FFmpeg](./ffmpeg.md) · [gestione file](./file-management.md) · [performance](./performance-optimization.md)
+- [Queueable Actions](./queueable-actions.md) · [traduzioni](./translations.md)
+- [Testing](./testing-guidelines.md) · [troubleshooting](./troubleshooting.md) · [roadmap](./roadmap.md)
+
+## Contratti e decisioni
+
+- [Contratti delle Action](./contracts/index.md) · [indice contratti](./contracts/INDEX.md)
+- [ADR](./adr/INDEX.md)
+
+## Story attive
+
+- [Story attive](./stories/) — solo story in corso; le story chiuse sono in `archive/docs-legacy/stories/`
+
+## Archivio
+>>>>>>> laraxot/dev
 
 ## Categorie Principali
 
 ### Architettura e Struttura
+<<<<<<< HEAD
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
@@ -59,6 +96,12 @@ Vedi anche: [.agents/docs/critical-rules.md](../../../.agents/docs/critical-rule
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [README](README.md) - Panoramica generale del modulo
+- [Architettura](./architecture/readme.md) - Architettura generale del modulo
+- [README](./README.md) - Panoramica generale del modulo
+- [Architettura](./architecture/README.md) - Architettura generale del modulo
 >>>>>>> laraxot/dev
 - [Struttura](./structure.md) - Struttura delle directory e dei componenti
 - [Modelli](./data-models.md) - Documentazione dei modelli Eloquent
@@ -182,7 +225,11 @@ Questa documentazione viene aggiornata regolarmente. Prima di apportare modifich
 - **Filosofia di risoluzione**: Approccio olistico con analisi manuale approfondita, mantenimento integrità architetturale, documentazione bidirezionale aggiornata
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 - Vedi anche: [../../../../../docs/README.md](../../../../../docs/readme.md)
+=======
+- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
+>>>>>>> laraxot/dev
 =======
 - Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
 >>>>>>> laraxot/dev
@@ -234,7 +281,11 @@ Questo documento serve come indice centrale per il modulo Media, fornendo una gu
 - [README](README.md) - Panoramica generale del modulo
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Architettura](./architecture/readme.md) - Architettura generale del modulo
+=======
+- [Architettura](./architecture/README.md) - Architettura generale del modulo
+>>>>>>> laraxot/dev
 =======
 - [Architettura](./architecture/README.md) - Architettura generale del modulo
 >>>>>>> laraxot/dev
@@ -308,8 +359,11 @@ Doc verificati e presenti in `docs/` utili per approfondimenti puntuali (non un 
 - [troubleshooting.md](./troubleshooting.md)
 - [wiki/index.md](./wiki/index.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 
@@ -340,6 +394,12 @@ Le cartelle di import grezzo (`raw/`, `root-*-files/`), immagini e log sono escl
 | [`support/`](support/) | 2 |
 | [`wiki/`](wiki/index.md) | 87 |
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+La documentazione storica, generata e di sessione e' archiviata fuori da `docs/`:
+`archive/docs-legacy/` (wiki, bmad, roadmap, integrazione, report e appunti).
+Vedi `archive/docs-legacy/README.md`.
 >>>>>>> laraxot/dev

@@ -78,11 +78,18 @@ la sceglie chi carica.
 **Azione:** validazione MIME reale, dimensione massima, e nessuna esecuzione dal
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 percorso di caricamento. Va scritto in `docs/security.md`: e' il tipo di requisito che
 =======
 percorso di caricamento. Va scritto in `docs/SECURITY.md`: e' il tipo di requisito che
 >>>>>>> laraxot/dev
 =======
+percorso di caricamento. Va scritto in `docs/SECURITY.md`: e' il tipo di requisito che
+>>>>>>> laraxot/dev
+=======
+percorso di caricamento. Va scritto in `docs/security.md`: e' il tipo di requisito che
+percorso di caricamento. Va scritto in `docs/SECURITY.md`: e' il tipo di requisito che
+percorso di caricamento. Va scritto in `docs/security.md`: e' il tipo di requisito che
 percorso di caricamento. Va scritto in `docs/SECURITY.md`: e' il tipo di requisito che
 >>>>>>> laraxot/dev
 si da' per scontato finche' non viene disatteso.

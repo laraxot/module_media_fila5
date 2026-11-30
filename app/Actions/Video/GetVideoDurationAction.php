@@ -11,6 +11,14 @@ use Illuminate\Support\Facades\Storage;
 use ProtoneMedia\LaravelFFMpeg\Support\FFMpeg;
 use Spatie\QueueableAction\QueueableAction;
 
+<<<<<<< HEAD
+=======
+/**
+ * @see docs/contracts/get-video-duration-action.md
+ *
+ * @contract docs/contracts/get-video-duration-action.md
+ */
+>>>>>>> laraxot/dev
 class GetVideoDurationAction
 {
     use QueueableAction;

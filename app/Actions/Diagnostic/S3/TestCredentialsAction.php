@@ -8,6 +8,14 @@ use Aws\Exception\AwsException;
 use Modules\Media\Actions\Diagnostic\Aws\CreateFilesystemStsClientAction;
 use Spatie\QueueableAction\QueueableAction;
 
+<<<<<<< HEAD
+=======
+/**
+ * @see docs/contracts/test-credentials-action.md
+ *
+ * @contract docs/contracts/test-credentials-action.md
+ */
+>>>>>>> laraxot/dev
 class TestCredentialsAction
 {
     use QueueableAction;

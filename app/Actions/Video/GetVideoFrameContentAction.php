@@ -14,6 +14,14 @@ use Illuminate\Support\Str;
 use ProtoneMedia\LaravelFFMpeg\Support\FFMpeg;
 use Spatie\QueueableAction\QueueableAction;
 
+<<<<<<< HEAD
+=======
+/**
+ * @see docs/contracts/get-video-frame-content-action.md
+ *
+ * @contract docs/contracts/get-video-frame-content-action.md
+ */
+>>>>>>> laraxot/dev
 class GetVideoFrameContentAction
 {
     use QueueableAction;

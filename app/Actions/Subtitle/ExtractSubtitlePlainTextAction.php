@@ -12,6 +12,13 @@ use function Safe\simplexml_load_string;
 
 /**
  * Extracts the plain text content from a subtitle XML file.
+<<<<<<< HEAD
+=======
+ *
+ * @see docs/contracts/extract-subtitle-plain-text-action.md
+ *
+ * @contract docs/contracts/extract-subtitle-plain-text-action.md
+>>>>>>> laraxot/dev
  */
 class ExtractSubtitlePlainTextAction
 {

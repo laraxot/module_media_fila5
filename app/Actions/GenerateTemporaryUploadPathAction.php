@@ -8,6 +8,14 @@ use Modules\Media\Models\Media;
 use Spatie\QueueableAction\QueueableAction;
 use Webmozart\Assert\Assert;
 
+<<<<<<< HEAD
+=======
+/**
+ * @see docs/contracts/generate-temporary-upload-path-action.md
+ *
+ * @contract docs/contracts/generate-temporary-upload-path-action.md
+ */
+>>>>>>> laraxot/dev
 final class GenerateTemporaryUploadPathAction
 {
     use QueueableAction;

@@ -15,13 +15,26 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * Classe per convertire video utilizzando i dati di conversione specificati.
+<<<<<<< HEAD
+=======
+ *
+ * @see docs/contracts/convert-video-by-convert-data-action.md
+ *
+ * @contract docs/contracts/convert-video-by-convert-data-action.md
+>>>>>>> laraxot/dev
  */
 class ConvertVideoByConvertDataAction
 {
     use QueueableAction;
 
     /**
+<<<<<<< HEAD
      * Execute the action.
+=======
+     * Converte il video nel formato descritto da `ConvertData` e restituisce il percorso prodotto.
+     *
+     * @see Modules/Media/docs/contracts/convert-video-by-convert-data-action.md
+>>>>>>> laraxot/dev
      */
     public function execute(ConvertData $data): string
     {
@@ -36,6 +49,7 @@ class ConvertVideoByConvertDataAction
             throw new Exception('Il nome del file convertito non è stato specificato');
         }
 
+<<<<<<< HEAD
         // Instanziamo il formato prima di usarlo
         $formatInstance = new $format;
 
@@ -46,6 +60,15 @@ class ConvertVideoByConvertDataAction
             // Utilizziamo il formato istanziato come parametro
             // @phpstan-ignore-next-line method.notFound
             ->save($file_new, $formatInstance);
+=======
+        // Il formato (codec, bitrate, preset) e' gia' quello del DTO: va applicato con inFormat().
+        // `save()` accetta solo il percorso; `new $format` ricreava il formato senza i parametri scelti.
+        FFMpeg::fromDisk($data->disk)
+            ->open($data->file)
+            ->export()
+            ->inFormat($format)
+            ->save($file_new);
+>>>>>>> laraxot/dev
 
         // Restituisci il percorso del file senza usare il metodo url()
         return $file_new;

@@ -11,6 +11,14 @@ use Spatie\QueueableAction\QueueableAction;
 use function Safe\json_decode;
 use function Safe\json_encode;
 
+<<<<<<< HEAD
+=======
+/**
+ * @see docs/contracts/check-bucket-policy-action.md
+ *
+ * @contract docs/contracts/check-bucket-policy-action.md
+ */
+>>>>>>> laraxot/dev
 class CheckBucketPolicyAction
 {
     use QueueableAction;

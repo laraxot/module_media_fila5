@@ -21,6 +21,7 @@ Audit source-first del modulo che custodisce i file-prova e le loro conversioni 
 ## Acceptance
 
 - [x] Inventario misurato e finding con `path:line` ([audit profondo](../audits/media-audit.md)).
+<<<<<<< HEAD
 - [x] Sintesi + gate ([audit](../audit.md)), checklist ([ECC](../../ecc/media-ecc-audit.md)).
 - [x] Gap-fill: [architecture](../architecture.md) (riscritta), [decision-log](../decision-log.md), [epics](../epics.md), [brainstorming](../brainstorming.md), [purpose](../purpose.md) (stato del codice).
 - [x] Audit + piano in `docs/bmad/`; pack ECC in `docs/ecc/`.
@@ -42,6 +43,12 @@ Audit source-first del modulo che custodisce i file-prova e le loro conversioni 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - [ ] Pest modulo eseguito per intero in ambiente testing stabile.
+=======
+- [x] Sintesi + gate ([audit](../audit.md)), checklist ([ECC](../../ecc/media-ecc-audit.md)); audit + piano in `docs/bmad/`, pack ECC in `docs/ecc/`.
+- [x] Gap-fill: [architecture](../architecture.md) (riscritta), [decision-log](../decision-log.md), [epics](../epics.md), [brainstorming](../brainstorming.md), [purpose](../purpose.md) (stato del codice).
+- [x] PHPStan `Modules/Media`: 0 errori.
+- [ ] Pest `Modules/Media`: `tests/Unit/Models` 49 pass / 1 fail (`MediaTest.php:369`, E3); suite completa non eseguita in ambiente testing stabile.
+>>>>>>> laraxot/dev
 - [ ] E1–E6 (finding P1) chiuse con test di regressione.
 
 ## Riferimenti
@@ -53,6 +60,7 @@ Audit source-first del modulo che custodisce i file-prova e le loro conversioni 
 ## Procedura seguita
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> .merge_file_jDKFjW
 =======
 <<<<<<< HEAD
@@ -60,12 +68,15 @@ Audit source-first del modulo che custodisce i file-prova e le loro conversioni 
 >>>>>>> .merge_file_jDKFjW
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
 1. Lock dei file di `docs/` del modulo (`bashscripts/lock/`), unlock a fine lavoro.
 2. Audit codice → docs; nessun PHP toccato.
 3. Pack ECC e indici aggiornati; `qmd update`.
 
 ## Esito
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
@@ -80,4 +91,7 @@ Baseline audit aggiornata: PHPStan `Modules/Media` a 0; Pest parziale. 0 P0 dimo
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+Baseline audit aggiornata: PHPStan `Modules/Media` a 0; Pest parziale. 0 P0 dimostrati, 6 P1, P2 elencati. Il primo da chiudere è E1 (guard sulle pagine di diagnostica S3), poi E2 (prune).
 >>>>>>> laraxot/dev

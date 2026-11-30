@@ -7,6 +7,7 @@ module: "Media"
 
 ## Indices
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
 - [Rules](rules/index.md)
@@ -20,6 +21,9 @@ module: "Media"
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [Rules](rules/index.md)
 >>>>>>> laraxot/dev
 - [Skills](skills/index.md)
 - [Commands](commands/index.md)

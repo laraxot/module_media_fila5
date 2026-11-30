@@ -6,7 +6,11 @@ return [
     'navigation' => [
         'label' => 'Conversione media',
         'group' => 'Conversione media',
+<<<<<<< HEAD
         'icon' => 'Conversione media',
+=======
+        'icon' => 'media-convert-animated',
+>>>>>>> laraxot/dev
         'sort' => 20,
     ],
     'fields' => [
@@ -85,22 +89,42 @@ return [
             'description' => '',
             'tooltip' => '',
         ],
+<<<<<<< HEAD
     ],
     'label' => 'Media Convert',
     'plural_label' => 'Media Convert (Plurale)',
     'actions' => [
         'create' => [
             'label' => 'Crea Media Convert',
+=======
+        'value' => [
+            'label' => 'value',
+        ],
+    ],
+    'label' => 'Conversione media',
+    'plural_label' => 'Conversioni media',
+    'actions' => [
+        'create' => [
+            'label' => 'Crea conversione media',
+>>>>>>> laraxot/dev
             'icon' => 'create',
             'tooltip' => '',
         ],
         'edit' => [
+<<<<<<< HEAD
             'label' => 'Modifica Media Convert',
+=======
+            'label' => 'Modifica conversione media',
+>>>>>>> laraxot/dev
             'icon' => 'edit',
             'tooltip' => '',
         ],
         'delete' => [
+<<<<<<< HEAD
             'label' => 'Elimina Media Convert',
+=======
+            'label' => 'Elimina conversione media',
+>>>>>>> laraxot/dev
             'icon' => 'delete',
             'tooltip' => '',
         ],
@@ -109,5 +133,26 @@ return [
             'icon' => 'convert',
             'tooltip' => '',
         ],
+<<<<<<< HEAD
+=======
+        'logout' => [
+            'label' => 'logout',
+        ],
+        'createAnother' => [
+            'label' => 'createAnother',
+        ],
+        'cancel' => [
+            'label' => 'cancel',
+        ],
+        'profile' => [
+            'label' => 'profile',
+        ],
+        'applyFilters' => [
+            'label' => 'applyFilters',
+        ],
+        'resetFilters' => [
+            'label' => 'resetFilters',
+        ],
+>>>>>>> laraxot/dev
     ],
 ];

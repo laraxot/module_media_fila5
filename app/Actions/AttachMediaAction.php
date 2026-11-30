@@ -9,6 +9,14 @@ namespace Modules\Media\Actions;
 
 use Spatie\QueueableAction\QueueableAction;
 
+<<<<<<< HEAD
+=======
+/**
+ * @see docs/contracts/attach-media-action.md
+ *
+ * @contract docs/contracts/attach-media-action.md
+ */
+>>>>>>> laraxot/dev
 class AttachMediaAction
 {
     use QueueableAction;

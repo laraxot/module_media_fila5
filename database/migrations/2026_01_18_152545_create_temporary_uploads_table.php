@@ -15,7 +15,11 @@ use Modules\Xot\Database\Migrations\XotBaseMigration;
  * - mime_type: tipo MIME del file
  * - status: stato dell'upload (uploading, completed, failed)
  *
+<<<<<<< HEAD
  * @see docs/database/migrations.md
+=======
+ * @see docs/migrations.md
+>>>>>>> laraxot/dev
  */
 return new class extends XotBaseMigration
 {

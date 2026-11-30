@@ -5,6 +5,7 @@ status: review
 updated: 2026-11-16
 module: Media
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
 qmd: "audit BMAD Media source-first qualità sintesi gate AwsTest S3Test guard TemporaryUpload prunable Media id cast cancellazione fisica codice morto"
@@ -19,6 +20,11 @@ qmd: "audit BMAD Media source-first qualità sintesi gate AwsTest S3Test guard T
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+qmd: "audit BMAD Media sintesi gate AwsTest S3Test guard TemporaryUpload prunable Media id cast cancellazione fisica codice morto"
+qmd: "audit BMAD Media source-first qualità sintesi gate AwsTest S3Test guard TemporaryUpload prunable Media id cast cancellazione fisica codice morto"
+qmd: "audit BMAD Media source-first qualità sintesi gate AwsTest S3Test guard TemporaryUpload prunable id cast cancellazione fisica codice morto"
+>>>>>>> laraxot/dev
 related:
   - ./audits/media-audit.md
   - ./piano-miglioramento.md
@@ -27,6 +33,7 @@ related:
 
 # Audit BMAD — Media
 
+<<<<<<< HEAD
 SSoT dettagliata (inventario, evidenze `path:line`, non-finding): [audits/media-audit.md](./audits/media-audit.md).
 
 <<<<<<< HEAD
@@ -44,17 +51,29 @@ SSoT dettagliata (inventario, evidenze `path:line`, non-finding): [audits/media-
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+SSoT dettagliata: [audits/media-audit.md](./audits/media-audit.md)
+
+SSoT dettagliata (inventario, evidenze `path:line`, non-finding): [audits/media-audit.md](./audits/media-audit.md).
+
+**Scopo in una frase:** Media custodisce i file che fanno da prova a una decisione e li rende utilizzabili nei formati che servono ([purpose.md](./purpose.md)).
+**Scopo in una frase:** Media custodisce i file che fanno da prova a una decisione e li rende utilizzabili nei formati che servono, senza che il dominio sappia nulla di dischi e conversioni ([purpose.md](./purpose.md)).
+**Scopo in una frase:** Media custodisce i file che fanno da prova a una decisione e li rende utilizzabili nei formati che servono ([purpose.md](./purpose.md)).
+>>>>>>> laraxot/dev
 
 ## Sintesi (2026-11-16)
 
 | Metrica | Valore |
 |---|---:|
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 <<<<<<< .merge_file_lb7wee
+=======
+>>>>>>> laraxot/dev
 | PHP `app/` | 127 |
 | Test | 47 |
 | Resources | 3 |
@@ -70,17 +89,53 @@ SSoT dettagliata (inventario, evidenze `path:line`, non-finding): [audits/media-
 - PHPStan modulo / `Modules`: 0 errori (verifica 2026-11-16).
 - Pest: da eseguire in ambiente testing non produttivo.
 - Security/runtime: story figlie su finding P0/P1 dell'audit dettagliato.
+<<<<<<< HEAD
 =======
 >>>>>>> .merge_file_RKyJsP
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+| PHP `app/` / test PHP / `*Test.php` | 127 / 47 / 41 |
+| Test | 47 |
+| Resources | 3 |
+| Actions / Services / Migration / Lang IT | 51 / 0 / 5 / 24 |
+| Services | 0 |
+| Policy `return true` | 2 (`before()`) |
+| Marker conflitto / `RefreshDatabase` / `@phpstan-ignore` | 0 / 0 / 2 |
+
+| Models / Policy / Resource / Widget | 4 / 4 / 3 / 1 |
+| `.md` in `docs/` | 512 (16 senza frontmatter, 31 nome non conforme) |
+
+## Finding principali
+
+| # | Sev | Finding |
+|---|---|---|
+| 1 | P1 | `AwsTest`/`S3Test`: `putObject`/`deleteObject` sul bucket e dettagli di config, senza `canAccess` (`AwsTest.php:345,360`) — non provato a runtime |
+| 2 | P1 | `TemporaryUpload` usa `MassPrunable` ma `prunable()` è commentato (`:241-244`): `model:prune --model=…` → `LogicException` (verificato) |
+| 3 | P1 | `Media::id` cast `string` su PK bigint (`Media.php:144`); `MediaTest.php:369` fallisce (49 pass / 1 fail) |
+| 4 | P1 | Cancellazione fisica degli allegati (`MediaTable.php:90`, nessun `SoftDeletes`) contro lo scopo «prova» |
+| 5 | P1 | Senza caller e insicuri se cablati: `StreamVideoAction` (controllo aggirabile, `:71`), `ConvertController` (variabile `$id` mai passata, route vuote), Request S3 |
+| 6 | P1 | Docs: architecture con 6 classi inesistenti (gap-fill fatto) |
+
+Nessun P0 dimostrato. Policy corrette (`MediaBasePolicy::before()` con bypass `super-admin`/`media::admin`, deny-by-default sul resto).
+
+## Gate
+
+- PHPStan modulo / `Modules`: 0 errori (verifica 2026-11-16).
+- Pest: da eseguire in ambiente testing non produttivo.
+- Security/runtime: story figlie su finding P0/P1 dell'audit dettagliato.
+
+>>>>>>> laraxot/dev
 | PHP `app/` / test PHP / `*Test.php` | 127 / 47 / 41 |
 | Models / Policy / Resource / Widget | 4 / 4 / 3 / 1 |
 | Actions / Services / Migration / Lang IT | 51 / 0 / 5 / 24 |
 | Marker conflitto / `RefreshDatabase` / `@phpstan-ignore` | 0 / 0 / 2 |
+<<<<<<< HEAD
 | Policy `return true` | 2 (`before()`) |
+=======
+>>>>>>> laraxot/dev
 | `.md` in `docs/` | 512 (16 senza frontmatter, 31 nome non conforme) |
 
 ## Finding principali
@@ -99,6 +154,11 @@ Nessun P0 dimostrato. Policy corrette (`MediaBasePolicy::before()` con bypass `s
 ## Gate
 
 - PHPStan `Modules/Media`: **0 errori**.
+<<<<<<< HEAD
+=======
+- Pest: **parziale** — `tests/Unit/Models` 49 pass / 1 fail (`MediaTest.php:369`, P1-3), 14 pending dopo lo stop; resto non eseguito (macchina con load ≈ 50).
+- PHPStan `Modules/Media`: **0 errori**.
+>>>>>>> laraxot/dev
 - Pest: **parziale** — `tests/Unit/Models` 49 pass / 1 fail (`MediaTest.php:369`, P1-3), 14 pending dopo lo stop; resto non eseguito (macchina con load ≈ 50); da completare in ambiente testing non produttivo.
 - Security/runtime: story figlie sui finding P1 ([epics](./epics.md)).
 - Gap-fill BMAD: [architecture](./architecture.md), [decision-log](./decision-log.md), [epics](./epics.md), [brainstorming](./brainstorming.md), [purpose](./purpose.md).

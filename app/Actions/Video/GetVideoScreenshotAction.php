@@ -9,6 +9,14 @@ namespace Modules\Media\Actions\Video;
 
 use Spatie\QueueableAction\QueueableAction;
 
+<<<<<<< HEAD
+=======
+/**
+ * @see docs/contracts/get-video-screenshot-action.md
+ *
+ * @contract docs/contracts/get-video-screenshot-action.md
+ */
+>>>>>>> laraxot/dev
 class GetVideoScreenshotAction
 {
     use QueueableAction;

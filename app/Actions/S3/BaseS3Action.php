@@ -8,6 +8,14 @@ use Aws\S3\S3Client;
 use Psr\Log\LoggerInterface;
 use Spatie\QueueableAction\QueueableAction;
 
+<<<<<<< HEAD
+=======
+/**
+ * @see docs/contracts/base-s3-action.md
+ *
+ * @contract docs/contracts/base-s3-action.md
+ */
+>>>>>>> laraxot/dev
 abstract class BaseS3Action
 {
     use QueueableAction;

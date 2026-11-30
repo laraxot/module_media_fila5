@@ -34,6 +34,7 @@ risoluzione automatica; contenuto divergente → giudizio manuale):
 - 13 blocchi divergenti risolti a mano, criteri principali: tenuto il lato
   con informazione reale quando l'altro era stub/generico; unite le sezioni
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
   quando entrambe portavano contenuto nuovo (es. `00-index.md`: sia "Ultimo
@@ -47,6 +48,9 @@ risoluzione automatica; contenuto divergente → giudizio manuale):
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+  quando entrambe portavano contenuto nuovo (es. `00-index.md`: sia "Ultimo
 >>>>>>> laraxot/dev
   Aggiornamento" sia "Dependency Intelligence"); preferita la denominazione
   generica "laraxot" ai nomi di progetti ospiti (FixCity, SaluteOra)

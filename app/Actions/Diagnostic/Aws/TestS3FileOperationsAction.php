@@ -7,6 +7,14 @@ namespace Modules\Media\Actions\Diagnostic\Aws;
 use Aws\Exception\AwsException;
 use Spatie\QueueableAction\QueueableAction;
 
+<<<<<<< HEAD
+=======
+/**
+ * @see docs/contracts/test-s3-file-operations-action.md
+ *
+ * @contract docs/contracts/test-s3-file-operations-action.md
+ */
+>>>>>>> laraxot/dev
 class TestS3FileOperationsAction
 {
     use QueueableAction;
@@ -50,7 +58,11 @@ class TestS3FileOperationsAction
                 'message' => 'S3 file operations error: '.$errorCode,
                 'details' => [
                     'Error' => $exception->getMessage(),
+<<<<<<< HEAD
                     'Solution' => app(ResolveAwsS3ErrorSolutionAction::class)->execute($errorCode),
+=======
+                    'Solution' => app(GetAwsS3ErrorSolutionAction::class)->execute($errorCode),
+>>>>>>> laraxot/dev
                 ],
             ];
         }

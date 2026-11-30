@@ -6,9 +6,20 @@ namespace Modules\Media\Actions\Diagnostic\S3;
 
 use Aws\Exception\AwsException;
 use Modules\Media\Actions\Diagnostic\Aws\CreateFilesystemS3ClientAction;
+<<<<<<< HEAD
 use Modules\Media\Actions\Diagnostic\Aws\ResolveAwsS3ErrorSolutionAction;
 use Spatie\QueueableAction\QueueableAction;
 
+=======
+use Modules\Media\Actions\Diagnostic\Aws\GetAwsS3ErrorSolutionAction;
+use Spatie\QueueableAction\QueueableAction;
+
+/**
+ * @see docs/contracts/test-connection-details-action.md
+ *
+ * @contract docs/contracts/test-connection-details-action.md
+ */
+>>>>>>> laraxot/dev
 class TestConnectionDetailsAction
 {
     use QueueableAction;
@@ -46,7 +57,11 @@ class TestConnectionDetailsAction
                     'Bucket Accessible' => '❌ No',
                     'Error Code' => $exception->getAwsErrorCode() ?? 'UnknownError',
                     'Message' => $exception->getMessage(),
+<<<<<<< HEAD
                     'Solution' => app(ResolveAwsS3ErrorSolutionAction::class)->execute($exception->getAwsErrorCode()),
+=======
+                    'Solution' => app(GetAwsS3ErrorSolutionAction::class)->execute($exception->getAwsErrorCode()),
+>>>>>>> laraxot/dev
                 ],
             ];
         }
