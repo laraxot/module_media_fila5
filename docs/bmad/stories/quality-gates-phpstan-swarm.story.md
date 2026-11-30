@@ -1,4 +1,5 @@
 ---
+qmd: "media bmad stories quality gates phpstan swarm story md"
 id: quality-gates-phpstan-swarm-2026-09-23
 slug: media-phpstan-swarm-2026-09-23-verify-clean
 title: "PHPStan swarm 2026-09-23: verifica Modules/Media, 0 errori confermati"

@@ -1,79 +1,46 @@
 ---
-title: "index"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "index"
-issues: []
-discussions: []
+title: "Media Module Documentation"
+type: index
+status: active
+updated: 2026-11-16
+module: Media
 ---
 
 # Media Module Documentation
 
-**Last Update**: Feb 2026
-**Status**: Active Development
+Modulo Media: upload, storage (locale/S3), conversione video FFmpeg, streaming,
+sottotitoli e integrazione Filament.
 
-## Quick Start
+## Indice
 
-- [README.md](./README.md) - Panoramica modulo
+- [Scopo](./purpose.md)
+- [Modulo](./module-media.md)
+- [Architettura](./architecture.md) · [regole architetturali](./architecture-rules.md)
+- [Struttura progetto](./project-structure.md)
+- [Modelli dati](./data-models.md) · [dipendenze](./dependencies.md) · [configurazione](./configuration.md)
+- [Best practices](./best-practices.md) · [bad practices](./bad-practices.md)
+- [FFmpeg](./ffmpeg.md) · [gestione file](./file-management.md) · [performance](./performance-optimization.md)
+- [Queueable Actions](./queueable-actions.md) · [traduzioni](./translations.md)
+- [Testing](./testing-guidelines.md) · [troubleshooting](./troubleshooting.md) · [roadmap](./roadmap.md)
 
-## Core Features
+## Contratti e decisioni
 
-- **Multi-format Files**: Immagini, video, documenti, audio
-- **Upload**: Drag-and-drop, multi-upload
-- **Media Library**: Gestione file (spatie/laravel-medialibrary)
-- **Image Processing**: Ottimizzazione immagini (intervention/image)
-- **Video Conversion**: Conversione video (FFmpeg)
-- **CDN Integration**: Integrazione CDN
+- [Contratti delle Action](./contracts/index.md) · [indice contratti](./contracts/INDEX.md)
+- [ADR](./adr/INDEX.md)
 
-## Standards
+## Story attive
 
-Vedi anche: [.agents/docs/critical-rules.md](../../../.agents/docs/critical-rules.md)
+- [Story attive](./stories/) — solo story in corso; le story chiuse sono in `archive/docs-legacy/stories/`
 
-## Collegamenti Correlati
-<<<<<<< .merge_file_GBl9oT
-<<<<<<< .merge_file_vP56bu
-=======
-<<<<<<< .merge_file_BBOy71
->>>>>>> .merge_file_X8sALk
-- [Documentazione Generale <nome progetto>](../../../../../docs/readme.md)
-- [Collegamenti Documentazione](../../../../../docs/collegamenti-documentazione.md)
-- [Standard di Documentazione](../../../../../docs/documentation_standards.md)
-- [Modulo Xot](../../xot/docs/readme.md)
-- [Modulo Lang](../../lang/docs/readme.md)
-- [Modulo UI](../../ui/docs/readme.md)
-=======
-- [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
-- [Collegamenti Documentazione](../../../../../docs/collegamenti-documentazione.md)
-- [Standard di Documentazione](../../../../../docs/documentation_standards.md)
-- [Modulo Xot](../../Xot/docs/README.md)
-- [Modulo Lang](../../Lang/docs/readme.md)
-- [Modulo UI](../../UI/docs/README.md)
-<<<<<<< .merge_file_GBl9oT
->>>>>>> .merge_file_SJqLw9
-=======
->>>>>>> .merge_file_S3gNDX
->>>>>>> .merge_file_X8sALk
+## Archivio
 
 ## Categorie Principali
 
 ### Architettura e Struttura
-<<<<<<< .merge_file_GBl9oT
-<<<<<<< .merge_file_vP56bu
-=======
-<<<<<<< .merge_file_BBOy71
->>>>>>> .merge_file_X8sALk
-- [README](./readme.md) - Panoramica generale del modulo
+- [README](README.md) - Panoramica generale del modulo
 - [Architettura](./architecture/readme.md) - Architettura generale del modulo
-=======
 - [README](./README.md) - Panoramica generale del modulo
 - [Architettura](./architecture/README.md) - Architettura generale del modulo
-<<<<<<< .merge_file_GBl9oT
->>>>>>> .merge_file_SJqLw9
-=======
->>>>>>> .merge_file_S3gNDX
->>>>>>> .merge_file_X8sALk
 - [Struttura](./structure.md) - Struttura delle directory e dei componenti
 - [Modelli](./data-models.md) - Documentazione dei modelli Eloquent
 - [Eventi](./events.md) - Eventi e listeners
@@ -194,19 +161,7 @@ Questa documentazione viene aggiornata regolarmente. Prima di apportare modifich
 - **Gennaio 2025**: Risoluzione sistematica di tutti i conflitti Git nei file di documentazione
 - Il file `lang/it/media_theme.php` è stato risolto manualmente mantenendo PSR-12, strict_types, array short syntax e solo chiavi effettive, come richiesto dagli standard PHPStan livello 10
 - **Filosofia di risoluzione**: Approccio olistico con analisi manuale approfondita, mantenimento integrità architetturale, documentazione bidirezionale aggiornata
-<<<<<<< .merge_file_GBl9oT
-<<<<<<< .merge_file_vP56bu
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/readme.md)
-=======
 - Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
->>>>>>> .merge_file_SJqLw9
-=======
-<<<<<<< .merge_file_BBOy71
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/readme.md)
-=======
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
->>>>>>> .merge_file_S3gNDX
->>>>>>> .merge_file_X8sALk
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
 ---
@@ -239,47 +194,18 @@ Questo documento serve come indice centrale per il modulo Media, fornendo una gu
 - **Watermark Automatico**: Applicazione automatica di watermark sui media
 
 ## Collegamenti Correlati
-<<<<<<< .merge_file_GBl9oT
-<<<<<<< .merge_file_vP56bu
-=======
-<<<<<<< .merge_file_BBOy71
->>>>>>> .merge_file_X8sALk
-- [Documentazione Generale <nome progetto>](../../../../../docs/readme.md)
-- [Collegamenti Documentazione](../../../../../docs/collegamenti-documentazione.md)
-- [Standard di Documentazione](../../../../../docs/documentation_standards.md)
-- [Modulo Xot](../../xot/docs/readme.md)
-- [Modulo Lang](../../lang/docs/readme.md)
-- [Modulo UI](../../ui/docs/readme.md)
-=======
 - [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../docs/collegamenti-documentazione.md)
 - [Standard di Documentazione](../../../../../docs/documentation_standards.md)
 - [Modulo Xot](../../Xot/docs/README.md)
 - [Modulo Lang](../../Lang/docs/readme.md)
 - [Modulo UI](../../UI/docs/README.md)
-<<<<<<< .merge_file_GBl9oT
->>>>>>> .merge_file_SJqLw9
-=======
->>>>>>> .merge_file_S3gNDX
->>>>>>> .merge_file_X8sALk
 
 ## Categorie Principali
 
 ### Architettura e Struttura
 - [README](README.md) - Panoramica generale del modulo
-<<<<<<< .merge_file_GBl9oT
-<<<<<<< .merge_file_vP56bu
-- [Architettura](./architecture/readme.md) - Architettura generale del modulo
-=======
 - [Architettura](./architecture/README.md) - Architettura generale del modulo
->>>>>>> .merge_file_SJqLw9
-=======
-<<<<<<< .merge_file_BBOy71
-- [Architettura](./architecture/readme.md) - Architettura generale del modulo
-=======
-- [Architettura](./architecture/README.md) - Architettura generale del modulo
->>>>>>> .merge_file_S3gNDX
->>>>>>> .merge_file_X8sALk
 - [Struttura](./structure.md) - Struttura delle directory e dei componenti
 - [Modelli](./data-models.md) - Documentazione dei modelli Eloquent
 - [Eventi](./events.md) - Eventi e listeners
@@ -346,3 +272,33 @@ Doc verificati e presenti in `docs/` utili per approfondimenti puntuali (non un 
 - [testing.md](./testing.md)
 - [troubleshooting.md](./troubleshooting.md)
 - [wiki/index.md](./wiki/index.md)
+
+## Mappa delle cartelle
+
+Elenco generato dall'audit qualita' (issue #64): ogni cartella di `docs/` con il numero di file `.md`.
+Le cartelle di import grezzo (`raw/`, `root-*-files/`), immagini e log sono escluse.
+
+| Cartella | File .md |
+|---|---|
+| [`actions/`](actions/) | 4 |
+| [`architecture/`](architecture/) | 1 |
+| [`bmad/`](bmad/index.md) | 57 |
+| [`concepts/`](concepts/) | 1 |
+| [`contracts/`](contracts/) | 2 |
+| [`development/`](development/) | 2 |
+| [`ecc/`](ecc/) | 2 |
+| [`epics/`](epics/) | 1 |
+| [`filament/`](filament/) | 3 |
+| [`investigation/`](investigation/) | 1 |
+| [`llm-wiki/`](llm-wiki/index.md) | 6 |
+| [`performance/`](performance/) | 3 |
+| [`prompts/`](prompts/) | 1 |
+| [`relation_managers/`](relation_managers/) | 2 |
+| [`resources/`](resources/) | 1 |
+| [`roadmap/`](roadmap/index.md) | 28 |
+| [`stories/`](stories/) | 28 |
+| [`support/`](support/) | 2 |
+| [`wiki/`](wiki/index.md) | 87 |
+La documentazione storica, generata e di sessione e' archiviata fuori da `docs/`:
+`archive/docs-legacy/` (wiki, bmad, roadmap, integrazione, report e appunti).
+Vedi `archive/docs-legacy/README.md`.

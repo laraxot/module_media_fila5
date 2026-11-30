@@ -21,30 +21,19 @@ Audit source-first del modulo che custodisce i file-prova e le loro conversioni 
 ## Acceptance
 
 - [x] Inventario misurato e finding con `path:line` ([audit profondo](../audits/media-audit.md)).
-- [x] Sintesi + gate ([audit](../audit.md)), checklist ([ECC](../../ecc/media-ecc-audit.md)).
+- [x] Sintesi + gate ([audit](../audit.md)), checklist ([ECC](../../ecc/media-ecc-audit.md)); audit + piano in `docs/bmad/`, pack ECC in `docs/ecc/`.
 - [x] Gap-fill: [architecture](../architecture.md) (riscritta), [decision-log](../decision-log.md), [epics](../epics.md), [brainstorming](../brainstorming.md), [purpose](../purpose.md) (stato del codice).
-- [x] Audit + piano in `docs/bmad/`; pack ECC in `docs/ecc/`.
 - [x] PHPStan `Modules/Media`: 0 errori.
-- [ ] Pest `Modules/Media`: `tests/Unit/Models` 49 pass / 1 fail (`MediaTest.php:369`, E3); resto non eseguito.
-- [ ] Pest modulo eseguito per intero in ambiente testing stabile.
+- [ ] Pest `Modules/Media`: `tests/Unit/Models` 49 pass / 1 fail (`MediaTest.php:369`, E3); suite completa non eseguita in ambiente testing stabile.
 - [ ] E1–E6 (finding P1) chiuse con test di regressione.
 
 ## Riferimenti
-<<<<<<< .merge_file_kAYj0n
-=======
-<<<<<<< .merge_file_VkCGN5
-=======
->>>>>>> .merge_file_JsrKJQ
 
 - [audit](../audit.md)
 - [piano](../piano-miglioramento.md)
 - [ECC](../../ecc/media-ecc-audit.md)
 
 ## Procedura seguita
-<<<<<<< .merge_file_kAYj0n
-=======
->>>>>>> .merge_file_xvWSpM
->>>>>>> .merge_file_JsrKJQ
 
 1. Lock dei file di `docs/` del modulo (`bashscripts/lock/`), unlock a fine lavoro.
 2. Audit codice → docs; nessun PHP toccato.

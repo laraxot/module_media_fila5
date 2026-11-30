@@ -1,33 +1,50 @@
 ---
-status: proposed
-date: YYYY-MM-DD
-decision-makers: []
+title: "ADR — <decisione in una riga>"
+type: decision
+status: proposed            # proposed | accepted | rejected | deprecated | superseded
+superseded_by:              # solo se status: superseded, nome file dell'ADR che lo sostituisce
+created: AAAA-MM-GG
+updated: AAAA-MM-GG
+module: Media
+decision-makers: [<chi decide>]
+qmd: "0000 template adr MADR NNNN-slug"
 ---
 
-# ADR — <decisione in una riga>
+<!-- File: docs/adr/NNNN-titolo-con-trattini.md · formato MADR breve in italiano.
+     Il basename inizia con NNNN- (es. 0006-...). Eccezioni: README.md, INDEX.md, index.md, 0000-template.md.
+     Scrivi un ADR solo se la decisione e' difficile da invertire, sorprendente e frutto di un trade-off reale.
+     Le intestazioni qui sotto sono quelle controllate da Modules/Xot/tests/Unit/Docs/PackagesHaveContractsAndAdrTest.php. -->
 
-## Contesto e problema
+# <!-- Titolo: il problema risolto e la soluzione scelta -->
 
-Quale fatto verificato rende necessaria la decisione? Chiudi con la domanda a cui risponde.
+## Contesto
+
+<!-- 2-3 frasi con i fatti e i vincoli. Chiudi con la domanda a cui la decisione risponde. -->
 
 ## Driver della decisione
 
-- <vincolo, rischio o obiettivo>
+- <!-- forza o vincolo che pesa sulla scelta -->
 
-## Alternative considerate
+## Alternative scartate
 
-- <opzione e motivo per cui è seria>
-- <opzione e motivo per cui è seria>
+- <!-- opzione scartata e motivo -->
 
 ## Decisione
 
-Scelta: **<opzione>**, perché <driver principale>.
+<!-- Cosa si fa, in concreto, e dove sta nel codice (file e riga). -->
 
 ## Conseguenze
 
-- Positiva: <effetto>
-- Negativa/debito: <effetto>
+- Buono: <!-- ... -->
+- Cattivo: <!-- ... -->
 
 ## Conferma
 
-Indica test, static check o controllo ripetibile che dimostra il rispetto della decisione.
+<!-- Come si controlla che il codice rispetti la decisione. Una sola delle tre, ma vera:
+     - un test esistente (percorso verificato) e il comando da `laravel/`: `vendor/bin/pest Modules/Media/tests/<percorso>`;
+     - un comando eseguibile da `laravel/` con l'esito atteso;
+     - una regola di review.
+     Se oggi non esiste nessuna conferma: «Nessuna conferma automatica oggi; proposta: ...». Mai inventare un test. -->
+
+<!-- ## Stato attuale
+     Aggiungi questa sezione solo se il codice di oggi contraddice la decisione: cosa fa davvero (file e riga). -->
