@@ -13,6 +13,7 @@ use PHPUnit\Framework\Assert;
 use RuntimeException;
 
 use function Safe\file_put_contents;
+use function Safe\getimagesize;
 use function Safe\imagecolorat;
 use function Safe\imagecreatefromstring;
 use function Safe\imagecreatetruecolor;
@@ -47,20 +48,13 @@ afterEach(function (): void {
     $GLOBALS['stripActionTempFiles'] = [];
 });
 
-/** Larghezza e altezza in pixel: la fixture e' in memoria, quindi getimagesizefromstring.
- *
- * Funzione nativa e non `Safe\getimagesizefromstring`: thecodingmachine/safe **non la
- * avvolge** (`generated/8.4/image.php` ha 7 delle 9 funzioni image usate qui, non questa
- * ne' imagecolorallocate). L'import da Safe c'era e faceva fallire PHPStan con
- * `function.notFound`; a runtime sarebbe stato un `Call to undefined function`. Il
- * controllo sotto fa quello che avrebbe fatto Safe: `false` diventa un'eccezione, cosi'
- * il tipo di ritorno resta una coppia di interi.
+/** Larghezza e altezza in pixel: la fixture resta in memoria (data URI) e Safe\getimagesize lancia ImageException se i byte non sono un'immagine.
  *
  * @return array{0: int, 1: int}
  */
 function stripActionImageSize(string $bytes): array
 {
-    $size = getimagesizefromstring($bytes);
+    $size = getimagesize('data://application/octet-stream;base64,'.base64_encode($bytes));
     if (! is_array($size)) {
         throw new RuntimeException('Impossibile leggere le dimensioni dell\'immagine di test.');
     }
@@ -68,10 +62,7 @@ function stripActionImageSize(string $bytes): array
     return [$size[0], $size[1]];
 }
 
-/** Colore pieno, con la stessa avvertenza di stripActionImageSize: `Safe\imagecolorallocate`
- * non esiste, quindi si usa la nativa e si trasforma qui il `false` in eccezione (tavolozza
- * piena). Serve perche' i chiamanti passano il risultato a imagefill/imagefilledrectangle,
- * che vogliono un int.
+/** Colore pieno: imagecolorresolve restituisce sempre un int, anche a tavolozza piena (il colore piu' vicino); su truecolor e' quello esatto.
  *
  * @param  int<0, 255>  $red
  * @param  int<0, 255>  $green
@@ -79,12 +70,7 @@ function stripActionImageSize(string $bytes): array
  */
 function stripActionColor(\GdImage $image, int $red, int $green, int $blue): int
 {
-    $color = imagecolorallocate($image, $red, $green, $blue);
-    if ($color === false) {
-        throw new RuntimeException('Impossibile allocare il colore per l\'immagine di test.');
-    }
-
-    return $color;
+    return imagecolorresolve($image, $red, $green, $blue);
 }
 
 /** JPEG 64x48 con un quadrato rosso 20x20 in alto a sinistra su fondo blu: la rotazione si vede dal pixel. */

@@ -41,3 +41,9 @@ module: "Media"
 - I test Media invocano i metodi di `Tests\TestCase` come helper globali; usare `$this->` per gli helper d'istanza e `TestCase::` per quelli statici.
 - Le firme PHPDoc dei builder payload preservano `array<string, mixed>` e l'inferenza dei dati passati a Eloquent `create()`.
 - Verifica eseguita: `php -l` sui due file di test aggiornati. Analisi PHPStan e test non eseguiti in questa correzione.
+
+## [2026-12-01] phpstan | funzioni Safe dipendenti dalla versione
+
+- `StripImageMetadataActionTest` usava due funzioni che esistono solo da thecodingmachine/safe 3.5.0: con la 3.4.0 sono errori PHPStan
+  e un errore fatale a runtime. Il modulo e' condiviso fra progetti: usare solo funzioni presenti in tutte le versioni ammesse.
+- Dettagli e verifica: `../stories/06-phpstan-cleanup-media.story.md`, sezione «Seguito 2026-12-01».
