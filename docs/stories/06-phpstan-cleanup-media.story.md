@@ -5,7 +5,7 @@ module: Media
 status: done
 priority: medium
 created: 2026-10-06
-updated: 2026-10-06
+updated: 2026-12-01
 tags: [phpstan, cleanup, bmad, media]
 ---
 
@@ -74,3 +74,46 @@ Verifica:
   `stripActionImageSize` ritorna `[64, 48]` per il JPEG con GPS e `[32, 32]` per il PNG con testo, `stripActionExif` legge ancora
   `45/1, 27/1, 51/1` e `Orientation=6`, `stripActionColor` ritorna `255` per il blu, e dei byte non-immagine producono
   `Safe\Exceptions\ImageException`. L'Action in test non e' stata modificata.
+
+## Seguito 2026-12-01: il test dipendeva da Safe 3.5.0 (6 segnalazioni)
+
+Fase BMAD: dev. Nota in coda alla sezione precedente (commit `76f072d8`), che resta com'era.
+
+**Errori**: 4 `function.notFound` e 2 `return.type`, tutti in
+`tests/Unit/Actions/Image/StripImageMetadataActionTest.php` (righe 16, 17, 58, 63, 74).
+
+**Causa radice**: `Safe\getimagesizefromstring` e `Safe\imagecolorallocate` esistono solo da thecodingmachine/safe 3.5.0
+(2026-11-26). In questo progetto `vendor` e `composer.lock` hanno la 3.4.0, e il vincolo in `Modules/Xot/composer.json` e' `*`:
+il modulo usava un'API che nessun vincolo garantisce. Non e' un falso positivo: a runtime sarebbe un errore fatale.
+
+**Perche' non aggiornare Safe**: la 3.5.0 copre 6 funzioni in piu', fra cui `imagecolorallocate`, usata nativa 6 volte in
+`Chart/app/Actions/ExportChartToPngAction.php` e `Quaeris/app/Actions/Charts/Export/ExportFilamentWidgetToPngAction.php`:
+6 errori risolti qui, altri 6 (`theCodingMachineSafe.function`) la'. E il modulo e' condiviso fra progetti con versioni diverse.
+
+**Decisione**: il test usa solo funzioni valide con entrambe le versioni.
+
+| Prima | Dopo | Perche' |
+|---|---|---|
+| `Safe\getimagesizefromstring($bytes)` | `Safe\getimagesize('data://...;base64,'.base64_encode($bytes))` | presente e tipizzata in 3.4.0 e 3.5.0, lancia `ImageException`; la fixture resta in memoria, niente file temporaneo. Stesso idioma di `Quaeris/tests/Support/ChartImageSandbox.php` |
+| `Safe\imagecolorallocate(...)` | `imagecolorresolve(...)` | restituisce sempre `int`, nessuna versione di Safe la copre; su un'immagine truecolor da' lo stesso colore |
+
+`imagesx`/`imagesy` scartate: la 3.5.0 le copre e le farebbe segnalare. Nessun assert e nessuna fixture toccati.
+
+**Verifica** (PHP 8.4.21, Safe 3.4.0):
+
+- `php -l` e Pint: ok. `phpstan analyse Modules`: da 6 errori a `[OK] No errors`.
+- PHPInsights: code 95,6, complexity 100, architecture 100, style 95,1.
+- PHPMD: 4 segnalazioni prima e 4 dopo, le stesse: `@exif_read_data`, complessita' 12 di `stripActionExif()`, accesso statico a
+  `Storage` e `Str`. Non introdotte qui e non toccate: sono fuori dalla richiesta.
+- Pest non eseguibile in questo ambiente: il database rifiuta l'utente configurato per i test (1045), prima di ogni asserzione.
+- In sostituzione, script fuori repo che carica il file di test vero con stub di Pest ed esegue helper e Action su un media in memoria:
+  13 controlli su 13 (dimensioni, colori, `ImageException` sui byte non immagine, invarianti 1, 2, 4 e 5). Lo stesso script sul file di
+  prima muore con `Call to undefined function Safe\imagecolorallocate()`.
+- MEDIA-STRIP-INV-3 (PDF identico) non passa dagli helper modificati e non e' stata rieseguita.
+
+**Aperto**: rieseguire Pest quando le credenziali del database di test saranno a posto.
+
+**Sovrapposizione con `85a91feb` (issue base_quaeris_fila5#281, stesso giorno)**: una sessione parallela ha corretto lo stesso file con
+le funzioni native e il controllo del `false` a mano. Con la 3.4.0 da' 0 errori come questa. Non e' stata tenuta perche' il suo
+presupposto («Safe non avvolge quelle funzioni») vale solo fino alla 3.4.0: con la 3.5.0 le native tornano
+`theCodingMachineSafe.function`, cioe' la segnalazione che `76f072d8` voleva togliere, e il file rimbalzerebbe fra i progetti.
