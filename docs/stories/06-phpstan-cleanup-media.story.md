@@ -48,3 +48,29 @@ Perimetro: segnalazioni PHPStan (level max) del modulo Media. Errori di partenza
 - Discussion: TODO
 
 Dev story: [2026-10-06-phpstan-cleanup-media.dev.md](./2026-10-06-phpstan-cleanup-media.dev.md)
+
+## Segnalazioni `theCodingMachineSafe.function` nel test di strip dei metadati (2)
+
+`tests/Unit/Actions/Image/StripImageMetadataActionTest.php` usava `getimagesizefromstring` e `imagecolorallocate` nativi, che in
+errore ritornano `false` invece di lanciare. Le due funzioni esistono in `Safe\` (thecodingmachine/safe 3.5.0,
+`generated/8.x/image.php`) e lanciano `Safe\Exceptions\ImageException`.
+
+| Funzione | Cosa fa nel test | Cambio |
+|---|---|---|
+| `getimagesizefromstring` | misura la fixture in memoria prima e dopo lo strip (la rotazione EXIF si vede dallo scambio larghezza/altezza) | `use function Safe\getimagesizefromstring;`; il controllo `is_array` resta, perche' il tipo di ritorno Safe e' `?array` |
+| `imagecolorallocate` | colora le fixture JPEG e PNG | `use function Safe\imagecolorallocate;`; tolto il ramo `=== false` con `RuntimeException`, che ora e' codice morto: l'errore e' l'`ImageException` di Safe |
+
+Il test prova la stessa cosa di prima: la fixture contiene davvero GPS, `Orientation=6` o chunk `tEXt`/`iTXt` PRIMA dello strip e non li ha DOPO.
+Nessun assert e nessuna fixture toccati. Corretti due commenti che dicevano il falso («Safe non lo copre»).
+
+Verifica:
+
+- `php -l` e Pint: ok. `phpstan analyse` sul test e su `StripImageMetadataAction.php`, neon privato: exit 0, `[OK] No errors`.
+- Pest sul file: **non eseguibile in questo ambiente**. Muore in `setUp()` (`XotBaseTestCase.php:187`, prima di ogni asserzione) con
+  `PDOException 1698 Access denied for user 'forge28'@'localhost'`: `Media\tests\TestCase::$connectionsToTransact` include la
+  connessione `mysql`, che `config/localhost/database.php` punta al database `base_trade_test` (`DB_DATABASE_TEST`), che qui non esiste,
+  con l'utente di default `forge28`. Il guasto e' identico sul codice precedente. Non ho creato ne' database ne' utenti.
+- In sostituzione, script fuori repo che carica il file di test con stub di Pest e chiama gli helper sulle fixture vere:
+  `stripActionImageSize` ritorna `[64, 48]` per il JPEG con GPS e `[32, 32]` per il PNG con testo, `stripActionExif` legge ancora
+  `45/1, 27/1, 51/1` e `Orientation=6`, `stripActionColor` ritorna `255` per il blu, e dei byte non-immagine producono
+  `Safe\Exceptions\ImageException`. L'Action in test non e' stata modificata.

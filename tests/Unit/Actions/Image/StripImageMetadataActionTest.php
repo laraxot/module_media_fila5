@@ -13,6 +13,8 @@ use PHPUnit\Framework\Assert;
 use RuntimeException;
 
 use function Safe\file_put_contents;
+use function Safe\getimagesizefromstring;
+use function Safe\imagecolorallocate;
 use function Safe\imagecolorat;
 use function Safe\imagecreatefromstring;
 use function Safe\imagecreatetruecolor;
@@ -47,7 +49,7 @@ afterEach(function (): void {
     $GLOBALS['stripActionTempFiles'] = [];
 });
 
-/** Larghezza e altezza in pixel: la fixture e' in memoria, quindi getimagesizefromstring (Safe non lo copre: lavora su file).
+/** Larghezza e altezza in pixel: la fixture e' in memoria, quindi Safe\getimagesizefromstring (lancia ImageException se i byte non sono un'immagine).
  *
  * @return array{0: int, 1: int}
  */
@@ -61,7 +63,7 @@ function stripActionImageSize(string $bytes): array
     return [$size[0], $size[1]];
 }
 
-/** Colore pieno: imagecolorallocate restituisce false solo se il colore e' gia' nella tavolozza piena.
+/** Colore pieno: Safe\imagecolorallocate lancia ImageException se il colore non si puo' allocare (tavolozza piena).
  *
  * @param  int<0, 255>  $red
  * @param  int<0, 255>  $green
@@ -69,12 +71,7 @@ function stripActionImageSize(string $bytes): array
  */
 function stripActionColor(\GdImage $image, int $red, int $green, int $blue): int
 {
-    $color = imagecolorallocate($image, $red, $green, $blue);
-    if ($color === false) {
-        throw new RuntimeException('Impossibile allocare il colore di test.');
-    }
-
-    return $color;
+    return imagecolorallocate($image, $red, $green, $blue);
 }
 
 /** JPEG 64x48 con un quadrato rosso 20x20 in alto a sinistra su fondo blu: la rotazione si vede dal pixel. */
