@@ -2,6 +2,7 @@
 title: "Contratto — StripImageMetadataAction"
 type: contract
 action: "Modules\Media\Actions\Image\StripImageMetadataAction"
+tags: [contract, action, media, privacy, exif, gps]
 module: Media
 status: accepted
 created: 2026-11-24

@@ -2,6 +2,7 @@
 title: "Contratto — SaveAttachmentsAction"
 type: contract
 action: "Modules\Media\Actions\SaveAttachmentsAction"
+tags: [contract, action, media, allegati]
 module: Media
 status: accepted
 created: 2026-11-24

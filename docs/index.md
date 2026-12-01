@@ -2,8 +2,12 @@
 title: "Media Module Documentation"
 type: index
 status: active
+created: 2026-09-26
 updated: 2026-11-16
 module: Media
+qmd: "index"
+issues: []
+discussions: []
 ---
 
 # Media Module Documentation
@@ -37,8 +41,6 @@ sottotitoli e integrazione Filament.
 ## Categorie Principali
 
 ### Architettura e Struttura
-- [README](README.md) - Panoramica generale del modulo
-- [Architettura](./architecture/readme.md) - Architettura generale del modulo
 - [README](./README.md) - Panoramica generale del modulo
 - [Architettura](./architecture/README.md) - Architettura generale del modulo
 - [Struttura](./structure.md) - Struttura delle directory e dei componenti

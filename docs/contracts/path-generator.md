@@ -1,12 +1,17 @@
 ---
+issues: []
+discussions: []
 title: "Contratto — PathGenerator e PathGeneratorContract (interfacce)"
 type: contract
 interface: "Modules\\Media\\Contracts\\PathGenerator"
 module: Media
 status: accepted
+tags: [path, generator, contracts, interface]
 created: 2026-07-14
 updated: 2026-11-26
 qmd: "path generator interfaccia PathGeneratorContract Spatie DefaultPathGenerator"
+related:
+  - "../webm.md"
 ---
 
 # PathGenerator e PathGeneratorContract
@@ -50,3 +55,4 @@ Interfacce in `app/Contracts/PathGenerator.php` e `app/Contracts/PathGeneratorCo
 ## Riconciliazione documentale (2026-11-27)
 
 Questo file aveva un conflitto Git irrisolto. La base è la variante più recente del contratto, con il riferimento a `app/Contracts/PathGenerator.php` **esistente su `dev`**; la sua semantica, i group Pest citati e gli eventuali effetti non sono stati rieseguiti in questa sessione. Il confronto con il codice e i test resta il gate ECC della story owner. [Tracciamento root #15](https://github.com/laraxot/base_ptvx_fila5/issues/15).
+
