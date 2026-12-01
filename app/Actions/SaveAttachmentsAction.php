@@ -14,7 +14,21 @@ use function Safe\tempnam;
 use function Safe\unlink;
 
 /**
+<<<<<<< .merge_file_AP9ag7
+<<<<<<< .merge_file_wggNQ0
  * @see docs/contracts/save-attachments-action.md
+=======
+ * Copia gli allegati caricati nelle collezioni Media Library del record e ne salva i percorsi sul record.
+ *
+ * @see Modules/Media/docs/contracts/save-attachments-action.md
+ *
+>>>>>>> .merge_file_uDTNhn
+=======
+ * Copia gli allegati caricati nelle collezioni Media Library del record e ne salva i percorsi sul record.
+ *
+ * @see docs/contracts/save-attachments-action.md
+ *
+>>>>>>> .merge_file_rzdxhR
  * @contract docs/contracts/save-attachments-action.md
  */
 class SaveAttachmentsAction
