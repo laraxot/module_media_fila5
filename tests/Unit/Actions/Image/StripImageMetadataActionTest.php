@@ -13,8 +13,6 @@ use PHPUnit\Framework\Assert;
 use RuntimeException;
 
 use function Safe\file_put_contents;
-use function Safe\getimagesizefromstring;
-use function Safe\imagecolorallocate;
 use function Safe\imagecolorat;
 use function Safe\imagecreatefromstring;
 use function Safe\imagecreatetruecolor;
@@ -49,7 +47,14 @@ afterEach(function (): void {
     $GLOBALS['stripActionTempFiles'] = [];
 });
 
-/** Larghezza e altezza in pixel: la fixture e' in memoria, quindi Safe\getimagesizefromstring (lancia ImageException se i byte non sono un'immagine).
+/** Larghezza e altezza in pixel: la fixture e' in memoria, quindi getimagesizefromstring.
+ *
+ * Funzione nativa e non `Safe\getimagesizefromstring`: thecodingmachine/safe **non la
+ * avvolge** (`generated/8.4/image.php` ha 7 delle 9 funzioni image usate qui, non questa
+ * ne' imagecolorallocate). L'import da Safe c'era e faceva fallire PHPStan con
+ * `function.notFound`; a runtime sarebbe stato un `Call to undefined function`. Il
+ * controllo sotto fa quello che avrebbe fatto Safe: `false` diventa un'eccezione, cosi'
+ * il tipo di ritorno resta una coppia di interi.
  *
  * @return array{0: int, 1: int}
  */
@@ -63,7 +68,10 @@ function stripActionImageSize(string $bytes): array
     return [$size[0], $size[1]];
 }
 
-/** Colore pieno: Safe\imagecolorallocate lancia ImageException se il colore non si puo' allocare (tavolozza piena).
+/** Colore pieno, con la stessa avvertenza di stripActionImageSize: `Safe\imagecolorallocate`
+ * non esiste, quindi si usa la nativa e si trasforma qui il `false` in eccezione (tavolozza
+ * piena). Serve perche' i chiamanti passano il risultato a imagefill/imagefilledrectangle,
+ * che vogliono un int.
  *
  * @param  int<0, 255>  $red
  * @param  int<0, 255>  $green
@@ -71,7 +79,12 @@ function stripActionImageSize(string $bytes): array
  */
 function stripActionColor(\GdImage $image, int $red, int $green, int $blue): int
 {
-    return imagecolorallocate($image, $red, $green, $blue);
+    $color = imagecolorallocate($image, $red, $green, $blue);
+    if ($color === false) {
+        throw new RuntimeException('Impossibile allocare il colore per l\'immagine di test.');
+    }
+
+    return $color;
 }
 
 /** JPEG 64x48 con un quadrato rosso 20x20 in alto a sinistra su fondo blu: la rotazione si vede dal pixel. */
