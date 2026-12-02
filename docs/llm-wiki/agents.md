@@ -149,11 +149,7 @@ Related:
 ## Related Documentation
 
 - [Project Wiki Integration](../../docs/wiki/README.md)
-<<<<<<< .merge_file_6xMdrJ
 - [Project Wiki Agent Instructions](../../docs/wiki/agents-2.md)
-=======
-- [Project Wiki Agent Instructions](../wiki/agents.md)
->>>>>>> .merge_file_BpU8HO
 - [Module Documentation](../README.md)
 
 ---
@@ -311,9 +307,5 @@ Related:
 ## Related Documentation
 
 - [Project Wiki Integration](../../docs/wiki/README.md)
-<<<<<<< .merge_file_6xMdrJ
 - [Project Wiki Agent Instructions](../../docs/wiki/agents-2.md)
-=======
-- [Project Wiki Agent Instructions](../wiki/agents.md)
->>>>>>> .merge_file_BpU8HO
 - [Module Documentation](../README.md)

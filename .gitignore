@@ -262,3 +262,6 @@ docs/**/backup/
 docs/backups/
 docs/**/backups/
 .docs-archive/
+docs/screenshots/
+ruvector.db
+archive/

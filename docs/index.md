@@ -167,18 +167,8 @@ Questa documentazione viene aggiornata regolarmente. Prima di apportare modifich
 - Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
-<<<<<<< .merge_file_qjDj8J
-=======
-## Approfondimenti puntuali
-
-Doc verificati e presenti in `docs/` (non un indice esaustivo):
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-
->>>>>>> .merge_file_P8u61c
 ---
 
-<<<<<<< .merge_file_qjDj8J
 ### Architettura e Struttura
 - [README](README.md) - Panoramica generale del modulo
 - [Architettura](./architecture/README.md) - Architettura generale del modulo
@@ -248,19 +238,3 @@ Doc verificati e presenti in `docs/` utili per approfondimenti puntuali (non un 
 - [testing.md](./testing.md)
 - [troubleshooting.md](./troubleshooting.md)
 - [wiki/index.md](./wiki/index.md)
-<<<<<<< .merge_file_wNLbKu
-=======
-> Rimossi frammenti di merge residuali: una seconda copia "index" (case-collision) e una "Documentation Index" auto-generata con la mappa delle cartelle ripetuta e troncata. L'indice curato e aggiornato e' in [index-2.md](index-2.md) e [00-index.md](00-index.md).
->>>>>>> .merge_file_P8u61c
-=======
-
-## Contenuto fuso da `index.md`
-
-# Indice — Media
-
-- [Purpose](./purpose.md)
-- [BMAD](./bmad/00-index.md)
-- [ECC](./ecc/00-index.md)
-- [Audit](./bmad/audit.md)
-- [Piano di miglioramento](./bmad/piano-miglioramento.md)
->>>>>>> .merge_file_6NfmMF

@@ -7,7 +7,6 @@ qmd: "digest ceiling 100 conflict-resolution"
 
 # Topic conflict-resolution
 
-<<<<<<< .merge_file_rQLMMF
 Sintesi automatica di 10 documenti (chiave `conflict-resolution`).
 
 ## Risoluzione Conflitti ConvertVideoByMediaConvertAction.php
@@ -44,9 +43,6 @@ FFMpeg::fromDisk($data->disk)
 
 ### Motivazione
 1. **Precisione dell'annotazione**: `method.notFound` è più specifico e preciso del generico `next-line`
-=======
-Sintesi automatica di 8 documenti (chiave `conflict-resolution`).
->>>>>>> .merge_file_RAJF97
 
 ## Risoluzione Conflitti ConvertVideoByMediaConvertAction.php
 
@@ -155,7 +151,6 @@ Questo documento descrive la risoluzione dei conflitti nei file relativi all'int
 
 ## Risoluzione Conflitto IconMediaColumn.php
 
-<<<<<<< .merge_file_rQLMMF
 _Fonte: `conflict-resolution-iconmediacolumn-2.md`_
 
 # Risoluzione Conflitto IconMediaColumn.php
@@ -191,8 +186,6 @@ Il file `Modules/Media/app/Filament/Tables/Columns/IconMediaColumn.php` presenta
 
 ## Risoluzione Conflitto IconMediaColumn.php
 
-=======
->>>>>>> .merge_file_RAJF97
 _Fonte: `conflict-resolution-iconmediacolumn-risoluzione-conflitto-php.md`_
 
 # Risoluzione Conflitto IconMediaColumn.php

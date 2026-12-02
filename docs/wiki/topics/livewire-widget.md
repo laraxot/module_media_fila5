@@ -7,11 +7,7 @@ qmd: "digest ceiling 100 livewire-widget"
 
 # Topic livewire-widget
 
-<<<<<<< .merge_file_qu8nFw
 Sintesi automatica di 11 documenti (chiave `livewire-widget`).
-=======
-Sintesi automatica di 10 documenti (chiave `livewire-widget`).
->>>>>>> .merge_file_wvsEuV
 
 ## Architecture Media
 
@@ -31,21 +27,9 @@ _Fonte: `bmad/livewire-widget-brainstorming.md`_
 
 Scartato: widget dashboard clip. Motivo: `Clip` era **orfano puro** — nessun blade, hook, rotta o vista di supporto lo raggiungeva ([livewire-inventory.md](./livewire-inventory.md)). Esito: file rimosso il 21/09/2026 come dead code, nessuna conversione.
 
-<<<<<<< .merge_file_qu8nFw
 ## Media module — Livewire → Filament widget (superato)
 
 _Fonte: `bmad/livewire-widget-conversion-2.md`_
-=======
-## Media — canone
-
-_Fonte: `bmad/livewire-widget-conversion.md`_
-
-# Media — canone
-
-SSoT: [livewire-inventory.md](./livewire-inventory.md). `Card/Video/Clip` era **codice orfano** (zero punti di montaggio verificati repo-wide, vista di render mancante) ed è stato rimosso il 21/09/2026 come dead code. Nessuna conversione, nessun widget.
-
-## Contenuto fuso da `livewire-widget-conversion.md`
->>>>>>> .merge_file_wvsEuV
 
 # Media module — Livewire → Filament widget (superato)
 
@@ -55,7 +39,6 @@ Questo documento (2026-08-25) proponeva di convertire `Clip` (`Modules/Media/app
 
 Verifica successiva (21/09/2026, vedi [livewire-inventory.md](./livewire-inventory.md)): zero hook nel panel provider Filament del modulo (`Modules/Media/app/Providers/Filament/AdminPanelProvider.php`, 20 righe, nessun `renderHook`), zero `@livewire('card.video.clip')` o `<livewire:...>` in tutto il repository, zero rotta dedicata, zero vista di supporto per il `render()` del componente (che cercherebbe una vista `.../card.video.clip.edit` inesistente). `Clip` è codice orfano, non un componente da convertire in widget: costruire un widget nuovo per codice senza consumatori avrebbe aggiunto superficie invece di ridurla.
 
-<<<<<<< .merge_file_qu8nFw
 Non è stato scritto nessun `MediaVideoWidget`. Non seguire più i checkbox di questo file (`project-context.md`, `tech-spec-media-widgets.md`, `epics.md`, `10.1.media-video-widget.story.md`): sono stati sostituiti dalla story [`12.1.media-clip-not-widget.story.md`](../stories/12.1.media-clip-not-widget.story.md), che chiude la questione con verdetto negativo.
 
 ## Media — canone
@@ -65,9 +48,6 @@ _Fonte: `bmad/livewire-widget-conversion.md`_
 # Media — canone
 
 SSoT: [livewire-inventory.md](./livewire-inventory.md). `Card/Video/Clip` era **codice orfano** (zero punti di montaggio verificati repo-wide, vista di render mancante) ed è stato rimosso il 21/09/2026 come dead code. Nessuna conversione, nessun widget.
-=======
-Non è stato scritto nessun `MediaVideoWidget`. Non seguire più i checkbox di
->>>>>>> .merge_file_wvsEuV
 
 ## Decision log
 

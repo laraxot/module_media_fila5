@@ -21,11 +21,7 @@ related:
 
 ## [2026-04-15] maintenance | Initial wiki setup
 - Created: llm-wiki/ directory structure
-<<<<<<< .merge_file_9Ar6FT
 - Created: agents-2.md (agent instructions)
-=======
-- Created: ../wiki/agents.md (agent instructions)
->>>>>>> .merge_file_IusmLx
 - Created: index.md (content catalog)
 - Created: log.md (this file)
 - Directories initialized:

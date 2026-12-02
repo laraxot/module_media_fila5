@@ -17,19 +17,9 @@ use Spatie\QueueableAction\QueueableAction;
  *
  * Intervention Image (already installed, GD driver) applies the EXIF orientation first, so the photo keeps its rotation, then
  * writes a new file that carries pixels only. Any other mime type (PDF, ...) is left untouched. Updates `size` on the media row.
-<<<<<<< .merge_file_HgeF9d
-<<<<<<< .merge_file_ZTDBQz
- * @see docs/contracts/strip-image-metadata-action.md
-=======
- *
- * @see Modules/Media/docs/contracts/strip-image-metadata-action.md
- *
->>>>>>> .merge_file_4nVVFg
-=======
  *
  * @see docs/contracts/strip-image-metadata-action.md
  *
->>>>>>> .merge_file_9Tm5XZ
  * @contract docs/contracts/strip-image-metadata-action.md
  */
 final class StripImageMetadataAction

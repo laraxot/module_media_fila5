@@ -34,10 +34,7 @@ Http::sink($tmpPath)->throw()->get($videoUrl->toString());
 // Cleanup the temporary file
 $tmpFile->delete();
 
-<<<<<<< .merge_file_Jfddkh
 ----------------------------------------------------------------------------
-=======
->>>>>>> .merge_file_XWOLsM
 
 ## stream
 

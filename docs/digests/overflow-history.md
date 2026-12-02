@@ -7,158 +7,7 @@ qmd: "digest ceiling 100 overflow-history"
 
 # Overflow history (ceiling 100)
 
-<<<<<<< .merge_file_EOFEaC
 Overflow force-cap: 297 file oltre target 100.
-=======
-Overflow force-cap: 275 file oltre target 100.
-
-### `_integration/competitors.md` — _competitors
-
-
-# _competitors
-
-<!-- Contenuto migrato da _docs/_competitors.txt -->
-
-https://github.com/outer-web/filament-image-library
-
-### `_integration/convert.md` — convert
-
-# convert
-
-<!-- Contenuto migrato da _docs/convert.txt -->
-
-https://tobyokeke.com/how-to-convert-uploaded-videos-in-laravel-1d605baf5033
-
-https://stackoverflow.com/questions/76302960/convert-large-video-files-with-php-ffmpeg
-
-->addFilter(['-filter:a', 'volumedetect', '-f', 'null'])
-
-https://gist.github.com/Nks/b3b1cd7398a560eda8ddb7e37901869e?permalink_comment_id=3450216
-
-### `_integration/ffmpeg.md` — ffmpeg
-
-# ffmpeg
-
-<!-- Contenuto migrato da _docs/ffmpeg.txt -->
-
-WINDOWS
-
-https://www.gyan.dev/ffmpeg/builds/
-
-choco install ffmpeg
-choco install ffmpeg-full
-winget install ffmpeg
-
-$ which ffmpeg
-$ which ffprobe
-
-add to .env
-FFMPEG_PATH=c:/ProgramData/chocolatey/bin/ffmpeg.exe
-FFPROBE_PATH=c:/ProgramData/chocolatey/bin/ffprobe.exe
-
-### `_integration/player.md` — player
-
-# player
-
-<!-- Contenuto migrato da _docs/player.txt -->
-
-https://github.com/spatie/laravel-sitemap/blob/main/resources/views/video.blade.php
-
-https://github.com/anggadarkprince/beats-laravel-web/blob/master/resources/views/pages/video.blade.php
-
-per fare blocco YOUTUBE e blocco VIMEO
-https://github.com/nWidart/laravel-videoable/blob/master/resources/views/sources/vimeo.blade.php
-
-### `_integration/stream.md` — __stream
-
-
-# __stream
-
-<!-- Contenuto migrato da _docs/__stream.txt -->
-
-https://laravel-news.com/temporary-directory
-
------------------------------------------------
-
-use Illuminate\Support\Facades\Http;
-use Spatie\TemporaryDirectory\TemporaryDirectory;
-
-// Normalize the video and get the filename
-$videoUrl = str($videoUrl)->replace(' ', '%20');
-$tmpFile = $videoUrl->afterLast('/');
-
-// Create a temporary directory and download a file to that path
-$tmpDir = TemporaryDirectory::make();
-$tmpPath = $tmpDir->path($tmpFile);
-Http::sink($tmpPath)->throw()->get($videoUrl->toString());
-
-### `_integration/webm.md` — webm
-
-# webm
-
-<!-- Contenuto migrato da _docs/webm.txt -->
-
-https://pixelpoint.io/blog/web-optimized-video-ffmpeg/
-
-ffmpeg -i in.mp4 -c:v libvpx-vp9 -threads 4 out.mp4
-
-ffmpeg -i input.mp4 -c:v libvpx-vp9 -preset ultrafast -b:v 1M -c:a libvorbis output.webm
-ffmpeg -i input.mp4 -c:v libvpx-vp9 -preset ultrafast -b:v 1M -c:a libvorbis -threads 4 -speed 4 output.webm
-
--i input.mp4: Specifica il file di input.
--c:v libvpx-vp9: Utilizza il codec video VP9 per WebM.
--preset ultrafast: Imposta il preset di velocità su ultrafast.
--b:v 1M: Imposta il bitrate video a 1 Mbps (puoi modificarlo in base alle tue esigenze).
--c:a libvorbis: Utilizza il codec audio Vorbis
--threads 4: utilizza 4 thread per l'elaborazione, aumentando la velocità di conversione sfruttando il multi-threading.
--speed 4: imposta la ve
-
-### `_integration/youtube.md` — youtube
-
-# youtube
-
-<!-- Contenuto migrato da _docs/youtube.txt -->
-
-https://github.com/mokhosh/laravel-youtube-api
-
-https://github.com/mokhosh/laravel-youtube-downloader
-
-### `agent-edit-discipline.md` — Disciplina edit e qualità (puntatore)
-
-
-# Disciplina edit e qualità (puntatore)
-
-Stub **DRY**: policy nella wiki di progetto; discussioni GitHub issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124) e [#138](https://github.com/provtv/base_ptv_fila5_mono/issues/138).
-
-## Link operativi
-
-- Regola canonica: [../../../../docs/wiki/rules/validation-post-edit-rule.md](../../../../docs/wiki/rules/validation-post-edit-rule.md)
-- How-to issue ↔ wiki: [../../../../bashscripts/ai/wiki/how-to/git-github.md#github-issue-agent-discipline](../../../../bashscripts/ai/wiki/how-to/git-github.md#github-issue-agent-discipline)
-- Context overflow / Autocompact: [../../../../bashscripts/ai/wiki/how-to/agents-context-tooling.md#autocompact-thrashing-recovery](../../../../bashscripts/ai/wiki/how-to/agents-context-tooling.md#autocompac
-
-### `ai-methodologies.md` — AI Methodologies Handbook
-
-# AI Methodologies Handbook
-
-This file is a DRY local index for AI workflows in this module or theme.
-
-## Canonical Sources
-
-- [OpenViking Integration Guide](../../../../docs/openviking-integration.md)
-- [AI Methodologies Integration](../../../../bashscripts/ai/wiki/memories/agent-conduct-tooling.md#ai-methodologies-integration)
-- [Root Docs Index](../../../../docs/index.md)
-
-## Local Workflow
-
-1. Read the local docs index before changing anything in this module or theme.
-2. Update the relevant local docs file.
-3. Update the local docs index (`README.md`, `index.md`, or `00-index.md`).
-4. Only then index the docs folder with OpenViking.
-5. Use BMAD for requirements, GSD for execution, and Ralph Loop for longer autonomous iterations.
-
-## OpenViking Rule
-
->>>>>>> .merge_file_cWmU29
 
 ### `analysis.md` — Media Module Analysis
 
@@ -183,13 +32,6 @@ Modules/Media/
 ## Key Components
 
 
-<<<<<<< .merge_file_EOFEaC
-=======
-### `api-integration.md` — API Integration
-
-# API Integration
-
->>>>>>> .merge_file_cWmU29
 ### `architecture/structure.md` — Modulo Media
 
 # Modulo Media
@@ -259,7 +101,6 @@ Gestione media e conversioni. Scheda derivata da `module.json`, struttura `app/`
 
 Il modulo espone risorse, azioni e contratti verso i consumatori; la logica di dominio deve restare nelle Action e nei modelli del modulo. Le dipendenze verso Xot, User, Tenant e UI vanno verifica
 
-<<<<<<< .merge_file_EOFEaC
 ### `bmad/architecture-2.md` — Media Module — Architecture
 
 # Media Module — Architecture
@@ -283,8 +124,6 @@ Media module provides file handling, storage, and processing infrastructure for 
 - `MediaResource` — Browse and manage media library
 - `CollectionResource` — Manage media collections
 
-=======
->>>>>>> .merge_file_cWmU29
 ### `bmad/architecture.md` — Architettura — Media
 
 
@@ -308,22 +147,8 @@ Verificata sul codice il 2026-11-16 (127 PHP in `app/`, 51 Action, 0 Services). 
 SSoT dettagliata (inventario, evidenze `path:line`, non-finding): [audits/media-audit.md](./audits/media-audit.md).
 
 **Scopo in una frase:** Media custodisce i file che fanno da prova a una decisione e li rende utilizzabili nei formati che servono, senza che il dominio sappia nulla di dischi e conversioni ([purpose.md](./purpose.md)).
-<<<<<<< .merge_file_EOFEaC
-<<<<<<< .merge_file_RyROpw
 **Scopo in una frase:** Media custodisce i file che fanno da prova a una decisione e li rende utilizzabili nei formati che servono, senza che il dominio sappia nulla di dischi e conversioni ([purpose.md](./purpose.md)).
-=======
->>>>>>> .merge_file_N9yt8d
 **Scopo in una frase:** Media custodisce i file che fanno da prova a una decisione e li rende utilizzabili nei formati che servono ([purpose.md](./purpose.md)
-=======
-**Scopo in una frase:** Media custodisce i file che fanno da prova a una decisione e li rende utilizzabili nei formati che servono, senza che il dominio sappia nulla di dischi e conversioni ([purpose.md](./purpose.md)).
-**Scopo in una frase:** Media custodisce i file che fanno da prova a una decisione e li rende utilizzabili nei formati che servono ([purpose.md](./purpose.md)).
-
-## Sintesi (2026-11-16)
-
-| Metrica | Valore |
-|---|---:|
-=
->>>>>>> .merge_file_cWmU29
 
 ### `bmad/audits/media-audit.md` — Audit approfondito — Media
 
@@ -433,11 +258,7 @@ Gestione media e conversioni. L'inventario corrente misura 126 file applicativi 
 **Alternatives considerate:** 
 - Mantenere Livewire
 
-<<<<<<< .merge_file_EOFEaC
 ### `bmad/epics/architecture-contract.epic.md` — Epic 5.250 — architettura e contratto API modulo Media
-=======
-### `bmad/epics/architecture-contract-epic.md` — Epic 5.250 — architettura e contratto API modulo Media
->>>>>>> .merge_file_cWmU29
 
 
 # Epic 5.250 — architettura e contratto API modulo Media
@@ -511,73 +332,15 @@ Sostituisce il template. Ogni epic nasce da un finding dell'[audit](./audits/med
 
 **Solo documentazione. Nessun PHP convertito, nessun widget creato.**
 
-<<<<<<< .merge_file_EOFEaC
 Questo file è la fonte canonica per il modulo Media sulla campagna di conversione Livewire → Filament widget. Sostituisce nei contenuti tecnici `livewire-widget-conversion-2.md` (2026-08-25), la cui proposta di conversione era basata su un'ipotesi non verificata; quel file resta in linea come puntatore superseded, non va cancellato.
 
 Una sessione concorrente ha scritto in parallelo, lo stesso giorno (21/09/2026), un pacchetto di stub BMAD (`livewire-widget-*.md`) e la story `12.1.media-clip-not-widget.story.md`, arrivando allo stesso verdetto di merito (Clip non è candidato a widget). Questo documento ne verifica ogni affermazione contro il codice reale, aggi
-=======
-Questo file è la fonte canonica per il modulo Media sulla campagna di conversione Livewire → Filament widget. Sostituisce nei contenuti tecnici `livewire-widget-conversion.md` (2026-08-25), la cui proposta di conversione era basata su un'ipotesi non verificata; quel file resta in linea come puntatore superseded, non va cancellato.
-
-Una sessione concorrente ha scritto in parallelo, lo stesso giorno (21/09/2026), un pacchetto di stub BMAD (`livewire-widget-*.md`) e la story `12.1.media-clip-not-widget.story.md`, arrivando allo stesso verdetto di merito (Clip non è candidato a widget). Questo documento ne verifica ogni affermazione contro il codice reale, aggiun
-
-### `bmad/phpstan-level10-fixes.md` — Correzioni PHPStan Livello 10 - Modulo Media
-
-# Correzioni PHPStan Livello 10 - Modulo Media
-
-> **Collegamento globale:** Per le strategie generali e le best practices sulla risoluzione dei conflitti git, vedi [docs/git_conflict_resolution.md](../../../../../docs/git_conflict_resolution.md).
-
-Questo documento traccia gli errori PHPStan di livello 10 identificati nel modulo Media e le relative soluzioni implementate.
-
-## Errori Identificati
-
-### 1. Uso del tipo mixed per risorsa di file in VideoStream.php
-
-```php
-private mixed $stream; // File stream resource
-```
-
-**Problema**: Utilizzo del tipo `mixed` per la proprietà `$stream` che rappresenta una risorsa di file. In PHP, le risorse hanno un tipo specifico che non può essere correttamente rappresentato come scalare o oggetto.
-
-**Soluzione**:
-1. Utilizzato un'annotazione PHPDoc per sp
-
-### `bmad/phpstan-report.md` — Report PHPStan - Modulo Media
-
-# Report PHPStan - Modulo Media
-
-## Stato Attuale
-
-L'analisi PHPStan di livello 1 non ha rilevato errori nel modulo Media. Questo è un ottimo risultato che indica una buona qualità del codice per quanto riguarda:
-- Type safety
-- Gestione delle variabili
-- Chiamate a metodi
-- Accesso alle proprietà
-
-## Raccomandazioni per Mantenere la Qualità
-
-1. **Type Hinting**:
-   - Continuare a utilizzare type hinting esplicito per tutti i metodi
-   - Mantenere `declare(strict_types=1)` in tutti i file
-   - Definire sempre i tipi di ritorno per i metodi
-
-2. **Documentazione**:
-   - Mantenere PHPDoc aggiornata per tutti i metodi
-   - Specificare sempre i tipi di parametri e di ritorno
->>>>>>> .merge_file_cWmU29
 
 ### `bmad/piano-miglioramento.md` — Piano di miglioramento — Media
 
 
 # Piano di miglioramento — Media
 
-<<<<<<< .merge_file_EOFEaC
-<<<<<<< .merge_file_kIEO03
-=======
-=======
->>>>>>> .merge_file_GbGzrC
-=======
-=======
->>>>>>> .merge_file_cWmU29
 Derivato dall'[audit](./audits/media-audit.md).
 
 ## P0
@@ -591,12 +354,6 @@ Derivato dall'[audit](./audits/media-audit.md).
 1. Portare Services (0) ad Actions Queueable dove applicabile.
 2. Alzare copertura test (attuale 47 test / 127 app PHP).
 3. Allineare Filament (resources=3) a XotBase* e traduzioni Lang.
-<<<<<<< .merge_file_EOFEaC
-=======
-4. Spezzare dipendenze inverse verso verticali peer se rilevate con `rg`.
-
-## P2
->>>>>>> .merge_file_cWmU29
 
 ### `bmad/quick-reference.md` — Media - quick reference
 
@@ -663,7 +420,6 @@ Asset multimediali: upload, conversione, embedding. Provider con `$name = 'Media
 - `docs/wiki/media-purpose.md` (nuovo)
 - `docs/bmad/status.md` (nuovo)
 
-<<<<<<< .merge_file_EOFEaC
 ### `bmad/stories/1.3-phpstan-media-fixes.story.md` — Story: Fix PHPStan Level 10 Errors in Media Module
 
 
@@ -835,282 +591,6 @@ positivi Pest `uses()->group()` nei test Unit). Questo task e' una verifica
 di non-regressione, non un fix.
 
 ## Stato git iniziale
-=======
-### `bmad/stories/0001-phpstan-media-fixes.story.md` — Story: Fix PHPStan Level 10 Errors in Media Module
-
-# Story: Fix PHPStan Level 10 Errors in Media Module
-
-## Context and Problem Statement
-
-Media module has controller type errors.
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `bmad/stories/0003-cleanup-media-2.story.md` — Story: Cleanup Media Module
-
-# Story: Cleanup Media Module
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `bmad/stories/0005-cleanup-media-3.story.md` — Story: Cleanup Media Module
-
-# Story: Cleanup Media Module
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `bmad/stories/0006-continuazione-domani.story.md` — Continuazione domani
-
-# Continuazione domani
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `bmad/stories/0007-docs-reorg-core.story.md` — Story — riorganizzazione docs core: Media
-
-# Story — riorganizzazione docs core: Media
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `bmad/stories/0008-docs-zen-conventions.story.md` — Media: bonifica docs `.md`
-
-# Media: bonifica docs `.md`
-
-## Context and Problem Statement
-
-Il rumore in `docs/` (copie esatte, varianti `_`/MAIUSCOLO/`-2`, stub generati, template di prodotto
-generici) degrada QMD e confonde gli agenti. Obiettivo: una copia canonica per contenuto, nomi kebab,
-frontmatter con `title` + `qmd` ovunque, link aggiornati.
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-
-### `bmad/stories/0009-git-status-fleet-merge-markers-media.story.md` — git-status-fleet-merge-markers-media
-
-# git-status-fleet-merge-markers-media
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `bmad/stories/0011-navigation-translations-audit.story.md` — Audit traduzioni `.navigation` — modulo Media
-
-# Audit traduzioni `.navigation` — modulo Media
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `bmad/stories/0012-phpstan-clustera.story.md` — Media: PHPStan cluster A 2026-10-21
-
-# Media: PHPStan cluster A 2026-10-21
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `bmad/stories/0013-phpstan-zero-merge-markers-media.story.md` — PHPStan zero + merge markers — Media
-
-# PHPStan zero + merge markers — Media
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `bmad/stories/0015-quality-gates-phpstan-swarm-2.story.md` — PHPStan swarm 2026-09-23: verifica Modules/Media
-
-# PHPStan swarm 2026-09-23: verifica Modules/Media
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `bmad/stories/continuazione-domani.md` — Media — Continuazione Domani
-
-# Media — Continuazione Domani
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
->>>>>>> .merge_file_cWmU29
 
 
 ### `boost-skill-fix-summary.md` — Boost Skill Fix Summary - Media Module
@@ -1292,7 +772,6 @@ mirror, va creato in Xot prima di usarlo qui, mai come scorciatoia nel modulo.
 
 Non pre-caricare questo file: leggi la fonte canonica solo quando il task lo richiede.
 
-<<<<<<< .merge_file_EOFEaC
 ### `confidence-guidelines.md` — Massimizzare il livello di confidenza
 
 # Massimizzare il livello di confidenza
@@ -1305,20 +784,15 @@ Non pre-caricare questo file: leggi la fonte canonica solo quando il task lo ric
 6. **Documentazione**: mantieni aggiornati doc e changelog.
 7. **Rollback rapido**: feature flags e versioni per tornare indietro.
 
-=======
->>>>>>> .merge_file_cWmU29
 ### `configuration.md` — Configuration
 
 # Configuration
 
-<<<<<<< .merge_file_EOFEaC
 ### `conflicts-analysis-1.md` — conflicts-analysis-1
 
 
 See canonical documentation: ../../../../Themes/docs/shared-components/conflicts-analysis.md
 
-=======
->>>>>>> .merge_file_cWmU29
 ### `conflicts-analysis.md` — Analisi Conflitti - README.md
 
 # Analisi Conflitti - README.md
@@ -1332,13 +806,6 @@ See canonical documentation: ../../../../Themes/docs/shared-components/conflicts
 ## Collegamenti correlati
 - [[conflicts_overview]]
 
-<<<<<<< .merge_file_EOFEaC
-=======
-## Contenuto fuso da `conflicts-analysis.md`
-
-See canonical documentation: ../../../../Themes/docs/shared-components/conflicts-analysis.md
-
->>>>>>> .merge_file_cWmU29
 ### `conflicts.md` — Risoluzione Conflitti - Media
 
 # Risoluzione Conflitti - Media
@@ -1360,17 +827,10 @@ Questo documento descrive i conflitti di merge Git risolti nel modulo Media e fo
 Per una panoramica generale sulla risoluzione dei conflitti Git nel progetto, consultare:
 
 - [Risoluzione Conflitti Git](../../../../../docs/risoluzione_conflitti_git.md)
-<<<<<<< .merge_file_EOFEaC
 - [Report completo di intervento](../../User/docs/conflict-resolution-report-3.md)
 - [Gestione Git con Script Bash](../../../../../docs/bashscripts/gestione_git.md)
 
 ## Collegamenti alle Ri
-=======
-- [Report completo di intervento](../../../../../docs/logs/conflict_resolution_report.md)
-- [Gestione Git con Script Bash](../../../../../docs/bashscripts/gestione_git.md)
-
-## Collegamenti 
->>>>>>> .merge_file_cWmU29
 
 ### `contracts/attach-media-action.md` — AttachMediaAction
 
@@ -1687,31 +1147,6 @@ Restituisce uno snapshot delle variabili AWS e CloudFront, con la chiave di acce
   Test: nessuno.
 
 
-<<<<<<< .merge_file_EOFEaC
-=======
-### `contracts/get-aws-s3-error-solution-action.md` — GetAwsS3ErrorSolutionAction
-
-
-# GetAwsS3ErrorSolutionAction
-
-Traduce un codice di errore AWS S3 in un suggerimento testuale. Codice: `app/Actions/Diagnostic/Aws/GetAwsS3ErrorSolutionAction.php:13-28`.
-
-## Input
-
-- `?string $errorCode`: codice AWS, oppure `null`.
-
-## Output
-
-- `string`: suggerimento. Mappa fissa di cinque codici (`SignatureDoesNotMatch`, `AccessDenied`, `NoSuchBucket`, `InvalidAccessKeyId`, `BucketRegionError`).
-
-## Invarianti
-
-- **RESOLVE-AWS-S3-ERROR-SOLUTION-INV-1** — `null` restituisce il messaggio fisso «Unknown error - check AWS credentials and configuration».
-  Test: `tests/Unit/Actions/DiagnosticActionsTest.php:33` (verifica il messaggio).
-- **RESOLVE-AWS-S3-ERROR-SOLUTION-INV-2** — Un codice fuori mappa produce «Consult AWS documentation for error: <codice>».
-  Test: `tests/Unit/Actions/Diagno
-
->>>>>>> .merge_file_cWmU29
 ### `contracts/get-cloud-front-signed-url-action.md` — GetCloudFrontSignedUrlAction
 
 
@@ -1801,7 +1236,6 @@ Restituisce un disco come `FilesystemAdapter`, il tipo che espone `mimeType()`, 
 ## Effetti collaterali
 
 
-<<<<<<< .merge_file_EOFEaC
 ### `contracts/merge.md` — Merge
 
 
@@ -1828,57 +1262,6 @@ Unisce più immagini in verticale in un unico file PNG. Espone due punti di ingr
 
 
 # ParseSubtitleXmlAction
-=======
-### `contracts/get-media-exporter-action.md` — GetMediaExporterAction
-
-
-# GetMediaExporterAction
-
-Verifica che il valore prodotto da una catena fluent FFmpeg sia un `MediaExporter` e lo restituisce invariato. Codice: `app/Actions/Ffmpeg/GetMediaExporterAction.php:18-29`.
-
-## Input
-
-- `mixed $value`: risultato della catena fluent.
-
-## Output
-
-- `MediaExporter`: lo stesso oggetto ricevuto.
-
-## Invarianti
-
-- **RESOLVE-MEDIA-EXPORTER-INV-1** — Un `MediaExporter` è restituito senza modifiche (stessa istanza).
-  Test: `tests/Unit/MediaGapCloserCoverageTest.php:82-85` (istanza del resolver, non il caso di input sbagliato).
-- **RESOLVE-MEDIA-EXPORTER-INV-2** — Ogni altro valore lancia `RuntimeException` con il tipo ricevuto nel messaggio.
-  Test: nessuno esplicito.
-
-
-### `contracts/merge.md` — Merge
-
-
-# Merge
-
-Unisce più immagini in verticale in un unico file PNG. Espone due punti di ingresso: `handle()` con percorsi assoluti e `execute()` con percorsi relativi a `public_path()`. Codice: `app/Actions/Image/Merge.php:21-126`.
-
-## Input
-
-- `handle(string $path1, string $path2, string $outputPath)`: percorsi assoluti.
-- `execute(array $filenames, string $outputFilename)`: lista di percorsi relativi a `public_path()`.
-
-## Output
-
-- Entrambi restituiscono `bool`: `true` se il file di output esiste dopo l'operazione.
-
-## Invarianti
-
-- **MERGE-INV-1** — Con due immagini in `handle()`, l'altezza è la somma delle altezze e la larghezza è la massima.
-  Test: `tests/Unit/MediaCoverage100RemainingTest.php:88-101` («Image Merge con due png minimi»; verifica anche che esista `execute`).
-- **MERGE-IN
-
-### `contracts/parse-subtitle-xml-action.md` — ParseSubtitleXmlAction
-
-
-# ParseSubtitleXmlAction
->>>>>>> .merge_file_cWmU29
 
 Legge un file di sottotitoli XML e produce una riga per ogni `item`, con inizio, fine, intervallo `HH:MM:SS,mmm` e testo. Codice: `app/Actions/Subtitle/ParseSubtitleXmlAction.php:22-98`.
 
@@ -1915,7 +1298,6 @@ Ogni metodo riceve `$media`, l'istanza del modello Media, e ritorna il percorso 
 
 Stato verificato (2026-11-24): nessuna classe del repo implementa o usa nessuna delle due interfacce. Il generatore d
 
-<<<<<<< .merge_file_EOFEaC
 ### `contracts/resolve-aws-s3-error-solution-action.md` — ResolveAwsS3ErrorSolutionAction
 
 
@@ -1961,8 +1343,6 @@ Verifica che il valore prodotto da una catena fluent FFmpeg sia un `MediaExporte
   Test: nessuno esplicito.
 
 
-=======
->>>>>>> .merge_file_cWmU29
 ### `contracts/run-full-aws-diagnostic-action.md` — RunFullAwsDiagnosticAction
 
 
@@ -2061,7 +1441,6 @@ Invia un file video dal disco al client con supporto all'header `Range`. Codice:
 
 Riscrive l'originale JPEG o PNG di un media senza metadati (EXIF, posizione GPS, fotocamera, XMP, chunk di testo).
 Contratto di comportamento (regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`).
-<<<<<<< .merge_file_EOFEaC
 Sorgente: `app/Actions/Image/StripImageMetadataAction.php`. Perche': [ADR](../adr/strip-image-metadata-server-side.md).
 
 > Nessun chiamante nel modulo ne' in questo progetto (`rg StripImageMetadataAction` trova solo la definizione e il test): la
@@ -2071,17 +1450,6 @@ Sorgente: `app/Actions/Image/StripImageMetadataAction.php`. Perche': [ADR](../ad
 ## Input
 
 - `Spatie\MediaLibrary\MediaCollections\Models\Media $media` gia' salvato, con il file sul suo `disk`: usa `mime_type`, `disk`, `getPathRela
-=======
-Sorgente: `app/Actions/Image/StripImageMetadataAction.php`. Perche': [ADR](../adr/0005-strip-image-metadata-server-side.md).
-
-> Nessun chiamante nel modulo ne' in questo progetto (`rg StripImageMetadataAction` trova solo la definizione e il test): la
-> richiama il codice del progetto ospite che la adotta, dopo il salvataggio di una foto allegata (vedi
-> [la story](../stories/0024-media-mobile-camera-upload.story.md)).
-
-## Input
-
-- `Spatie\MediaLibrary\MediaCollections\Models\Media $media` gia' salvato, con il file sul suo `disk`: usa `mime_type`, `disk`, `g
->>>>>>> .merge_file_cWmU29
 
 ### `contracts/svg-exists-action.md` — SvgExistsAction
 
@@ -2387,12 +1755,8 @@ Autore: Copilot CLI
 
 # Core Functionality
 
-<<<<<<< .merge_file_EOFEaC
 ### `corrections-summary-2.md` — Riepilogo Correzioni S3Test.php - Modulo Media
 
-=======
-### `corrections-summary.md` — Riepilogo Correzioni S3Test.php - Modulo Media
->>>>>>> .merge_file_cWmU29
 
 # Riepilogo Correzioni S3Test.php - Modulo Media
 
@@ -2411,11 +1775,7 @@ Ho analizzato e corretto completamente il file `S3Test.php` nel modulo Media, ri
 - ✅ Implementato disaccoppiamento modulare
 
 ### 2. **❌ Problemi di Tipizzazione PHPStan**
-<<<<<<< .merge_file_EOFEaC
 **Problema**: Uso di `mixed`, mancanza type hints, tipi di ritorno non
-=======
-**Problema**: Uso di `mixed`, mancanza type hints, tipi di ritorno non 
->>>>>>> .merge_file_cWmU29
 
 ### `corrections.md` — Riepilogo Correzioni S3Test.php - Modulo Media
 
@@ -2634,11 +1994,7 @@ Per il modulo Media valgono queste regole:
 
 La vecchia cartella duplicata individuata era `Media/bashscripts/_docs`.
 
-<<<<<<< .merge_file_EOFEaC
 Regola canonica: [no-lang-lang-and-no-underscore-docs-rule](../../../../docs/wiki/concepts/no-lang-lang-and-no-underscore-docs-rule.md).
-=======
-Regola canonica: [no-lang-lang-and-no-underscore-docs-rule](../../../../bashscripts/ai/wiki/concepts/modules-structure-rules.md#no-lang-lang-and-no-underscore-docs-rule).
->>>>>>> .merge_file_cWmU29
 
 ### `docs-health.md` — Docs Health - Media
 
@@ -2663,7 +2019,6 @@ Regola canonica: [no-lang-lang-and-no-underscore-docs-rule](../../../../bashscri
 
 1. Read order: 00-index.md -> README.md -> focused docs.
 
-<<<<<<< .merge_file_EOFEaC
 ### `dry-kiss-analysis-2.md` — DRY & KISS Analysis - Modulo Media
 
 # DRY & KISS Analysis - Modulo Media
@@ -2687,8 +2042,6 @@ abstract class BaseModel extends XotBaseModel
 
 ## 🎯 Raccomandazioni
 
-=======
->>>>>>> .merge_file_cWmU29
 ### `dry-kiss-analysis.md` — 🐄 DRY & KISS Analysis - Media
 
 # 🐄 DRY & KISS Analysis - Media
@@ -2758,7 +2111,6 @@ As a User, I want to use Media features so that I can accomplish my tasks.
 ## Story Template
 ```
 
-<<<<<<< .merge_file_EOFEaC
 ### `false-friends-2.md` — False Friends – Media Module
 
 # False Friends – Media Module
@@ -2777,9 +2129,6 @@ As a User, I want to use Media features so that I can accomplish my tasks.
 ```j
 
 ### `false-friends.md` — false-friends
-=======
-### `false-friends.md` — Contenuto fuso da `false-friends.md`
->>>>>>> .merge_file_cWmU29
 
 
 ```
@@ -2795,30 +2144,6 @@ qmd: "false friends"
 issues: []
 discussions: []
 
-<<<<<<< .merge_file_EOFEaC
-=======
-## Contenuto fuso da `false-friends.md`
-
-# False Friends – Media Module
-
-| Concept | Misconception | Correction |
-|---------|---------------|------------|
-
-### `ffmpeg-integration.md` — Integrazione di FFmpeg nel Modulo Media
-
-# Integrazione di FFmpeg nel Modulo Media
-
-Questa guida documenta l'integrazione del pacchetto [protonemedia/laravel-ffmpeg](https://github.com/protonemedia/laravel-ffmpeg) all'interno del modulo Media, basandosi sulle seguenti risorse:
-
-- GitHub: https://github.com/protonemedia/laravel-ffmpeg
-- Protone Media Blog: https://protone.media/en/blog/how-to-use-ffmpeg-in-your-laravel-projects
-- Laracasts Discuss: https://laracasts.com/discuss/channels/laravel/laravel-ffmpeg
-- Laravel News: https://laravel-news.com/laravel-ffmpeg-tools
-- Medium: https://medium.com/@rlmc/converting-videos-with-ffmpeg-and-laravel-workflow-eb1d8eb0ef7b
-- Laracasts Discuss: https://laracasts.com/discuss/channels/laravel/in-regards-to-laravel-ffmpeg
-- StackOverflow: https://stackoverflow.com/questions/65087821/how-to-
-
->>>>>>> .merge_file_cWmU29
 ### `ffmpeg-usage-utilizzo-laravel-modulo-media.md` — Utilizzo di Laravel-FFMpeg nel Modulo Media
 
 # Utilizzo di Laravel-FFMpeg nel Modulo Media
@@ -2977,55 +2302,6 @@ All resources, forms, tables, infolists, widgets and actions must follow the v5 
 
 **Firmato:** Cursor Agent (Composer) — template propagato ai package `docs/`
 
-<<<<<<< .merge_file_EOFEaC
-=======
-### `file-management-architecture.md` — Media Module - File Management Architecture
-
-# Media Module - File Management Architecture
-
-## 🎯 Module Overview
-
-Il modulo Media è il sistema centrale per la gestione di file, immagini, video e media assets nell'applicazione. Fornisce upload sicuro, processing automatico, storage distribuito (locale/S3), conversioni on-demand, e gestione avanzata di attachment con metadata completi.
-
-## 🏗️ Core Architecture
-
-### Multi-Layer Media System
-```
-Media Management Stack
-├── Upload Layer
-│   ├── Temporary Uploads (Session-based)
-│   ├── Direct S3 Uploads
-│   ├── Chunked Uploads (Large Files)
-│   └── Drag & Drop Interface
-├── Processing Layer
-│   ├── Image Conversions
-│   ├── Video Transcoding
-│   ├── Thumbnail Generation
-
-### `file-management.md` — Gestione dei File in <nome progetto>
-
-# Gestione dei File in <nome progetto>
-
-## Panoramica
-
-Questo documento descrive le best practice per la gestione dei file in <nome progetto>, inclusi il caricamento, l'archiviazione e l'accesso ai file in diverse parti dell'applicazione.
-
-## Struttura delle Directory
-
-<nome progetto> utilizza una struttura organizzata per l'archiviazione dei file:
-
-```
-/storage
-  /app
-    /public
-      /avatars            # Avatar degli utenti
-      /certifications     # Certificazioni dei dottori
-      /documents          # Documenti generali
-      /reports            # Report e documenti generati
-      /temp               # File temporanei
-```
-
->>>>>>> .merge_file_cWmU29
 ### `file-naming-rules.md` — Regole di Naming per File
 
 # Regole di Naming per File
@@ -3339,15 +2615,7 @@ Questo modulo utilizza le traduzioni centralizzate nella cartella [Lang](../../L
 Consulta la documentazione delle traduzioni:
 - [Introduzione alle Traduzioni](../../Lang/docs/introduction.md)
 - [Struttura delle Traduzioni](../../Lang/docs/structure.md)
-<<<<<<< .merge_file_EOFEaC
-<<<<<<< .merge_file_bXCUJV
 - [Gestione dei File di Lingua](../../lang/docs/module_lang.md)
-=======
-- [Gestione dei File di Lingua](../../Lang/docs/module_lang.md)
->>>>>>> .merge_file_JThHrj
-=======
-- [Gestione dei File di Lingua](../../lang/docs/module_lang.md)
->>>>>>> .merge_file_cWmU29
 
 ## Collegamento Bidirezionale
 
@@ -3355,13 +2623,7 @@ Per ogni risorsa o campo localizzato, vedi anche il file corrispondente in quest
 
 > Aggiorna entrambi i riferimenti se aggiungi nuove chiavi di traduzione o modifichi la struttura.
 
-<<<<<<< .merge_file_EOFEaC
 ## Collegamenti tra ver
-=======
-## Collegamenti tra versioni di lang-link.md
-* [lang-link.md](../../../chart/docs/lang-link.md)
-* [lang-link.md](../../../reporting/docs/lang-link.md
->>>>>>> .merge_file_cWmU29
 
 ### `lang-link.md` — Collegamento alle Traduzioni del Modulo Media
 
@@ -3384,25 +2646,6 @@ Per ogni risorsa o campo localizzato, vedi anche il file corrispondente in quest
 * [lang-link.md](../../../Chart/docs/lang-link.md)
 * [lang-link.md](../../../Reporting/docs/lang-link.md
 
-<<<<<<< .merge_file_EOFEaC
-=======
-### `laravel-13-upgrade.md` — Upgrade Laravel 13 - Media 🐄✨
-
-# Upgrade Laravel 13 - Media 🐄✨
-
-## 🎯 Visione Architetturale
-L'upgrade a Laravel 13 per il modulo **Media** non è un mero aggiornamento tecnico, ma un atto di purificazione zen. Seguendo i dettami della **Super Mucca**, ogni riga di codice è stata meditata per raggiungere la massima indipendenza.
-
-## 🧘 Principi Applicati
-1.  **Isolamento (SOLID)**: Il modulo dichiara ora esplicitamente le proprie dipendenze, riducendo l'accoppiamento con il core.
-2.  **Semplicità (KISS)**: Rimossi i wrapper obsoleti e le dipendenze ridondanti.
-3.  **Memoria (Documentation)**: Questo documento funge da memoria persistente dell'evoluzione del modulo.
-
-## 🛠️ Modifiche Eseguite
-- [x] **PHP ^8.4**: Allineamento ai requisiti di Laravel 13.
-- [x] **composer.json**: Aggiornato con `laravel/framework: ^13.0` e `nwi
-
->>>>>>> .merge_file_cWmU29
 ### `laravel-ffmpeg-api-reference.md` — Laravel-FFMpeg – API Reference Completa
 
 # Laravel-FFMpeg – API Reference Completa
@@ -3449,7 +2692,6 @@ use Illuminate\Support\Facades\Log;
 use ProtoneMedia\LaravelFFMpeg\Exporters\EncodingException;
 use ProtoneMedia\LaravelFFMpeg\Support\FFMpeg;
 
-<<<<<<< .merge_file_EOFEaC
 ### `launch-plan.md` — Product Launch Plan: Media Module
 
 # Product Launch Plan: Media Module
@@ -3461,8 +2703,6 @@ use ProtoneMedia\LaravelFFMpeg\Support\FFMpeg;
 ## 🎯 Launch Goals
 - Deploy stable version of Media Module.
 
-=======
->>>>>>> .merge_file_cWmU29
 ### `manuale-uso-attori.md` — Modulo Media
 
 
@@ -3612,7 +2852,6 @@ This file contains a comprehensive list of files with merge conflict markers (`<
 - ./.planning/debug/knowledge-base.md
 - ./.planning/debug/resolved/sqlite-model-contract-fix.md
 - ./_bmad/bmm/4-implementation/bmad-create-story/stories/1-1-segnalazione-ui-ux-improvement.md
-<<<<<<< .merge_file_EOFEaC
 - ../../Notify/docs/bugs/summary-2.md
 - ../../Notify/docs/bugs/summary-2.md
 - ../../Notify/docs/bugs/summary-2.md
@@ -3620,11 +2859,6 @@ This file contains a comprehensive list of files with merge conflict markers (`<
 - ./bashscripts/ai/.agents/skills/module-roadmap/SKILL.md
 - ./bashscripts/ai/.agents/todos/0607894a-18a3-4b7e-a867-cf1d0ceecac0-agent-0607894a-18a3-4b7e-a867-cf1d0ceecac0.json
 - ./ba
-=======
-- ./bashscripts/ai/.agents/projects/-var-www--bases-base-ptvx-fila4-mono/77bfad8e-8a4c-4b6d-a3f8-f82002ebfe74/session-memory/summary.md
-- ./bashscripts/ai/.agents/projects/-var-www--bases-base-fila4-mono/9882f009-bf64-44ad-992e-e6c36de2142c/session-memory/summary.md
-- ./bashscripts/ai/.agents/projects/-var-www--bases-base-fila4-mono/b370da1e-b6d8-4a5a-a4bf-
->>>>>>> .merge_file_cWmU29
 
 ### `merge-conflict-task-list.md` — Documentation Merge Conflict Task List
 
@@ -3658,11 +2892,7 @@ Elenco dei file trovati contenenti marker di merge (<<<<<<<, >>>>>>>, .merge_fil
 - memory/MEMORY.md
 - _bmad/bmm/4-implementation/bmad-create-story/stories/1-1-segnalazione-ui-ux-improvement.md
 - laravel/Themes/Sixteen/public/manifest.json
-<<<<<<< .merge_file_EOFEaC
 - docs/wiki/concepts/no-docs-archive-rule.md
-=======
-- bashscripts/ai/wiki/concepts/modules-structure-rules.md#no-docs-archive-rule
->>>>>>> .merge_file_cWmU29
 - docs/wiki/index.md
 - docs/wiki/log.md
 - laravel/Themes/Sixteen/docs/wiki/index.md
@@ -3671,12 +2901,8 @@ Elenco dei file trovati contenenti marker di merge (<<<<<<<, >>>>>>>, .merge_fil
 - laravel/Modules/Lang/docs/translatable/json-content-translation.md
 - laravel/Modules/Lang/docs/module.md
 - laravel/Modules/Notify/docs/wiki/index.md
-<<<<<<< .merge_file_EOFEaC
 - laravel/Modules/Geo/resources/js/components/coordinate-picker-styles.js
 -
-=======
-- laravel/Modules/Geo/resources/js/compon
->>>>>>> .merge_file_cWmU29
 
 ### `metodi-duplicati-analisi.md` — 🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION
 
@@ -3701,7 +2927,6 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 ## Metodo: `before` (14 occorrenze)
 
 
-<<<<<<< .merge_file_EOFEaC
 ### `metodi_duplicati_analisi.md` — Metodi Duplicati — Analisi Media
 
 
@@ -3725,8 +2950,6 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 
 **Moduli coinvolti:** Activity, Gdpr, Job, Lang, Media, Performance, Progressioni, Setting, Sigma, Tenant, UI, User, Xot
 
-=======
->>>>>>> .merge_file_cWmU29
 ### `migration-filament.md` — migration-filament
 
 ---
@@ -3804,7 +3027,6 @@ Seeder: `database/seeders/MediaDatabaseSeeder.php`
 ## Likely non-business-critical
 - None; all three are concrete but can be optionally seeded for demos/tests.
 
-<<<<<<< .merge_file_EOFEaC
 ### `modelli-factory-seeder-analisi-2.md` — Analisi Modelli, Factory e Seeder - Modulo Media
 
 # Analisi Modelli, Factory e Seeder - Modulo Media
@@ -3825,8 +3047,6 @@ Questo documento analizza tutti i modelli del modulo Media verificando la presen
 | Modello | Factory | Seeder | Utilizzo Business Logic |
 |---------|--
 
-=======
->>>>>>> .merge_file_cWmU29
 ### `modelli-factory-seeder-analisi.md` — Analisi Modelli, Factory e Seeder - Modulo Media
 
 
@@ -3872,14 +3092,11 @@ Questo documento analizza tutti i modelli del modulo Media verificando la presen
 
 | Modello | Factory | Utilizzo Business Logic |
 
-<<<<<<< .merge_file_EOFEaC
 ### `module-analysis-2.md` — module-analysis-2
 
 
 See canonical documentation: ../../../../Themes/docs/shared-components/MODULE_ANALYSIS-Modules.md
 
-=======
->>>>>>> .merge_file_cWmU29
 ### `module-analysis.md` — Media Module - Comprehensive Analysis
 
 # Media Module - Comprehensive Analysis
@@ -3907,11 +3124,7 @@ The Media module provides comprehensive media file management:
 
 # Modulo Media
 
-<<<<<<< .merge_file_EOFEaC
 > **Collegamento globale:** Per le strategie generali e le best practices sulla risoluzione dei conflitti git, vedi [docs/git-conflict-resolution-3.md](../../../../../docs/git-conflict-resolution-3.md).
-=======
-> **Collegamento globale:** Per le strategie generali e le best practices sulla risoluzione dei conflitti git, vedi [docs/git_conflict_resolution.md](../../../../../docs/git_conflict_resolution.md).
->>>>>>> .merge_file_cWmU29
 
 ## Informazioni Generali
 - **Nome**: `laraxot/module_media_fila5`
@@ -4290,11 +3503,7 @@ Media module for Laraxot platform providing core functionality.
 - Integration testing
 # PRD: Media Module
 
-<<<<<<< .merge_file_EOFEaC
 ### `prevention-guidelines-2.md` — Linee Guida Prevenzione Problemi - Modulo Media
-=======
-### `prevention-guidelines.md` — Linee Guida Prevenzione Problemi - Modulo Media
->>>>>>> .merge_file_cWmU29
 
 # Linee Guida Prevenzione Problemi - Modulo Media
 
@@ -4340,7 +3549,6 @@ $email = new EmailDataEmail($emailData);
 ```php
 // CORRETTO - Logging semplice per test
 
-<<<<<<< .merge_file_EOFEaC
 ### `product-launch-plan-2.md` — Media Module - Product Launch Plan
 
 # Media Module - Product Launch Plan
@@ -4387,8 +3595,6 @@ $email = new EmailDataEmail($emailData);
 
 ## Pre-Launch Checklist
 
-=======
->>>>>>> .merge_file_cWmU29
 ### `product-requirements.md` — Product Requirements Document (PRD)
 
 # Product Requirements Document (PRD)
@@ -4412,7 +3618,6 @@ $email = new EmailDataEmail($emailData);
 Il modulo Media gestisce **asset multimediali** per l'ecosistema Laraxot: immagini, video, documenti con elaborazione avanzata e storage centralizzato.
 
 
-<<<<<<< .merge_file_EOFEaC
 ### `product-roadmap-2.md` — Media Module - Product Roadmap
 
 # Media Module - Product Roadmap
@@ -4505,8 +3710,6 @@ The Media module provides essential media management capabilities, handling all 
 ### TAM / SAM / SOM
 
 
-=======
->>>>>>> .merge_file_cWmU29
 ### `project-structure.md` — Project Structure — Module **Media**
 
 
@@ -4562,7 +3765,6 @@ qmd search "<topic>" -c media
 \`\`\`bash
 qmd search "<topic>"
 
-<<<<<<< .merge_file_EOFEaC
 ### `quality-analysis-2.md` — Quality Analysis Report - Media Module
 
 
@@ -4591,13 +3793,6 @@ The Media module successfully passes **PHPStan Level 10** with **0 errors** out 
 
 # Quality Analysis Report - Media Module
 **Date**: [DATE]
-=======
-### `quality-analysis.md` — Quality Analysis Report - Media Module
-
-
-# Quality Analysis Report - Media Module
-**Date**: [DATE]
->>>>>>> .merge_file_cWmU29
 **Status**: ✅ **ILLUMINATED** - PHPStan Level 10 PASS
 
 ---
@@ -4713,19 +3908,11 @@ The Media module successfully passes **PHPStan Level 10** with **0 errors** out 
 [![Laraxot Modules](https://img.shields.io/badge/Architecture-Modular-purple.svg)](#)
 [![Media Module](https://img.shi
 
-<<<<<<< .merge_file_EOFEaC
 ### `redundancy-analysis-2.md` — redundancy-analysis-2
 
 Redundancy analysis available: ../../Notify/docs/bugs/summary-2.md
 
 ### `redundancy-analysis.md` — redundancy-analysis
-=======
-### `redundancy-analysis.md` — Contenuto fuso da `redundancy-analysis.md`
-
-Redundancy analysis available: docs/analysis/redundancies/summary.md
-
-## Contenuto fuso da `redundancy-analysis.md`
->>>>>>> .merge_file_cWmU29
 
 Redundancy analysis available: ../../Notify/docs/bugs/summary-2.md
 
@@ -4739,13 +3926,8 @@ Scope: static audit from repo root over module PHP, Blade, and docs.
 High-risk findings:
 - Runtime file `app/Filament/Resources/HasMediaResource/Schemas/HasMediaForm.php` has canonical namespace `Modules\Media\Filament\...`, but the recent fatal reported `Modules\Media\app\Filament\...`; keep investigating stale autoload/opcache or a second checkout in the same PHP process.
 - Docs still contain wrong example namespaces with `Modules\Media\app\...` in `laravel-ffmpeg-patterns-laraxot.md`.
-<<<<<<< .merge_file_EOFEaC
 - Duplicate documentation variants exist: `performance/media-optimizations.md`, `performance/media-optimizations-2.md`, and `performance/media-optimizations.md`.
 - Historical config copies exist in multiple old/superseded locations, including `docs/archived`, `docs/su
-=======
-- Duplicate documentation variants exist: `performance/media-optimizations.md`, `performance/media-optimizations.md`, and `performance/media-optimizations.md`.
-- Historical config copies exist in multiple old/superseded locations, including `docs/archived`, `docs/supe
->>>>>>> .merge_file_cWmU29
 
 ### `release-marketing-standard.md` — Release e README marketing — Media
 
@@ -5027,7 +4209,6 @@ analizzati oggi con un `dddx()` **non commentato, non rimosso, tuttora
 attivo**: `app/Conversions/VideoGenerators/Webm.php:16`. Non è un residuo
 storico da archeologia — è codic
 
-<<<<<<< .merge_file_EOFEaC
 ### `roadmap.md` — Product Roadmap - Media Module
 
 # Product Roadmap - Media Module
@@ -5040,8 +4221,6 @@ Develop the Media Module as a high-performance, specialized component of the Lar
 - Standardize Media Module Documentation - *Status: Shipped*
 - PHPStan Level 10 Audit - *Status: In Progress*
 
-=======
->>>>>>> .merge_file_cWmU29
 ### `rules-index.md` — Rules Index
 
 # Rules Index
@@ -5066,55 +4245,6 @@ This module follows the global Laraxot coding standards.
 - Only use `DatabaseTransactions` to rollback state after tests.
 - Maintain strict database boundaries.
 
-<<<<<<< .merge_file_EOFEaC
-=======
-### `s3test-corrections-conflict.md` — Correzioni S3Test.php - Modulo Media
-
-# Correzioni S3Test.php - Modulo Media
-
-## Problemi Identificati e Risolti
-
-### 1. **Violazioni Architetturali Critiche**
-
-#### Problema
-- **Import diretti tra moduli**: Il file importava direttamente `Modules\Notify\Datas\EmailData` e `Modules\Notify\Emails\EmailDataEmail`
-- **Accoppiamento stretto**: Il modulo Media conosceva il modulo Notify → violava il principio di disaccoppiamento
-
-#### Soluzione Implementata
-- **Rimossi gli import diretti** tra moduli
-- **Eliminata la dipendenza** dal modulo Notify
-- **Semplificata la logica email**: Rimossa la creazione di oggetti EmailData, mantenuto solo il logging per test
-
-```php
-// ❌ PRIMA (violazione architetturale)
-use Modules\Notify\Datas\EmailData;
-use Modules\Notify\Emails\EmailDataEmail;
-
-
-### `s3test-corrections.md` — Correzioni S3Test.php - Modulo Media
-
-# Correzioni S3Test.php - Modulo Media
-
-## Problemi Identificati e Risolti
-
-### 1. **Violazioni Architetturali Critiche**
-
-#### Problema
-- **Import diretti tra moduli**: Il file importava direttamente `Modules\Notify\Datas\EmailData` e `Modules\Notify\Emails\EmailDataEmail`
-- **Accoppiamento stretto**: Il modulo Media conosceva il modulo Notify → violava il principio di disaccoppiamento
-
-#### Soluzione Implementata
-- **Rimossi gli import diretti** tra moduli
-- **Eliminata la dipendenza** dal modulo Notify
-- **Semplificata la logica email**: Rimossa la creazione di oggetti EmailData, mantenuto solo il logging per test
-
-```php
-// ❌ PRIMA (violazione architetturale)
-use Modules\Notify\Datas\EmailData;
-use Modules\Notify\Emails\EmailDataEmail;
-
-
->>>>>>> .merge_file_cWmU29
 ### `schema.md` — Media Module Schema
 
 
@@ -5172,7 +4302,6 @@ Stub **puntatore**: disciplina e link esterni curati stanno nella wiki di proget
 
 ## Link operativi (relativi al repo)
 
-<<<<<<< .merge_file_EOFEaC
 - Modello: [../../../../docs/wiki/concepts/second-brain-operating-model.md](../../../../docs/wiki/concepts/second-brain-operating-model.md)
 - Guida wiki modulo: [../../../../docs/wiki/how-to/module-wiki-documentation.md](../../../../docs/wiki/how-to/module-wiki-documentation.md)
 - Benchmark lettura esterna (Karpathy, Obsidian, PARA, …): [../../../../docs/wiki/sources/second-brain-external-benchmarks.md](../../..
@@ -5726,607 +4855,6 @@ Agnostic, modular, and type-safe implementation of Media logic.
 
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep-Modules
-=======
-- Modello: [../../../../bashscripts/ai/wiki/concepts/second-brain-llm-wiki.md#second-brain-operating-model](../../../../bashscripts/ai/wiki/concepts/second-brain-llm-wiki.md#second-brain-operating-model)
-- Guida wiki modulo: [../../../../bashscripts/ai/wiki/how-to/wiki-qmd-search.md#module-wiki-documentation](../../../../bashscripts/ai/wiki/how-to/wiki-qmd-search.md#module-wiki-documentation)
-- Benchmark lettura
-
-### `stories/0002-media-phpstan-fix-2.story.md` — Media PHPStan zero: method.staticCall
-
-# Media PHPStan zero: method.staticCall
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0003-media-merge-conflict-resolution.story.md` — Media: risoluzione dei marker di merge committati in e7e667b11
-
-# Media: risoluzione dei marker di merge committati in e7e667b11
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0005-phpstan-cleanup-media.story.md` — [STORY] PHPStan cleanup — Media
-
-# [STORY] PHPStan cleanup — Media
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0007-media-clip-not-widget.story.md` — 12.1 Verdetto Clip
-
-# 12.1 Verdetto Clip
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0008-spatie-medialibrary.story.md` — Story 16.5: Install and integrate spatie/laravel-medialibrary
-
-# Story 16.5: Install and integrate spatie/laravel-medialibrary
-
-## Context and Problem Statement
-
-**Problem**: Media modulo manca core dependency `spatie/laravel-medialibrary`.
-
-**Symptoms**:
-- No polymorphic media collections support
-- No automatic image conversions (WebP, AVIF, thumbnails)
-- No CDN integration built-in
-- FFmpeg pipeline (pbmedia/laravel-ffmpeg) works standalone, but no unified media abstraction
-
-**Why matters**: Media modulo should be the canonical media layer for Laraxot ecosystem. Without medialibrary, every consuming module reinvents collections/conversions/CDN handling independently.
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-### `stories/0010-git-lfs-backfill.story.md` — 5.3: Git LFS: backfill 11 missing image objects
-
-# 5.3: Git LFS: backfill 11 missing image objects
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0011-lfs-ci-validation.story.md` — 5.4: LFS validation in CI
-
-# 5.4: LFS validation in CI
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0012-deprecated-gettableactions-migration.story.md` — Story 7.1: Migrate Deprecated getTableActions() → table() — Media Module
-
-# Story 7.1: Migrate Deprecated getTableActions() → table() — Media Module
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0013-audit-qualita.story.md` — Audit qualita' — modulo Media
-
-# Audit qualita' — modulo Media
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0017-continuation-3.story.md` — Media Module — Continuation Task
-
-# Media Module — Continuation Task
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0018-docs-index-audit.story.md` — Audit indice documentazione Modules/Media/docs
-
-# Audit indice documentazione Modules/Media/docs
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0021-media-docs-conflict-marker-cleanup-22.story.md` — Story: Media — pulizia marker di conflitto residui in docs/
-
-# Story: Media — pulizia marker di conflitto residui in docs/
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0022-media-docs-conflict-marker-cleanup-3.story.md` — Story: Media — pulizia marker di conflitto residui in docs/
-
-# Story: Media — pulizia marker di conflitto residui in docs/
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0023-media-mixed-type-reduction.story.md` — Riduzione uso di mixed nel modulo Media
-
-# Riduzione uso di mixed nel modulo Media
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0025-media-module-bmad-setup.story.md` — Media Module BMAD Setup
-
-# Media Module BMAD Setup
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0027-media-phpstan-swarm-pest-uses-group.story.md` — Fix swarm PHPStan 2026-09-15: falsi positivi uses()/describe()->group() nei test Pest
-
-# Fix swarm PHPStan 2026-09-15: falsi positivi uses()/describe()->group() nei test Pest
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0031-media-quality-gate-3.story.md` — Chiusura quality-gate modulo Media (phpmd + pest + coverage baseline)
-
-# Chiusura quality-gate modulo Media (phpmd + pest + coverage baseline)
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0032-media-root-txt-hygiene.story.md` — Story: Media root .txt hygiene
-
-# Story: Media root .txt hygiene
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0033-media-services-to-actions.story.md` — Conversione app/Services in QueueableAction nel modulo Media
-
-# Conversione app/Services in QueueableAction nel modulo Media
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0035-placeholder-translations-cleanup.story.md` — Via le traduzioni segnaposto dai file di lingua
-
-# Via le traduzioni segnaposto dai file di lingua
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0036-services-to-actions-media-2.story.md` — Services -> Actions nel modulo Media
-
-# Services -> Actions nel modulo Media
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0037-xotbaseresourcetable-model-audit-media-batch.story.md` — XotBaseResourceTable: dichiarare $model esplicito e verificare colonne reali
-
-# XotBaseResourceTable: dichiarare $model esplicito e verificare colonne reali
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/16-2-case-variant-dirs-guard.md` — STORY-162 — Guard sulle directory case-variant e bonifica `Media/tests`
-
-# STORY-162 — Guard sulle directory case-variant e bonifica `Media/tests`
-
-## Context and Problem Statement
-
-Su filesystem case-sensitive, `Factories/` e `factories/` sono due directory
-reali distinte. Se entrambe contengono classi con lo stesso namespace PSR-4 e
-lo stesso nome, autoloader e PHPStan ne risolvono **una sola**. L'altra non
-viene mai analizzata.
-
-Prova raccolta il 2026-08-06 in `Modules/Cms/database/`:
-
-- `Factories/` e `factories/` con 8 classi omonime
-- 6 coppie su 8 con contenuto **divergente**
-- nella copia non analizzata sopravviveva `$faker->boolean(80)` — variabile
-  non definita, errore fatale a runtime — con PHPStan a zero errori
-
-Il caso Cms e' stato consolidato durante quella sessione. Ne resta uno:
-
-```
-laravel/Modules/Media/tests/Feature
-
-### `stories/16-4-media-case-variant-consolidation.md` — STORY-164 — Consolidamento delle coppie case-variant in Media
-
-# STORY-164 — Consolidamento delle coppie case-variant in Media
-
-## Context and Problem Statement
-
-I due `MediaBusinessLogicTest.php` **non sono lo stesso test in due copie**:
-
-| | `tests/feature/` | `tests/Feature/` |
-|---|---|---|
-| Framework asserzioni | `expect()` di Pest | `PHPUnit\Framework\Assert` |
-| Cast dei valori | `SafeIntCastAction::cast()` | helper locale `mediaIntegerish()` |
-
-Sono **due test diversi con lo stesso nome pienamente qualificato**
-(`Modules\Media\Tests\Feature\MediaBusinessLogicTest`). PHPStan li analizza
-entrambi e resta verde. L'autoloader ne carica uno solo: l'altro non e' mai
-stato eseguito, quindi non c'e' alcuna garanzia che passi.
-
-Scegliere per data e' l'errore da non fare. La copia in `tests/feature/` e'
-piu' recente (2026-08-06 21:39) perche' e' stata 
-
-### `stories/intervention-image-phpstan.md` — PHPStan zero — Intervention Image v4
-
-# PHPStan zero — Intervention Image v4
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/phpstan-cleanup-media-dev.md` — [DEV] PHPStan cleanup — Media
-
-# [DEV] PHPStan cleanup — Media
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
->>>>>>> .merge_file_cWmU29
 
 ### `structure.md` — Modulo Media
 
@@ -6458,7 +4986,6 @@ Il `TemporaryUploadPathGenerator` è una classe che gestisce la generazione dei 
 | `app/Filament/Resources/MediaResource/Widgets/ConvertWidget.php` | 2 |
 | `app/Models/TemporaryUpload.php` | 1 |
 
-<<<<<<< .merge_file_EOFEaC
 ### `tech-spec.md` — Technical Specification - Media Module
 
 # Technical Specification - Media Module
@@ -6482,8 +5009,6 @@ Technical implementation details for the Media module.
 - Laravel 12.x
 - Filament 5.x
 
-=======
->>>>>>> .merge_file_cWmU29
 ### `testing-guidelines.md` — Media Module - Testing Guidelines
 
 # Media Module - Testing Guidelines
@@ -6625,7 +5150,6 @@ Systematic error resolution for file upload, storage, processing, and permission
 
 # User Interface
 
-<<<<<<< .merge_file_EOFEaC
 ### `user-research-2.md` — Media Module - User Research
 
 # Media Module - User Research
@@ -6672,8 +5196,6 @@ Systematic error resolution for file upload, storage, processing, and permission
 
 ## Research Questions
 
-=======
->>>>>>> .merge_file_cWmU29
 ### `video-manager.md` — Versione HEAD
 
 https://github.com/amitavroy/MyVideoManager
@@ -6704,7 +5226,6 @@ ffmpeg -i input.mp4 -c:v libvpx-vp9 -preset ultrafast -b:v 1M -c:a libvorbis -th
 -threads 4: utilizza 4 thread per l'elaborazione, aumentando la velocità di conversione sfruttando il multi-threading.
 -speed 4: imposta la velocità del codec VP9 a 4, che è un valore elevato per
 
-<<<<<<< .merge_file_EOFEaC
 ### `wiki/concepts/composer-root-minimal-nwidart.md` — Media e composer root minimale
 
 
@@ -6841,8 +5362,6 @@ Stub **DRY** verso wiki modulo **Xot**. Policy: [docs-deduplication](../../../..
 
 → [second-brain-local-discipline.md](../../../../Xot/docs/wiki/concepts/second-brain-local-discipline.md)
 
-=======
->>>>>>> .merge_file_cWmU29
 ### `wiki/concepts/temporary-uploads-migration-consolidation.md` — TemporaryUpload: consolidated into a single create migration
 
 
@@ -6862,7 +5381,6 @@ Three migrations touched the `temporary_uploads` table:
   `$this->hasColumn()`), but as a **second, separate** "create" file for the same
   model — itself a violation 
 
-<<<<<<< .merge_file_EOFEaC
 ### `wiki/concepts/visual-testing-playwright-puppeteer.md` — Visual Testing con Playwright e Puppeteer — Modulo Media
 
 
@@ -7068,8 +5586,6 @@ Spesso durante `composer run go` o `php artisan optimize`.
 - Inventory generated from `rg -l "^(<<<<<<<|=======|>>>>>>>)"`.
 - Use this list as a volatile coordination map; re-open each file before editing because other agents may resolve items in parallel.
 
-=======
->>>>>>> .merge_file_cWmU29
 ### `wiki/troubleshooting/multibase-class-redeclare-runtime.md` — FatalError: Cannot redeclare class (path mix `base_*_fila5`)
 
 
@@ -7091,18 +5607,8 @@ Scenari comuni:
 
 - `composer` o `php` eseguiti da
 
-<<<<<<< .merge_file_EOFEaC
 ### `xml-to-srt-2.md` — Xml to srt — risorse esterne
 
-=======
-### `xml-to-srt.md` — Contenuto fuso da `xml-to-srt.md`
-
-https://github.com/mokhosh/laravel-xml2srt
----
-https://github.com/mokhosh/laravel-xml2srt
-
-## Contenuto fuso da `xml-to-srt.md`
->>>>>>> .merge_file_cWmU29
 
 # Xml to srt — risorse esterne
 
@@ -7113,15 +5619,12 @@ https://github.com/mokhosh/laravel-xml2srt
 
 - <https://github.com/mokhosh/laravel-xml2srt>
 
-<<<<<<< .merge_file_EOFEaC
 ### `xml-to-srt.md` — xml-to-srt
 
 https://github.com/mokhosh/laravel-xml2srt
 ---
 https://github.com/mokhosh/laravel-xml2srt
 
-=======
->>>>>>> .merge_file_cWmU29
 ### `youtube.md` — youtube
 
 https://github.com/mokhosh/laravel-youtube-api

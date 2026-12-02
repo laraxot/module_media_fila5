@@ -149,11 +149,7 @@ Related:
 ## Related Documentation
 
 - [Project Wiki Integration](../../docs/wiki/README.md)
-<<<<<<< .merge_file_WKCthu
 - [Project Wiki Agent Instructions](../../docs/wiki/agents-2.md)
-=======
-- [Project Wiki Agent Instructions](agents.md)
->>>>>>> .merge_file_qNU30R
 - [Module Documentation](../README.md)
 
 ---
@@ -311,25 +307,5 @@ Related:
 ## Related Documentation
 
 - [Project Wiki Integration](../../docs/wiki/README.md)
-<<<<<<< .merge_file_WKCthu
 - [Project Wiki Agent Instructions](../../docs/wiki/agents-2.md)
-=======
-- [Project Wiki Agent Instructions](agents.md)
-- [Module Documentation](../README.md)
----
-- [Module Documentation](../README.md)
-
-## Contenuto fuso da `agents.md`
-
-- [Project Wiki Integration](../../docs/wiki/README.md)
-- [Project Wiki Agent Instructions](agents.md)
-- [Module Documentation](../README.md)
-
-<!-- Merged from agents-2.md, which collided with this file on case-insensitive filesystems. -->
-
-- [Project Wiki Integration](../../docs/wiki/README.md)
-- [Project Wiki Agent Instructions](agents.md)
-- [Module Documentation](../README.md)
----
->>>>>>> .merge_file_qNU30R
 - [Module Documentation](../README.md)

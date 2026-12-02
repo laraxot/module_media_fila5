@@ -7,11 +7,7 @@ qmd: "digest ceiling 100 duplicate-methods"
 
 # Topic duplicate-methods
 
-<<<<<<< .merge_file_NPnCUS
 Sintesi automatica di 4 documenti (chiave `duplicate-methods`).
-=======
-Sintesi automatica di 3 documenti (chiave `duplicate-methods`).
->>>>>>> .merge_file_z754hP
 
 ## Analisi Metodi Duplicati - Modulo Media
 
@@ -50,7 +46,6 @@ Questo documento identifica i metodi duplicati nel modulo **Media** che potrebbe
 
 ## Report: Metodi con nome duplicato nei moduli e nei temi
 
-<<<<<<< .merge_file_NPnCUS
 _Fonte: `duplicate-methods-report-2.md`_
 
 # Report: Metodi con nome duplicato nei moduli e nei temi
@@ -86,8 +81,6 @@ Di seguito la classifica dei metodi più frequenti (solo quelli con più di una 
 
 ## Report: Metodi con nome duplicato nei moduli e nei temi
 
-=======
->>>>>>> .merge_file_z754hP
 _Fonte: `duplicate-methods-report.md`_
 
 # Report: Metodi con nome duplicato nei moduli e nei temi

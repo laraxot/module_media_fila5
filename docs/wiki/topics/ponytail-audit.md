@@ -45,11 +45,7 @@ _Fonte: `ponytail-audit.md`_
 # Ponytail-audit 2026-07-02: Media module findings
 
 Source: repo-wide ponytail-audit pattern (same pass as Xot and Notify module findings, see
-<<<<<<< .merge_file_ZMYhSt
 `Modules/Xot/docs/ponytail-audit-2.md` and `Modules/Notify/docs/ponytail-audit-2.md`).
-=======
-`Modules/Xot/docs/ponytail-audit-2026-07-02.md` and `Modules/Notify/docs/ponytail-audit-2026-07-02.md`).
->>>>>>> .merge_file_fTOM1z
 
 ## Finding
 

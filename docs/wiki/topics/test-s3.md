@@ -24,11 +24,7 @@ Verifica la raggiungibilità del bucket con `headBucket`. Codice: `app/Actions/D
 ## Output
 
 - Successo: `status=success`, `message` fisso, `details` con `Bucket` e `Region` (dalla config).
-<<<<<<< .merge_file_g7GuuO
 - `AwsException`: `status=error`, `message` = solo il codice AWS (non il prefisso usato dalle altre diagnostiche), `details` con `Error` e `Solution` (da `ResolveAwsS3ErrorSolutionAction`).
-=======
-- `AwsException`: `status=error`, `message` = solo il codice AWS (non il prefisso usato dalle altre diagnostiche), `details` con `Error` e `Solution` (da `GetAwsS3ErrorSolutionAction`).
->>>>>>> .merge_file_Z7SIzT
 
 ## Invarianti
 
@@ -96,11 +92,7 @@ Verifica il permesso di listare il bucket con `listObjectsV2` (`MaxKeys=1`). Cod
 ## Output
 
 - Successo: `status=success`, `details` con `ListObjects=OK` e `Bucket`.
-<<<<<<< .merge_file_g7GuuO
 - `AwsException`: `status=error`, `message` = `S3 permissions error: <codice>`, `Solution` da `ResolveAwsS3ErrorSolutionAction`.
-=======
-- `AwsException`: `status=error`, `message` = `S3 permissions error: <codice>`, `Solution` da `GetAwsS3ErrorSolutionAction`.
->>>>>>> .merge_file_Z7SIzT
 
 ## Invarianti
 

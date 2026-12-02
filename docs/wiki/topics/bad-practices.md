@@ -7,34 +7,11 @@ qmd: "digest ceiling 100 bad-practices"
 
 # Topic bad-practices
 
-<<<<<<< .merge_file_2Iv9GG
 Sintesi automatica di 5 documenti (chiave `bad-practices`).
 
 ## Bad Practices – Media Module
 
 _Fonte: `bad-practices-2.md`_
-=======
-Sintesi automatica di 3 documenti (chiave `bad-practices`).
-
-## Contenuto fuso da `bad-practices.md`
-
-_Fonte: `bad-practices.md`_
-
-```
-
-```
----
-title: "bad practices"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "bad practices"
-issues: []
-discussions: []
-
-## Contenuto fuso da `bad-practices.md`
->>>>>>> .merge_file_PAWTSO
 
 # Bad Practices – Media Module
 
@@ -50,7 +27,6 @@ discussions: []
 <img src="public/images/markers/default.svg">
 
 // ✅ CORRECT: SVG in standard location
-<<<<<<< .merge_file_2Iv9GG
 @svg('map-marker.svg')
 ---
 ```
@@ -83,26 +59,6 @@ _Fonte: `bmad/bad-practices.md`_
 ## Bad Practices – Media Module
 
 _Fonte: `wiki/bad-practices-2.md`_
-=======
-
-## bad-practices
-
-_Fonte: `bmad/bad-practices.md`_
-
-```
-
-```
-
-## Contenuto fuso da `bad-practices.md`
-
-_Fonte: `wiki/bad-practices.md`_
-
-```
-
-```
-
-## Contenuto fuso da `bad-practices.md`
->>>>>>> .merge_file_PAWTSO
 
 # Bad Practices – Media Module
 
@@ -120,7 +76,6 @@ _Fonte: `wiki/bad-practices.md`_
 // ✅ CORRECT: SVG in standard location
 @svg('map-marker.svg')
 ```
-<<<<<<< .merge_file_2Iv9GG
 
 ## bad-practices
 
@@ -129,5 +84,3 @@ _Fonte: `wiki/bad-practices.md`_
 ```
 
 ```
-=======
->>>>>>> .merge_file_PAWTSO
