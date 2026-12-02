@@ -7,7 +7,42 @@ qmd: "digest ceiling 100 conflict-resolution"
 
 # Topic conflict-resolution
 
-Sintesi automatica di 8 documenti (chiave `conflict-resolution`).
+Sintesi automatica di 10 documenti (chiave `conflict-resolution`).
+
+## Risoluzione Conflitti ConvertVideoByMediaConvertAction.php
+
+_Fonte: `conflict-resolution-convertvideobymediaconvertaction-2.md`_
+
+# Risoluzione Conflitti ConvertVideoByMediaConvertAction.php
+
+## Contesto del Conflitto
+**File**: `/var/www/html/ptvx/laravel/Modules/Media/app/Actions/Video/ConvertVideoByMediaConvertAction.php`
+**Linee**: 49-53
+**Tipo**: Conflitto di annotazione PHPStan
+
+## Descrizione del Conflitto
+Il conflitto riguarda l'annotazione PHPStan per sopprimere un warning relativo al metodo FFMpeg:
+
+### Versione HEAD
+```php
+// @phpstan-ignore method.notFound
+FFMpeg::fromDisk($data->disk)
+```
+
+### Versione Branch
+```php
+// @phpstan-ignore-next-line
+FFMpeg::fromDisk($data->disk)
+```
+
+## Analisi delle Differenze
+- **HEAD**: Usa `@phpstan-ignore method.notFound` (annotazione specifica per il tipo di errore)
+- **Branch**: Usa `@phpstan-ignore-next-line` (annotazione generica per tutta la linea)
+
+## Strategia di Risoluzione: Mantenere Versione HEAD
+
+### Motivazione
+1. **Precisione dell'annotazione**: `method.notFound` è più specifico e preciso del generico `next-line`
 
 ## Risoluzione Conflitti ConvertVideoByMediaConvertAction.php
 
@@ -113,6 +148,41 @@ Questo documento descrive la risoluzione dei conflitti nei file relativi all'int
 - Importazioni disordinate e duplicate
 - Incoerenza nella chiamata al metodo finale (`url()` vs `path()`)
 - Spaziatura inconsistente
+
+## Risoluzione Conflitto IconMediaColumn.php
+
+_Fonte: `conflict-resolution-iconmediacolumn-2.md`_
+
+# Risoluzione Conflitto IconMediaColumn.php
+
+## Problema Identificato
+
+Il file `Modules/Media/app/Filament/Tables/Columns/IconMediaColumn.php` presenta conflitti Git relativi a:
+
+1. **Linea 34-40**: Parametri del metodo action() - con/senza Request parameter
+2. **Linea 46-50**: Metodo di risposta - toInlineResponse() vs toResponse()
+
+## Analisi del Conflitto
+
+### Conflitto 1 (Linea 34-40) - Parametri Action Method
+
+```php
+                ->action(function ($record,\Illuminate\Http\Request $request) use ($attachment) {
+                    // @phpstan-ignore method.nonObject
+```
+
+**Problema**: Differenza nei parametri della closure - con/senza Request parameter
+
+### Conflitto 2 (Linea 46-50) - Metodo di Risposta
+
+```php
+                    return $media->toInlineResponse($request);
+                    //return $media->toResponse($request);
+```
+
+**Problema**: Differenza nel metodo di risposta utilizzato per servire il media
+
+## Soluzione Implementata ✅
 
 ## Risoluzione Conflitto IconMediaColumn.php
 

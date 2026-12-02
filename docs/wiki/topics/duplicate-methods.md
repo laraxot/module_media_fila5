@@ -7,7 +7,7 @@ qmd: "digest ceiling 100 duplicate-methods"
 
 # Topic duplicate-methods
 
-Sintesi automatica di 3 documenti (chiave `duplicate-methods`).
+Sintesi automatica di 4 documenti (chiave `duplicate-methods`).
 
 ## Analisi Metodi Duplicati - Modulo Media
 
@@ -43,6 +43,41 @@ Questo documento identifica i metodi duplicati nel modulo **Media** che potrebbe
 - `ConfigService::make` - [Modules/Xot/app/Services/ConfigService.php:39](Modules/Xot/app/Services/ConfigService.php) (Modulo: Xot)
 - `ModuleService::make` - [Modules/Xot/app/Services/ModuleService.php:42](Modules/Xot/app/Services/ModuleService.php) (Modulo: Xot)
 - `UrlService::make` - [Modules/Xot/app/Services/UrlService.php:37](Modules/Xot/app/Services/UrlService.php) (Modulo: Xot)
+
+## Report: Metodi con nome duplicato nei moduli e nei temi
+
+_Fonte: `duplicate-methods-report-2.md`_
+
+# Report: Metodi con nome duplicato nei moduli e nei temi
+
+## Introduzione
+Questo documento elenca i metodi PHP presenti nei sotto‑directory `laravel/Modules` e `laravel/Themes` che compaiono più di una volta nel codicebase.  
+L’analisi è stata effettuata mediante **grep** ricorsivo sui file `.php` e il conteggio delle occorrenze è mostrato per ciascun metodo.
+
+## Metodologia
+```bash
+grep -rhE "function\s+[a-zA-Z_][a-zA-Z0-9_]*\s*\(\)" laravel/Modules --include="*.php" | \
+  grep -oE "[a-zA-Z_][a-zA-Z0-9_]*\s*\(\)" | \
+  sed 's/($//' | \
+  sort | \
+  uniq -c | \
+  sort -rn
+```
+
+Il comando restituisce il numero di occorrenze di ogni firma di metodo (`function nome()`).  
+Sono stati considerati tutti i metodi pubblici, protetti e privati dichiarati all’interno dei file PHP dei moduli e dei temi.
+
+## Risultati
+Di seguito la classifica dei metodi più frequenti (solo quelli con più di una occorrenza).
+
+| Conteggio | Nome metodo |
+|---------|-------------|
+| 500 | `up` |
+| 467 | `definition` |
+| 463 | `execute` |
+| 320 | `down` |
+| 257 | `getFormSchema` |
+| 208 | `__construct` |
 
 ## Report: Metodi con nome duplicato nei moduli e nei temi
 
