@@ -7,7 +7,7 @@ module: Media
 status: active
 tags: [media, files, images, video, storage]
 created: 2026-09-14
-updated: 2026-10-07
+updated: 2026-11-26
 qmd: "media files images video ffmpeg storage cdn module documentation"
 issues:
   - "https://github.com/laraxot/module_media_fila5/issues/57"
