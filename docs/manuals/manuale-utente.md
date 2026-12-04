@@ -5,7 +5,7 @@ status: active
 screenshot: assets/front-office-home.png
 ---
 
-> Screenshot reale del front office FixCity, verificato il 23 novembre 2026. Per questo modulo è una superficie condivisa: il manuale non attribuisce al modulo una UI propria se non documentata dalle fonti.
+> Screenshot del front office condiviso, acquisito il 23 novembre 2026. È una superficie comune a più moduli: il manuale non attribuisce al modulo una UI propria se non documentata dalle fonti.
 
 ![Screenshot reale del front office](assets/front-office-home.png)
 
@@ -58,10 +58,10 @@ Filament.
 
 ## Link a codice/docs
 
-- [Architettura](architecture.md)
-- [Policy base](../app/Models/Policies/MediaBasePolicy.php)
-- [Policy media](../app/Models/Policies/MediaPolicy.php)
-- [Schema allegati](../app/Actions/GetAttachmentsSchemaAction.php)
-- [Salvataggio allegati](../app/Actions/SaveAttachmentsAction.php)
-- [Impostazioni](../app/Filament/Pages/SettingPage.php)
+- [Architettura](../architecture.md)
+- [Policy base](../../app/Models/Policies/MediaBasePolicy.php)
+- [Policy media](../../app/Models/Policies/MediaPolicy.php)
+- [Schema allegati](../../app/Actions/GetAttachmentsSchemaAction.php)
+- [Salvataggio allegati](../../app/Actions/SaveAttachmentsAction.php)
+- [Impostazioni](../../app/Filament/Pages/SettingPage.php)
 
