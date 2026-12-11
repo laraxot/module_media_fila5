@@ -18,7 +18,7 @@ use Webmozart\Assert\Assert;
  * Estende XotBaseEntry (mai l'Entry di Filament): la vista `media::filament.infolists.video-entry` si ricava dalla
  * classe, qui non si dichiara `$view` (ADR Xot 0050).
  *
- * @see \Modules\Xot\Filament\Traits\ResolvesViewByClass
+ * @see \Modules\Xot\Filament\Traits\GetViewByClass
  */
 class VideoEntry extends XotBaseEntry
 {

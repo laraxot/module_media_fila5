@@ -120,9 +120,7 @@ Pest scrive sul DB: usare il runner `bashscripts/tools/pest-scratch-db.sh`.
 
 ## Backlog contract
 
-- Nessuna Action di `app/Actions` e' senza contratto, tranne due file doppioni da eliminare (non sono contratti da scrivere):
-  `app/Actions/Ffmpeg/ResolveMediaExporterAction.php` e `app/Actions/Diagnostic/Aws/ResolveAwsS3ErrorSolutionAction.php`, senza chiamanti e
-  copie delle classi `Get*` (vietato `Resolve*Action` da [ADR Xot 0016](../../../Xot/docs/adr/0016-action-names-get-not-resolve.md)).
+- Nessuna Action di `app/Actions` e' senza contratto. I due doppioni `Resolve*` (`ResolveMediaExporterAction`, `ResolveAwsS3ErrorSolutionAction`, copie senza chiamanti delle classi `Get*`) sono stati rimossi il 2026-12-11 (issue #320; [ADR Xot 0016](../../../Xot/docs/adr/0016-action-names-get-not-resolve.md)).
 - Le due interfacce di `app/Contracts` hanno il contratto [path-generator](path-generator.md); la proposta e' eliminarle (nessun uso).
 
 ## Backlog test

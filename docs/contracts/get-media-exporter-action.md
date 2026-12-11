@@ -13,7 +13,7 @@ qmd: "ResolveMediaExporterAction FFmpeg MediaExporter normalizza catena fluent e
 
 Verifica che il valore prodotto da una catena fluent FFmpeg sia un `MediaExporter` e lo restituisce invariato. Codice: `app/Actions/Ffmpeg/GetMediaExporterAction.php:11-35`.
 
-Era `ResolveMediaExporterAction`: rinominata in `Get*` dall'[ADR Xot 0016](../../../Xot/docs/adr/0016-action-names-get-not-resolve.md); gli ID `RESOLVE-*` restano invariati (ID stabili). Il vecchio file `Ffmpeg/ResolveMediaExporterAction.php` e' un doppione senza chiamanti, da eliminare.
+Era `ResolveMediaExporterAction`: rinominata in `Get*` dall'[ADR Xot 0016](../../../Xot/docs/adr/0016-action-names-get-not-resolve.md); gli ID `RESOLVE-*` restano invariati (ID stabili). Il vecchio file `Ffmpeg/ResolveMediaExporterAction.php` era un doppione senza chiamanti ed e' stato rimosso il 2026-12-11 (issue #320).
 
 ## Input
 

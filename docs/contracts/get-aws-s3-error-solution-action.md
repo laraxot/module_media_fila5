@@ -13,7 +13,7 @@ qmd: "ResolveAwsS3ErrorSolutionAction codice errore AWS S3 soluzione suggerita d
 
 Traduce un codice di errore AWS S3 in un suggerimento testuale. Codice: `app/Actions/Diagnostic/Aws/GetAwsS3ErrorSolutionAction.php:9-34`.
 
-Era `ResolveAwsS3ErrorSolutionAction`: rinominata in `Get*` dall'[ADR Xot 0016](../../../Xot/docs/adr/0016-action-names-get-not-resolve.md); gli ID `RESOLVE-*` restano invariati (ID stabili). Il vecchio file `Diagnostic/Aws/ResolveAwsS3ErrorSolutionAction.php` e' un doppione senza chiamanti, da eliminare.
+Era `ResolveAwsS3ErrorSolutionAction`: rinominata in `Get*` dall'[ADR Xot 0016](../../../Xot/docs/adr/0016-action-names-get-not-resolve.md); gli ID `RESOLVE-*` restano invariati (ID stabili). Il vecchio file `Diagnostic/Aws/ResolveAwsS3ErrorSolutionAction.php` era un doppione senza chiamanti ed e' stato rimosso il 2026-12-11 (issue #320).
 
 ## Input
 
