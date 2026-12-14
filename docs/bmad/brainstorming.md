@@ -52,9 +52,9 @@ related:
 | Duplicazione tra Form/Table | `app/Filament/Resources/MediaResource/Tables/MediaTable.php` vs `MediasTable.php` |
 | Contratti impliciti Eloquent | `app/Models/Media.php` relazioni via `@property` |
 | Drift docs / codice / stories | `docs/bmad/stories/` multipli |
-| WIP concorrente e marker merge | `stories/git-status-fleet-merge-markers-media.story.md` |
+| WIP concorrente e marker merge | `stories/0025-git-status-fleet-merge-markers-media.story.md` |
 | Directory duplicate (`app/conversions` vs `app/Conversions`) | `app/conversions/`, `app/Conversions/` |
-| Directory duplicate (`tests/unit` vs `tests/Unit`) | `tests/unit/`, `tests/Unit/` (story [16-4](../stories/16-4-media-case-variant-consolidation.md)) |
+| Directory duplicate (`tests/unit` vs `tests/Unit`) | `tests/unit/`, `tests/Unit/` (story [16-4](../stories/0030-4-media-case-variant-consolidation.md)) |
 
 ## Elementi non approvati (scartati o fuori scope)
 

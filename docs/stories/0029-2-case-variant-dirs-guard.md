@@ -133,6 +133,6 @@ Il numero non e' scritto perche' non esiste ancora: `gh` non e' autenticato in q
 
 ```bash
 gh issue create --repo laraxot/module_media_fila5 \
-  --title "STORY-162 — Guard sulle directory case-variant e bonifica Media/tests" --body-file 16-2-case-variant-dirs-guard.md
+  --title "STORY-162 — Guard sulle directory case-variant e bonifica Media/tests" --body-file 0029-2-case-variant-dirs-guard.md
 gh api repos/laraxot/module_media_fila5/discussions -f title="STORY-162 — Guard sulle directory case-variant e bonifica Media/tests" -f body="vedi la story"
 ```

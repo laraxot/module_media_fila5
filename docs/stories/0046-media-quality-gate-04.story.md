@@ -18,8 +18,8 @@ created_at: '2026-09-04'
 updated_at: '2026-09-04'
 tags: [bmad, story, quality-gate, phpmd, phpstan, pest, media]
 related:
-  - ./media-services-to-actions.story.md
-  - ./media-mixed-type-reduction.story.md
+  - ./0048-media-services-to-actions.story.md
+  - ./0042-media-mixed-type-reduction.story.md
   - ../coverage.md
   - ../../../../docs/chat/xot-blade-component-bootstrap-crash-wip.md
 ---

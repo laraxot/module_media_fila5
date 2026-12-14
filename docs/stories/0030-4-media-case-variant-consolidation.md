@@ -26,7 +26,7 @@ tags: [bmad, story, psr4, no-case-variations, media, pest]
 related:
   - ../../../../../docs/planning-artifacts/architecture/architecture-phpstan-typesafety-gate.md
   - ../../../../../docs/planning-artifacts/epics/epic-16-phpstan-typesafety-gate.md
-  - ../../../../../docs/stories/16-2-case-variant-dirs-guard.md
+  - ../../../../../docs/stories/0029-2-case-variant-dirs-guard.md
 github:
   repository: https://github.com/laraxot/module_media_fila5
   issues: https://github.com/laraxot/module_media_fila5/issues
@@ -119,6 +119,6 @@ Il numero non e' scritto perche' non esiste ancora: `gh` non e' autenticato in q
 
 ```bash
 gh issue create --repo laraxot/module_media_fila5 \
-  --title "STORY-164 — Consolidamento delle coppie case-variant nel modulo Media" --body-file 16-4-media-case-variant-consolidation.md
+  --title "STORY-164 — Consolidamento delle coppie case-variant nel modulo Media" --body-file 0030-4-media-case-variant-consolidation.md
 gh api repos/laraxot/module_media_fila5/discussions -f title="STORY-164 — Consolidamento delle coppie case-variant nel modulo Media" -f body="vedi la story"
 ```

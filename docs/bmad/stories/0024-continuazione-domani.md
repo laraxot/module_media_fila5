@@ -7,7 +7,7 @@ bmad_version: v3.30.1
 updated_at: '2026-09-22'
 status: in-progress
 related:
-  - ./readme-changelog-conflict-markers.story.md
+  - ./0020-readme-changelog-conflict-markers.story.md
   - ./cleanup-media-2026-09-22.story.md
   - ../../../Xot/docs/bmad/stories/cleanup-all-modules.story.md
 ---
@@ -24,13 +24,13 @@ related:
   Riverificato ora con grep ricorsivo su tutta l'albero (esclusi
   vendor/node_modules/graphify-out): **0 marker residui** (`<<<<<<<`,
   `=======`, `>>>>>>>`) in tutto il modulo.
-- `docs/bmad/stories/readme-changelog-conflict-markers.story.md` ha ancora
+- `docs/bmad/stories/0020-readme-changelog-conflict-markers.story.md` ha ancora
   `status: review` ma il lavoro descritto è **verificato applicato**:
   `README.md` ha il frontmatter `id: module-media-readme` (lato scelto),
   `CHANGELOG.md` ha le entry `0.1.0-dev.1`/`0.1.0-dev.2` pulite, `.gitignore:191`
   contiene `graphify-out/`. Story da marcare `done` da chi la possiede
   (non toccata qui, non è tra i file assegnati).
-- `git status --short`: pulito, solo `docs/bmad/stories/continuazione-domani.md`
+- `git status --short`: pulito, solo `docs/bmad/stories/0020-continuazione-domani.md`
   non tracciato (questo file). Nessun lock attivo in
   `docs/bmad/stories/*.lock`.
 
@@ -74,7 +74,7 @@ ripulito. Nessuna story BMAD copre questo file.
 2. **Duplicato SubtitleService** — stabilire quale namespace è quello
    corrente (`Actions/Stream` sembra il pattern QueueableAction più recente
    vista `f4a106a9`), eliminare l'altro e il `.bak` tracciato.
-3. **readme-changelog-conflict-markers.story.md** — chi la possiede la marchi
+3. **0020-readme-changelog-conflict-markers.story.md** — chi la possiede la marchi
    `done` (lavoro già verificato sopra), non riaprire l'analisi.
 4. **cleanup-media-2026-09-22.story.md** — valutare se chiuderla (mai
    eseguita) o trasformarla in una story reale con task concreti.

@@ -16,11 +16,11 @@ created: 2026-10-07
 updated: 2026-10-07
 tags: [bmad, story, merge-conflict, phpstan, quality-gate, media, docs]
 related:
-  - ./01.Media-phpstan-fix.story.md
+  - ./0025-media-phpstan-fix.story.md
   - ./2026-10-06-phpstan-cleanup-media.story.md
   - ./2026-10-06-phpstan-cleanup-media.dev.md
-  - ./16-4-media-case-variant-consolidation.md
-  - ./media-services-to-actions.story.md
+  - ./0030-4-media-case-variant-consolidation.md
+  - ./0048-media-services-to-actions.story.md
   - ./media-docs-conflict-marker-cleanup-2026-09-22.story.md
 ---
 
@@ -145,14 +145,14 @@ altri file cambiavano). Ordinati per priorita'.
    `app/Services/SubtitleService.php` e `app/Actions/Stream/SubtitleService.php`. La
    prima viola la regola no-services. Consolidare in un'unica Action e aggiornare
    `tests/Unit/MediaHighestMissCoverageTest.php` (referenzia la classe). Vedi
-   [media-services-to-actions](./media-services-to-actions.story.md).
+   [media-services-to-actions](./0048-media-services-to-actions.story.md).
 4. **`MediasTable` accanto a `MediaTable`** (verificato):
    `app/Filament/Resources/MediaResource/Tables/MediasTable.php` non e' referenziata
    dall'app (`getTableClass` risolve `MediaTable` perche' `Str::plural('Media')` e'
    `Media`), ma e' importata da `tests/Unit/MediaFilamentAndActionsTest.php`. Rimuovere
    o unire con `MediaTable` aggiornando il test.
 5. **Directory case-variant residue** (verificato, aggiorna la story
-   [16-4](./16-4-media-case-variant-consolidation.md)): nel working tree `tests/unit` e
+   [16-4](./0030-4-media-case-variant-consolidation.md)): nel working tree `tests/unit` e
    `tests/feature` (minuscolo) risultano rimosse (cancellazioni non ancora committate),
    restano `tests/filament` vs `tests/Filament` (con `MediaConvertResourceTest.php` vs
    `mediaconvertresourcetest.php` in entrambe) e `app/conversions` vs `app/Conversions`.
