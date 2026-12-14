@@ -39,7 +39,7 @@ _Fonte: `00-index.md`_
 
 ## 🧪 **Qualità e Sviluppo**
 - ✅ **[PHPStan Level 10](./phpstan-level10-fixes.md)** - Report di conformità totale.
-- ✅ **[PHPStan Intervention Image v4](./stories/intervention-image-phpstan.md)** - `class.notFound` su Merge/Strip EXIF.
+- ✅ **[PHPStan Intervention Image v4](./stories/0059-intervention-image-phpstan.md)** - `class.notFound` su Merge/Strip EXIF.
 - 🔬 **[Testing Guidelines](./testing.md)** - Strategie per testare uploa
 
 ## Indice BMAD — Media
@@ -57,7 +57,7 @@ _Fonte: `bmad/00-index.md`_
 - [Brainstorming](./brainstorming.md)
 - [Piano di miglioramento](./piano-miglioramento.md)
 - [ECC audit](../ecc/media-ecc-audit.md)
-- [Story audit modulo](./stories/module-bmad-audit.story.md)
+- [Story audit modulo](./stories/0031-module-bmad-audit.story.md)
 - [ECC](../ecc/00-index.md)
 - [Purpose root](../purpose.md)
 

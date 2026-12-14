@@ -10,7 +10,7 @@ decision-makers: [Media]
 related:
   - ../../app/Filament/Forms/Components/CameraPhotoUpload.php
   - ../../resources/js/camera-image.js
-  - ../stories/media-mobile-camera-upload.story.md
+  - ../stories/0053-media-mobile-camera-upload.story.md
 qmd: "camera photo browser resize opt foto"
 ---
 
@@ -20,7 +20,7 @@ qmd: "camera photo browser resize opt foto"
 
 - Una foto da telefono pesa 3-10 MB; il server di riferimento accetta 2 MB per richiesta (nginx e PHP): HTTP 413 su
   `/livewire/upload-file` prima che PHP veda il file.
-- Misura (story `../stories/media-mobile-camera-upload.story.md`, `file-upload.js` di Filament 5.10): foto 4000x3000 da
+- Misura (story `../stories/0053-media-mobile-camera-upload.story.md`, `file-upload.js` di Filament 5.10): foto 4000x3000 da
   9,9 MB ridotta a 2048 px = 1,84 MB, a 1920 px = 1,51 MB.
 - Applicare il resize di FilePond a ogni campo (`FileUpload::configureUsing`) e' stato misurato: riscrive gli SVG, appiattisce
   le GIF animate in PNG, ingrassa i PNG piccoli.

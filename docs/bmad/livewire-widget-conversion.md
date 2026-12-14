@@ -12,13 +12,13 @@ issues: []
 discussions: []
 related:
   - ./livewire-inventory.md
-  - ../stories/12.1.media-clip-not-widget.story.md
+  - ../stories/0028-media-clip-not-widget.story.md
 ---
 
 # Media — Livewire → widget Filament (documento superato)
 
 **Canone:** [livewire-inventory.md](./livewire-inventory.md). Il verdetto è
-nella story [`12.1.media-clip-not-widget.story.md`](../stories/12.1.media-clip-not-widget.story.md).
+nella story [`0028-media-clip-not-widget.story.md`](../stories/0028-media-clip-not-widget.story.md).
 
 ## Cosa proponeva questo documento
 

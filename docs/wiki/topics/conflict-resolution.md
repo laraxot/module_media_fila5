@@ -339,6 +339,6 @@ _Fonte: `conflict-resolution.md`_
 
 ## Marcatori di conflitto nel codice dopo il sync del 24/11/2026
 
-`merge_remote_repo_2.sh` ha committato marcatori in tre Action del modulo. Storia: `stories/16.6.media-sync-marker-repair.story.md`.
+`merge_remote_repo_2.sh` ha committato marcatori in tre Action del modulo. Storia: `stories/0058-media-sync-marker-repair.story.md`.
 
 | File | A cosa serve | Risoluzione |

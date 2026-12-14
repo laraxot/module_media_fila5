@@ -9,7 +9,7 @@ module: Media
 tags: [bmad, services, queueable-actions, no-services-rule, subtitle, video-stream, cleanup]
 qmd: "media VideoStream SubtitleService residui StreamVideoAction ParseSubtitleXmlAction ConvertSrtToVttAction exit queueable"
 related:
-  - ./media-services-to-actions.story.md
+  - ./0048-media-services-to-actions.story.md
   - ../../../../bmad-output/epic-code-standards-services-mixed-const.md
   - ../../../../bashscripts/ai/wiki/rules/no-services-rule.md
 ---
@@ -23,7 +23,7 @@ con tutti i chiamanti aggiornati (epic `bmad-output/epic-code-standards-services
 
 ## Analisi (lo scopo, non il messaggio)
 
-La story di settembre [`media-services-to-actions`](./media-services-to-actions.story.md) aveva gia' mappato
+La story di settembre [`media-services-to-actions`](./0048-media-services-to-actions.story.md) aveva gia' mappato
 `VideoStream` e `SubtitleService` sulle Action e cancellato i residui. I file sono ricomparsi (commit `d16b681c`,
 2026-10-06) e `Actions/Stream/SubtitleService.php` e' di nuovo una copia identica di `Services/SubtitleService.php`
 (`diff`: differisce solo la riga `namespace`). Nessuna delle due e' una Action: niente `QueueableAction`, niente `execute()`.
