@@ -28,10 +28,6 @@ class ConvertWidget extends XotBaseWidget
 
     public float $rate = 0.0;
 
-<<<<<<< HEAD
-    protected static string $resource = MediaResource::class;
-
-=======
     protected string $view = 'media::filament.widgets.convert';
 
     protected static string $resource = MediaResource::class;
@@ -43,7 +39,6 @@ class ConvertWidget extends XotBaseWidget
         parent::__construct();
     }
 
->>>>>>> laraxot/dev
     public function getFormSchema(): array
     {
         return [];

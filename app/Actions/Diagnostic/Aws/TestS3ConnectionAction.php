@@ -43,11 +43,7 @@ class TestS3ConnectionAction
                 'message' => $errorCode,
                 'details' => [
                     'Error' => $exception->getMessage(),
-<<<<<<< HEAD
                     'Solution' => app(GetAwsS3ErrorSolutionAction::class)->execute($errorCode),
-=======
-                    'Solution' => app(ResolveAwsS3ErrorSolutionAction::class)->execute($errorCode),
->>>>>>> laraxot/dev
                 ],
             ];
         }

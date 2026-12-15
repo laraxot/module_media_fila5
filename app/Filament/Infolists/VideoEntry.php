@@ -5,16 +5,11 @@ declare(strict_types=1);
 namespace Modules\Media\Filament\Infolists;
 
 use Closure;
-<<<<<<< HEAD
-=======
-use Filament\Infolists\Components\Entry;
->>>>>>> laraxot/dev
 use Illuminate\Contracts\Filesystem\Filesystem;
 use Illuminate\Filesystem\FilesystemAdapter;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\View\ComponentAttributeBag;
 use League\Flysystem\UnableToCheckFileExistence;
-<<<<<<< HEAD
 use Modules\Xot\Filament\Infolists\Components\XotBaseEntry;
 use Throwable;
 use Webmozart\Assert\Assert;
@@ -27,15 +22,6 @@ use Webmozart\Assert\Assert;
  */
 class VideoEntry extends XotBaseEntry
 {
-=======
-use Throwable;
-use Webmozart\Assert\Assert;
-
-class VideoEntry extends Entry
-{
-    protected string $view = 'media::filament.infolists.video-entry';
-
->>>>>>> laraxot/dev
     protected string|Closure|null $disk = null;
 
     protected int|string|Closure|null $height = null;
