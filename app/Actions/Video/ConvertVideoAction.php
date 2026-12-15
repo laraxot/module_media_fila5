@@ -9,7 +9,11 @@ declare(strict_types=1);
 namespace Modules\Media\Actions\Video;
 
 use FFMpeg\Format\Video\X264;
+<<<<<<< HEAD
 use Modules\Media\Actions\Ffmpeg\GetMediaExporterAction;
+=======
+use Modules\Media\Actions\Ffmpeg\ResolveMediaExporterAction;
+>>>>>>> laraxot/dev
 use Modules\Media\Actions\Storage\GetFilesystemAdapterAction;
 use ProtoneMedia\LaravelFFMpeg\Support\FFMpeg;
 use Spatie\QueueableAction\QueueableAction;
@@ -37,7 +41,11 @@ class ConvertVideoAction
         $format = new X264;
         $format->setKiloBitrate(1000);
 
+<<<<<<< HEAD
         $formattedMedia = app(GetMediaExporterAction::class)->execute(
+=======
+        $formattedMedia = app(ResolveMediaExporterAction::class)->execute(
+>>>>>>> laraxot/dev
             $exportedMedia->toDisk($disk_mp4)
         )->inFormat($format);
         $formattedMedia->save($file_new);

@@ -43,7 +43,11 @@ class TestS3PermissionsAction
                 'message' => 'S3 permissions error: '.$errorCode,
                 'details' => [
                     'Error' => $exception->getMessage(),
+<<<<<<< HEAD
                     'Solution' => app(GetAwsS3ErrorSolutionAction::class)->execute($errorCode),
+=======
+                    'Solution' => app(ResolveAwsS3ErrorSolutionAction::class)->execute($errorCode),
+>>>>>>> laraxot/dev
                 ],
             ];
         }

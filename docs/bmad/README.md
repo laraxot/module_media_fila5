@@ -1,4 +1,5 @@
 ---
+<<<<<<< HEAD
 title: "Media — Documentazione BMAD"
 type: note
 tags: [documentation, bmad, media, storage]
@@ -10,10 +11,19 @@ domain: media-module
 status: active
 version: 1.0.0
 qmd: "Media BMAD docs readme punto di ingresso architettura scopo dipendenze"
+=======
+title: "README"
+type: note
+tags: [documentation]
+created: 2026-10-06
+updated: 2026-10-06
+qmd: "README"
+>>>>>>> laraxot/dev
 issues: []
 discussions: []
 ---
 
+<<<<<<< HEAD
 # Media — documentazione BMAD
 
 Questa cartella contiene la documentazione con metodo BMAD del modulo Media:
@@ -63,3 +73,8 @@ dettagli in [architecture.md](./architecture.md#affermazioni-delle-versioni-prec
   radice del repository.
 
 Per i dettagli architetturali, **[architecture.md](./architecture.md)**.
+=======
+# Media bmad docs
+
+This folder contains BMAD method documentation for the Media module.
+>>>>>>> laraxot/dev
