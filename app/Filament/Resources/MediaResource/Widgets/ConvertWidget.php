@@ -28,16 +28,7 @@ class ConvertWidget extends XotBaseWidget
 
     public float $rate = 0.0;
 
-    protected string $view = 'media::filament.widgets.convert';
-
     protected static string $resource = MediaResource::class;
-
-    public function __construct()
-    {
-        $this->view = 'media::filament.widgets.convert';
-
-        parent::__construct();
-    }
 
     public function getFormSchema(): array
     {
