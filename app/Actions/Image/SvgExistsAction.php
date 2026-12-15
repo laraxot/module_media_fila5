@@ -5,15 +5,22 @@ declare(strict_types=1);
 namespace Modules\Media\Actions\Image;
 
 use Modules\UI\Actions\Icon\GetAllIconsAction;
+use Spatie\QueueableAction\QueueableAction;
 use Webmozart\Assert\Assert;
 
 /**
  * Verifica l'esistenza di un SVG registrato utilizzando BladeUI Icons.
  *
  * @method bool execute(string $svgName)
+ *
+ * @see docs/contracts/svg-exists-action.md
+ *
+ * @contract docs/contracts/svg-exists-action.md
  */
 class SvgExistsAction
 {
+    use QueueableAction;
+
     /**
      * Verifica se l'SVG esiste nei set di icone registrati.
      *
@@ -22,11 +29,7 @@ class SvgExistsAction
      */
     public function execute(string $svgName): bool
     {
-<<<<<<< HEAD
-       if ($svgName === '') {
-=======
-        if ($svgName === '') {
->>>>>>> laraxot/dev
+        if (empty($svgName)) {
             return false;
         }
 

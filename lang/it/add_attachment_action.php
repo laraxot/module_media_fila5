@@ -7,7 +7,6 @@ return [
     'label' => 'Carica allegato',
     'fields' => [
         'file' => [
-            'label' => 'file',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -39,13 +38,9 @@ return [
             'name' => 'General',
             'description' => 'General Settings',
         ],
-        'label' => 'Add Attachment Action',
+        'label' => 'Carica allegato',
         'sort' => 1,
-<<<<<<< HEAD
-       'icon' => 'heroicon-o-rectangle-stack',
-=======
-        'icon' => 'heroicon-o-rectangle-stack',
->>>>>>> laraxot/dev
+        'icon' => 'heroicon-o-collection',
     ],
     'actions' => [
         'create' => [

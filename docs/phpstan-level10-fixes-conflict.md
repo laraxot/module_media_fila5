@@ -1,13 +1,10 @@
 ---
 title: "Correzioni PHPStan Livello 10 - Modulo Media"
-module: "Media"
-type: concept
-tags: [phpstan, level10, fixes, conflict]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "phpstan level10 fixes conflict"
-related:
-  - "./webm.md"
+type: note
+status: draft
+updated: 2026-10-07
+tags: [docs, media]
+qmd: "correzioni phpstan livello 10 - modulo media media"
 ---
 # Correzioni PHPStan Livello 10 - Modulo Media
 

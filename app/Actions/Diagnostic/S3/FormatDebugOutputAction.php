@@ -4,11 +4,15 @@ declare(strict_types=1);
 
 namespace Modules\Media\Actions\Diagnostic\S3;
 
-use Modules\Xot\Actions\Cast\SafeStringCastAction;
 use Spatie\QueueableAction\QueueableAction;
 
 use function Safe\json_encode;
 
+/**
+ * @see docs/contracts/format-debug-output-action.md
+ *
+ * @contract docs/contracts/format-debug-output-action.md
+ */
 class FormatDebugOutputAction
 {
     use QueueableAction;
@@ -43,8 +47,8 @@ class FormatDebugOutputAction
         }
 
         $lines = [
-            '=== '.SafeStringCastAction::cast($result['title']).' ===',
-            'Status: '.SafeStringCastAction::cast($result['status']),
+            '=== '.$this->stringifyValue($result['title']).' ===',
+            'Status: '.$this->stringifyValue($result['status']),
             '',
         ];
 
@@ -73,12 +77,32 @@ class FormatDebugOutputAction
         return $lines;
     }
 
+    /**
+     * `mixed $value` voluto: i valori di debug sono eterogenei (scalari, array, oggetti).
+     */
     private function formatDataLine(string $key, mixed $value): string
     {
         if (is_array($value)) {
             return $key.': '.json_encode($value, JSON_PRETTY_PRINT);
         }
 
-        return $key.': '.SafeStringCastAction::cast($value);
+        return $key.': '.$this->stringifyValue($value);
+    }
+
+    private function stringifyValue(mixed $value): string
+    {
+        if (is_string($value)) {
+            return $value;
+        }
+
+        if (is_int($value) || is_float($value) || is_bool($value)) {
+            return (string) $value;
+        }
+
+        if ($value instanceof \Stringable) {
+            return (string) $value;
+        }
+
+        return '';
     }
 }

@@ -7,7 +7,6 @@ namespace Modules\Media\Rules;
 use Closure;
 use Illuminate\Contracts\Validation\ValidationRule;
 use Illuminate\Http\UploadedFile;
-use Illuminate\Translation\PotentiallyTranslatedString;
 
 use function in_array;
 
@@ -17,53 +16,59 @@ class FileExtensionRule implements ValidationRule
     protected array $validExtensions = [];
 
     /**
-     * @param  list<string>  $validExtensions
+     * @param  array<int, string>  $validExtensions
      */
     public function __construct(array $validExtensions = [])
     {
         $this->validExtensions = array_values(array_map(
-            /**
-             * @return lowercase-string
-             */
-            static fn (string $ext): string => mb_strtolower($ext),
-            $validExtensions
+            static fn (string $extension): string => mb_strtolower($extension),
+            $validExtensions,
         ));
     }
 
     /**
-     * Run the validation rule.
-     *
-     * @param  string  $attribute  The attribute being validated (not used in this rule)
-     * @param  mixed  $value  The uploaded file to validate
-     * @param  Closure(string, ?string=): PotentiallyTranslatedString  $fail
+     * `mixed $value` imposto da `Illuminate\Contracts\Validation\ValidationRule` (LSP).
      */
     public function validate(string $attribute, mixed $value, Closure $fail): void
     {
-        if (! $value instanceof UploadedFile) {
-            $fail($this->message());
-
+        if ($this->passes($attribute, $value)) {
             return;
         }
 
-        if (! in_array(mb_strtolower($value->getClientOriginalExtension()), $this->validExtensions, true)) {
-            $fail($this->message());
-        }
+        $fail($this->message());
     }
 
     /**
-     * Messaggio di errore, con l'elenco delle estensioni ammesse.
-     *
-     * `trans()` dichiara `array|string`: restituisce un array solo quando la chiave
-     * punta a un gruppo di traduzioni. Qui la chiave e' una stringa singola, quindi
-     * l'array e' una lang file rotta e il fallback e' la chiave, non stringa vuota:
-     * un messaggio vuoto passerebbe la validazione senza dire niente all'utente.
+     * @param  string  $attribute  The attribute being validated (not used in this rule)
+     * @param  mixed  $value  The uploaded file to validate
      */
+    public function passes(string $attribute, mixed $value): bool
+    {
+        if (! $value instanceof UploadedFile) {
+            return false;
+        }
+
+        return in_array(mb_strtolower($value->getClientOriginalExtension()), $this->validExtensions, strict: true);
+    }
+
     public function message(): string
     {
         $message = trans('media::validation.mime', [
             'mimes' => implode(', ', $this->validExtensions),
         ]);
 
-        return is_string($message) ? $message : 'media::validation.mime';
+        if (is_string($message)) {
+            return $message;
+        }
+
+        if (is_array($message)) {
+            foreach ($message as $translation) {
+                if (is_string($translation)) {
+                    return $translation;
+                }
+            }
+        }
+
+        return 'The file extension is not allowed.';
     }
 }

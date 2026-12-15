@@ -1,4 +1,19 @@
 ---
+title: " competitors"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: " competitors"
+issues: []
+discussions: []
+module: theme
+topic: _competitors
+canonical: ../../../../Themes/docs/shared-components/.gitkeep-Modules
+---
+# _competitors
+
+See canonical documentation: ../../../../Themes/docs/shared-components/.gitkeep-Modules
 title: "_competitors"
 module: "Media"
 type: concept

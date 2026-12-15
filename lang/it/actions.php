@@ -6,8 +6,6 @@ return [
     'add_attachment' => [
         'title' => 'Allegati',
         'label' => 'Carica allegato',
-        'fields' => [
-        ],
     ],
     'label' => 'Actions',
     'plural_label' => 'Actions (Plurale)',
@@ -20,11 +18,7 @@ return [
         ],
         'label' => 'Actions',
         'sort' => 1,
-<<<<<<< HEAD
-       'icon' => 'heroicon-o-rectangle-stack',
-=======
-        'icon' => 'heroicon-o-rectangle-stack',
->>>>>>> laraxot/dev
+        'icon' => 'heroicon-o-collection',
     ],
     'fields' => [
         'id' => [

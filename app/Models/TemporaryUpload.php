@@ -11,6 +11,7 @@ use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\MassPrunable;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Carbon;
+use InvalidArgumentException;
 use Modules\Media\Database\Factories\TemporaryUploadFactory;
 use Modules\Media\Exceptions\CouldNotAddUpload;
 use Modules\Media\Exceptions\TemporaryUploadDoesNotBelongToCurrentSession;
@@ -27,24 +28,17 @@ use Webmozart\Assert\Assert;
 /**
  * Modules\Media\Models\TemporaryUpload.
  *
-<<<<<<< HEAD
-* @property string $id
-=======
- * @property string $id
->>>>>>> laraxot/dev
+ * @property int $id
  * @property string $session_id
  * @property Carbon|null $created_at
  * @property Carbon|null $updated_at
  * @property MediaCollection<int, Media> $media
  * @property int|null $media_count
  *
- * @method static Builder<static>|TemporaryUpload newModelQuery()
- * @method static Builder<static>|TemporaryUpload newQuery()
- * @method static Builder<static>|TemporaryUpload query()
- * @method static Builder<static>|TemporaryUpload whereCreatedAt($value)
- * @method static Builder<static>|TemporaryUpload whereId($value)
- * @method static Builder<static>|TemporaryUpload whereSessionId($value)
- * @method static Builder<static>|TemporaryUpload whereUpdatedAt($value)
+ * @method static \Modules\Media\Database\Factories\TemporaryUploadFactory factory($count = null, $state = [])
+ * @method static Builder<static> newModelQuery()
+ * @method static Builder<static> newQuery()
+ * @method static Builder<static> query()
  *
  * @property string|null $updated_by
  * @property string|null $created_by
@@ -66,28 +60,31 @@ use Webmozart\Assert\Assert;
  * @property string|null $mime_type
  * @property string $status
  *
- * @method static Builder<static>|TemporaryUpload whereFileName($value)
- * @method static Builder<static>|TemporaryUpload whereFileSize($value)
- * @method static Builder<static>|TemporaryUpload whereMimeType($value)
- * @method static Builder<static>|TemporaryUpload whereStatus($value)
- * @method static Builder<static>|TemporaryUpload whereUserId($value)
- *
- * @mixin \Eloquent
+ * @method static Builder<static> whereCreatedAt($value)
+ * @method static Builder<static> whereCreatedBy($value)
+ * @method static Builder<static> whereDeletedAt($value)
+ * @method static Builder<static> whereDeletedBy($value)
+ * @method static Builder<static> whereFileName($value)
+ * @method static Builder<static> whereFileSize($value)
+ * @method static Builder<static> whereId($value)
+ * @method static Builder<static> whereMimeType($value)
+ * @method static Builder<static> whereSessionId($value)
+ * @method static Builder<static> whereStatus($value)
+ * @method static Builder<static> whereUpdatedAt($value)
+ * @method static Builder<static> whereUpdatedBy($value)
+ * @method static Builder<static> whereUserId($value)
  */
 class TemporaryUpload extends BaseModel implements HasMedia
 {
-<<<<<<< HEAD
-   /** @use HasXotFactory<TemporaryUploadFactory> */
-=======
-    /** @use HasXotFactory<TemporaryUploadFactory> */
->>>>>>> laraxot/dev
-    use HasXotFactory;
-
     use HasUuids;
+    use HasXotFactory;
     use InteractsWithMedia;
     use MassPrunable;
 
     public $incrementing = false;
+
+    /** @var string */
+    protected $keyType = 'string';
 
     public static ?Closure $manipulatePreview = null;
 
@@ -104,20 +101,15 @@ class TemporaryUpload extends BaseModel implements HasMedia
     public static function findByMediaUuid(?string $mediaUuid): ?self
     {
         Assert::string($mediaModelClass = config('media-library.media_model'));
-<<<<<<< HEAD
-       Assert::subclassOf($mediaModelClass, Media::class);
-=======
-        Assert::subclassOf($mediaModelClass, Media::class);
->>>>>>> laraxot/dev
+        Assert::isAOf($mediaModelClass, Media::class);
 
-        /** @var class-string<Media> $mediaModelClass */
         $media = $mediaModelClass::query()->where('uuid', $mediaUuid)->first();
 
-        if (! $media) {
+        if (! $media instanceof Media) {
             return null;
         }
 
-        $temporaryUpload = $media->model;
+        $temporaryUpload = $media->model()->first();
 
         if (! ($temporaryUpload instanceof self)) {
             return null;
@@ -128,13 +120,7 @@ class TemporaryUpload extends BaseModel implements HasMedia
 
     public static function findByMediaUuidInCurrentSession(?string $mediaUuid): ?self
     {
-<<<<<<< HEAD
-       $temporaryUpload = static::findByMediaUuid($mediaUuid);
-=======
-        $temporaryUpload = static::findByMediaUuid($mediaUuid);
->>>>>>> laraxot/dev
-
-        if (! ($temporaryUpload instanceof self)) {
+        if (! (($temporaryUpload = static::findByMediaUuid($mediaUuid)) instanceof self)) {
             return null;
         }
 
@@ -154,10 +140,7 @@ class TemporaryUpload extends BaseModel implements HasMedia
         string $uuid,
         string $name,
     ): self {
-        /**
-         * @var TemporaryUpload $temporaryUpload
-         */
-        $temporaryUpload = static::create([
+        $temporaryUpload = static::query()->create([
             'session_id' => $sessionId,
         ]);
 
@@ -183,10 +166,7 @@ class TemporaryUpload extends BaseModel implements HasMedia
         string $name,
         string $diskName,
     ): self {
-        /**
-         * @var TemporaryUpload $temporaryUpload
-         */
-        $temporaryUpload = static::create([
+        $temporaryUpload = static::query()->create([
             'session_id' => $sessionId,
         ]);
 
@@ -212,11 +192,7 @@ class TemporaryUpload extends BaseModel implements HasMedia
             return;
         }
 
-<<<<<<< HEAD
-       $conversion = $this->addMediaConversion('preview');
-=======
         $conversion = $this->addMediaConversion('preview');
->>>>>>> laraxot/dev
 
         $previewManipulation = $this->getPreviewManipulation();
 
@@ -237,9 +213,11 @@ class TemporaryUpload extends BaseModel implements HasMedia
         // if (! $media instanceof \Spatie\MediaLibrary\MediaCollections\Models\Media) {
         //    throw new \Exception('['.__LINE__.']['.class_basename($this).']');
         // }
-        Assert::isInstanceOf($media, Media::class, '['.__LINE__.']['.class_basename($this).']');
+        if (! $media instanceof Media) {
+            throw new InvalidArgumentException('['.__LINE__.']['.class_basename($this).']');
+        }
 
-        $temporaryUploadModel = $media->model;
+        $temporaryUploadModel = $media->model()->first();
         $uuid = $media->uuid;
 
         $newMedia = $media->move($hasMedia, $collectionName, $diskName, $fileName);

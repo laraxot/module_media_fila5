@@ -1,4 +1,6 @@
 ---
+issues: []
+discussions: []
 title: "Youtube"
 module: "Media"
 type: concept
@@ -11,4 +13,6 @@ related:
 ---
 https://github.com/mokhosh/laravel-youtube-api
 
+https://github.com/mokhosh/laravel-youtube-downloader
+---
 https://github.com/mokhosh/laravel-youtube-downloader

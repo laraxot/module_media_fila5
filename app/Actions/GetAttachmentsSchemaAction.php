@@ -7,41 +7,47 @@ namespace Modules\Media\Actions;
 use Filament\Forms\Components\FileUpload;
 use Filament\Schemas\Components\Utilities\Set;
 use Illuminate\Support\Arr;
+use Modules\Media\Datas\MediaConfigData;
+use Spatie\QueueableAction\QueueableAction;
 use Webmozart\Assert\Assert;
 
+/**
+ * @see docs/contracts/get-attachments-schema-action.md
+ *
+ * @contract docs/contracts/get-attachments-schema-action.md
+ */
 class GetAttachmentsSchemaAction
 {
-<<<<<<< HEAD
-   /**
-=======
+    use QueueableAction;
+
     /**
->>>>>>> laraxot/dev
-     * @param  array<string|int, string>  $attachments
-     * @return array<int, FileUpload>
+     * @param  array<array-key, string>  $attachments
+     * @return list<FileUpload>
      */
     public function execute(array $attachments, string $disk = 'attachments'): array
     {
         $form = [];
+        // Limiti dalla SettingPage di Media (prima scritti qui: 10 MB, pdf/doc/docx).
+        $config = MediaConfigData::make();
 
         foreach ($attachments as $attachment) {
-            $attachmentStr = (string) $attachment;
-            $fileUpload = FileUpload::make($attachmentStr)
-<<<<<<< HEAD
-               ->directory('temp')
-=======
+            $form[] = FileUpload::make($attachment)
                 ->directory('temp')
->>>>>>> laraxot/dev
                 ->disk($disk)
-                ->acceptedFileTypes(['application/pdf', 'application/msword', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'])
-                ->maxSize(10 * 1024)
+                ->acceptedFileTypes($config->attachment_mime_types)
+                ->maxSize($config->attachment_max_size_kb)
                 ->visibility('public')
                 ->preserveFilenames()
                 ->required()
-                ->previewable(true)
-                ->downloadable(true)
+                ->previewable()
+                ->downloadable()
                 ->reorderable(false)
                 ->multiple(false)
-                ->afterStateUpdated(function ($state, Set $set) use ($attachment): void {
+                /**
+                 * `mixed $state` voluto: lo stato FileUpload e' eterogeneo
+                 * (TemporaryUploadedFile|array|string|null) — Arr::wrap lo normalizza.
+                 */
+                ->afterStateUpdated(function (mixed $state, Set $set) use ($attachment): void {
                     if (! $state) {
                         return;
                     }
@@ -49,11 +55,7 @@ class GetAttachmentsSchemaAction
 
                     $sessionFiles = [];
 
-<<<<<<< HEAD
-                   foreach ($state as $file) {
-=======
                     foreach ($state as $file) {
->>>>>>> laraxot/dev
                         $sessionFiles[] = $file;
                     }
 
@@ -61,11 +63,6 @@ class GetAttachmentsSchemaAction
                     $set($attachment, $sessionFiles);
                 });
 
-<<<<<<< HEAD
-           $form[] = $fileUpload;
-=======
-            $form[] = $fileUpload;
->>>>>>> laraxot/dev
         }
 
         return $form;

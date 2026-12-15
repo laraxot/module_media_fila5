@@ -5,9 +5,14 @@ declare(strict_types=1);
 namespace Modules\Media\Actions\Diagnostic\S3;
 
 use Aws\Exception\AwsException;
-use Modules\Media\Actions\Diagnostic\Support\CreateFilesystemStsClientAction;
+use Modules\Media\Actions\Diagnostic\Aws\CreateFilesystemStsClientAction;
 use Spatie\QueueableAction\QueueableAction;
 
+/**
+ * @see docs/contracts/test-credentials-action.md
+ *
+ * @contract docs/contracts/test-credentials-action.md
+ */
 class TestCredentialsAction
 {
     use QueueableAction;

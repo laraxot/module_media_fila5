@@ -1,4 +1,9 @@
 ---
+tags: [documentation]
+created: 2026-09-26
+qmd: "README"
+issues: []
+discussions: []
 title: html2pdf — documentazione canonica
 type: reference
 updated: 2026-05-21
@@ -17,8 +22,8 @@ Negli altri moduli `docs/html2pdf/*.md` sono **stub** che puntano qui.
 - [styling.md](styling.md)
 - [advanced.md](advanced.md)
 - [laravel.md](laravel.md)
-- [security.md](security.md)
+- [SECURITY.md](security.md)
 
 ## Manutenzione
 
-Aggiornare solo questi file; rieseguire dedup se compaiono nuove copie: [module-docs-deduplication](../../../../../docs/wiki/how-to/module-docs-deduplication.md).
+Aggiornare solo questi file; rieseguire dedup se compaiono nuove copie: [module-docs-deduplication](../../../../../bashscripts/ai/wiki/how-to/modules-ops.md#module-docs-deduplication).

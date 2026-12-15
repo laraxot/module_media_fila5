@@ -4,23 +4,17 @@ declare(strict_types=1);
 
 return [
     'fields' => [
-        'file' => [
-            'label' => 'file',
-            'placeholder' => 'file',
-            'helper_text' => 'file',
-            'description' => 'file',
+        'file_name' => [
+            'label' => 'Nome file',
         ],
-        'folder' => [
-            'label' => 'folder',
-            'placeholder' => 'folder',
-            'helper_text' => 'folder',
-            'description' => 'folder',
+        'mime_type' => [
+            'label' => 'Tipo MIME',
         ],
-        'expires_at' => [
-            'label' => 'expires_at',
-            'placeholder' => 'expires_at',
-            'helper_text' => 'expires_at',
-            'description' => 'expires_at',
+        'file_size' => [
+            'label' => 'Dimensione file',
+        ],
+        'status' => [
+            'label' => 'Stato',
         ],
     ],
 ];

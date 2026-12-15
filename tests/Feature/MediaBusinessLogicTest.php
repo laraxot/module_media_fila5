@@ -11,22 +11,15 @@ use Modules\Media\Database\Factories\MediaConvertFactory;
 use Modules\Media\Database\Factories\MediaFactory;
 use Modules\Media\Database\Factories\TemporaryUploadFactory;
 use Modules\Media\Models\Media;
-use Modules\Media\Models\MediaConvert;
 use Modules\Media\Tests\TestCase;
 use Modules\User\Database\Factories\UserFactory;
-use Modules\User\Models\User;
+use Modules\Xot\Contracts\UserContract;
 use PHPUnit\Framework\Assert;
-
-require_once dirname(__DIR__).'/Pest.php';
 
 uses(TestCase::class);
 
 describe('Media Business Logic', function () {
-<<<<<<< HEAD
-   beforeEach(function (): void {
-=======
     beforeEach(function (): void {
->>>>>>> laraxot/dev
         Storage::fake('public');
     });
 
@@ -35,20 +28,12 @@ describe('Media Business Logic', function () {
 
         $temporaryColumns = Schema::connection('media')->getColumnListing('temporary_uploads');
 
-<<<<<<< HEAD
-       /** @var array<string, mixed> $temporaryPayload */
-=======
         /** @var array<string, mixed> $temporaryPayload */
->>>>>>> laraxot/dev
         $temporaryPayload = [
             'session_id' => session()->getId(),
         ];
 
-<<<<<<< HEAD
-       $user = null;
-=======
         $user = null;
->>>>>>> laraxot/dev
 
         if (in_array('user_id', $temporaryColumns, true)) {
             $user = UserFactory::new()->createOne();
@@ -71,11 +56,7 @@ describe('Media Business Logic', function () {
             $temporaryPayload['status'] = 'uploading';
         }
 
-<<<<<<< HEAD
-       $temporaryUpload = TemporaryUploadFactory::new()->createOne($temporaryPayload);
-=======
         $temporaryUpload = TemporaryUploadFactory::new()->createOne($temporaryPayload);
->>>>>>> laraxot/dev
 
         $mediaColumns = Schema::connection('media')->getColumnListing('media');
 
@@ -102,25 +83,22 @@ describe('Media Business Logic', function () {
         }
 
         if (in_array('size', $mediaColumns, true) && in_array('file_size', $temporaryColumns, true)) {
-<<<<<<< HEAD
-           $mediaPayload['size'] = mediaIntegerish($temporaryUpload->file_size);
-=======
-            $mediaPayload['size'] = mediaIntegerish($temporaryUpload->file_size);
->>>>>>> laraxot/dev
+            $mediaPayload['size'] = (int) $temporaryUpload->file_size;
         }
 
-        if ($user instanceof User && in_array('user_id', $mediaColumns, true)) {
+        if ($user instanceof UserContract && in_array('user_id', $mediaColumns, true)) {
             $mediaPayload['user_id'] = $user->id;
         }
 
         $media = MediaFactory::new()->createOne($mediaPayload);
 
-        Assert::assertInstanceOf(Media::class, $media);
-        Assert::assertSame($mediaPayload['file_name'], $media->file_name);
-        Assert::assertSame($mediaPayload['mime_type'], $media->mime_type);
+        expect($media->file_name)
+            ->toBe($mediaPayload['file_name'])
+            ->and($media->mime_type)
+            ->toBe($mediaPayload['mime_type']);
 
-        assertMediaTableHas('media', [
-            'id' => mediaIntegerish($media->getKey()),
+        $this->assertMediaTableHas('media', [
+            'id' => $media->id,
             'file_name' => $mediaPayload['file_name'],
             'mime_type' => $mediaPayload['mime_type'],
         ]);
@@ -132,11 +110,7 @@ describe('Media Business Logic', function () {
 
         foreach (['media_id', 'original_format', 'target_format', 'status'] as $requiredColumn) {
             if (! in_array($requiredColumn, $convertColumns, true)) {
-<<<<<<< HEAD
-               Assert::markTestSkipped('media_converts table is missing required columns for this test in this install.');
-=======
-                Assert::markTestSkipped('media_converts table is missing required columns for this test in this install.');
->>>>>>> laraxot/dev
+                $this->skipTest('media_converts table is missing required columns for this test in this install.');
             }
         }
 
@@ -146,11 +120,7 @@ describe('Media Business Logic', function () {
         ];
 
         if (in_array('user_id', $mediaColumns, true)) {
-<<<<<<< HEAD
-           $user = UserFactory::new()->createOne();
-=======
             $user = UserFactory::new()->createOne();
->>>>>>> laraxot/dev
             $payload['user_id'] = $user->id;
         }
 
@@ -163,18 +133,16 @@ describe('Media Business Logic', function () {
             'status' => 'pending',
         ]);
 
-<<<<<<< HEAD
-       Assert::assertInstanceOf(MediaConvert::class, $mediaConvert);
-=======
-        Assert::assertInstanceOf(MediaConvert::class, $mediaConvert);
->>>>>>> laraxot/dev
-        Assert::assertEquals($media->id, $mediaConvert->media_id);
-        Assert::assertSame('jpeg', $mediaConvert->getAttribute('original_format'));
-        Assert::assertSame('png', $mediaConvert->getAttribute('target_format'));
+        expect($mediaConvert->media_id)
+            ->toBe($media->id)
+            ->and($mediaConvert->getAttribute('original_format'))
+            ->toBe('jpeg')
+            ->and($mediaConvert->getAttribute('target_format'))
+            ->toBe('png');
 
-        assertMediaTableHas('media_converts', [
-            'id' => mediaIntegerish($mediaConvert->getKey()),
-            'media_id' => mediaIntegerish($media->getKey()),
+        $this->assertMediaTableHas('media_converts', [
+            'id' => $mediaConvert->id,
+            'media_id' => $media->id,
             'original_format' => 'jpeg',
             'target_format' => 'png',
             'status' => 'pending',
@@ -186,20 +154,12 @@ describe('Media Business Logic', function () {
 
         $columns = Schema::connection('media')->getColumnListing('temporary_uploads');
 
-<<<<<<< HEAD
-       /** @var array<string, mixed> $payload */
-=======
         /** @var array<string, mixed> $payload */
->>>>>>> laraxot/dev
         $payload = [
             'session_id' => session()->getId(),
         ];
 
-<<<<<<< HEAD
-       $user = null;
-=======
         $user = null;
->>>>>>> laraxot/dev
 
         if (in_array('user_id', $columns, true)) {
             $user = UserFactory::new()->createOne();
@@ -222,27 +182,23 @@ describe('Media Business Logic', function () {
             $payload['status'] = 'uploading';
         }
 
-<<<<<<< HEAD
-       $temporaryUpload = TemporaryUploadFactory::new()->createOne($payload);
-=======
         $temporaryUpload = TemporaryUploadFactory::new()->createOne($payload);
->>>>>>> laraxot/dev
 
         $temporaryUpload->update(['status' => 'completed']);
 
-        Assert::assertSame('completed', $temporaryUpload->fresh()?->getAttribute('status'));
+        expect($temporaryUpload->fresh()?->getAttribute('status'))->toBe('completed');
 
         /** @var array<string, mixed> $expected */
         $expected = [
-            'id' => mediaIntegerish($temporaryUpload->getKey()),
+            'id' => $temporaryUpload->id,
             'status' => 'completed',
         ];
 
-        if ($user instanceof User && in_array('user_id', $columns, true)) {
+        if ($user instanceof UserContract && in_array('user_id', $columns, true)) {
             $expected['user_id'] = $user->id;
         }
 
-        assertMediaTableHas('temporary_uploads', $expected);
+        $this->assertMediaTableHas('temporary_uploads', $expected);
     });
 
     it('can manage media collections', function (): void {
@@ -254,44 +210,40 @@ describe('Media Business Logic', function () {
             'disk' => 'public',
         ];
 
-<<<<<<< HEAD
-       /** @var array<string, mixed> $documentPayload */
-=======
         /** @var array<string, mixed> $documentPayload */
->>>>>>> laraxot/dev
         $documentPayload = [
             'collection_name' => 'documents',
             'disk' => 'public',
         ];
 
         if (in_array('user_id', $columns, true)) {
-<<<<<<< HEAD
-           $user = UserFactory::new()->createOne();
-=======
             $user = UserFactory::new()->createOne();
->>>>>>> laraxot/dev
             $profilePayload['user_id'] = $user->id;
             $documentPayload['user_id'] = $user->id;
         }
 
-<<<<<<< HEAD
-       $profileMedia = MediaFactory::new()->createOne($profilePayload);
-=======
         $profileMedia = MediaFactory::new()->createOne($profilePayload);
->>>>>>> laraxot/dev
 
         $documentMedia = MediaFactory::new()->createOne($documentPayload);
 
-        Assert::assertSame('profile', $profileMedia->collection_name);
-        Assert::assertSame('documents', $documentMedia->collection_name);
+        expect($profileMedia->collection_name)
+            ->toBe('profile')
+            ->and($documentMedia->collection_name)
+            ->toBe('documents');
 
-        assertMediaTableHas('media', [
-            'id' => mediaIntegerish($profileMedia->getKey()),
+        $profileMediaId = $profileMedia->getKey();
+        Assert::assertIsInt($profileMediaId);
+
+        $this->assertMediaTableHas('media', [
+            'id' => $profileMediaId,
             'collection_name' => 'profile',
         ]);
 
-        assertMediaTableHas('media', [
-            'id' => mediaIntegerish($documentMedia->getKey()),
+        $documentMediaId = $documentMedia->getKey();
+        Assert::assertIsInt($documentMediaId);
+
+        $this->assertMediaTableHas('media', [
+            'id' => $documentMediaId,
             'collection_name' => 'documents',
         ]);
     });
@@ -305,11 +257,7 @@ describe('Media Business Logic', function () {
             'file_name' => 'valid-image.jpg',
         ];
 
-<<<<<<< HEAD
-       $user = null;
-=======
         $user = null;
->>>>>>> laraxot/dev
 
         if (in_array('user_id', $columns, true)) {
             $user = UserFactory::new()->createOne();
@@ -319,7 +267,7 @@ describe('Media Business Logic', function () {
         $validImage = MediaFactory::new()->createOne($imagePayload);
 
         $imageMime = (string) ($validImage->mime_type ?? '');
-        Assert::assertStringStartsWith('image/', $imageMime);
+        expect($imageMime)->toStartWith('image/');
 
         /** @var array<string, mixed> $documentPayload */
         $documentPayload = [
@@ -327,18 +275,14 @@ describe('Media Business Logic', function () {
             'file_name' => 'valid-document.pdf',
         ];
 
-<<<<<<< HEAD
-       if ($user instanceof User && in_array('user_id', $columns, true)) {
-=======
-        if ($user instanceof User && in_array('user_id', $columns, true)) {
->>>>>>> laraxot/dev
+        if ($user instanceof UserContract && in_array('user_id', $columns, true)) {
             $documentPayload['user_id'] = $user->id;
         }
 
         $validDocument = MediaFactory::new()->createOne($documentPayload);
 
         $docMime = (string) ($validDocument->mime_type ?? '');
-        Assert::assertStringStartsWith('application/', $docMime);
+        expect($docMime)->toStartWith('application/');
     });
 
     it('can track media conversion status', function (): void {
@@ -346,11 +290,7 @@ describe('Media Business Logic', function () {
         $convertColumns = Schema::connection('media')->getColumnListing('media_converts');
 
         if (! in_array('status', $convertColumns, true) || ! in_array('media_id', $convertColumns, true)) {
-<<<<<<< HEAD
-           Assert::markTestSkipped('media_converts table is missing required columns for this test in this install.');
-=======
-            Assert::markTestSkipped('media_converts table is missing required columns for this test in this install.');
->>>>>>> laraxot/dev
+            $this->skipTest('media_converts table is missing required columns for this test in this install.');
         }
 
         /** @var array<string, mixed> $payload */
@@ -359,11 +299,7 @@ describe('Media Business Logic', function () {
         ];
 
         if (in_array('user_id', $mediaColumns, true)) {
-<<<<<<< HEAD
-           $user = UserFactory::new()->createOne();
-=======
             $user = UserFactory::new()->createOne();
->>>>>>> laraxot/dev
             $payload['user_id'] = $user->id;
         }
 
@@ -374,17 +310,13 @@ describe('Media Business Logic', function () {
             'status' => 'pending',
         ]);
 
-<<<<<<< HEAD
-       $mediaConvert->update(['status' => 'processing']);
-=======
         $mediaConvert->update(['status' => 'processing']);
->>>>>>> laraxot/dev
         $mediaConvert->update(['status' => 'completed']);
 
-        Assert::assertSame('completed', $mediaConvert->fresh()?->getAttribute('status'));
+        expect($mediaConvert->fresh()?->getAttribute('status'))->toBe('completed');
 
-        assertMediaTableHas('media_converts', [
-            'id' => mediaIntegerish($mediaConvert->getKey()),
+        $this->assertMediaTableHas('media_converts', [
+            'id' => $mediaConvert->id,
             'status' => 'completed',
         ]);
     });
@@ -395,7 +327,7 @@ describe('Media Business Logic', function () {
 
         $columns = Schema::connection('media')->getColumnListing('media');
         if (! in_array('user_id', $columns, true) || ! in_array('is_public', $columns, true)) {
-            Assert::markTestSkipped('This install does not have user_id/is_public columns on media table.');
+            $this->skipTest('This install does not have user_id/is_public columns on media table.');
         }
 
         $media = MediaFactory::new()->createOne([
@@ -403,28 +335,27 @@ describe('Media Business Logic', function () {
             'is_public' => false,
         ]);
 
-<<<<<<< HEAD
-       Assert::assertEquals($owner->id, $media->user_id);
-=======
-        Assert::assertEquals($owner->id, $media->user_id);
->>>>>>> laraxot/dev
-        Assert::assertFalse((bool) $media->getAttribute('is_public'));
-        Assert::assertNotEquals($otherUser->id, $media->user_id);
+        expect($media->user_id)
+            ->toBe($owner->id)
+            ->and($media->getAttribute('is_public'))
+            ->toBeFalse()
+            ->and($media->user_id)
+            ->not->toBe($otherUser->id);
     });
 
     it('can handle media deletion', function (): void {
         $columns = Schema::connection('media')->getColumnListing('media');
 
         if (in_array('deleted_at', $columns, true)) {
-            Assert::markTestSkipped('This install has deleted_at on media table; deletion semantics are install-specific.');
+            $this->skipTest('This install has deleted_at on media table; deletion semantics are install-specific.');
         }
 
         $media = MediaFactory::new()->createOne();
-        $mediaId = mediaIntegerish($media->getKey());
+        $mediaId = $media->id;
 
         $media->delete();
 
-        assertMediaTableMissing('media', [
+        $this->assertMediaTableMissing('media', [
             'id' => $mediaId,
         ]);
     });
@@ -437,66 +368,71 @@ describe('Media Business Logic', function () {
 
         $url = $media->getUrl();
 
-<<<<<<< HEAD
-       Assert::assertNotEmpty($url);
-=======
-        Assert::assertNotEmpty($url);
->>>>>>> laraxot/dev
-        Assert::assertStringContainsString('test-image.jpg', $url);
+        expect($url)->not->toBeEmpty()->and($url)->toContain('test-image.jpg');
     });
 
     it('can validate file size limits', function (): void {
         $user = UserFactory::new()->createOne();
 
-        $columns = mediaTableColumns();
+        $columns = TestCase::mediaTableColumns();
 
         $makePayload = function (int $size) use ($user, $columns): array {
-            $payload = mediaPayloadSet([], $columns, 'user_id', $user->id);
-            $payload = mediaPayloadSet($payload, $columns, 'file_size', $size);
-            $payload = mediaPayloadSet($payload, $columns, 'size', $size);
-            $payload = mediaPayloadSet($payload, $columns, 'file_name', 'test-file.pdf');
-            $payload = mediaPayloadSet($payload, $columns, 'disk', 'public');
-            $payload = mediaPayloadSet($payload, $columns, 'collection_name', 'default');
-            $payload = mediaPayloadSet($payload, $columns, 'mime_type', 'application/pdf');
-            $payload = mediaPayloadSet($payload, $columns, 'created_at', now());
-            $payload = mediaPayloadSet($payload, $columns, 'updated_at', now());
+            $payload = TestCase::mediaPayloadSet([], $columns, 'user_id', $user->id);
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'model_type', $user->getMorphClass());
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'model_id', $user->id);
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'file_size', $size);
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'size', $size);
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'file_name', 'test-file.pdf');
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'name', 'test-file');
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'disk', 'public');
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'collection_name', 'default');
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'mime_type', 'application/pdf');
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'manipulations', []);
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'custom_properties', []);
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'generated_conversions', []);
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'responsive_images', []);
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'created_at', now());
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'updated_at', now());
 
             return $payload;
         };
 
         $validPayload = $makePayload(1024 * 1024);
         if ($validPayload === []) {
-<<<<<<< HEAD
-           Assert::markTestSkipped('Unable to build minimal payload for media table in this install.');
-=======
-            Assert::markTestSkipped('Unable to build minimal payload for media table in this install.');
->>>>>>> laraxot/dev
+            $this->skipTest('Unable to build minimal payload for media table in this install.');
         }
 
         $validMedia = Media::query()->create($validPayload);
-        $sizeValue = mediaIntegerish($validMedia->getAttribute('file_size') ?? $validMedia->getAttribute('size') ?? 0);
-        Assert::assertLessThanOrEqual(10 * 1024 * 1024, $sizeValue);
+        $sizeValue = $validMedia->size;
+        expect($sizeValue)->toBeLessThanOrEqual(10 * 1024 * 1024);
 
         $largeMedia = Media::query()->create($makePayload(15 * 1024 * 1024));
-        $largeSizeValue = mediaIntegerish($largeMedia->getAttribute('file_size') ?? $largeMedia->getAttribute('size') ?? 0);
-        Assert::assertGreaterThan(10 * 1024 * 1024, $largeSizeValue);
+        $largeSizeValue = $largeMedia->size;
+        expect($largeSizeValue)->toBeGreaterThan(10 * 1024 * 1024);
     });
 
     it('can track media usage statistics', function (): void {
         $user = UserFactory::new()->createOne();
 
-        $columns = mediaTableColumns();
+        $columns = TestCase::mediaTableColumns();
 
         $makePayload = function (string $mime, string $fileName) use ($user, $columns): array {
-            $payload = mediaPayloadSet([], $columns, 'user_id', $user->id);
-            $payload = mediaPayloadSet($payload, $columns, 'mime_type', $mime);
-            $payload = mediaPayloadSet($payload, $columns, 'file_name', $fileName);
-            $payload = mediaPayloadSet($payload, $columns, 'disk', 'public');
-            $payload = mediaPayloadSet($payload, $columns, 'collection_name', 'default');
-            $payload = mediaPayloadSet($payload, $columns, 'file_size', 123);
-            $payload = mediaPayloadSet($payload, $columns, 'size', 123);
-            $payload = mediaPayloadSet($payload, $columns, 'created_at', now());
-            $payload = mediaPayloadSet($payload, $columns, 'updated_at', now());
+            $payload = TestCase::mediaPayloadSet([], $columns, 'user_id', $user->id);
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'model_type', $user->getMorphClass());
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'model_id', $user->id);
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'mime_type', $mime);
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'file_name', $fileName);
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'name', pathinfo($fileName, PATHINFO_FILENAME));
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'disk', 'public');
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'collection_name', 'default');
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'file_size', 123);
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'size', 123);
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'manipulations', []);
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'custom_properties', []);
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'generated_conversions', []);
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'responsive_images', []);
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'created_at', now());
+            $payload = TestCase::mediaPayloadSet($payload, $columns, 'updated_at', now());
 
             return $payload;
         };
@@ -509,25 +445,15 @@ describe('Media Business Logic', function () {
             Media::query()->create($makePayload('application/pdf', "doc-{$i}.pdf"));
         }
 
-<<<<<<< HEAD
-       $mediaColumns = Schema::connection('media')->getColumnListing('media');
-=======
         $mediaColumns = Schema::connection('media')->getColumnListing('media');
->>>>>>> laraxot/dev
         if (! in_array('user_id', $mediaColumns, true)) {
-            Assert::markTestSkipped('This install does not have user_id column on media table.');
+            $this->skipTest('This install does not have user_id column on media table.');
         }
 
         $totalMedia = Media::where('user_id', $user->id)->count();
         $imageCount = Media::where('user_id', $user->id)->where('mime_type', 'like', 'image/%')->count();
         $documentCount = Media::where('user_id', $user->id)->where('mime_type', 'like', 'application/%')->count();
 
-<<<<<<< HEAD
-       Assert::assertSame(8, $totalMedia);
-=======
-        Assert::assertSame(8, $totalMedia);
->>>>>>> laraxot/dev
-        Assert::assertSame(5, $imageCount);
-        Assert::assertSame(3, $documentCount);
+        expect($totalMedia)->toBe(8)->and($imageCount)->toBe(5)->and($documentCount)->toBe(3);
     });
 });

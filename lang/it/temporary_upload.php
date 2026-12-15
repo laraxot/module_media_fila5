@@ -4,13 +4,13 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'label' => 'temporary upload',
-        'group' => 'temporary upload',
-        'icon' => 'temporary upload',
+        'label' => 'Caricamento temporaneo',
+        'group' => 'Caricamento temporaneo',
+        'icon' => 'media-temp-upload-animated',
         'sort' => 96,
     ],
-    'label' => 'Temporary Upload',
-    'plural_label' => 'Temporary Upload (Plurale)',
+    'label' => 'Caricamento temporaneo',
+    'plural_label' => 'Caricamenti temporanei',
     'fields' => [
         'id' => [
             'label' => 'Identificativo',
@@ -30,35 +30,46 @@ return [
             'helper_text' => '',
             'description' => '',
         ],
-<<<<<<< HEAD
-       'file' => [
-=======
-        'file' => [
->>>>>>> laraxot/dev
-            'label' => 'file',
-            'helper_text' => 'file',
-            'description' => 'file',
-        ],
-        'folder' => [
-            'label' => 'folder',
-            'helper_text' => 'folder',
-            'description' => 'folder',
-        ],
-        'expires_at' => [
-            'label' => 'expires_at',
-            'helper_text' => 'expires_at',
-            'description' => 'expires_at',
+        'value' => [
+            'label' => 'value',
         ],
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Temporary Upload',
+            'label' => 'Crea caricamento temporaneo',
         ],
         'edit' => [
-            'label' => 'Modifica Temporary Upload',
+            'label' => 'Modifica caricamento temporaneo',
         ],
         'delete' => [
-            'label' => 'Elimina Temporary Upload',
+            'label' => 'Elimina caricamento temporaneo',
+        ],
+        'logout' => [
+            'label' => 'logout',
+        ],
+        'createAnother' => [
+            'label' => 'createAnother',
+        ],
+        'cancel' => [
+            'label' => 'cancel',
+        ],
+        'profile' => [
+            'label' => 'profile',
+        ],
+        'applyFilters' => [
+            'label' => 'applyFilters',
+        ],
+        'resetFilters' => [
+            'label' => 'resetFilters',
+        ],
+        'applyTableColumnManager' => [
+            'label' => 'applyTableColumnManager',
+        ],
+        'openColumnManager' => [
+            'label' => 'openColumnManager',
+        ],
+        'resetColumnManager' => [
+            'label' => 'resetColumnManager',
         ],
     ],
 ];

@@ -4,9 +4,6 @@ declare(strict_types=1);
 
 namespace Modules\Media\Filament\Resources;
 
-use Filament\Forms\Components\Radio;
-use Filament\Forms\Components\TextInput;
-use Filament\Schemas\Components\Component;
 use Modules\Media\Filament\Resources\MediaConvertResource\Pages\CreateMediaConvert;
 use Modules\Media\Filament\Resources\MediaConvertResource\Pages\EditMediaConvert;
 use Modules\Media\Filament\Resources\MediaConvertResource\Pages\ListMediaConverts;
@@ -18,75 +15,12 @@ class MediaConvertResource extends XotBaseResource
 {
     protected static ?string $model = MediaConvert::class;
 
-    /**
-<<<<<<< HEAD
-    * Schema legacy del form: la sorgente di verità è MediaConvertForm::getFormSchema().
-=======
-     * Schema legacy del form: la sorgente di verità è MediaConvertForm::getFormSchema().
->>>>>>> laraxot/dev
-     *
-     * @return array<string, Component>
-     */
-    public static function getFormSchemaOld(): array
-    {
-        return [
-            'format' => Radio::make('format')
-                ->options([
-                    'webm' => 'webm',
-                    // 'webm02' => 'webm02',
-                ])
-                ->inline()
-                ->inlineLabel(false),
-            // -----------------------------------
-            'codec_video' => Radio::make('codec_video')
-                ->options([
-                    'libvpx-vp9' => 'libvpx-vp9',
-                    'libvpx-vp8' => 'libvpx-vp8',
-                ])
-                ->inline()
-                ->inlineLabel(false),
-            'codec_audio' => Radio::make('codec_audio')
-                ->options([
-                    'copy' => 'copy',
-                    'libvorbis' => 'libvorbis',
-                ])
-                ->inline()
-                ->inlineLabel(false),
-            'preset' => Radio::make('preset')
-                ->options([
-                    'fast' => 'fast',
-                    'ultrafast' => 'ultrafast',
-                ])
-                ->inline()
-                ->inlineLabel(false),
-            'bitrate' => TextInput::make('bitrate'),
-            'width' => TextInput::make('width')->numeric(),
-            'height' => TextInput::make('height')->numeric(),
-            'threads' => TextInput::make('threads'),
-            'speed' => TextInput::make('speed'),
-        ];
-    }
-
-<<<<<<< HEAD
-   /**
-=======
-    /**
->>>>>>> laraxot/dev
-     * @return array<string, mixed>
-     */
     #[Override]
     public static function getRelations(): array
     {
         return [];
     }
 
-<<<<<<< HEAD
-   /**
-=======
-    /**
->>>>>>> laraxot/dev
-     * @return array<string, mixed>
-     */
     #[Override]
     public static function getPages(): array
     {

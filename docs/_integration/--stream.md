@@ -1,4 +1,19 @@
 ---
+title: " stream"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: " stream"
+issues: []
+discussions: []
+module: theme
+topic: __stream
+canonical: ../../../../Themes/docs/shared-components/.gitkeep-Modules
+---
+# __stream
+
+See canonical documentation: ../../../../Themes/docs/shared-components/.gitkeep-Modules
 title: "__stream"
 module: "Media"
 type: concept

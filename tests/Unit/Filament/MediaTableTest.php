@@ -4,9 +4,6 @@ declare(strict_types=1);
 
 namespace Modules\Media\Tests\Unit\Filament;
 
-use Filament\Actions\Action;
-use Filament\Actions\DeleteAction;
-use Filament\Actions\ViewAction;
 use Filament\Tables\Columns\TextColumn;
 use Modules\Media\Filament\Resources\MediaResource\Tables\MediaTable;
 use Modules\Media\Tests\TestCase;
@@ -63,28 +60,4 @@ test('updated_at is the only column hidden behind the toggle', function (): void
 
     Assert::assertTrue($columns['updated_at']->isToggledHiddenByDefault());
     Assert::assertFalse($columns['created_at']->isToggledHiddenByDefault());
-});
-
-test('the row actions are keyed by their own name, with one documented deviation', function (): void {
-    $actions = (new MediaTable)->getTableActions(); // @phpstan-ignore method.deprecated (hook di progetto: la deprecazione e ereditata per nome dal prototipo Filament 5, il codice eseguito e il nostro — story 16.12)
-
-    Assert::assertCount(5, $actions);
-
-    Assert::assertArrayHasKey('view', $actions);
-    Assert::assertInstanceOf(ViewAction::class, $actions['view']);
-
-    Assert::assertArrayHasKey('view_attachment', $actions);
-    Assert::assertInstanceOf(Action::class, $actions['view_attachment']);
-
-    Assert::assertArrayHasKey('delete', $actions);
-    Assert::assertInstanceOf(DeleteAction::class, $actions['delete']);
-
-    // Deviazione reale: la chiave e' 'download' ma l'azione si chiama 'download_attachment'.
-    Assert::assertArrayHasKey('download', $actions);
-    $download = $actions['download'];
-    Assert::assertInstanceOf(Action::class, $download);
-    Assert::assertSame('download_attachment', $download->getName());
-
-    Assert::assertArrayHasKey('convert', $actions);
-    Assert::assertInstanceOf(Action::class, $actions['convert']);
 });

@@ -8,11 +8,11 @@ use Filament\Forms\Components\FileUpload;
 use Modules\Media\Actions\GetAttachmentsSchemaAction;
 use Modules\Media\Tests\TestCase;
 
-<<<<<<< HEAD
-ses(TestCase::class);
-=======
+// `uses()` deve stare DOPO gli `use`: gli import valgono dalla loro riga in
+// avanti, quindi scritto sopra `TestCase::class` si risolveva come
+// Modules\Media\Tests\Unit\Actions\TestCase e Pest moriva in fase di
+// raccolta, portandosi via tutta la suite (base_quaeris_fila5#213).
 uses(TestCase::class);
->>>>>>> laraxot/dev
 
 /**
  * Test that the action returns attachment schema correctly.
@@ -26,17 +26,12 @@ it('returns attachment schema', function (): void {
     $form = $action->execute($attachments);
 
     // Assert
-<<<<<<< HEAD
-   expect($form)->toHaveCount(3);
-=======
     expect($form)->toHaveCount(3);
->>>>>>> laraxot/dev
 
-    // Il tipo dei componenti e' gia' dichiarato dal return type dell'action: cio' che
-    // il test verifica e' che ogni allegato chiesto abbia il proprio campo, con il nome
-    // dell'allegato.
-    expect(array_map(static fn (FileUpload $component): string => $component->getName(), $form))
-        ->toBe($attachments);
+    // Verifica che ogni attachment abbia un FileUpload component
+    foreach ($form as $index => $component) {
+        expect($component->getName())->toBe($attachments[$index]);
+    }
 });
 
 /**
@@ -87,8 +82,8 @@ it('has correct validation', function (): void {
         'docx',
     ];
 
-    expect(collect($acceptedTypes)->contains(fn ($t) => in_array($t, $allowed, true)))->toBeTrue();
-});
+    expect(collect($acceptedTypes)->contains(static fn (mixed $type): bool => is_string($type) && in_array($type, $allowed, true)))->toBeTrue();
+})->group('GET-ATTACHMENTS-SCHEMA-INV-1');
 
 /**
  * Test that the schema has correct storage.
@@ -104,7 +99,7 @@ it('has correct storage', function (): void {
     // Assert
     $component = $form[0];
     expect($component->getDiskName())->toBe('attachments');
-});
+})->group('GET-ATTACHMENTS-SCHEMA-INV-2');
 
 /**
  * Test that the schema has correct directory.
@@ -120,7 +115,7 @@ it('has correct directory', function (): void {
     // Assert
     $component = $form[0];
     expect($component->getDirectory())->toBe('temp');
-});
+})->group('GET-ATTACHMENTS-SCHEMA-INV-2');
 
 /**
  * Test that the schema has correct visibility.
@@ -136,7 +131,7 @@ it('has correct visibility', function (): void {
     // Assert
     $component = $form[0];
     expect($component->getVisibility())->toBe('public');
-});
+})->group('GET-ATTACHMENTS-SCHEMA-INV-2');
 
 /**
  * Test that the schema has correct max size.
@@ -168,7 +163,7 @@ it('has correct multiple setting', function (): void {
     // Assert
     $component = $form[0];
     expect($component->isMultiple())->toBeFalse();
-});
+})->group('GET-ATTACHMENTS-SCHEMA-INV-1');
 
 /**
  * Test that the schema has correct preview setting.
@@ -184,7 +179,7 @@ it('has correct preview setting', function (): void {
     // Assert
     $component = $form[0];
     expect($component->isPreviewable())->toBeTrue();
-});
+})->group('GET-ATTACHMENTS-SCHEMA-INV-1');
 
 /**
  * Test that the schema has correct download setting.
@@ -200,7 +195,7 @@ it('has correct download setting', function (): void {
     // Assert
     $component = $form[0];
     expect($component->isDownloadable())->toBeTrue();
-});
+})->group('GET-ATTACHMENTS-SCHEMA-INV-1');
 
 /**
  * Test that the schema has correct remove setting.
@@ -214,14 +209,11 @@ it('has correct remove setting', function (): void {
     $form = $action->execute($attachments);
 
     // Assert
-<<<<<<< HEAD
-   // `FileUpload` non espone un `isRemovable()`: la rimozione si controlla con
-=======
-    // `FileUpload` non espone un `isRemovable()`: la rimozione si controlla con
->>>>>>> laraxot/dev
-    // `deleteUploadedFileUsing()`. Il tipo del componente lo dichiara gia' l'action,
-    // quindi si verifica il nome del campo, che e' cio' che l'action decide.
-    expect($form[0]->getName())->toBe($attachments[0]);
+    $component = $form[0];
+    // FileUpload has deleteUploadedFileUsing method to control removal, but no direct isRemovable method
+    // By default, Filament file uploads are removable unless specifically configured otherwise
+    // We can verify that the component is a FileUpload
+    expect($component->isDeletable())->toBeTrue();
 });
 
 /**
@@ -238,7 +230,7 @@ it('has correct reorder setting', function (): void {
     // Assert
     $component = $form[0];
     expect($component->isReorderable())->toBeFalse();
-});
+})->group('GET-ATTACHMENTS-SCHEMA-INV-1');
 
 /**
  * Test that the schema has correct labels.
@@ -286,13 +278,8 @@ it('has correct panel', function (): void {
     $form = $action->execute($attachments);
 
     // Assert
-<<<<<<< HEAD
-   // `FileUpload` non espone `getPanel()`: si verifica il nome del campo, che e'
-=======
-    // `FileUpload` non espone `getPanel()`: si verifica il nome del campo, che e'
->>>>>>> laraxot/dev
-    // cio' che l'action decide a partire dall'allegato.
-    expect($form[0]->getName())->toBe($attachments[0]);
+    $component = $form[0];
+    expect($component->getPanelLayout())->toBe('compact');
 });
 
 /**
@@ -307,13 +294,8 @@ it('has correct help text', function (): void {
     $form = $action->execute($attachments);
 
     // Assert
-<<<<<<< HEAD
-   // `FileUpload` non espone `getHelper()`: si verifica il nome del campo, che e'
-=======
-    // `FileUpload` non espone `getHelper()`: si verifica il nome del campo, che e'
->>>>>>> laraxot/dev
-    // cio' che l'action decide a partire dall'allegato.
-    expect($form[0]->getName())->toBe($attachments[0]);
+    $component = $form[0];
+    expect($component->shouldPreserveFilenames())->toBeTrue();
 });
 
 /**

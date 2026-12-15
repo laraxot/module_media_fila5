@@ -12,7 +12,7 @@ return [
             'name' => 'Sistema',
             'description' => 'Gestione dei file multimediali',
         ],
-        'label' => 'media',
+        'label' => 'Media',
         'sort' => 20,
         'icon' => 'media-main-animated',
     ],
@@ -80,14 +80,14 @@ return [
         'select_all' => [
             'name' => 'Seleziona Tutti',
             'message' => '',
-            'label' => '',
+            'label' => 'Seleziona tutto',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'creator' => [
             'name' => 'Creatore',
-            'label' => '',
+            'label' => 'Autore',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -98,43 +98,29 @@ return [
             'helper_text' => '',
             'description' => '',
         ],
-<<<<<<< HEAD
-       'id' => [
-=======
         'id' => [
->>>>>>> laraxot/dev
-            'label' => 'id',
+            'label' => 'ID',
         ],
         'file_name' => [
-            'label' => 'file_name',
+            'label' => 'Nome del file',
         ],
         'disk' => [
-            'label' => 'disk',
+            'label' => 'Disco',
         ],
         'size' => [
-            'label' => 'size',
+            'label' => 'Dimensione',
         ],
         'order_column' => [
-            'label' => 'order_column',
+            'label' => 'Ordine',
         ],
         'model_type' => [
-            'label' => 'model_type',
+            'label' => 'Tipo di oggetto',
         ],
         'model_id' => [
-            'label' => 'model_id',
+            'label' => 'Oggetto',
         ],
         'created_at' => [
-            'label' => 'created_at',
-        ],
-        'file' => [
-            'label' => 'file',
-            'helper_text' => 'file',
-            'description' => 'file',
-        ],
-        'attachment_type' => [
-            'label' => 'attachment_type',
-            'helper_text' => 'attachment_type',
-            'description' => 'attachment_type',
+            'label' => 'Creato il',
         ],
     ],
     'actions' => [
@@ -150,10 +136,45 @@ return [
                 'parent_name' => 'Nome area livello superiore',
             ],
         ],
+        'delete' => [
+            'tooltip' => '',
+            'icon' => 'delete',
+            'label' => 'delete',
+        ],
+        'convert' => [
+            'label' => 'Converti',
+        ],
+        'create' => [
+            'label' => 'create',
+        ],
+        'createAnother' => [
+            'label' => 'createAnother',
+        ],
+        'cancel' => [
+            'label' => 'cancel',
+        ],
+        'profile' => [
+            'label' => 'profile',
+        ],
+        'logout' => [
+            'label' => 'logout',
+        ],
+        'layout' => [
+            'label' => 'layout',
+        ],
+        'view' => [
+            'label' => 'view',
+        ],
+        'view_attachment' => [
+            'label' => 'Apri il file',
+        ],
+        'download_attachment' => [
+            'label' => 'Scarica',
+        ],
     ],
     'model' => [
         'label' => 'media.model',
     ],
     'label' => 'Media',
-    'plural_label' => 'Media (Plurale)',
+    'plural_label' => 'Media',
 ];

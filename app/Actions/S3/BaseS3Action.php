@@ -8,6 +8,11 @@ use Aws\S3\S3Client;
 use Psr\Log\LoggerInterface;
 use Spatie\QueueableAction\QueueableAction;
 
+/**
+ * @see docs/contracts/base-s3-action.md
+ *
+ * @contract docs/contracts/base-s3-action.md
+ */
 abstract class BaseS3Action
 {
     use QueueableAction;
@@ -48,11 +53,7 @@ abstract class BaseS3Action
             return $configValue;
         }
 
-<<<<<<< HEAD
-       $filesystemsKey = match ($envKey) {
-=======
         $filesystemsKey = match ($envKey) {
->>>>>>> laraxot/dev
             'AWS_BUCKET_NAME' => 'filesystems.disks.s3.bucket',
             'AWS_REGION' => 'filesystems.disks.s3.region',
             'AWS_ACCESS_KEY_ID' => 'filesystems.disks.s3.key',

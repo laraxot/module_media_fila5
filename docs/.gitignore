@@ -18,5 +18,3 @@ legacy/**
 *.rej
 *~head
 agentdb.rvf
-copilot-redundancy-audit-*.md
-redundancy-audit-*.md

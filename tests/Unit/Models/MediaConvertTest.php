@@ -7,16 +7,15 @@ namespace Modules\Media\Tests\Unit\Models;
 use Modules\Media\Models\BaseModel;
 use Modules\Media\Models\MediaConvert;
 use Modules\Media\Tests\TestCase;
+use PHPUnit\Framework\Assert;
 
-<<<<<<< HEAD
-ses(TestCase::class);
-=======
-uses(TestCase::class);
->>>>>>> laraxot/dev
+use function Safe\class_parents;
+
+uses(TestCase::class)->group('no-media-db');
 
 describe('MediaConvert Model', function (): void {
     it('extends BaseModel', function (): void {
-        expect((new \ReflectionClass(MediaConvert::class))->isSubclassOf(BaseModel::class))->toBeTrue();
+        Assert::assertArrayHasKey(BaseModel::class, class_parents(MediaConvert::class));
     });
 
     it('has correct fillable fields', function (): void {
@@ -39,11 +38,7 @@ describe('MediaConvert Model', function (): void {
     });
 
     it('has media relationship', function (): void {
-<<<<<<< HEAD
-       $model = new MediaConvert;
-=======
         $model = new MediaConvert;
->>>>>>> laraxot/dev
 
         expect((new \ReflectionClass($model))->hasMethod('media'))->toBeTrue();
     });
@@ -67,11 +62,7 @@ describe('MediaConvert Model', function (): void {
     });
 
     it('uses HasXotFactory trait', function (): void {
-<<<<<<< HEAD
-       $traits = class_uses_recursive(MediaConvert::class);
-=======
         $traits = class_uses_recursive(MediaConvert::class);
->>>>>>> laraxot/dev
 
         expect(in_array('Modules\Xot\Models\Traits\HasXotFactory', $traits, true))->toBeTrue();
     });

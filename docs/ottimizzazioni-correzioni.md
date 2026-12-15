@@ -1,4 +1,6 @@
 ---
+issues: []
+discussions: []
 title: "Ottimizzazioni Correzioni"
 module: "Media"
 type: concept
@@ -8,4 +10,6 @@ updated: 2026-07-14
 qmd: "ottimizzazioni correzioni"
 related:
   - "./webm.md"
+---
+---
 ---

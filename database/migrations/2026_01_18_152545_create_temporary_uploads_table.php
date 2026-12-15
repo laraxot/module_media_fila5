@@ -1,7 +1,6 @@
 <?php
 
 declare(strict_types=1);
-
 use Illuminate\Database\Schema\Blueprint;
 use Modules\Media\Models\TemporaryUpload;
 use Modules\Xot\Database\Migrations\XotBaseMigration;
@@ -16,7 +15,7 @@ use Modules\Xot\Database\Migrations\XotBaseMigration;
  * - mime_type: tipo MIME del file
  * - status: stato dell'upload (uploading, completed, failed)
  *
- * @see docs/database/migrations.md
+ * @see docs/migrations.md
  */
 return new class extends XotBaseMigration
 {

@@ -14,14 +14,14 @@ use Modules\Xot\Filament\Infolists\Components\XotBaseEntry;
 use Throwable;
 use Webmozart\Assert\Assert;
 
-// phpmd: TooManyFields, TooManyPublicMethods, ExcessiveClassComplexity, LongVariable — entry video Filament ricca
+/**
+ * Estende XotBaseEntry (mai l'Entry di Filament): la vista `media::filament.infolists.video-entry` si ricava dalla
+ * classe, qui non si dichiara `$view` (ADR Xot 0050).
+ *
+ * @see \Modules\Xot\Filament\Traits\GetViewByClass
+ */
 class VideoEntry extends XotBaseEntry
 {
-    /**
-     * @var view-string
-     */
-    protected string $view = 'media::filament.infolists.video-entry';
-
     protected string|Closure|null $disk = null;
 
     protected int|string|Closure|null $height = null;
@@ -93,6 +93,11 @@ class VideoEntry extends XotBaseEntry
         return $this;
     }
 
+    public function imageSize(int|string|Closure $size): static
+    {
+        return $this->size($size);
+    }
+
     public function visibility(string|Closure $visibility): static
     {
         $this->visibility = $visibility;
@@ -154,7 +159,7 @@ class VideoEntry extends XotBaseEntry
 
     public function getImageUrl(?string $state = null): ?string
     {
-        if (filter_var($state, FILTER_VALIDATE_URL) !== false || str($state)->startsWith('data:')) {
+        if (filter_var($state, FILTER_VALIDATE_URL) !== false || str_starts_with((string) $state, 'data:')) {
             return $state;
         }
         if ($state === null) {

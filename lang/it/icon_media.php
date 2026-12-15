@@ -29,7 +29,6 @@ return [
             'tooltip' => '',
         ],
         'open_link' => [
-            'label' => 'open_link',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -46,11 +45,7 @@ return [
         ],
         'label' => 'Icon Media',
         'sort' => 1,
-<<<<<<< HEAD
-       'icon' => 'heroicon-o-rectangle-stack',
-=======
-        'icon' => 'heroicon-o-rectangle-stack',
->>>>>>> laraxot/dev
+        'icon' => 'heroicon-o-collection',
     ],
     'actions' => [
         'create' => [

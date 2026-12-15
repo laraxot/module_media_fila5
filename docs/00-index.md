@@ -1,4 +1,6 @@
 ---
+issues: []
+discussions: []
 title: "📚 **Indice Documentazione Modulo Media**"
 module: "Media"
 type: concept
@@ -35,18 +37,19 @@ related:
 
 ## 🧪 **Qualità e Sviluppo**
 - ✅ **[PHPStan Level 10](./phpstan-level10-fixes.md)** - Report di conformità totale.
+- ✅ **[PHPStan Intervention Image v4](./stories/0059-intervention-image-phpstan.md)** - `class.notFound` su Merge/Strip EXIF.
 - 🔬 **[Testing Guidelines](./testing.md)** - Strategie per testare upload e stream.
 - 🧹 **[PHPMD Analysis](./cyclomatic-complexity-report.md)** - Pulizia degli algoritmi di conversione.
 
 ## 📦 **Pacchetti Composer**
 - [Riferimento completo](../../../../docs/composer-packages-reference.md) | [Inventario 312 pacchetti](../../../../docs/architecture/composer-packages-full-inventory.md)
 - `pbmedia/laravel-ffmpeg` - Elaborazione video
-- `intervention/image` - Elaborazione immagini
+- `intervention/image` ^4.4 - Elaborazione immagini (API v4 tipizzata; vedi [story](./stories/0059-intervention-image-phpstan.md))
 
 ## 🔗 **Moduli Correlati**
-- [Xot](../../xot/docs/readme.md) - Base framework e Trait `HasMedia`.
-- [CloudStorage](../../cloudstorage/docs/readme.md) - Astrazione per provider cloud.
-- [Cms](../../cms/docs/readme.md) - Integrazione media nei blocchi di contenuto.
+- [Xot](../../Xot/docs/README.md) - Base framework e Trait `HasMedia`.
+- [CloudStorage](../../CloudStorage/docs/README.md) - Astrazione per provider cloud.
+- [Cms](../../Cms/docs/README.md) - Integrazione media nei blocchi di contenuto.
 
 ---
 *Documentazione conforme agli standard Laraxot - DRY + KISS + SOLID*
@@ -54,3 +57,38 @@ related:
 ## Dependency Intelligence
 
 - [Dependency intelligence](dependency-intelligence.md)
+
+---
+
+<!-- Merged from 00-index.md, which collided with this file on case-insensitive filesystems. -->
+
+# 📚 MEDIA Module - Documentation Index
+
+**Path**: `laravel/Modules/Media/docs/`  
+**Modulo**: @Modules/Media
+
+## 📄 Documenti
+
+### Product
+| File | Scopo |
+|------|-------|
+| PRD.md | Product Requirements |
+| product_roadmap.md | Roadmap |
+| product_strategy.md | Strategy |
+| product_launch_plan.md | Launch Plan |
+
+### Development
+| File | Scopo |
+|------|-------|
+| gsd_workflow.md | GSD Workflow |
+| sprint_planning.md | Sprint Planning |
+| user_research.md | User Research |
+
+## 🔗 Riferimenti
+
+- [Xot Module](../Xot/docs/00-index.md) - Base classes
+- [AGENTS.md](../../../../AGENTS.md) - Project guidelines
+
+---
+
+**Ultimo Aggiornamento**: 2026-03-24

@@ -5,58 +5,31 @@ declare(strict_types=1);
 return [
     'fields' => [
         'format' => [
-            'label' => 'format',
-            'placeholder' => 'format',
-            'helper_text' => 'format',
-            'description' => 'format',
+            'label' => 'Formato',
         ],
         'codec_video' => [
-            'label' => 'codec_video',
-            'placeholder' => 'codec_video',
-            'helper_text' => 'codec_video',
-            'description' => 'codec_video',
+            'label' => 'Codec video',
         ],
         'codec_audio' => [
-            'label' => 'codec_audio',
-            'placeholder' => 'codec_audio',
-            'helper_text' => 'codec_audio',
-            'description' => 'codec_audio',
+            'label' => 'Codec audio',
         ],
         'preset' => [
-            'label' => 'preset',
-            'placeholder' => 'preset',
-            'helper_text' => 'preset',
-            'description' => 'preset',
+            'label' => 'Preset',
         ],
         'bitrate' => [
-            'label' => 'bitrate',
-            'placeholder' => 'bitrate',
-            'helper_text' => 'bitrate',
-            'description' => 'bitrate',
+            'label' => 'Bitrate',
         ],
         'width' => [
-            'label' => 'width',
-            'placeholder' => 'width',
-            'helper_text' => 'width',
-            'description' => 'width',
+            'label' => 'Larghezza',
         ],
         'height' => [
-            'label' => 'height',
-            'placeholder' => 'height',
-            'helper_text' => 'height',
-            'description' => 'height',
+            'label' => 'Altezza',
         ],
         'threads' => [
-            'label' => 'threads',
-            'placeholder' => 'threads',
-            'helper_text' => 'threads',
-            'description' => 'threads',
+            'label' => 'Thread',
         ],
         'speed' => [
-            'label' => 'speed',
-            'placeholder' => 'speed',
-            'helper_text' => 'speed',
-            'description' => 'speed',
+            'label' => 'Velocità',
         ],
     ],
 ];

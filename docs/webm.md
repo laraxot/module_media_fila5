@@ -1,13 +1,15 @@
 ---
+issues: []
+discussions: []
 title: "Webm"
 module: "Media"
 type: concept
 tags: [webm]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-08-24
 qmd: "webm"
 related:
-  - "./migrazione-filament-4.md"
+  - "./migrazione-filament.md"
 ---
 https://pixelpoint.io/blog/web-optimized-video-ffmpeg/
 

@@ -6,14 +6,22 @@ namespace Modules\Media\Actions\S3;
 
 use Aws\S3\ObjectUploader;
 use Exception;
+use Spatie\QueueableAction\QueueableAction;
 
 use function Safe\fclose;
 use function Safe\filesize;
 use function Safe\fopen;
 use function Safe\mime_content_type;
 
+/**
+ * @see docs/contracts/upload-file-action.md
+ *
+ * @contract docs/contracts/upload-file-action.md
+ */
 class UploadFileAction extends BaseS3Action
 {
+    use QueueableAction;
+
     /**
      * Upload a file to S3
      *
@@ -59,11 +67,7 @@ class UploadFileAction extends BaseS3Action
                 $this->bucketName,
                 $destinationFilePath,
                 $sourceFile,
-<<<<<<< HEAD
-               $acl,
-=======
                 $acl,
->>>>>>> laraxot/dev
                 $uploadOptions,
             );
 

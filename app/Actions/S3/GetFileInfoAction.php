@@ -5,10 +5,17 @@ declare(strict_types=1);
 namespace Modules\Media\Actions\S3;
 
 use Aws\S3\Exception\S3Exception;
-use Webmozart\Assert\Assert;
+use Spatie\QueueableAction\QueueableAction;
 
+/**
+ * @see docs/contracts/get-file-info-action.md
+ *
+ * @contract docs/contracts/get-file-info-action.md
+ */
 class GetFileInfoAction extends BaseS3Action
 {
+    use QueueableAction;
+
     /**
      * Get detailed file information from S3
      *
@@ -23,15 +30,11 @@ class GetFileInfoAction extends BaseS3Action
             ]);
 
             $metadata = $result['@metadata'] ?? [];
-<<<<<<< HEAD
-           $effectiveUri = null;
-=======
-            $effectiveUri = null;
->>>>>>> laraxot/dev
-            if (is_array($metadata) && isset($metadata['effectiveUri'])) {
-                Assert::string($metadata['effectiveUri']);
-                $effectiveUri = $metadata['effectiveUri'];
-            }
+            $effectiveUri = is_array($metadata)
+                && isset($metadata['effectiveUri'])
+                && is_string($metadata['effectiveUri'])
+                ? $metadata['effectiveUri']
+                : null;
 
             $fileInfo = [
                 'exists' => true,

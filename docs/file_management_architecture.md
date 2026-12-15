@@ -1,17 +1,14 @@
-<<<<<<< HEAD
 ---
-title: "Media Module - File Management Architecture"
-module: "Media"
-type: concept
-tags: [file, management, architecture]
-created: 2026-07-14
-updated: 2026-07-14
+title: "file management architecture"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
 qmd: "file management architecture"
-related:
-  - "./webm.md"
+issues: []
+discussions: []
 ---
-=======
->>>>>>> laraxot/dev
+
 # Media Module - File Management Architecture
 
 ## 🎯 Module Overview
@@ -1157,12 +1154,5 @@ readonly class ConversionConfiguration
 - **User Satisfaction**: >95% upload success rate
 - **System Performance**: <2GB memory usage per worker
 
-<<<<<<< HEAD
 Il modulo Media rappresenta un componente critico per user experience e richiede particolare attenzione per security, performance e scalabilità, specialmente con grandi volumi di file e traffico elevato.
-=======
-<<<<<<< HEAD
 Il modulo Media rappresenta un componente critico per user experience e richiede particolare attenzione per security, performance e scalabilità, specialmente con grandi volumi di file e traffico elevato.
-=======
-Il modulo Media rappresenta un componente critico per user experience e richiede particolare attenzione per security, performance e scalabilità, specialmente con grandi volumi di file e traffico elevato.
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev

@@ -9,6 +9,10 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * Extracts the plain text of a subtitle file and stores it on the given model field.
+ *
+ * @see docs/contracts/update-model-subtitle-field-action.md
+ *
+ * @contract docs/contracts/update-model-subtitle-field-action.md
  */
 class UpdateModelSubtitleFieldAction
 {
@@ -18,6 +22,8 @@ class UpdateModelSubtitleFieldAction
     {
         $plain = app(ExtractSubtitlePlainTextAction::class)->execute($filePath);
 
-        return tap($model)->update([$fieldName => $plain]);
+        $model->update([$fieldName => $plain]);
+
+        return $model;
     }
 }
