@@ -30,7 +30,7 @@ related:
   `CHANGELOG.md` ha le entry `0.1.0-dev.1`/`0.1.0-dev.2` pulite, `.gitignore:191`
   contiene `graphify-out/`. Story da marcare `done` da chi la possiede
   (non toccata qui, non è tra i file assegnati).
-- `git status --short`: pulito, solo `docs/bmad/stories/continuazione-domani.md`
+- `git status --short`: pulito, solo `docs/stories/0084-continuazione-domani.md`
   non tracciato (questo file). Nessun lock attivo in
   `docs/bmad/stories/*.lock`.
 

@@ -41,7 +41,7 @@ Il modulo Media ha una sola classe sotto `app/Http/Livewire`: `Modules/Media/app
 | [#60](https://github.com/laraxot/module_media_fila5/discussions/60) | discussion |
 
 ```bash
-gh -R laraxot/module_media_fila5 issue create --title "12.1 Clip non convertire a widget dashboard" --body "Canon: laravel/Modules/Media/docs/stories/12.1.media-clip-not-widget.story.md"
+gh -R laraxot/module_media_fila5 issue create --title "12.1 Clip non convertire a widget dashboard" --body "Canon: laravel/Modules/Media/docs/stories/0093-media-clip-not-widget.story.md"
 ```
 
 ## Acceptance Criteria
@@ -71,7 +71,7 @@ claude-quaeris-task-agent (Claude Sonnet 5)
 - `laravel/Modules/Media/app/Http/Livewire/Card/Video/Clip.php` (deleted — già in HEAD via commit `29e8e9784`, non prodotto da questa sessione)
 - `laravel/Modules/Media/app/Http/Livewire/_components.json` (updated to `[]` — già in HEAD via commit `29e8e9784`)
 - `laravel/Modules/Media/docs/bmad/livewire-inventory.md` (updated — gitignored, non committato)
-- `laravel/Modules/Media/docs/stories/12.1.media-clip-not-widget.story.md` (questo file, updated)
+- `laravel/Modules/Media/docs/stories/0093-media-clip-not-widget.story.md` (questo file, updated)
 - `laravel/Modules/Media/docs/wiki/log.md` (updated)
 
 ## Dev Notes

@@ -13,16 +13,16 @@ qmd: "riorganizzazione docs core Media"
 
 ## Acceptance criteria
 
-- [x] Esiste l'indice canonico [docs/bmad/index.md](../index.md).
+- [x] Esiste l'indice canonico [docs/bmad/index.md](../bmad/index.md).
 - [x] Sono indicate directory canoniche e legacy con link relativi.
 - [x] Inventario marker eseguito: nessun marker di merge nei `docs/` posseduti.
 - [x] Nessun file di codice modificato.
 
 ## Inventario
 
-Canoniche: [`docs/bmad/architecture`](../architecture/), [`brainstorming`](../brainstorming/), [`epics`](../epics/), [`stories`](../stories/), [`docs/wiki`](../../wiki/).
+Canoniche: [`docs/bmad/architecture`](../bmad/architecture), [`brainstorming`](../bmad/brainstorming), [`epics`](../bmad/epics), [`stories`](../stories/), [`docs/wiki`](../wiki).
 
-Legacy: [`docs/_integration`](../../_integration/), [`docs/wiki/_archive`](../../wiki/_archive/), [`docs/wiki/superseded`](../../wiki/superseded/), [`docs/raw`](../../raw/), [`docs/roadmap`](../../roadmap/), [`docs/chat`](../../chat/).
+Legacy: [`docs/_integration`](../_integration), [`docs/wiki/_archive`](../../wiki/_archive/), [`docs/wiki/superseded`](../wiki/superseded), [`docs/raw`](../raw), [`docs/roadmap`](../roadmap), [`docs/chat`](../../chat/).
 
 ## Esito
 

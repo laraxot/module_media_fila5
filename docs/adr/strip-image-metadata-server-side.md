@@ -9,7 +9,7 @@ status: accepted
 related:
   - ../../app/Actions/Image/StripImageMetadataAction.php
   - ../contracts/strip-image-metadata-action.md
-  - ../stories/media-mobile-camera-upload.story.md
+  - ../stories/0053-media-mobile-camera-upload.story.md
 ---
 
 # ADR: i metadati delle foto si tolgono sul server ri-codificando con GD
@@ -20,7 +20,7 @@ related:
   XMP. Allegata a una segnalazione pubblica, rivela dove abita o si trovava chi l'ha scattata.
 - La riduzione nel browser (canvas, `camera-image.js`) perde gia' l'Exif, ma non copre tutti i percorsi: upload senza
   riduzione, client diversi, PDF e immagini piccole che non vengono ridotte.
-- Misura nella story `../stories/media-mobile-camera-upload.story.md` (JPEG 8000x6000, Orientation=6, `memory_limit=128M`):
+- Misura nella story `../stories/0053-media-mobile-camera-upload.story.md` (JPEG 8000x6000, Orientation=6, `memory_limit=128M`):
   GD ok in 11,8 s con picco PHP 59 MB; Imagick ok in 19,4 s con lo stesso picco. Entrambi ruotano e tolgono l'Exif.
 
 Domanda: dove e con quale libreria garantire che nessun metadato resti nel file salvato?

@@ -7,9 +7,9 @@ module: Media
 bmad: true
 qmd: "story BMAD audit modulo Media inventario gate pest phpstan finding guard prunable cast id"
 related:
-  - ../audits/media-audit.md
-  - ../epics.md
-  - ../piano-miglioramento.md
+  - ../bmad/audits/media-audit.md
+  - ../bmad/epics.md
+  - ../bmad/piano-miglioramento.md
 ---
 # Story: audit BMAD profondo del modulo Media
 
@@ -33,13 +33,13 @@ Scelta: **implementare**, perché i driver sopra.
 
 ## Contesto
 
-Audit source-first del modulo che custodisce i file-prova e le loro conversioni ([purpose](../purpose.md)).
+Audit source-first del modulo che custodisce i file-prova e le loro conversioni ([purpose](../bmad/purpose.md)).
 
 ## Acceptance
 
-- [x] Inventario misurato e finding con `path:line` ([audit profondo](../audits/media-audit.md)).
-- [x] Sintesi + gate ([audit](../audit.md)), checklist ([ECC](../../ecc/media-ecc-audit.md)).
-- [x] Gap-fill: [architecture](../architecture.md) (riscritta), [decision-log](../decision-log.md), [epics](../epics.md), [brainstorming](../brainstorming.md), [purpose](../purpose.md) (stato del codice).
+- [x] Inventario misurato e finding con `path:line` ([audit profondo](../bmad/audits/media-audit.md)).
+- [x] Sintesi + gate ([audit](../bmad/audit.md)), checklist ([ECC](../ecc/media-ecc-audit.md)).
+- [x] Gap-fill: [architecture](../bmad/architecture.md) (riscritta), [decision-log](../bmad/decision-log.md), [epics](../bmad/epics.md), [brainstorming](../bmad/brainstorming.md), [purpose](../bmad/purpose.md) (stato del codice).
 - [x] Audit + piano in `docs/bmad/`; pack ECC in `docs/ecc/`.
 - [x] PHPStan `Modules/Media`: 0 errori.
 - [ ] Pest `Modules/Media`: `tests/Unit/Models` 49 pass / 1 fail (`MediaTest.php:369`, E3); resto non eseguito.
@@ -48,9 +48,9 @@ Audit source-first del modulo che custodisce i file-prova e le loro conversioni 
 
 ## Riferimenti
 
-- [audit](../audit.md)
-- [piano](../piano-miglioramento.md)
-- [ECC](../../ecc/media-ecc-audit.md)
+- [audit](../bmad/audit.md)
+- [piano](../bmad/piano-miglioramento.md)
+- [ECC](../ecc/media-ecc-audit.md)
 
 ## Procedura seguita
 
