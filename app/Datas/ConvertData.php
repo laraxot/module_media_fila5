@@ -56,7 +56,7 @@ class ConvertData extends Data implements Wireable
      * Il preset viaggia nei parametri aggiuntivi del formato, cosi' `inFormat()` basta a
      * portarlo a ffmpeg (prima era un `addFilter('-preset', 'ultrafast')` fisso).
      *
-     * @see ../../docs/bmad/stories/0019-video-convert-phpstan-ignore.story.md
+     * @see ../../docs/stories/0019-video-convert-phpstan-ignore.story.md
      */
     public function getFFMpegFormat(): DefaultVideo
     {

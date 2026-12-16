@@ -16,7 +16,7 @@ use Spatie\QueueableAction\QueueableAction;
  * Classe per convertire video utilizzando MediaConvert e tenere traccia del progresso.
  *
  * @see docs/contracts/convert-video-by-media-convert-action.md
- * @see docs/bmad/stories/0019-video-convert-phpstan-ignore.story.md
+ * @see docs/stories/0019-video-convert-phpstan-ignore.story.md
  *
  * @contract docs/contracts/convert-video-by-media-convert-action.md
  */
@@ -31,7 +31,7 @@ class ConvertVideoByMediaConvertAction
     /**
      * Converte nel percorso `$record->converted_file`, registra il progresso e la fine (`percentage = 100`).
      *
-     * @see docs/bmad/stories/0019-video-convert-phpstan-ignore.story.md
+     * @see docs/stories/0019-video-convert-phpstan-ignore.story.md
      */
     public function execute(ConvertData $data, MediaConvert $record): string
     {
