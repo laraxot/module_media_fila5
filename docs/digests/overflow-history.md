@@ -334,11 +334,7 @@ Sostituisce il template. Ogni epic nasce da un finding dell'[audit](./audits/med
 
 Questo file è la fonte canonica per il modulo Media sulla campagna di conversione Livewire → Filament widget. Sostituisce nei contenuti tecnici `livewire-widget-conversion-2.md` (2026-08-25), la cui proposta di conversione era basata su un'ipotesi non verificata; quel file resta in linea come puntatore superseded, non va cancellato.
 
-<<<<<<< HEAD
 Una sessione concorrente ha scritto in parallelo, lo stesso giorno (21/09/2026), un pacchetto di stub BMAD (`livewire-widget-*.md`) e la story `0028-media-clip-not-widget.story.md`, arrivando allo stesso verdetto di merito (Clip non è candidato a widget). Questo documento ne verifica ogni affermazione contro il codice reale, aggi
-=======
-Una sessione concorrente ha scritto in parallelo, lo stesso giorno (21/09/2026), un pacchetto di stub BMAD (`livewire-widget-*.md`) e la story `12.1.media-clip-not-widget.story.md`, arrivando allo stesso verdetto di merito (Clip non è candidato a widget). Questo documento ne verifica ogni affermazione contro il codice reale, aggi
->>>>>>> laraxot/dev
 
 ### `bmad/piano-miglioramento.md` — Piano di miglioramento — Media
 
@@ -424,11 +420,7 @@ Asset multimediali: upload, conversione, embedding. Provider con `$name = 'Media
 - `docs/wiki/media-purpose.md` (nuovo)
 - `docs/bmad/status.md` (nuovo)
 
-<<<<<<< HEAD
 ### `bmad/stories/0027-phpstan-media-fixes.story.md` — Story: Fix PHPStan Level 10 Errors in Media Module
-=======
-### `bmad/stories/1.3-phpstan-media-fixes.story.md` — Story: Fix PHPStan Level 10 Errors in Media Module
->>>>>>> laraxot/dev
 
 
 # Story: Fix PHPStan Level 10 Errors in Media Module
@@ -451,11 +443,7 @@ Media module has controller type errors.
 ## Implementation Notes
 - Add proper type hint or cast for view parameter
 
-<<<<<<< HEAD
 ### `bmad/stories/0032-cleanup-media.story.md` — Story: Cleanup Media Module
-=======
-### `bmad/stories/cleanup-media.story.md` — Story: Cleanup Media Module
->>>>>>> laraxot/dev
 
 # Story: Cleanup Media Module
 
@@ -476,11 +464,7 @@ Media module has controller type errors.
 - Media/docs/index-2.md
 - Media/Assets pipeline configuration
 
-<<<<<<< HEAD
 ### `bmad/stories/0020-continuazione-domani.md` — Media — Continuazione Domani
-=======
-### `bmad/stories/continuazione-domani.md` — Media — Continuazione Domani
->>>>>>> laraxot/dev
 
 
 # Media — Continuazione Domani
@@ -495,30 +479,18 @@ Media module has controller type errors.
   Riverificato ora con grep ricorsivo su tutta l'albero (esclusi
   vendor/node_modules/graphify-out): **0 marker residui** (`<<<<<<<`,
   `=======`, `>>>>>>>`) in tutto il modulo.
-<<<<<<< HEAD
 - `docs/bmad/stories/0020-readme-changelog-conflict-markers.story.md` ha ancora
   `status: review` ma il lavoro descritto è **verificato applicato**:
   `README.md` ha il frontmatter `id: 
 
 ### `bmad/stories/0022-continuazione-domani.story.md` — Continuazione domani
-=======
-- `docs/bmad/stories/readme-changelog-conflict-markers.story.md` ha ancora
-  `status: review` ma il lavoro descritto è **verificato applicato**:
-  `README.md` ha il frontmatter `id: 
-
-### `bmad/stories/continuazione-domani.story.md` — Continuazione domani
->>>>>>> laraxot/dev
 
 
 # Continuazione domani
 
 TODO: story description
 
-<<<<<<< HEAD
 ### `bmad/stories/0023-docs-reorg-core.story.md` — Story — riorganizzazione docs core: Media
-=======
-### `bmad/stories/docs-reorg-core.story.md` — Story — riorganizzazione docs core: Media
->>>>>>> laraxot/dev
 
 
 # Story — riorganizzazione docs core: Media
@@ -540,11 +512,7 @@ Canoniche: [`docs/bmad/architecture`](../architecture/), [`brainstorming`](../br
 
 Legacy: [`docs/_integration`](../../_integration/), [`docs/wiki/_archive`](../../wiki/_archive/), [`docs/wiki/superseded`](../../wiki/superseded/), [`docs/raw`](../../raw/)
 
-<<<<<<< HEAD
 ### `bmad/stories/0025-git-status-fleet-merge-markers-media.story.md` — git-status-fleet-merge-markers-media
-=======
-### `bmad/stories/git-status-fleet-merge-markers-media.story.md` — git-status-fleet-merge-markers-media
->>>>>>> laraxot/dev
 
 
 # git-status-fleet-merge-markers-media
@@ -567,11 +535,7 @@ Tool: `bashscripts/tools/resolve-merge-markers.sh`.
 ## Risultati
 
 
-<<<<<<< HEAD
 ### `bmad/stories/0026-navigation-translations-audit.story.md` — Audit traduzioni `.navigation` — modulo Media
-=======
-### `bmad/stories/navigation-translations-audit.story.md` — Audit traduzioni `.navigation` — modulo Media
->>>>>>> laraxot/dev
 
 
 # Audit traduzioni `.navigation` — modulo Media
@@ -590,38 +554,23 @@ tabelle nel documento di sintesi cross-modulo:
 add_attachment_action.php`: `navigation.label` da inglese non tradotto
 `Add Attachment Action` a `Carica allegato`).
 
-<<<<<<< HEAD
 ### `bmad/stories/0026-phpstan-modules-zero.story.md` — Story: PHPStan modules zero — Media
-=======
-### `bmad/stories/phpstan-modules-zero.story.md` — Story: PHPStan modules zero — Media
->>>>>>> laraxot/dev
 
 
 # Story: PHPStan modules zero — Media
 
 ## GateGuard (first-touch)
 
-<<<<<<< HEAD
 1. **Doc esistenti correlati (non duplicati)**: `0027-phpstan-media-fixes.story.md` (controller view-string), `phpstan-conflict-markers-bootstrap.story.md`, `quality-gates-phpstan-swarm-2026-09-23.story.md`. Nessuno è la story wave `phpstan-modules-zero` di oggi.
 2. **Link/riferimento**: cartella `docs/bmad/stories/` del modulo Media; handoff swarm quality-guardian; eventuale riga in `docs/sprint-status.yaml`.
 3. **Perché nuovo file**: path story imposto dal task (`phpstan-modules-zero.story.md`); le story precedenti coprono scope diversi.
 4. **Istruzione utente (verbatim)**: «Story: laravel/Modules/<Mod>/docs/bmad/stories/0026-phpstan-modules-zero.story.md»
-=======
-1. **Doc esistenti correlati (non duplicati)**: `1.3-phpstan-media-fixes.story.md` (controller view-string), `phpstan-conflict-markers-bootstrap.story.md`, `quality-gates-phpstan-swarm-2026-09-23.story.md`. Nessuno è la story wave `phpstan-modules-zero` di oggi.
-2. **Link/riferimento**: cartella `docs/bmad/stories/` del modulo Media; handoff swarm quality-guardian; eventuale riga in `docs/sprint-status.yaml`.
-3. **Perché nuovo file**: path story imposto dal task (`phpstan-modules-zero.story.md`); le story precedenti coprono scope diversi.
-4. **Istruzione utente (verbatim)**: «Story: laravel/Modules/<Mod>/docs/bmad/stories/phpstan-modules-zero.story.md»
->>>>>>> laraxot/dev
 
 ## Scopo
 
 Portare `Modules/Media` a **0 errori PHPStan** (level max), 
 
-<<<<<<< HEAD
 ### `bmad/stories/0021-quality-gates-phpstan-swarm.story.md` — PHPStan swarm 2026-09-23: verifica Modules/Media
-=======
-### `bmad/stories/quality-gates-phpstan-swarm.story.md` — PHPStan swarm 2026-09-23: verifica Modules/Media
->>>>>>> laraxot/dev
 
 
 # PHPStan swarm 2026-09-23: verifica Modules/Media
@@ -1496,11 +1445,7 @@ Sorgente: `app/Actions/Image/StripImageMetadataAction.php`. Perche': [ADR](../ad
 
 > Nessun chiamante nel modulo ne' in questo progetto (`rg StripImageMetadataAction` trova solo la definizione e il test): la
 > richiama il codice del progetto ospite che la adotta, dopo il salvataggio di una foto allegata (vedi
-<<<<<<< HEAD
 > [la story](../stories/0053-media-mobile-camera-upload.story.md)).
-=======
-> [la story](../stories/media-mobile-camera-upload.story.md)).
->>>>>>> laraxot/dev
 
 ## Input
 
@@ -4406,11 +4351,7 @@ marker. Questa story e' la ricorrenza del 2026-10-06.
 
 ## Regola di risoluzion
 
-<<<<<<< HEAD
 ### `stories/0049-phpstan-cleanup-media.dev.md` — [DEV] PHPStan cleanup — Media
-=======
-### `stories/06-phpstan-cleanup-media.dev.md` — [DEV] PHPStan cleanup — Media
->>>>>>> laraxot/dev
 
 
 # [DEV] PHPStan cleanup — Media
@@ -4429,11 +4370,7 @@ marker. Questa story e' la ricorrenza del 2026-10-06.
 - `app/Models/Policies/MediaBasePolicy.php`
 - `docs/bmad/quick-referenc
 
-<<<<<<< HEAD
 ### `stories/0049-phpstan-cleanup-media.story.md` — [STORY] PHPStan cleanup — Media
-=======
-### `stories/06-phpstan-cleanup-media.story.md` — [STORY] PHPStan cleanup — Media
->>>>>>> laraxot/dev
 
 
 # [STORY] PHPStan cleanup — Media
@@ -4449,11 +4386,7 @@ Perimetro: segnalazioni PHPStan (level max) del modulo Media. Errori di partenza
 **Scopo del codice.** Il modulo gestisce allegati/media (Spatie MediaLibrary), conversioni FFmpeg e una console di diagnostica AWS/S3/CloudFront
 (`Test/Pages/S3Test`, `AwsTest`, con
 
-<<<<<<< HEAD
 ### `stories/0028-media-clip-not-widget.story.md` — 12.1 Verdetto Clip
-=======
-### `stories/12.1.media-clip-not-widget.story.md` — 12.1 Verdetto Clip
->>>>>>> laraxot/dev
 
 
 # 12.1 Verdetto Clip
@@ -4466,11 +4399,7 @@ Story di verdetto/lock di scope, non di implementazione: chiude la valutazione "
 
 Il modulo Media ha una sola classe sotto `app/Http/Livewire`: `Modules/Media/app/Http/Livewire/Card/Video/Clip.php`. Espone `editClip()` e `updateDataFromModal()` per modificare `title`/`subtitle` di un media tramite un modale generico (`Modules/Media/app/Http/Livewire/Card/Video/Clip.php:58-85`). Una prima nota BMAD (`Modules/Media/docs/bmad/livewire-widget-conversion.md`, 2026-08-25, ora marcata superseded) proponeva di convertirlo in un `MediaVideo
 
-<<<<<<< HEAD
 ### `stories/0029-2-case-variant-dirs-guard.md` — STORY-162 — Guard sulle directory case-variant e bonifica `Media/tests`
-=======
-### `stories/16-2-case-variant-dirs-guard.md` — STORY-162 — Guard sulle directory case-variant e bonifica `Media/tests`
->>>>>>> laraxot/dev
 
 
 # STORY-162 — Guard sulle directory case-variant e bonifica `Media/tests`
@@ -4493,11 +4422,7 @@ lo stesso nome, autoloader e PHPStan ne risolvono **una sola**. L'altra non
 viene mai analizzata.
 
 
-<<<<<<< HEAD
 ### `stories/0030-4-media-case-variant-consolidation.md` — STORY-164 — Consolidamento delle coppie case-variant in Media
-=======
-### `stories/16-4-media-case-variant-consolidation.md` — STORY-164 — Consolidamento delle coppie case-variant in Media
->>>>>>> laraxot/dev
 
 
 # STORY-164 — Consolidamento delle coppie case-variant in Media
@@ -4520,11 +4445,7 @@ ls -la laravel/Modules/Media/tests/feature laravel/Modules/Media/tests/Feature
 | Coppia | Contenuto | Esito |
 |--------|-----------|-------|
 
-<<<<<<< HEAD
 ### `stories/0031-spatie-medialibrary.story.md` — Story 16.5: Install and integrate spatie/laravel-medialibrary
-=======
-### `stories/16.5.spatie-medialibrary.story.md` — Story 16.5: Install and integrate spatie/laravel-medialibrary
->>>>>>> laraxot/dev
 
 
 # Story 16.5: Install and integrate spatie/laravel-medialibrary
@@ -4547,11 +4468,7 @@ ls -la laravel/Modules/Media/tests/feature laravel/Modules/Media/tests/Feature
 
 **Why matters**: Media modulo should be the canonical media layer for Laraxot ecosystem. Without medialibrary, every consuming module reinvents collections/conversions/CDN handling independently.
 
-<<<<<<< HEAD
 ### `stories/0032-git-lfs-backfill.story.md` — 5.3: Git LFS: backfill 11 missing image objects
-=======
-### `stories/5.3.git-lfs-backfill.story.md` — 5.3: Git LFS: backfill 11 missing image objects
->>>>>>> laraxot/dev
 
 
 ---
@@ -4574,11 +4491,7 @@ so that NFR-OP-002's underlying integrity goal — no missing/unrecoverable imag
 
 1. All image binaries implicated by NFR-OP-002's "11 total tracked" image objects are located and 
 
-<<<<<<< HEAD
 ### `stories/0033-lfs-ci-validation.story.md` — 5.4: LFS validation in CI
-=======
-### `stories/5.4.lfs-ci-validation.story.md` — 5.4: LFS validation in CI
->>>>>>> laraxot/dev
 
 
 ---
@@ -4601,11 +4514,7 @@ so that a reintroduced LFS pointer, hybrid blob, or `filter=lfs` directive is ca
 
 1. A new workflow file `.github/workflows/no-git-lfs.yml` runs `bash bashscripts/tools/check-no-git-lfs.sh` on every push and pull request targeting `dev`. [Source: bashscripts/tools/check-no-g
 
-<<<<<<< HEAD
 ### `stories/0034-deprecated-gettableactions-migration.story.md` — Story 7.1: Migrate Deprecated getTableActions() → table() — Media Module
-=======
-### `stories/7.1.deprecated-gettableactions-migration.story.md` — Story 7.1: Migrate Deprecated getTableActions() → table() — Media Module
->>>>>>> laraxot/dev
 
 
 # Story 7.1: Migrate Deprecated getTableActions() → table() — Media Module
@@ -4628,11 +4537,7 @@ Filament v5 deprecated `getTableActions()` method. Replaced with new `table()` p
 1. **Locate all occurrences**:
    ```bash
 
-<<<<<<< HEAD
 ### `stories/0011-audit-qualita.story.md` — Audit qualita' — modulo Media
-=======
-### `stories/audit-qualita.story.md` — Audit qualita' — modulo Media
->>>>>>> laraxot/dev
 
 
 # Audit qualita' — modulo Media
@@ -4655,11 +4560,7 @@ Ambito: solo `Modules/Media` (documentazione e `app/`).
   omonimo (contenuto unico conservato sotto "Contenuto unito da ..."), 2 rimossi perche' vuoti
   o gia' contenuti nel canonico. La data originale e' ora nel frontmatter `created:`.
 
-<<<<<<< HEAD
 ### `stories/0014-continuation.story.md` — Media Module — Continuation Task
-=======
-### `stories/continuation.story.md` — Media Module — Continuation Task
->>>>>>> laraxot/dev
 
 # Media Module — Continuation Task
 
@@ -4677,11 +4578,7 @@ Modulo con modifiche non ancora sincronizzate nel proprio .git.
 - Tabella: `Modules\$m\Filament\Resources\*`
 - Modello: `Modules\$m\Models\*`
 
-<<<<<<< HEAD
 ### `stories/0001-docs-index-audit.story.md` — Audit indice documentazione Modules/Media/docs
-=======
-### `stories/docs-index-audit.story.md` — Audit indice documentazione Modules/Media/docs
->>>>>>> laraxot/dev
 
 
 # Audit indice documentazione Modules/Media/docs
@@ -4691,11 +4588,7 @@ Modulo con modifiche non ancora sincronizzate nel proprio .git.
 - Nessun file esistente rinominato, spostato o cancellato.
 - Verifica: script di confronto tra link generati e lista completa `find docs -name "
 
-<<<<<<< HEAD
 ### `stories/0059-intervention-image-phpstan.md` — PHPStan zero — Intervention Image v4
-=======
-### `stories/intervention-image-phpstan.md` — PHPStan zero — Intervention Image v4
->>>>>>> laraxot/dev
 
 
 # PHPStan zero — Intervention Image v4
@@ -4741,11 +4634,7 @@ verificato con conteggio bilanciato `<<<`/`===`/`>>>` per file).
 
 ## Azione
 
-<<<<<<< HEAD
 ### `stories/0041-media-docs-conflict-marker-cleanup.story.md` — Story: Media — pulizia marker di conflitto residui in docs/
-=======
-### `stories/media-docs-conflict-marker-cleanup.story.md` — Story: Media — pulizia marker di conflitto residui in docs/
->>>>>>> laraxot/dev
 
 
 # Story: Media — pulizia marker di conflitto residui in docs/
@@ -4768,11 +4657,7 @@ verificato con conteggio bilanciato `<<<`/`===`/`>>>` per file).
 
 ## Azione
 
-<<<<<<< HEAD
 ### `stories/0042-media-mixed-type-reduction.story.md` — Riduzione uso di mixed nel modulo Media
-=======
-### `stories/media-mixed-type-reduction.story.md` — Riduzione uso di mixed nel modulo Media
->>>>>>> laraxot/dev
 
 
 # Riduzione uso di mixed nel modulo Media
@@ -4795,11 +4680,7 @@ risultavano gia' sporchi.
 
 - Confrontato l'ele
 
-<<<<<<< HEAD
 ### `stories/0054-media-module-bmad-setup.story.md` — Media Module BMAD Setup
-=======
-### `stories/media-module-bmad-setup.story.md` — Media Module BMAD Setup
->>>>>>> laraxot/dev
 
 
 # Media Module BMAD Setup
@@ -4816,11 +4697,7 @@ Initial BMAD documentation setup for the Media module.
 ## Notes
 Module has 2 Controllers and 4 Service directories that may need refactoring.
 
-<<<<<<< HEAD
 ### `stories/0044-media-phpstan-swarm-pest-uses-group.story.md` — Fix swarm PHPStan 2026-09-15: falsi positivi uses()/describe()->group() nei test Pest
-=======
-### `stories/media-phpstan-swarm-pest-uses-group.story.md` — Fix swarm PHPStan 2026-09-15: falsi positivi uses()/describe()->group() nei test Pest
->>>>>>> laraxot/dev
 
 
 # Fix swarm PHPStan 2026-09-15: falsi positivi uses()/describe()->group() nei test Pest
@@ -4843,11 +4720,7 @@ stesso pattern + 1 variante in `MediaTest.php`):
 
 ```
 
-<<<<<<< HEAD
 ### `stories/0047-media-quality-gate.story.md` — Chiusura quality-gate modulo Media (phpmd + pest + coverage baseline)
-=======
-### `stories/media-quality-gate.story.md` — Chiusura quality-gate modulo Media (phpmd + pest + coverage baseline)
->>>>>>> laraxot/dev
 
 
 # Chiusura quality-gate modulo Media (phpmd + pest + coverage baseline)
@@ -4870,11 +4743,7 @@ quality-gate-2026-09-04 agent-Media` → acquisito senza conflitti.
 
 - `php -l` su tutti i 246 file `.php` del modulo: nessun errore di sintassi.
 
-<<<<<<< HEAD
 ### `stories/0026-media-root-txt-hygiene.story.md` — Story: Media root .txt hygiene
-=======
-### `stories/media-root-txt-hygiene.story.md` — Story: Media root .txt hygiene
->>>>>>> laraxot/dev
 
 
 # Story: Media root .txt hygiene
@@ -4897,11 +4766,7 @@ Entrambi sono log/output di tool, non documentazione viva.
 
 ## Azione
 
-<<<<<<< HEAD
 ### `stories/0048-media-services-to-actions.story.md` — Conversione app/Services in QueueableAction nel modulo Media
-=======
-### `stories/media-services-to-actions.story.md` — Conversione app/Services in QueueableAction nel modulo Media
->>>>>>> laraxot/dev
 
 
 # Conversione app/Services in QueueableAction nel modulo Media
@@ -4924,11 +4789,7 @@ uso, cancellati insieme agli originali):
 Prima di editare, `git status --short` + lettura del codice hanno mostrato che
 **un'altra sessione concorrente aveva gia' completato la conversione Kind A**
 
-<<<<<<< HEAD
 ### `stories/0010-placeholder-translations-cleanup.story.md` — Via le traduzioni segnaposto dai file di lingua
-=======
-### `stories/placeholder-translations-cleanup.story.md` — Via le traduzioni segnaposto dai file di lingua
->>>>>>> laraxot/dev
 
 
 # Via le traduzioni segnaposto dai file di lingua
@@ -4940,11 +4801,7 @@ comparivano in produzione come testo sotto e dentro i campi. Eliminati anche i f
 Strumento: `php artisan lang:clean-placeholders {Modulo} [--dry-run]` (modulo Lang). Tocca solo i file di soli
 dati: quelli che chiamano funzioni restano come sono.
 
-<<<<<<< HEAD
 ### `stories/0052-services-to-actions-media.story.md` — Services -> Actions nel modulo Media
-=======
-### `stories/services-to-actions-media.story.md` — Services -> Actions nel modulo Media
->>>>>>> laraxot/dev
 
 
 # Services -> Actions nel modulo Media
@@ -4956,22 +4813,14 @@ con tutti i chiamanti aggiornati (epic `bmad-output/epic-code-standards-services
 
 ## Analisi (lo scopo, non il messaggio)
 
-<<<<<<< HEAD
 La story di settembre [`media-services-to-actions`](./0048-media-services-to-actions.story.md) aveva gia' mappato
-=======
-La story di settembre [`media-services-to-actions`](./media-services-to-actions.story.md) aveva gia' mappato
->>>>>>> laraxot/dev
 `VideoStream` e `SubtitleService` sulle Action e cancellato i residui. I file sono ricomparsi (commit `d16b681c`,
 2026-10-06) e `Actions/Stream/SubtitleService.php` e' di nuovo una copia identica di `Services/SubtitleService.php`
 (`diff`: differisce solo la riga `namespace`). Nessuna delle due e' una Action: niente `QueueableAction`, niente `execute()`.
 
 | Classe residua | Use 
 
-<<<<<<< HEAD
 ### `stories/0027-xotbaseresourcetable-model-audit-media-batch.story.md` — XotBaseResourceTable: dichiarare $model esplicito e verificare colonne reali
-=======
-### `stories/xotbaseresourcetable-model-audit-media-batch.story.md` — XotBaseResourceTable: dichiarare $model esplicito e verificare colonne reali
->>>>>>> laraxot/dev
 
 
 # XotBaseResourceTable: dichiarare $model esplicito e verificare colonne reali

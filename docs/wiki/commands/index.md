@@ -1,11 +1,8 @@
-<<<<<<< HEAD
 ---
 title: "Media Module - commands Index"
 type: note
 qmd: "media commands"
 ---
-=======
->>>>>>> laraxot/dev
 # Media Module - commands Index
 
 ## Purpose

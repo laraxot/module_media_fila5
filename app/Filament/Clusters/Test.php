@@ -11,11 +11,7 @@ use Modules\Xot\Filament\Clusters\XotBaseCluster;
  *
  * ⚠️ IMPORTANTE: Estende XotBaseCluster, MAI Filament\Clusters\Cluster direttamente!
  */
-<<<<<<< HEAD
-class Test extends XotBaseCluster {}
-=======
 class Test extends XotBaseCluster
 {
     protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-squares-2x2';
 }
->>>>>>> laraxot/dev
