@@ -26,7 +26,8 @@ class ConvertVideoByMediaConvertAction
 
     public function __construct(
         private readonly ConvertVideoByConvertDataAction $converter = new ConvertVideoByConvertDataAction,
-    ) {}
+    ) {
+    }
 
     /**
      * Converte nel percorso `$record->converted_file`, registra il progresso e la fine (`percentage = 100`).

@@ -94,11 +94,17 @@ abstract class HasMediaTestStub implements HasMedia
         throw new \BadMethodCallException(__METHOD__);
     }
 
-    public function registerMediaConversions(?Media $media = null): void {}
+    public function registerMediaConversions(?Media $media = null): void
+    {
+    }
 
-    public function registerMediaCollections(): void {}
+    public function registerMediaCollections(): void
+    {
+    }
 
-    public function registerAllMediaConversions(): void {}
+    public function registerAllMediaConversions(): void
+    {
+    }
 
     public function getMediaCollection(string $collectionName = 'default'): ?MediaCollection
     {
