@@ -479,7 +479,11 @@ Media module has controller type errors.
   Riverificato ora con grep ricorsivo su tutta l'albero (esclusi
   vendor/node_modules/graphify-out): **0 marker residui** (`<<<<<<<`,
   `=======`, `>>>>>>>`) in tutto il modulo.
+<<<<<<< HEAD
 - `docs/bmad/stories/0020-readme-changelog-conflict-markers.story.md` ha ancora
+=======
+- `docs/stories/0020-readme-changelog-conflict-markers.story.md` ha ancora
+>>>>>>> laraxot/dev
   `status: review` ma il lavoro descritto è **verificato applicato**:
   `README.md` ha il frontmatter `id: 
 

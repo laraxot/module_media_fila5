@@ -9,4 +9,11 @@ use Illuminate\Database\Eloquent\Model;
 /**
  * Record privo di capacita media, per il ramo di degrado.
  */
+<<<<<<< HEAD
 class MediaColumnPlainRecordStub extends Model {}
+=======
+class MediaColumnPlainRecordStub extends Model
+{
+    // ...
+}
+>>>>>>> laraxot/dev

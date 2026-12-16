@@ -52,7 +52,11 @@ related:
 | Duplicazione tra Form/Table | `app/Filament/Resources/MediaResource/Tables/MediaTable.php` vs `MediasTable.php` |
 | Contratti impliciti Eloquent | `app/Models/Media.php` relazioni via `@property` |
 | Drift docs / codice / stories | `docs/bmad/stories/` multipli |
+<<<<<<< HEAD
 | WIP concorrente e marker merge | `stories/0025-git-status-fleet-merge-markers-media.story.md` |
+=======
+| WIP concorrente e marker merge | `stories/0061-git-status-fleet-merge-markers-media.story.md` |
+>>>>>>> laraxot/dev
 | Directory duplicate (`app/conversions` vs `app/Conversions`) | `app/conversions/`, `app/Conversions/` |
 | Directory duplicate (`tests/unit` vs `tests/Unit`) | `tests/unit/`, `tests/Unit/` (story [16-4](../stories/0030-4-media-case-variant-consolidation.md)) |
 

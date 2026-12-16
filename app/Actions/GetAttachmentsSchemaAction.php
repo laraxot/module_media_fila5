@@ -62,7 +62,10 @@ class GetAttachmentsSchemaAction
                     Assert::string($attachment, 'Attachment must be string');
                     $set($attachment, $sessionFiles);
                 });
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
         }
 
         return $form;

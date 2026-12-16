@@ -11,6 +11,10 @@ use Illuminate\Support\Facades\Storage;
 use Illuminate\View\ComponentAttributeBag;
 use League\Flysystem\UnableToCheckFileExistence;
 use Modules\Xot\Filament\Infolists\Components\XotBaseEntry;
+<<<<<<< HEAD
+=======
+use Modules\Xot\Filament\Traits\GetViewByClass;
+>>>>>>> laraxot/dev
 use Throwable;
 use Webmozart\Assert\Assert;
 
@@ -18,7 +22,11 @@ use Webmozart\Assert\Assert;
  * Estende XotBaseEntry (mai l'Entry di Filament): la vista `media::filament.infolists.video-entry` si ricava dalla
  * classe, qui non si dichiara `$view` (ADR Xot 0050).
  *
+<<<<<<< HEAD
  * @see \Modules\Xot\Filament\Traits\GetViewByClass
+=======
+ * @see GetViewByClass
+>>>>>>> laraxot/dev
  */
 class VideoEntry extends XotBaseEntry
 {

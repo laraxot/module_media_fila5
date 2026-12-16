@@ -16,7 +16,11 @@ use Spatie\QueueableAction\QueueableAction;
  * Classe per convertire video utilizzando MediaConvert e tenere traccia del progresso.
  *
  * @see docs/contracts/convert-video-by-media-convert-action.md
+<<<<<<< HEAD
  * @see docs/bmad/stories/0019-video-convert-phpstan-ignore.story.md
+=======
+ * @see docs/stories/0019-video-convert-phpstan-ignore.story.md
+>>>>>>> laraxot/dev
  *
  * @contract docs/contracts/convert-video-by-media-convert-action.md
  */
@@ -26,12 +30,21 @@ class ConvertVideoByMediaConvertAction
 
     public function __construct(
         private readonly ConvertVideoByConvertDataAction $converter = new ConvertVideoByConvertDataAction,
+<<<<<<< HEAD
     ) {}
+=======
+    ) {
+    }
+>>>>>>> laraxot/dev
 
     /**
      * Converte nel percorso `$record->converted_file`, registra il progresso e la fine (`percentage = 100`).
      *
+<<<<<<< HEAD
      * @see docs/bmad/stories/0019-video-convert-phpstan-ignore.story.md
+=======
+     * @see docs/stories/0019-video-convert-phpstan-ignore.story.md
+>>>>>>> laraxot/dev
      */
     public function execute(ConvertData $data, MediaConvert $record): string
     {

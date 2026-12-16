@@ -18,5 +18,10 @@ class AttachmentToSaveData extends Data
     public function __construct(
         public string $name,
         public ?string $path = null,
+<<<<<<< HEAD
     ) {}
+=======
+    ) {
+    }
+>>>>>>> laraxot/dev
 }

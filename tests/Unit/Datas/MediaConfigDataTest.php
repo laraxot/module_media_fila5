@@ -24,7 +24,13 @@ function mediaFakeTenantConfig(array $config): void
         /**
          * @param  array<string, int|list<string>>  $config
          */
+<<<<<<< HEAD
         public function __construct(private readonly array $config) {}
+=======
+        public function __construct(private readonly array $config)
+        {
+        }
+>>>>>>> laraxot/dev
 
         /**
          * @return array<string, int|list<string>>

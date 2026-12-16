@@ -52,7 +52,12 @@ describe('Media Actions Coverage', function () {
             Assert::assertSame(SvgExistsAction::class, (new SvgExistsAction)::class);
         });
 
+<<<<<<< HEAD
         it('can be resolved from container', function (): void {})->todo();
+=======
+        it('can be resolved from container', function (): void {
+        })->todo();
+>>>>>>> laraxot/dev
 
         it('has execute method', function (): void {
             expect((new ReflectionClass(SvgExistsAction::class))->hasMethod('execute'))->toBeTrue();
@@ -68,7 +73,12 @@ describe('Media Actions Coverage', function () {
             Assert::assertSame(ConvertVideoAction::class, (new ConvertVideoAction)::class);
         });
 
+<<<<<<< HEAD
         it('can be resolved from container', function (): void {})->todo();
+=======
+        it('can be resolved from container', function (): void {
+        })->todo();
+>>>>>>> laraxot/dev
 
         it('has execute method', function (): void {
             expect((new ReflectionClass(ConvertVideoAction::class))->hasMethod('execute'))->toBeTrue();
