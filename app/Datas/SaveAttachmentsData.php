@@ -20,12 +20,8 @@ class SaveAttachmentsData extends Data
     public function __construct(
         public array $attachments,
         public string $disk = 'attachments',
-<<<<<<< HEAD
-    ) {}
-=======
     ) {
     }
->>>>>>> laraxot/dev
 
     /**
      * Convenience factory for the legacy `list<string> $names` + keyed

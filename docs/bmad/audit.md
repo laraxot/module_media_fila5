@@ -53,8 +53,4 @@ Nessun P0 dimostrato. Policy corrette (`MediaBasePolicy::before()` con bypass `s
 
 ## Riferimenti
 
-<<<<<<< HEAD
-[Piano](./piano-miglioramento.md) · [Epics](./epics.md) · [Decision log](./decision-log.md) · [ECC](../ecc/media-ecc-audit.md) · [Story](./stories/0033-module-bmad-audit.story.md)
-=======
 [Piano](./piano-miglioramento.md) · [Epics](./epics.md) · [Decision log](./decision-log.md) · [ECC](../ecc/media-ecc-audit.md) · [Story](./stories/0069-module-bmad-audit.story.md)
->>>>>>> laraxot/dev

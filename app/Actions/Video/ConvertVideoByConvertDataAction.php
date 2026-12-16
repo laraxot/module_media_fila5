@@ -18,11 +18,7 @@ use Spatie\QueueableAction\QueueableAction;
  * Classe per convertire video utilizzando i dati di conversione specificati.
  *
  * @see docs/contracts/convert-video-by-convert-data-action.md
-<<<<<<< HEAD
- * @see docs/bmad/stories/0019-video-convert-phpstan-ignore.story.md
-=======
  * @see docs/stories/0019-video-convert-phpstan-ignore.story.md
->>>>>>> laraxot/dev
  *
  * @contract docs/contracts/convert-video-by-convert-data-action.md
  */
@@ -33,11 +29,7 @@ class ConvertVideoByConvertDataAction
     /**
      * Converte `$data->file` nel nome restituito da `ConvertData::getConvertedFilename()`.
      *
-<<<<<<< HEAD
-     * @see docs/bmad/stories/0019-video-convert-phpstan-ignore.story.md
-=======
      * @see docs/stories/0019-video-convert-phpstan-ignore.story.md
->>>>>>> laraxot/dev
      */
     public function execute(ConvertData $data): string
     {
@@ -54,11 +46,7 @@ class ConvertVideoByConvertDataAction
      * @param  Closure(): ?string  $resolvePath
      * @param  (Closure(float, float, float): void)|null  $onProgress
      *
-<<<<<<< HEAD
-     * @see docs/bmad/stories/0019-video-convert-phpstan-ignore.story.md
-=======
      * @see docs/stories/0019-video-convert-phpstan-ignore.story.md
->>>>>>> laraxot/dev
      */
     public function convert(ConvertData $data, Closure $resolvePath, ?Closure $onProgress = null): string
     {

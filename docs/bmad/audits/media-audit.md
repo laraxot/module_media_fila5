@@ -12,11 +12,7 @@ related:
   - ../architecture.md
   - ../epics.md
   - ../../ecc/media-ecc-audit.md
-<<<<<<< HEAD
-  - ../stories/0033-module-bmad-audit.story.md
-=======
   - ../stories/0069-module-bmad-audit.story.md
->>>>>>> laraxot/dev
 ---
 
 # Audit approfondito — Media
@@ -150,8 +146,4 @@ cd laravel
 
 ## Riferimenti
 
-<<<<<<< HEAD
-[Sintesi](../audit.md) · [ECC](../../ecc/media-ecc-audit.md) · [Story](../stories/0033-module-bmad-audit.story.md) · [Brainstorming](../brainstorming.md)
-=======
 [Sintesi](../audit.md) · [ECC](../../ecc/media-ecc-audit.md) · [Story](../stories/0069-module-bmad-audit.story.md) · [Brainstorming](../brainstorming.md)
->>>>>>> laraxot/dev

@@ -13,8 +13,5 @@ use Modules\Xot\Filament\Clusters\XotBaseCluster;
  */
 class Test extends XotBaseCluster
 {
-<<<<<<< HEAD
-=======
     protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-squares-2x2';
->>>>>>> laraxot/dev
 }
