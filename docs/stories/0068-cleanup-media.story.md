@@ -1,4 +1,6 @@
 ---
+status: active
+updated: 2026-12-16
 title: "Story: Cleanup Media Module"
 qmd: "media bmad stories cleanup media story md"
 type: note

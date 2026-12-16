@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 title: "Media: conversione video senza phpstan-ignore, formato via inFormat()"
 status: review
 date: 2026-12-02

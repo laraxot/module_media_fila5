@@ -1,4 +1,7 @@
 ---
+title: "Continuazione domani"
+document_type: story
+updated: 2026-12-16
 status: backlog
 ---
 

@@ -1,4 +1,5 @@
 ---
+status: active
 issues: []
 discussions: []
 title: "Git Conflict Inventory"

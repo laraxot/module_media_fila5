@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-16
 type: epic-story
 title: Media Module BMAD Setup
 status: ready-for-dev

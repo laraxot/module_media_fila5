@@ -1,4 +1,6 @@
 ---
+status: active
+updated: 2026-12-16
 title: Media — indice BMAD
 type: index
 tags: [docs, bmad, media]

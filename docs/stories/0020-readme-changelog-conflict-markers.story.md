@@ -1,4 +1,5 @@
 ---
+document_type: story
 id: "media-readme-changelog-conflict-markers"
 title: "Media: marker README + CHANGELOG in HEAD"
 status: review

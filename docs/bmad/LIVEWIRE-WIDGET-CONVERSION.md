@@ -1,4 +1,7 @@
 ---
+document_type: story
+status: active
+updated: 2026-12-16
 title: "Puntatore — Media Livewire → Filament widget"
 canonical: ./livewire-inventory.md
 superseded: true

@@ -1,4 +1,5 @@
 ---
+status: active
 title: "7.1.deprecated gettableactions migration.story"
 type: note
 tags: [documentation]

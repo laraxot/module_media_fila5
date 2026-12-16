@@ -1,4 +1,6 @@
 ---
+status: active
+updated: 2026-12-16
 title: "Riorganizzazione docs core Media"
 type: story
 tags: [docs, bmad, media, reorganization]

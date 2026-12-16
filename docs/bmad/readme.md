@@ -1,4 +1,6 @@
 ---
+title: "Modulo Media — Documentazione Bridge"
+document_type: story
 qmd: "media bmad readme md"
 bmad_id: MEDIA-readme
 domain: media-module

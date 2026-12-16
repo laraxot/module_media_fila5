@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-16
 title: "PHPStan zero — Intervention Image v4 in Media"
 type: story
 status: done

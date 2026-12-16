@@ -1,4 +1,5 @@
----title: "ADR — Upload temporanei con percorso scoping e policy"
+---
+title: "ADR: upload temporanei con percorso scoped e policy"title: "ADR — Upload temporanei con percorso scoping e policy"
 type: decision
 status: superseded by 0001-upload-temporanei-con-percorso-scopato-e-policy.md
 created: 2026-11-23

@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-16
 title: "Overflow history (ceiling 100)"
 type: digest
 status: active

@@ -1,4 +1,5 @@
 ---
+status: active
 title: "Bad Practices – Media Module"
 module: "Media"
 type: concept

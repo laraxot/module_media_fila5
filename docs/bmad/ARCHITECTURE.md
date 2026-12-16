@@ -1,4 +1,5 @@
 ---
+status: active
 qmd: "media bmad architecture md"
 title: "Architecture: Media Module"
 type: architecture

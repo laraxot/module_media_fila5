@@ -1,4 +1,6 @@
 ---
+title: "Boost Skill Fix Summary - Media Module"
+document_type: story
 qmd: "media bmad boost skill fix summary md"
 bmad_id: MEDIA-boost_skill_fix_summary
 domain: media-module
