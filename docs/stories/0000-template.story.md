@@ -1,4 +1,6 @@
 ---
+created: 2026-12-03
+updated: 2026-12-16
 title: "STORY — <!-- problema + soluzione in una riga -->"
 type: story
 status: proposed            # proposed | in-progress | review | done | cancelled
@@ -11,7 +13,7 @@ related: []
 
 <!-- File: docs/bmad/stories/<slug>.story.md (o docs/stories/).
      Formato obbligatorio: MADR breve (stesso scheletro del harness ADR).
-     SSoT template: Modules/Xot/docs/bmad/stories/0000-template.story.md
+     SSoT template: Modules/Xot/docs/stories/0000-template.story.md
      Gate: Modules/Xot/tests/Unit/Docs/BmadStoriesAreMadrFormatTest.php -->
 
 # <!-- Titolo: il problema risolto e la soluzione scelta -->

@@ -29,7 +29,7 @@ abstract class BaseS3Action
         $this->bucketName = $this->getStringConfig('media.aws.bucket_name', 'AWS_BUCKET_NAME', '');
 
         $this->s3Client = new S3Client([
-            'region' => $this->getStringConfig('media.aws.region', 'AWS_REGION', 'us-east-1'),
+            'region' => $this->getStringConfig('media.aws.region', 'AWS_REGION', 'eu-central-1'), // D19 #166: default UE, mai fuori UE in silenzio
             'version' => '2006-03-01',
             'credentials' => [
                 'key' => $this->getStringConfig('media.aws.access_key_id', 'AWS_ACCESS_KEY_ID', ''),

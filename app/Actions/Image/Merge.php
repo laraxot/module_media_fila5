@@ -59,19 +59,27 @@ class Merge
      * Questo metodo unisce tutte le immagini in $filenames verticalmente
      * in un'unica immagine, mantenendo la larghezza massima e sommando le altezze.
      *
+     * I percorsi relativi si risolvono sotto `public_path()`, oppure sotto `$baseDirectory` se dato:
+     * Quaeris lo usa per tenere le immagini dei grafici su un disco privato (module_quaeris_fila5#72).
+     *
      * @param  list<string>  $filenames  Array di percorsi relativi (es: 'chart/123-0.png')
      * @param  string  $outputFilename  Nome file output relativo (es: 'chart/123.png')
+     * @param  string|null  $baseDirectory  Cartella assoluta da cui risolvere i nomi; null = `public_path()`
      * @return bool Successo operazione
      */
-    public function execute(array $filenames, string $outputFilename): bool
+    public function execute(array $filenames, string $outputFilename, ?string $baseDirectory = null): bool
     {
+        $resolve = static fn (string $filename): string => $baseDirectory === null
+            ? public_path($filename)
+            : rtrim($baseDirectory, '/').'/'.ltrim($filename, '/');
+
         if ($filenames === []) {
             return false;
         }
 
         if (count($filenames) === 1) {
-            $sourcePath = public_path($filenames[0]);
-            $outputPath = public_path($outputFilename);
+            $sourcePath = $resolve($filenames[0]);
+            $outputPath = $resolve($outputFilename);
             if (! File::exists($sourcePath)) {
                 return false;
             }
@@ -81,9 +89,7 @@ class Merge
             return File::exists($outputPath);
         }
 
-        $absolutePaths = array_map(static function (string $filename): string {
-            return public_path($filename);
-        }, $filenames);
+        $absolutePaths = array_map($resolve, $filenames);
 
         foreach ($absolutePaths as $path) {
             if (! File::exists($path)) {
@@ -116,7 +122,7 @@ class Merge
             $yOffset += $img->height();
         }
 
-        $outputPath = public_path($outputFilename);
+        $outputPath = $resolve($outputFilename);
         File::ensureDirectoryExists(dirname($outputPath));
         $final->save($outputPath);
 
