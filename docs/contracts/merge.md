@@ -16,7 +16,7 @@ Unisce più immagini in verticale in un unico file PNG. Espone due punti di ingr
 ## Input
 
 - `handle(string $path1, string $path2, string $outputPath)`: percorsi assoluti.
-- `execute(array $filenames, string $outputFilename)`: lista di percorsi relativi a `public_path()`.
+- `execute(array $filenames, string $outputFilename, ?string $baseDirectory = null)`: lista di percorsi relativi a `public_path()`, oppure a `$baseDirectory` se dato (aggiunto il 17/12/2026 per le immagini private dei grafici Quaeris, laraxot/module_quaeris_fila5#72; chi non lo passa non cambia comportamento).
 
 ## Output
 

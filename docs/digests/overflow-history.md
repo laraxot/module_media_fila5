@@ -1,4 +1,5 @@
 ---
+created: 2026-11-30
 updated: 2026-12-16
 title: "Overflow history (ceiling 100)"
 type: digest
@@ -421,7 +422,7 @@ Asset multimediali: upload, conversione, embedding. Provider con `$name = 'Media
 - `docs/wiki/media-purpose.md` (nuovo)
 - `docs/bmad/status.md` (nuovo)
 
-### `bmad/stories/0027-phpstan-media-fixes.story.md` — Story: Fix PHPStan Level 10 Errors in Media Module
+### `stories/0063-phpstan-media-fixes.story.md` — Story: Fix PHPStan Level 10 Errors in Media Module
 
 
 # Story: Fix PHPStan Level 10 Errors in Media Module
@@ -484,7 +485,7 @@ Media module has controller type errors.
   `status: review` ma il lavoro descritto è **verificato applicato**:
   `README.md` ha il frontmatter `id: 
 
-### `bmad/stories/0022-continuazione-domani.story.md` — Continuazione domani
+### `stories/0064-continuazione-domani.story.md` — Continuazione domani
 
 
 # Continuazione domani
@@ -513,7 +514,7 @@ Canoniche: [`docs/bmad/architecture`](../architecture/), [`brainstorming`](../br
 
 Legacy: [`docs/_integration`](../../_integration/), [`docs/wiki/_archive`](../../wiki/_archive/), [`docs/wiki/superseded`](../../wiki/superseded/), [`docs/raw`](../../raw/)
 
-### `bmad/stories/0025-git-status-fleet-merge-markers-media.story.md` — git-status-fleet-merge-markers-media
+### `stories/0061-git-status-fleet-merge-markers-media.story.md` — git-status-fleet-merge-markers-media
 
 
 # git-status-fleet-merge-markers-media
@@ -536,7 +537,7 @@ Tool: `bashscripts/tools/resolve-merge-markers.sh`.
 ## Risultati
 
 
-### `bmad/stories/0026-navigation-translations-audit.story.md` — Audit traduzioni `.navigation` — modulo Media
+### `stories/0062-navigation-translations-audit.story.md` — Audit traduzioni `.navigation` — modulo Media
 
 
 # Audit traduzioni `.navigation` — modulo Media
@@ -555,7 +556,7 @@ tabelle nel documento di sintesi cross-modulo:
 add_attachment_action.php`: `navigation.label` da inglese non tradotto
 `Add Attachment Action` a `Carica allegato`).
 
-### `bmad/stories/0026-phpstan-modules-zero.story.md` — Story: PHPStan modules zero — Media
+### `stories/0026-phpstan-modules-zero.story.md` — Story: PHPStan modules zero — Media
 
 
 # Story: PHPStan modules zero — Media
@@ -571,7 +572,7 @@ add_attachment_action.php`: `navigation.label` da inglese non tradotto
 
 Portare `Modules/Media` a **0 errori PHPStan** (level max), 
 
-### `bmad/stories/0021-quality-gates-phpstan-swarm.story.md` — PHPStan swarm 2026-09-23: verifica Modules/Media
+### `stories/0021-quality-gates-phpstan-swarm.story.md` — PHPStan swarm 2026-09-23: verifica Modules/Media
 
 
 # PHPStan swarm 2026-09-23: verifica Modules/Media
