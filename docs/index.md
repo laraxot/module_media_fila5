@@ -1,9 +1,9 @@
 ---
-title: "index"
+title: "Index"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-12-24
 qmd: "index"
 issues: []
 discussions: []
@@ -36,7 +36,7 @@ Vedi anche: [bashscripts/ai/.agents/docs/architecture-rules.md#critical-rules](.
 - [Collegamenti Documentazione](../../../../../docs/collegamenti-documentazione.md)
 - [Standard di Documentazione](../../../../../docs/documentation-standards-2.md)
 - [Modulo Xot](../../Xot/docs/README.md)
-- [Modulo Lang](../../Lang/docs/readme.md)
+- [Modulo Lang](../../Lang/docs/README.md)
 - [Modulo UI](../../UI/docs/README.md)
 
 ## Categorie Principali
@@ -45,11 +45,11 @@ Vedi anche: [bashscripts/ai/.agents/docs/architecture-rules.md#critical-rules](.
 - [README](./README.md) - Panoramica generale del modulo
 - [Architettura](./architecture/README.md) - Architettura generale del modulo
 - [Struttura](./structure.md) - Struttura delle directory e dei componenti
-- [Modelli](./data-models.md) - Documentazione dei modelli Eloquent
+- [Modelli](wiki/reference/raccolta-architettura.md#data-models-597474d653) - Documentazione dei modelli Eloquent
 - [Eventi](./events.md) - Eventi e listeners
 
 ### Gestione Media
-- [Funzionalità Core](./core-functionality.md) - Funzionalità principali del modulo
+- [Funzionalità Core](wiki/reference/raccolta-funzionalita.md#core-functionality-8818d7d702) - Funzionalità principali del modulo
 - [Upload File](./file-upload.md) - Sistema di upload file
 - [Ottimizzazione](./optimization.md) - Tecniche di ottimizzazione media
 - [Conversione Video](./video-conversion.md) - Sistema di conversione video
@@ -83,7 +83,7 @@ Vedi anche: [bashscripts/ai/.agents/docs/architecture-rules.md#critical-rules](.
 - [Standard Traduzioni](../../Lang/docs/translation-standards-3.md) - Standard per le chiavi di traduzione
 
 ### Testing e Qualità
-- [PHPStan Level 10](./phpstan_level10_fixes.md) - Correzioni per PHPStan Level 10
+- [PHPStan Level 10](wiki/reference/raccolta-verifiche.md#phpstan-level10-fixes-c1ed0cd6f2) - Correzioni per PHPStan Level 10
 - [Testing](./testing.md) - Strategie e approcci per il testing
 
 ## Linee Guida per l'Implementazione
@@ -152,9 +152,9 @@ Implementare una gestione robusta degli errori per gestire i fallimenti nell'upl
 
 ## Collegamenti alla Documentazione Correlata
 - [Panoramica Architettura](./architecture.md)
-- [Funzionalità Core](./core-functionality.md)
-- [Gestione File](./file-management.md)
-- [Ottimizzazione](./optimization-analysis.md)
+- [Funzionalità Core](wiki/reference/raccolta-funzionalita.md#core-functionality-8818d7d702)
+- [Gestione File](wiki/reference/raccolta-funzionalita-parte-b.md#file-management-0d0dceda50)
+- [Ottimizzazione](wiki/reference/raccolta-funzionalita-parte-b.md#optimization-analysis-ef2845b0e8)
 - [Troubleshooting](./troubleshooting.md)
 
 ## Note sulla Manutenzione
@@ -173,11 +173,11 @@ Questa documentazione viene aggiornata regolarmente. Prima di apportare modifich
 - [README](README.md) - Panoramica generale del modulo
 - [Architettura](./architecture/README.md) - Architettura generale del modulo
 - [Struttura](./structure.md) - Struttura delle directory e dei componenti
-- [Modelli](./data-models.md) - Documentazione dei modelli Eloquent
+- [Modelli](wiki/reference/raccolta-architettura.md#data-models-597474d653) - Documentazione dei modelli Eloquent
 - [Eventi](./events.md) - Eventi e listeners
 
 ### Gestione Media
-- [Funzionalità Core](./core-functionality.md) - Funzionalità principali del modulo
+- [Funzionalità Core](wiki/reference/raccolta-funzionalita.md#core-functionality-8818d7d702) - Funzionalità principali del modulo
 - [Upload File](./file-upload.md) - Sistema di upload file
 - [Ottimizzazione](./optimization.md) - Tecniche di ottimizzazione media
 - [Conversione Video](./video-conversion.md) - Sistema di conversione video
@@ -211,7 +211,7 @@ Questa documentazione viene aggiornata regolarmente. Prima di apportare modifich
 - [Standard Traduzioni](./translation_standards.md) - Standard per le chiavi di traduzione
 
 ### Testing e Qualità
-- [PHPStan Level 10](./phpstan_level10_fixes.md) - Correzioni per PHPStan Level 10
+- [PHPStan Level 10](wiki/reference/raccolta-verifiche.md#phpstan-level10-fixes-c1ed0cd6f2) - Correzioni per PHPStan Level 10
 - [Testing](./testing.md) - Strategie e approcci per il testing
 
 ## Linee Guida per l'Implementazione
@@ -231,10 +231,18 @@ Modulo: Media
 ---
 Doc verificati e presenti in `docs/` utili per approfondimenti puntuali (non un indice esaustivo):
 - [structure.md](./structure.md)
-- [data-models.md](./data-models.md)
-- [core-functionality.md](./core-functionality.md)
-- [file-management-architecture.md](./file-management-architecture.md)
-- [phpstan_level10_fixes.md](./phpstan_level10_fixes.md) / [phpstan-report.md](./phpstan-report.md)
+- [data-models.md](wiki/reference/raccolta-architettura.md#data-models-597474d653)
+- [core-functionality.md](wiki/reference/raccolta-funzionalita.md#core-functionality-8818d7d702)
+- [file-management-architecture.md](wiki/reference/raccolta-architettura.md#file-management-architecture-250fc52b31)
+- [phpstan_level10_fixes.md](wiki/reference/raccolta-verifiche.md#phpstan-level10-fixes-c1ed0cd6f2) / [phpstan-report.md](wiki/reference/raccolta-verifiche.md#phpstan-report-bf58385cb2)
 - [testing.md](./testing.md)
 - [troubleshooting.md](./troubleshooting.md)
 - [wiki/index.md](./wiki/index.md)
+
+## Altre voci
+
+- [Purpose](./purpose.md)
+- [BMAD](./bmad/00-index.md)
+- [ECC](./ecc/00-index.md)
+- [Audit](./bmad/audit.md)
+- [Piano di miglioramento](./bmad/piano-miglioramento.md)

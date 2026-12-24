@@ -2088,7 +2088,7 @@ altri file cambiavano). Ordinati per priorita'.
 - [x] `php -l` senza errori
 - [x] `phpstan analyse Modules/Media`: 0 errori
 - [x] Followups verificati nel codice, non copiati dai report
-- [x] Indice docs aggiornato (`docs/INDEX.md`, `docs/00-INDEX.md`)
+- [x] Indice docs aggiornato (`docs/index.md`, `docs/00-INDEX.md`)
 - [ ] Pest sul modulo (non eseguito in questa story: regola "dati sacri", host di test dedicato)
 
 ## Ricorrenza 2026-10-28

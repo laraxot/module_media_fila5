@@ -6,15 +6,15 @@ status: approved
 track: livewire-to-filament-widget
 related:
   - ./livewire-widget-conversion.md
-  - ./livewire-widget-architecture.md
+  - ../wiki/reference/raccolta-storie-e-requisiti.md#livewire-widget-architecture-e6c9bc4da1
   - ./livewire-widget-brainstorming.md
   - ./livewire-widget-decision-log.md
   - ./livewire-widget-epics.md
   - ./livewire-widget-prd.md
-  - ./livewire-widget-product-brief.md
+  - ../wiki/reference/raccolta-storie-e-requisiti.md#livewire-widget-product-brief-c720f95d37
   - ./livewire-widget-project-context.md
-  - ./livewire-widget-tech-spec.md
-  - ./livewire-widget-ux.md
+  - ../wiki/reference/raccolta-storie-e-requisiti.md#livewire-widget-tech-spec-ad798516f2
+  - ../wiki/reference/raccolta-storie-e-requisiti.md#livewire-widget-ux-66994ff207
   - ../stories/0028-media-clip-not-widget.story.md
 ---
 

@@ -11,7 +11,7 @@ qmd: "0000 template adr MADR NNNN-slug"
 ---
 
 <!-- File: docs/adr/NNNN-titolo-con-trattini.md · formato MADR breve in italiano.
-     Il basename inizia con NNNN- (es. 0006-...). Eccezioni: README.md, INDEX.md, index.md, 0000-template.md.
+     Il basename inizia con NNNN- (es. 0006-...). Eccezioni: README.md, index.md, 0000-template.md.
      Scrivi un ADR solo se la decisione e' difficile da invertire, sorprendente e frutto di un trade-off reale.
      Le intestazioni qui sotto sono quelle controllate da Modules/Xot/tests/Unit/Docs/PackagesHaveContractsAndAdrTest.php. -->
 

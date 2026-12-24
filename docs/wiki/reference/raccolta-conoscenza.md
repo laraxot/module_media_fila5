@@ -3285,7 +3285,7 @@ jobs:
 - [Correzioni S3Test.php](raccolta-verifiche.md#s3test-corrections-5dd2aa71cc)
 - [PHPStan Fixes](raccolta-verifiche.md#phpstan-level10-fixes-9ce6efe9a4)
 - [Translation Standards](raccolta-funzionalita-parte-b.md#translations-103e91a802)
-- [Architecture Guidelines](architecture.md)
+- [Architecture Guidelines](../../architecture.md)
 
 ---
 
@@ -3730,7 +3730,7 @@ superseded_by: ../README.md
 
 </details>
 
-> Superseded il 2026-10-14 come copia per sola differenza di maiuscole di `../00-INDEX.md`. Quel file e' stato rimosso il 2026-10-22 (commit e2282c1b): l'ingresso verificato sul codice e' [../README.md](../../README.md). Contenuto conservato per storia. Le voci "non presente" puntano a file che non esistono (verificato 2026-10-23).
+> Superseded il 2026-10-14 come copia per sola differenza di maiuscole di `../00-INDEX.md`. Quel file e' stato rimosso il 2026-10-22 (commit e2282c1b): l'ingresso verificato sul codice e' [../README.md](../../../README.md). Contenuto conservato per storia. Le voci "non presente" puntano a file che non esistono (verificato 2026-10-23).
 # 📚 **Indice Documentazione Modulo Media**
 
 **Status**: ✅ PHPStan Level 10 Compliant
@@ -4560,7 +4560,7 @@ This file is a DRY local index for AI workflows in this module or theme.
 
 ## Canonical Sources
 
-- [OpenViking Integration Guide](../../../../../docs/openviking-integration.md)
+- [OpenViking Integration Guide](../../../../../../docs/openviking-integration.md)
 - [AI Methodologies Integration](../../../../docs/project/ai-methodologies-integration.md)
 - [Root Docs Index](../../../../../../docs/index.md)
 
@@ -7071,7 +7071,7 @@ Frontoffice stack: **Tailwind · Alpine · Lit · DaisyUI · Flowbite · Filamen
 
 | Language | Link |
 |----------|------|
-| 🇮🇹 Presentation | [../README.md](../../README.md) |
+| 🇮🇹 Presentation | [../README.md](../../../README.md) |
 | 🇬🇧 Business card | This file |
 | 📚 Technical wiki | [./](..) |
 

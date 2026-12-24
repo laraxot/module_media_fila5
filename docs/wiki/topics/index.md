@@ -122,7 +122,7 @@ _Fonte: `roadmap/index.md`_
 - [Goals](02-goals.md)
 - [Workstreams](03-workstreams.md)
 - [Milestones](04-milestones.md)
-- [Risks](../../roadmap/05-risks.md)
+- [Risks](../reference/raccolta-storie-e-requisiti-parte-a.md#05-risks-a3c00940d0)
 
 ## Metriche rapide
 
@@ -303,7 +303,7 @@ qmd search "Media rules" --limit 5
 
 ## Regole
 
-- [commit e push dopo modifiche al modulo](../rules/module-commit-push-after-change.md)
+- [commit e push dopo modifiche al modulo](../reference/raccolta-conoscenza.md#module-commit-push-after-change-a7b5931953)
 
 ---
 

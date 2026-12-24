@@ -549,7 +549,7 @@ class ExamplePage extends XotBasePage
 ## 🔗 **Collegamenti Documentazione**
 
 - [S3Test Refactoring Analysis](raccolta-verifiche.md#s3test-refactoring-analysis-1213ec610d)
-- [Media Module README](../../README.md)
+- [Media Module README](../../../README.md)
 - [Laraxot Best Practices](../../../../../docs/laraxot-best-practices.md)
 - [PHPStan Guidelines](../../../../../docs/phpstan-guidelines.md)
 

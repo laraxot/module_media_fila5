@@ -4,7 +4,7 @@ type: index
 module: Media
 status: active
 created: 2026-11-23
-updated: 2026-11-26
+updated: 2026-12-24
 qmd: "media contracts index copertura invarianti pest group"
 ---
 
@@ -70,3 +70,7 @@ backlog: [README.md](README.md). «Provate» = invarianti con un `->group('<ID>'
 | [upload-file-action](upload-file-action.md) | `Actions\S3\UploadFileAction` | `UPLOAD-FILE-INV-1`..`3` | 0/3 |
 
 Totale: 31/117 invarianti provate.
+
+## Altre voci
+
+- Use [Xot contract authoring standard](../../../Xot/docs/contracts/contract-authoring-standard.md) and the shared template. Legacy behavior is documented as-is and is not a model for new code.

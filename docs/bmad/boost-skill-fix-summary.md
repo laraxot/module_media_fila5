@@ -13,7 +13,7 @@ qmd: "media boost skill fix summary dipendenze laravel framework filesystem stor
 issues: []
 discussions: []
 related:
-  - ../webm.md
+  - ../wiki/reference/raccolta-funzionalita-parte-b.md#webm-fb8ae4fe9f
 ---
 
 # Boost Skill Fix Summary — modulo Media

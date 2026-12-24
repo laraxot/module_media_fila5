@@ -4,7 +4,7 @@ type: index
 module: Media
 status: active
 created: 2026-11-23
-updated: 2026-11-26
+updated: 2026-12-24
 qmd: "Media adr index stato decisioni"
 ---
 

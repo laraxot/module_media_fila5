@@ -9,7 +9,7 @@ created: 2026-07-14
 updated: 2026-07-14
 qmd: "00 index"
 related:
-  - "./webm.md"
+  - "wiki/reference/raccolta-funzionalita-parte-b.md#webm-fb8ae4fe9f"
 ---
 # 📚 **Indice Documentazione Modulo Media**
 
@@ -23,23 +23,23 @@ related:
 
 ## 🎞️ **Video & Image Processing**
 - 🎥 **[FFmpeg Integration](./ffmpeg-integration.md)** - Guida alla gestione video e codec.
-- 🖼️ **[Image Optimization](./file-management-architecture.md)** - Architettura di trasformazione immagini.
+- 🖼️ **[Image Optimization](wiki/reference/raccolta-architettura.md#file-management-architecture-250fc52b31)** - Architettura di trasformazione immagini.
 - 🔄 **[Auto Conversions](./conversione-media.md)** - Logic per preview e watermark.
 
 ## ☁️ **Cloud & Storage**
 - ☁️ **[S3 Integration](./s3test-corrections.md)** - Guida alla configurazione AWS S3/Minio.
-- 📁 **[File Management](./file-management.md)** - Organizzazione directory e disk strategy.
-- 📄 **[Responsive Images](./webm.md)** - Gestione formati moderni (WebP, AVIF).
+- 📁 **[File Management](wiki/reference/raccolta-funzionalita-parte-b.md#file-management-0d0dceda50)** - Organizzazione directory e disk strategy.
+- 📄 **[Responsive Images](wiki/reference/raccolta-funzionalita-parte-b.md#webm-fb8ae4fe9f)** - Gestione formati moderni (WebP, AVIF).
 
 ## 🎨 **Filament & UI**
 - 🖼️ **[Media Library](./filament.md)** - La libreria media in Filament.
 - 🛠️ **[Table Actions](./filament-table-actions.md)** - Azioni di massa su file e directory.
 
 ## 🧪 **Qualità e Sviluppo**
-- ✅ **[PHPStan Level 10](./phpstan-level10-fixes.md)** - Report di conformità totale.
+- ✅ **[PHPStan Level 10](wiki/reference/raccolta-verifiche.md#phpstan-level10-fixes-9ce6efe9a4)** - Report di conformità totale.
 - ✅ **[PHPStan Intervention Image v4](./stories/0059-intervention-image-phpstan.md)** - `class.notFound` su Merge/Strip EXIF.
 - 🔬 **[Testing Guidelines](./testing.md)** - Strategie per testare upload e stream.
-- 🧹 **[PHPMD Analysis](./cyclomatic-complexity-report.md)** - Pulizia degli algoritmi di conversione.
+- 🧹 **[PHPMD Analysis](wiki/reference/raccolta-funzionalita-parte-a.md#cyclomatic-complexity-report-021c74e22e)** - Pulizia degli algoritmi di conversione.
 
 ## 📦 **Pacchetti Composer**
 - [Riferimento completo](../../../../docs/composer-packages-reference.md) | [Inventario 312 pacchetti](../../../../docs/architecture/composer-packages-full-inventory.md)
@@ -56,7 +56,7 @@ related:
 
 ## Dependency Intelligence
 
-- [Dependency intelligence](dependency-intelligence.md)
+- [Dependency intelligence](wiki/reference/raccolta-funzionalita-parte-a.md#dependency-intelligence-535a24e29f)
 
 ---
 

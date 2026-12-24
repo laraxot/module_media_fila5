@@ -667,12 +667,12 @@ File toccati (tutti con mtime piu' vecchio di 10 minuti al momento della modific
 
 - `docs/README.md`: scopo, linkage, quick start e limiti verificati; rimossa la citazione di `docs-archive-2026/`.
 - `docs/00-INDEX.md`: stato verificato, documenti canonici, mappa delle directory (canonica, evidence, legacy), famiglie della radice con conteggi; frontmatter `type: index`, `status: active`.
-- `docs/INDEX.md`: tabella "Module Content Overview" corretta, riferimento a `architecture.md`, riga story aggiornata.
+- `docs/index.md`: tabella "Module Content Overview" corretta, riferimento a `architecture.md`, riga story aggiornata.
 - `docs/index.md`: nota di bridge, link inesistenti ridotti a testo, blocco "Servizi disponibili" corretto, intestazione spuria di 9 righe (residuo di merge) rimossa.
 - `docs/architecture.md`: correzioni su Tenant, Services, HLS/DASH, watermark, CDN, conteggi; nota sulla sezione copiata da `ARCHITECTURE.md`; frontmatter spurio interno rimosso.
 - `docs/ARCHITECTURE.md`: `docs-organizer.py stale --file ARCHITECTURE.md --fix` (status `stale` e nota).
 - `docs/00-index.md`, `docs/wiki/00-index.md`, `docs/wiki/00-INDEX.md`, `docs/wiki/index.md`: `status: superseded` con `superseded_by`; contenuto conservato; `wiki/00-INDEX.md` non aveva frontmatter.
-- `docs/wiki/INDEX.md`, `docs/wiki/README.md`: inventario reale della wiki (94 file, 13 sottocartelle); il vecchio README descriveva una struttura inesistente.
+- `docs/wiki/index.md`, `docs/wiki/README.md`: inventario reale della wiki (94 file, 13 sottocartelle); il vecchio README descriveva una struttura inesistente.
 - `docs/wiki/log.md`, `docs/decision-log.md`: voce datata del 2026-10-14.
 
 Nessun file cancellato, spostato o rinominato.

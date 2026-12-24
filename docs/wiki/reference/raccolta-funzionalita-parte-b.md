@@ -5427,7 +5427,7 @@ jobs:
 - [Correzioni S3Test.php](raccolta-verifiche.md#s3test-corrections-5dd2aa71cc)
 - [PHPStan Fixes](raccolta-verifiche.md#phpstan-level10-fixes-9ce6efe9a4)
 - [Translation Standards](raccolta-funzionalita-parte-b.md#translations-103e91a802)
-- [Architecture Guidelines](architecture.md)
+- [Architecture Guidelines](../../architecture.md)
 
 ---
 
@@ -6411,7 +6411,7 @@ graph TD
 mkdir -p docs/wiki/{rules,skills,commands,memories,concepts,entities,decisions,troubleshooting}
 
 # 2. Crea INDEX files (già creati)
-cp docs/wiki/rules/INDEX.md docs/wiki/rules/
+cp docs/wiki/rules/index.md docs/wiki/rules/
 # ... etc
 
 # 3. Aggiungi a QMD collection (opzionale, già incluso global)

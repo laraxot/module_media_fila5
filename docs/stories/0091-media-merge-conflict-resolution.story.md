@@ -145,14 +145,14 @@ altri file cambiavano). Ordinati per priorita'.
    `app/Services/SubtitleService.php` e `app/Actions/Stream/SubtitleService.php`. La
    prima viola la regola no-services. Consolidare in un'unica Action e aggiornare
    `tests/Unit/MediaHighestMissCoverageTest.php` (referenzia la classe). Vedi
-   [media-services-to-actions](./media-services-to-actions.story.md).
+   [media-services-to-actions](../wiki/reference/raccolta-storie-e-requisiti-parte-c.md#media-services-to-actions-story-6803417b89).
 4. **`MediasTable` accanto a `MediaTable`** (verificato):
    `app/Filament/Resources/MediaResource/Tables/MediasTable.php` non e' referenziata
    dall'app (`getTableClass` risolve `MediaTable` perche' `Str::plural('Media')` e'
    `Media`), ma e' importata da `tests/Unit/MediaFilamentAndActionsTest.php`. Rimuovere
    o unire con `MediaTable` aggiornando il test.
 5. **Directory case-variant residue** (verificato, aggiorna la story
-   [16-4](./16-4-media-case-variant-consolidation.md)): nel working tree `tests/unit` e
+   [16-4](../wiki/reference/raccolta-storie-e-requisiti-parte-b.md#16-4-media-case-variant-consolidation-0a66e30fc8)): nel working tree `tests/unit` e
    `tests/feature` (minuscolo) risultano rimosse (cancellazioni non ancora committate),
    restano `tests/filament` vs `tests/Filament` (con `MediaConvertResourceTest.php` vs
    `mediaconvertresourcetest.php` in entrambe) e `app/conversions` vs `app/Conversions`.

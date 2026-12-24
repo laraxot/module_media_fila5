@@ -934,7 +934,7 @@ Related:
 
 - [Project Wiki Integration](../README.md)
 - [Project Wiki Agent Instructions](raccolta-strumenti.md#agents-254792b8f5)
-- [Module Documentation](../../README.md)
+- [Module Documentation](../../../README.md)
 
 ---
 
@@ -1092,9 +1092,9 @@ Related:
 
 - [Project Wiki Integration](../README.md)
 - [Project Wiki Agent Instructions](raccolta-strumenti.md#agents-254792b8f5)
-- [Module Documentation](../../README.md)
+- [Module Documentation](../../../README.md)
 ---
-- [Module Documentation](../../README.md)
+- [Module Documentation](../../../README.md)
 
 
 <a id="agents-06e19313a1"></a>
@@ -1261,7 +1261,7 @@ Related:
 
 - [Project Wiki Integration](../README.md)
 - [Project Wiki Agent Instructions](raccolta-strumenti.md#agents-254792b8f5)
-- [Module Documentation](../../README.md)
+- [Module Documentation](../../../README.md)
 
 ---
 
@@ -1419,7 +1419,7 @@ Related:
 
 - [Project Wiki Integration](../README.md)
 - [Project Wiki Agent Instructions](raccolta-strumenti.md#agents-254792b8f5)
-- [Module Documentation](../../README.md)
+- [Module Documentation](../../../README.md)
 
 
 <a id="mcp-configuration-c715fd125d"></a>
@@ -2402,7 +2402,7 @@ Related:
 
 - [Project Wiki Integration](../README.md)
 - [Project Wiki Agent Instructions](raccolta-strumenti.md#agents-254792b8f5)
-- [Module Documentation](../../README.md)
+- [Module Documentation](../../../README.md)
 
 ---
 
@@ -2560,9 +2560,9 @@ Related:
 
 - [Project Wiki Integration](../README.md)
 - [Project Wiki Agent Instructions](raccolta-strumenti.md#agents-254792b8f5)
-- [Module Documentation](../../README.md)
+- [Module Documentation](../../../README.md)
 ---
-- [Module Documentation](../../README.md)
+- [Module Documentation](../../../README.md)
 
 
 <a id="agent-confidence-discipline-59dabd9b50"></a>
@@ -2815,7 +2815,7 @@ Related:
 
 - [Project Wiki Integration](../README.md)
 - [Project Wiki Agent Instructions](raccolta-strumenti.md#agents-254792b8f5)
-- [Module Documentation](../../README.md)
+- [Module Documentation](../../../README.md)
 
 ---
 
@@ -2973,7 +2973,7 @@ Related:
 
 - [Project Wiki Integration](../README.md)
 - [Project Wiki Agent Instructions](raccolta-strumenti.md#agents-254792b8f5)
-- [Module Documentation](../../README.md)
+- [Module Documentation](../../../README.md)
 
 
 <a id="git-merge-conflict-inventory-537ef5e8b0"></a>

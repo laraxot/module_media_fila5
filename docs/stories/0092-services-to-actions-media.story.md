@@ -23,7 +23,7 @@ con tutti i chiamanti aggiornati (epic `bmad-output/epic-code-standards-services
 
 ## Analisi (lo scopo, non il messaggio)
 
-La story di settembre [`media-services-to-actions`](./media-services-to-actions.story.md) aveva gia' mappato
+La story di settembre [`media-services-to-actions`](../wiki/reference/raccolta-storie-e-requisiti-parte-c.md#media-services-to-actions-story-6803417b89) aveva gia' mappato
 `VideoStream` e `SubtitleService` sulle Action e cancellato i residui. I file sono ricomparsi (commit `d16b681c`,
 2026-10-06) e `Actions/Stream/SubtitleService.php` e' di nuovo una copia identica di `Services/SubtitleService.php`
 (`diff`: differisce solo la riga `namespace`). Nessuna delle due e' una Action: niente `QueueableAction`, niente `execute()`.

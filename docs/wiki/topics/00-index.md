@@ -25,7 +25,7 @@ _Fonte: `00-index.md`_
 
 ## 🎞️ **Video & Image Processing**
 - 🎥 **[FFmpeg Integration](./ffmpeg-integration.md)** - Guida alla gestione video e codec.
-- 🖼️ **[Image Optimization](../../file-management-architecture.md)** - Architettura di trasformazione immagini.
+- 🖼️ **[Image Optimization](../reference/raccolta-architettura.md#file-management-architecture-250fc52b31)** - Architettura di trasformazione immagini.
 - 🔄 **[Auto Conversions](../../conversione-media.md)** - Logic per preview e watermark.
 
 ## ☁️ **Cloud & Storage**
@@ -78,7 +78,7 @@ _Fonte: `roadmap/00-index.md`_
 - [Goals](02-goals.md)
 - [Workstreams](03-workstreams.md)
 - [Milestones](04-milestones.md)
-- [Risks](../../roadmap/05-risks.md)
+- [Risks](../reference/raccolta-storie-e-requisiti-parte-a.md#05-risks-a3c00940d0)
 - [Chaos Readiness 2026-03-02](chaos-readiness-2026-03-02.md)
 
 ## Metriche rapide
@@ -127,4 +127,4 @@ _Fonte: `wiki/00-index.md`_
 ## 🧪 **Qualità e Sviluppo**
 - ✅ **[PHPStan Level 10](./phpstan-level10-fixes.md)** - Report di conformità totale.
 - 🔬 **[Testing Guidelines](./testing.md)** - Strategie per testare upload e stream.
-- 🧹 **[PHPMD Analysis](../../cyclomatic-complexity-report.md)** - Pulizia degli alg
+- 🧹 **[PHPMD Analysis](../reference/raccolta-funzionalita-parte-a.md#cyclomatic-complexity-report-021c74e22e)** - Pulizia degli alg

@@ -13,8 +13,8 @@ qmd: "media bad practices SVG asset location resources/svg DRY sanitizzazione in
 issues: []
 discussions: []
 related:
-  - ../webm.md
-  - ../../../Geo/docs/wiki/svg-asset-location.md
+  - ../wiki/reference/raccolta-funzionalita-parte-b.md#webm-fb8ae4fe9f
+  - ../../../Geo/docs/wiki/reference/raccolta-conoscenza.md#svg-asset-location-5ebe7f805d
 ---
 
 # Bad Practices — modulo Media
@@ -22,7 +22,7 @@ related:
 Cosa **non** fare quando si gestiscono asset grafici nel modulo Media.
 
 - ❌ Violare la regola sulla collocazione degli SVG (vedi
-  [svg-asset-location.md](../../../Geo/docs/wiki/svg-asset-location.md)) usando
+  [svg-asset-location.md](../../../Geo/docs/wiki/reference/raccolta-conoscenza.md#svg-asset-location-5ebe7f805d)) usando
   percorsi arbitrari.
 - ❌ Usare `img/svg` invece della cartella corretta `resources/svg/` del
   modulo.

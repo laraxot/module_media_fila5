@@ -21,7 +21,7 @@ related:
 
 ## 🎞️ **Video & Image Processing**
 - 🎥 **[FFmpeg Integration](./ffmpeg-integration.md)** - Guida alla gestione video e codec.
-- 🖼️ **[Image Optimization](../file-management-architecture.md)** - Architettura di trasformazione immagini.
+- 🖼️ **[Image Optimization](reference/raccolta-architettura.md#file-management-architecture-250fc52b31)** - Architettura di trasformazione immagini.
 - 🔄 **[Auto Conversions](../conversione-media.md)** - Logic per preview e watermark.
 
 ## ☁️ **Cloud & Storage**
@@ -36,7 +36,7 @@ related:
 ## 🧪 **Qualità e Sviluppo**
 - ✅ **[PHPStan Level 10](./phpstan-level10-fixes.md)** - Report di conformità totale.
 - 🔬 **[Testing Guidelines](./testing.md)** - Strategie per testare upload e stream.
-- 🧹 **[PHPMD Analysis](../cyclomatic-complexity-report.md)** - Pulizia degli algoritmi di conversione.
+- 🧹 **[PHPMD Analysis](reference/raccolta-funzionalita-parte-a.md#cyclomatic-complexity-report-021c74e22e)** - Pulizia degli algoritmi di conversione.
 
 ## 📦 **Pacchetti Composer**
 - [Riferimento completo](../../../../docs/composer-packages-reference.md) | [Inventario 312 pacchetti](../../../../docs/architecture/composer-packages-full-inventory.md)
@@ -53,7 +53,7 @@ related:
 
 ## Dependency Intelligence
 
-- [Dependency intelligence](../dependency-intelligence.md)
+- [Dependency intelligence](reference/raccolta-funzionalita-parte-a.md#dependency-intelligence-535a24e29f)
 
 ---
 

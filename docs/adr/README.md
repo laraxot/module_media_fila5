@@ -52,9 +52,8 @@ ADR e segna il vecchio `superseded`.
 
 ## Da ripulire (richiede una decisione umana)
 
-- `0004-media-visibility-follows-owner.md` duplica 0004: proposta, eliminarlo dopo aver aggiornato i link in `INDEX.md`. Lo stesso vale per 0006 e per le altre copie senza numero (verificato il 2026-12-08).
-- `index.md` e `INDEX.md` sono due indici dello stesso elenco (su file system che non distinguono maiuscole collidono): proposta,
-  tenere questo README e togliere gli altri due; fino ad allora sono allineati a questa tabella.
+- `0004-media-visibility-follows-owner.md` duplica 0004: proposta, eliminarlo dopo aver aggiornato i link in `index.md`. Lo stesso vale per 0006 e per le altre copie senza numero (verificato il 2026-12-08).
+- `index.md` ripete l'elenco di questo README: proposta, tenere questo README e togliere l'altro; fino ad allora è allineato a questa tabella.
 
 <!-- harness:owner-map:v1 -->
 
