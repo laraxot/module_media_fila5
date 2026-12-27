@@ -146,4 +146,9 @@ return [
             'label' => 'Annulla',
         ],
     ],
+    'model' => [
+        'label' => 'conversione',
+        'plural' => 'Conversioni video',
+        'create' => 'Nuova conversione',
+    ],
 ];

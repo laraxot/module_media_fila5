@@ -42,4 +42,9 @@ return [
             'label' => 'Delete temporary upload',
         ],
     ],
+    'model' => [
+        'label' => 'temporary upload',
+        'plural' => 'Temporary uploads',
+        'create' => 'New upload',
+    ],
 ];
