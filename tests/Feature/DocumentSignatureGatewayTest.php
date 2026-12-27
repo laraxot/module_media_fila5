@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-use Illuminate\Foundation\Testing\RefreshDatabase;
+use Modules\Media\Tests\TestCase;
 use Modules\Media\Actions\Signatures\GetDocumentSignatureStatusGatewayAction;
 use Modules\Media\Actions\Signatures\RecordDocumentSignatureGatewayAction;
 use Modules\Media\Enums\SignatureStatusEnum;
@@ -21,8 +21,12 @@ use Modules\Media\Models\DocumentSignature;
  * resta fail-closed (sicuro, ma spento).
  */
 
-uses(RefreshDatabase::class);
+uses(TestCase::class);
 
+/**
+ * @param  array<string, mixed>  $overrides
+ * @return array<string, mixed>
+ */
 function documentSignaturePayload(array $overrides = []): array
 {
     return array_merge([
