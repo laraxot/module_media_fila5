@@ -14,11 +14,10 @@ use Modules\Media\Models\DocumentSignature;
  * connection 'media' configurata (BaseModel). Da eseguire al
  * collaudo boot/Pest; finche non girano, Verificato resta basso.
  *
- * Nota per il collaudo: RecordDocumentSignatureGatewayAction usa
- * DB::transaction sulla connection di default e MapsGatewaySchema
- * Schema::hasColumn idem; se 'media' e un database separato vanno
- * allineati alla connection del modello, altrimenti il gateway
- * resta fail-closed (sicuro, ma spento).
+ * Nota per il collaudo: RecordDocumentSignatureGatewayAction apre la
+ * transazione sulla connection del modello e ReadsGatewaySchema (Xot)
+ * legge lo schema sulla stessa connection: vale anche se 'media' e'
+ * un database separato.
  */
 
 uses(TestCase::class);

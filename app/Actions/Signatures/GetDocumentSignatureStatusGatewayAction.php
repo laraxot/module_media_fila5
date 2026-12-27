@@ -5,10 +5,10 @@ declare(strict_types=1);
 namespace Modules\Media\Actions\Signatures;
 
 use Illuminate\Database\Eloquent\Model;
-use Modules\Media\Actions\Gateways\Concerns\MapsGatewaySchema;
 use Modules\Media\Enums\SignatureStatusEnum;
 use Modules\Media\Models\DocumentSignature;
 use Modules\Media\Models\Signature;
+use Modules\Xot\Actions\Gateways\Concerns\ReadsGatewaySchema;
 
 /**
  * Stato firma per documento, tenant-scoped. Modello firma mancante
@@ -19,7 +19,7 @@ use Modules\Media\Models\Signature;
  */
 final class GetDocumentSignatureStatusGatewayAction
 {
-    use MapsGatewaySchema;
+    use ReadsGatewaySchema;
 
     /** @var list<class-string<Model>> modelli firma in ordine di preferenza */
     private const MODEL_CANDIDATES = [DocumentSignature::class, Signature::class];

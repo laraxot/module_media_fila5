@@ -6,10 +6,10 @@ namespace Modules\Media\Actions\Signatures;
 
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\DB;
-use Modules\Media\Actions\Gateways\Concerns\MapsGatewaySchema;
 use Modules\Media\Enums\SignatureStatusEnum;
 use Modules\Media\Models\DocumentSignature;
 use Modules\Media\Models\Signature;
+use Modules\Xot\Actions\Gateways\Concerns\ReadsGatewaySchema;
 
 use function Safe\preg_match;
 
@@ -30,14 +30,14 @@ use function Safe\preg_match;
  */
 final class RecordDocumentSignatureGatewayAction
 {
-    use MapsGatewaySchema;
+    use ReadsGatewaySchema;
 
     /** @var list<class-string<Model>> modelli firma in ordine di preferenza */
     private const MODEL_CANDIDATES = [DocumentSignature::class, Signature::class];
 
     /**
      * @param  array<string, mixed>  $payload  team_id, document_id,
-     *                                        signer_name, document_hash (sha256 hex), idempotency_key
+     *                                         signer_name, document_hash (sha256 hex), idempotency_key
      */
     public function execute(array $payload): bool
     {
@@ -87,7 +87,6 @@ final class RecordDocumentSignatureGatewayAction
             return $signature->save();
         });
     }
-
 
     /**
      * Confronto con un valore del database che puo' arrivare come intero o stringa (es. document_id
