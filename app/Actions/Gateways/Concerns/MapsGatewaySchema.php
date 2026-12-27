@@ -32,7 +32,7 @@ trait MapsGatewaySchema
     {
         $table = (new $modelClass)->getTable();
         foreach ($candidates as $candidate) {
-            if (Schema::hasColumn($table, $candidate)) {
+            if (Schema::connection((new $modelClass)->getConnectionName())->hasColumn($table, $candidate)) {
                 return $candidate;
             }
         }
@@ -80,7 +80,7 @@ trait MapsGatewaySchema
     protected function stringAttribute(Model $model, array $candidates): ?string
     {
         foreach ($candidates as $candidate) {
-            if (! Schema::hasColumn($model->getTable(), $candidate)) {
+            if (! Schema::connection($model->getConnectionName())->hasColumn($model->getTable(), $candidate)) {
                 continue;
             }
             $value = $model->getAttribute($candidate);
@@ -99,7 +99,7 @@ trait MapsGatewaySchema
     protected function intAttribute(Model $model, array $candidates): ?int
     {
         foreach ($candidates as $candidate) {
-            if (! Schema::hasColumn($model->getTable(), $candidate)) {
+            if (! Schema::connection($model->getConnectionName())->hasColumn($model->getTable(), $candidate)) {
                 continue;
             }
             $value = $model->getAttribute($candidate);

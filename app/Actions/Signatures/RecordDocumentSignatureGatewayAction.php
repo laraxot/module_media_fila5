@@ -69,11 +69,11 @@ final class RecordDocumentSignatureGatewayAction
             return false;
         }
 
-        return DB::transaction(function () use ($modelClass, $teamId, $documentId, $signerName, $hash, $key, $tenantColumn, $documentColumn, $nameColumn, $hashColumn, $statusColumn, $keyColumn, $signedAtColumn): bool {
+        return DB::connection((new $modelClass)->getConnectionName())->transaction(function () use ($modelClass, $teamId, $documentId, $signerName, $hash, $key, $tenantColumn, $documentColumn, $nameColumn, $hashColumn, $statusColumn, $keyColumn, $signedAtColumn): bool {
             $existing = $modelClass::query()->where($keyColumn, $key)->lockForUpdate()->first();
             if ($existing instanceof Model) {
-                return $existing->getAttribute($hashColumn) === $hash
-                    && $existing->getAttribute($documentColumn) === $documentId
+                return (string) $existing->getAttribute($hashColumn) === $hash
+                    && (string) $existing->getAttribute($documentColumn) === $documentId
                     && $this->tenantMatches($existing, $teamId);
             }
             $signature = new $modelClass;
