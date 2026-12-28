@@ -11,11 +11,9 @@ use Modules\Media\Models\Signature;
 use Modules\Xot\Actions\Gateways\Concerns\ReadsGatewaySchema;
 
 /**
- * Stato firma per documento, tenant-scoped. Modello firma mancante
- * dichiarato (vedi RecordDocumentSignatureGatewayAction): senza
- * modello vero risponde [] e il front dice "da collegare", mai
- * "firmato" inventato. Restituisce solo stato, nome e data: mai
- * il file, mai dati fiscali.
+ * Stato firma per documento, tenant-scoped. Senza tabella firme risponde [] (il front dice "da
+ * collegare"), senza firma risponde pending. Restituisce solo stato, nome e data: mai il file, mai
+ * dati fiscali.
  */
 final class GetDocumentSignatureStatusGatewayAction
 {
@@ -51,7 +49,9 @@ final class GetDocumentSignatureStatusGatewayAction
         }
         $signature = $query->orderByDesc('id')->first();
         if (! $signature instanceof Model) {
-            return [];
+            // Archivio firme presente ma nessuna firma: e' da firmare, non da collegare. Rispondendo []
+            // il cliente non poteva mai mettere la prima firma.
+            return ['status' => SignatureStatusEnum::Pending->value, 'signer_name' => null, 'signed_at' => null];
         }
         $raw = $signature->getAttribute($statusColumn);
         $value = $raw instanceof \BackedEnum ? $raw->value : $raw;
