@@ -29,5 +29,11 @@ enum DocumentKindEnum: string implements HasColor, HasIcon, HasLabel
     case Signature = 'signature';
     case Receipt = 'receipt';
     case Report = 'report';
+    case Schema = 'schema';
+    case Schema = 'schema';
+    case Schema = 'schema';
+    case Schema = 'schema';
+    case Schema = 'schema';
+    case Schema = 'schema';
     case Other = 'other';
 }
