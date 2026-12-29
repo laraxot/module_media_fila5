@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-use Modules\Media\Tests\TestCase;
 use Modules\Media\Actions\Signatures\GetDocumentSignatureStatusGatewayAction;
 use Modules\Media\Actions\Signatures\RecordDocumentSignatureGatewayAction;
 use Modules\Media\Enums\SignatureStatusEnum;
 use Modules\Media\Models\DocumentSignature;
+use Modules\Media\Tests\TestCase;
 
 /*
  * Test SCRITTI, NON ESEGUITI in questo lotto locale: richiedono
@@ -71,7 +71,8 @@ test('firma gateway: stato visibile solo alla ditta proprietaria', function (): 
 
     expect($own['status'] ?? null)->toBe(SignatureStatusEnum::Signed->value)
         ->and($own['signer_name'] ?? null)->toBe('Cliente di Prova')
-        ->and($other)->toBe([])
+        // L'archivio firme c'e': l'altra ditta vede "da firmare", mai nome o data della firma altrui.
+        ->and($other)->toBe(['status' => SignatureStatusEnum::Pending->value, 'signer_name' => null, 'signed_at' => null])
         ->and(DocumentSignature::query()->forTeam(2)->count())->toBe(0);
 });
 

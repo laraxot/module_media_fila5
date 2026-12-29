@@ -12,7 +12,7 @@ uses(TestCase::class);
 
 test('document kind codes cover photo sketch document signature', function (): void {
     Assert::assertSame(
-        ['photo', 'sketch', 'document', 'signature', 'receipt', 'report', 'other'],
+        ['photo', 'sketch', 'document', 'signature', 'receipt', 'report', 'schema', 'other'],
         array_column(DocumentKindEnum::cases(), 'value'),
     );
     Assert::assertSame(['pending', 'signed', 'declined', 'expired', 'revoked'], array_column(SignatureStatusEnum::cases(), 'value'));

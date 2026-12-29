@@ -56,16 +56,8 @@ final class MorphManyByStringKey extends MorphMany
      */
     public function getRelationExistenceQuery(Builder $query, Builder $parentQuery, $columns = ['*']): Builder
     {
-        $grammar = $query->getQuery()->getGrammar();
-        $type = in_array($query->getModel()->getConnection()->getDriverName(), ['mysql', 'mariadb'], true) ? 'char' : 'varchar';
-
         return $query->select($columns)
-            ->whereRaw(sprintf(
-                'cast(%s as %s) = %s',
-                $grammar->wrap($this->getQualifiedParentKeyName()),
-                $type,
-                $grammar->wrap($this->getExistenceCompareKey()),
-            ))
+            ->whereColumn(new ColumnAsText($this->getQualifiedParentKeyName()), '=', $this->getExistenceCompareKey())
             ->where($query->qualifyColumn($this->getMorphType()), $this->morphClass);
     }
 
