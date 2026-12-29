@@ -157,6 +157,8 @@ return [
     'plural_label' => 'Media',
     'model' => [
         'label' => 'Media file',
+        'plural' => 'Media',
+        'create' => 'New media item',
     ],
     'table' => [
         'empty_heading' => 'No media',

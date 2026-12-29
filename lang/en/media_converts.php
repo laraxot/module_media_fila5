@@ -25,6 +25,12 @@ return [
         'percentage' => [
             'label' => 'Progress',
         ],
+        'media_id' => [
+            'label' => 'Media',
+        ],
+        'resolution' => [
+            'label' => 'Resolution',
+        ],
     ],
     'actions' => [
         'create' => [

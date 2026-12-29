@@ -135,4 +135,9 @@ return [
             'label' => 'Cancel',
         ],
     ],
+    'model' => [
+        'label' => 'conversion',
+        'plural' => 'Video conversions',
+        'create' => 'New conversion',
+    ],
 ];

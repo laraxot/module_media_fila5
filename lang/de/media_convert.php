@@ -23,4 +23,9 @@ return [
     ],
     'label' => 'Medienkonvertierung',
     'plural_label' => 'Medienkonvertierungen',
+    'model' => [
+        'label' => 'Konvertierung',
+        'plural' => 'Videokonvertierungen',
+        'create' => 'Neue Konvertierung',
+    ],
 ];

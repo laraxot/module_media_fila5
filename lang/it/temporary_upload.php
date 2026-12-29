@@ -13,7 +13,7 @@ return [
     'plural_label' => 'Caricamenti temporanei',
     'fields' => [
         'id' => [
-            'label' => 'Identificativo',
+            'label' => 'Id',
             'tooltip' => 'Identificativo univoco del record',
             'helper_text' => '',
             'description' => '',
@@ -32,6 +32,24 @@ return [
         ],
         'value' => [
             'label' => 'Valore',
+        ],
+        'file_name' => [
+            'label' => 'File',
+        ],
+        'file_size' => [
+            'label' => 'Dimensione',
+        ],
+        'status' => [
+            'label' => 'Stato',
+        ],
+        'mime_type' => [
+            'label' => 'Tipo',
+        ],
+        'session_id' => [
+            'label' => 'Sessione',
+        ],
+        'user_id' => [
+            'label' => 'Utente',
         ],
     ],
     'actions' => [
@@ -65,5 +83,19 @@ return [
         'resetColumnManager' => [
             'label' => 'Ripristina colonne',
         ],
+    ],
+    'model' => [
+        'label' => 'caricamento temporaneo',
+        'plural' => 'Caricamenti temporanei',
+        'create' => 'Nuovo caricamento',
+    ],
+    'status_values' => [
+        'uploading' => 'In caricamento',
+        'completed' => 'Completato',
+        'failed' => 'Fallito',
+    ],
+    'empty_state' => [
+        'heading' => 'Nessun caricamento temporaneo',
+        'description' => 'Compaiono quando qualcuno carica un file da un modulo e spariscono quando il file viene salvato o scade.',
     ],
 ];

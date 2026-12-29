@@ -48,6 +48,12 @@ return [
             'icon' => 'heroicon-o-clipboard-document-check',
             'description' => 'Rapportino di fine lavoro',
         ],
+        'schema' => [
+            'label' => 'Schema tecnico',
+            'color' => 'gray',
+            'icon' => 'heroicon-o-paper-clip',
+            'description' => 'Altro allegato',
+        ],
         'other' => [
             'label' => 'Altro',
             'color' => 'gray',

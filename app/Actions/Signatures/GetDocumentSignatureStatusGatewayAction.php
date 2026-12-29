@@ -1,0 +1,72 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Modules\Media\Actions\Signatures;
+
+use Illuminate\Database\Eloquent\Model;
+use Modules\Media\Enums\SignatureStatusEnum;
+use Modules\Media\Models\DocumentSignature;
+use Modules\Media\Models\Signature;
+use Modules\Xot\Actions\Gateways\Concerns\ReadsGatewaySchema;
+
+/**
+ * Stato firma per documento, tenant-scoped. Senza tabella firme risponde [] (il front dice "da
+ * collegare"), senza firma risponde pending. Restituisce solo stato, nome e data: mai il file, mai
+ * dati fiscali.
+ */
+final class GetDocumentSignatureStatusGatewayAction
+{
+    use ReadsGatewaySchema;
+
+    /** @var list<class-string<Model>> modelli firma in ordine di preferenza */
+    private const MODEL_CANDIDATES = [DocumentSignature::class, Signature::class];
+
+    /**
+     * @param  array<string, mixed>  $payload  team_id, document_id
+     * @return array{status: string, signer_name: ?string, signed_at: ?string}|array{}
+     */
+    public function execute(array $payload): array
+    {
+        $teamId = $this->payloadInt($payload, 'team_id');
+        $documentId = $this->payloadString($payload, 'document_id', 128);
+        if ($teamId === null || $documentId === null) {
+            return [];
+        }
+        $modelClass = $this->firstExistingModel(self::MODEL_CANDIDATES);
+        if ($modelClass === null) {
+            return [];
+        }
+        $documentColumn = $this->column($modelClass, ['document_id', 'media_id', 'file_id']);
+        $statusColumn = $this->column($modelClass, ['status', 'state']);
+        if ($documentColumn === null || $statusColumn === null
+            || $this->tenantColumn($modelClass) === null) {
+            return [];
+        }
+        $query = $modelClass::query()->where($documentColumn, $documentId);
+        if (! $this->scopeTenant($query, $modelClass, $teamId)) {
+            return [];
+        }
+        $signature = $query->orderByDesc('id')->first();
+        if (! $signature instanceof Model) {
+            // Archivio firme presente ma nessuna firma: e' da firmare, non da collegare. Rispondendo []
+            // il cliente non poteva mai mettere la prima firma.
+            return ['status' => SignatureStatusEnum::Pending->value, 'signer_name' => null, 'signed_at' => null];
+        }
+        $raw = $signature->getAttribute($statusColumn);
+        $value = $raw instanceof \BackedEnum ? $raw->value : $raw;
+        $status = is_string($value) ? SignatureStatusEnum::tryFrom($value) : null;
+        if ($status === null) {
+            return [];
+        }
+        $signedAt = $signature->getAttribute('signed_at');
+
+        return [
+            'status' => $status->value,
+            'signer_name' => $this->stringAttribute($signature, ['signer_name', 'signed_by_name', 'name']),
+            'signed_at' => $signedAt instanceof \DateTimeInterface
+                ? $signedAt->format(DATE_ATOM)
+                : (is_string($signedAt) && trim($signedAt) !== '' ? trim($signedAt) : null),
+        ];
+    }
+}

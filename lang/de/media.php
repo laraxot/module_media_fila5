@@ -115,4 +115,9 @@ return [
     ],
     'label' => 'Mediendatei',
     'plural_label' => 'Medien',
+    'model' => [
+        'label' => 'Medium',
+        'plural' => 'Medien',
+        'create' => 'Neues Medium',
+    ],
 ];

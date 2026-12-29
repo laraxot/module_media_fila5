@@ -48,6 +48,12 @@ return [
             'icon' => 'heroicon-o-clipboard-document-check',
             'description' => 'Job report',
         ],
+        'schema' => [
+            'label' => 'Technical schema',
+            'color' => 'gray',
+            'icon' => 'heroicon-o-paper-clip',
+            'description' => 'Other attachment',
+        ],
         'other' => [
             'label' => 'Other',
             'color' => 'gray',

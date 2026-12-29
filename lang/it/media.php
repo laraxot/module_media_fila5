@@ -168,6 +168,8 @@ return [
     ],
     'model' => [
         'label' => 'File multimediale',
+        'plural' => 'Media',
+        'create' => 'Nuovo media',
     ],
     'label' => 'File multimediale',
     'plural_label' => 'Media',

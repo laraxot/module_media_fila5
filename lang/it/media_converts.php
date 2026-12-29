@@ -25,6 +25,12 @@ return [
         'percentage' => [
             'label' => 'Avanzamento',
         ],
+        'media_id' => [
+            'label' => 'Media',
+        ],
+        'resolution' => [
+            'label' => 'Risoluzione',
+        ],
     ],
     'actions' => [
         'create' => [
