@@ -30,6 +30,24 @@ return [
             'helper_text' => '',
             'description' => '',
         ],
+        'file_name' => [
+            'label' => 'File',
+        ],
+        'file_size' => [
+            'label' => 'Size',
+        ],
+        'status' => [
+            'label' => 'Status',
+        ],
+        'mime_type' => [
+            'label' => 'Type',
+        ],
+        'session_id' => [
+            'label' => 'Session',
+        ],
+        'user_id' => [
+            'label' => 'User',
+        ],
     ],
     'actions' => [
         'create' => [
@@ -46,32 +64,6 @@ return [
         'label' => 'temporary upload',
         'plural' => 'Temporary uploads',
         'create' => 'New upload',
-    ],
-    'fields' => [
-        'file_name' => [
-            'label' => 'File',
-        ],
-        'file_size' => [
-            'label' => 'Size',
-        ],
-        'status' => [
-            'label' => 'Status',
-        ],
-        'created_at' => [
-            'label' => 'Uploaded at',
-        ],
-        'mime_type' => [
-            'label' => 'Type',
-        ],
-        'session_id' => [
-            'label' => 'Session',
-        ],
-        'user_id' => [
-            'label' => 'User',
-        ],
-        'id' => [
-            'label' => 'Id',
-        ],
     ],
     'status_values' => [
         'uploading' => 'Uploading',
