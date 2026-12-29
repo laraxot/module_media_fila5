@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'label' => 'Conversione media',
-        'group' => 'Conversione media',
-        'icon' => 'Conversione media',
+        'label' => 'Conversioni media',
+        'group' => 'Media',
+        'icon' => 'heroicon-o-arrows-right-left',
         'sort' => 20,
     ],
     'fields' => [
@@ -17,7 +17,7 @@ return [
             'description' => '',
         ],
         'toggleColumns' => [
-            'label' => 'ToggleColumns',
+            'label' => 'Colonne',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',

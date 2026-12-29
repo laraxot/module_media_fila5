@@ -94,9 +94,20 @@ class TemporaryUpload extends BaseModel implements HasMedia
     protected $connection = 'media';
 
     /**
-     * @var array<string>
+     * Prima era `$guarded = []`: ogni colonna, `id` e `created_by` compresi, era
+     * assegnabile in massa (OWASP Laravel Cheat Sheet, Top 10:2025 A01). Le righe
+     * nascono solo da createForFile()/createForRemoteFile(), che scrivono session_id.
+     *
+     * @var list<string>
      */
-    protected $guarded = [];
+    protected $fillable = [
+        'session_id',
+        'user_id',
+        'file_name',
+        'file_size',
+        'mime_type',
+        'status',
+    ];
 
     public static function findByMediaUuid(?string $mediaUuid): ?self
     {

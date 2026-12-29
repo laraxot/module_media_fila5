@@ -14,9 +14,9 @@ use function Safe\fopen;
 use function Safe\mime_content_type;
 
 /**
- * @see docs/contracts/upload-file-action.md
+ * @see docs/contracts/s3.md
  *
- * @contract docs/contracts/upload-file-action.md
+ * @contract docs/contracts/s3.md
  */
 class UploadFileAction extends BaseS3Action
 {

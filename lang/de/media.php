@@ -9,7 +9,7 @@ return [
         'name' => 'Medien',
         'plural' => 'Medien',
         'group' => [
-            'name' => 'System',
+            'name' => 'Medien',
             'description' => 'Multimedia-Dateiverwaltung',
         ],
         'label' => 'Medien',
@@ -113,6 +113,6 @@ return [
             ],
         ],
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Mediendatei',
+    'plural_label' => 'Medien',
 ];

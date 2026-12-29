@@ -14,4 +14,5 @@ return [
             'label' => 'Medien:',
         ],
     ],
+    'title' => 'Datei konvertieren',
 ];

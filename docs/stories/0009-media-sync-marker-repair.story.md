@@ -13,8 +13,8 @@ created: 2026-11-24
 updated: 2026-11-24
 tags: [sync, git, conflitti, phpstan]
 related:
-  - "../conflict-resolution.md"
-  - "../../../Xot/docs/lessons/module-sync-merge-conflicts.md"
+  - "../wiki/reference/raccolta-diagnostica.md"
+  - "../../../Xot/docs/wiki/argomenti/altri-argomenti-1.md"
 ---
 # Media: marcatori di conflitto committati dal sync nelle Action
 

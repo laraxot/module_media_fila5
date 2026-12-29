@@ -119,7 +119,7 @@ declare(strict_types=1);
                 </div>
             @endif
         @elseif (($placeholder = $getPlaceholder()) !== null)
-            <div class="fi-in-placeholder text-gray-400 dark:text-gray-500">
+            <div class="fi-in-placeholder text-gray-600 dark:text-gray-400">
                 {{ $placeholder }}
             </div>
         @endif

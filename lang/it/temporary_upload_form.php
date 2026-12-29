@@ -8,7 +8,7 @@ return [
             'label' => 'Nome file',
         ],
         'mime_type' => [
-            'label' => 'Tipo MIME',
+            'label' => 'Formato',
         ],
         'file_size' => [
             'label' => 'Dimensione file',

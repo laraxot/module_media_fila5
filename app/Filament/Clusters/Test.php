@@ -14,4 +14,10 @@ use Modules\Xot\Filament\Clusters\XotBaseCluster;
 class Test extends XotBaseCluster
 {
     protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-squares-2x2';
+
+    /** Il percorso in testata riprende la voce di menu: senza, compariva il nome della classe («Test»). */
+    public static function getClusterBreadcrumb(): string
+    {
+        return static::getNavigationLabel();
+    }
 }

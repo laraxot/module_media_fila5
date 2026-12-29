@@ -50,16 +50,18 @@ class AddAttachmentAction extends XotBaseAction
         // Assert::string($disk = $asset ? config('xra.asset.attachments.disk.driver') : config('xra.operation.attachments.disk.driver'));
         // Assert::isArray($file_types = $asset ? config('xra.asset.attachments.allowed_file_types') : config('xra.operation.attachments.allowed_file_types'));
         // Kilobytes: Filament maxSize() wants KB, while media-library.max_file_size is in bytes.
-        $max_size = MediaConfigData::make()->attachment_max_size_kb;
+        $config = MediaConfigData::make();
+        $max_size = $config->attachment_max_size_kb;
 
         return [
             FileUpload::make('file')
                 ->hint(static::trans('fields.file_hint.label'))
                 ->storeFileNamesIn('original_file_name')
-                // ->disk($disk)
-                // ->acceptedFileTypes($file_types)
                 ->visibility('private')
                 ->maxSize($max_size)
+                // Stessi tipi della config tenant usati da GetAttachmentsSchemaAction:
+                // senza, questa azione accettava qualunque file (audit BO 2026-12-26).
+                ->acceptedFileTypes($config->attachment_mime_types)
                 ->required()
                 ->columnSpanFull(),
             /*

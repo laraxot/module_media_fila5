@@ -59,7 +59,7 @@ UUID, chiave, bucket, nome, tipo MIME e dimensione.
 ## Conferma
 
 - Percorsi: `tests/Unit/Support/TemporaryUploadPathGeneratorTest.php`, con le invarianti `MEDIA-PATH-INV-2`..`4` del
-  contratto [GenerateTemporaryUploadPathAction](../contracts/generate-temporary-upload-path-action.md);
+  contratto [GenerateTemporaryUploadPathAction](../contracts/operazioni-generali.md#generate-temporary-upload-path-action-e92da54941);
   da `laravel/`: `vendor/bin/pest Modules/Media/tests --group=MEDIA-PATH-INV-2`.
 - Policy: `tests/Unit/MediaPolicyBehaviorTest.php` (bypass `super-admin` della policy base, permessi `media.*` e
   `temporary_upload.*`); `app/Models/Policies/MediaPolicy.php`, `app/Models/Policies/TemporaryUploadPolicy.php` e

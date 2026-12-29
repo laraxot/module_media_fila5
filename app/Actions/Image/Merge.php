@@ -17,9 +17,9 @@ use Spatie\QueueableAction\QueueableAction;
  * Intervention v4 espone ImageManager tipizzato (decodePath/createImage/insert/save) senza
  * facade legacy v2.
  *
- * @see docs/contracts/merge.md
+ * @see docs/contracts/image.md
  *
- * @contract docs/contracts/merge.md
+ * @contract docs/contracts/image.md
  */
 class Merge
 {

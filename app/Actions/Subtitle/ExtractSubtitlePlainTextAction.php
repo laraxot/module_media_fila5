@@ -13,9 +13,9 @@ use function Safe\simplexml_load_string;
 /**
  * Extracts the plain text content from a subtitle XML file.
  *
- * @see docs/contracts/extract-subtitle-plain-text-action.md
+ * @see docs/contracts/subtitle.md
  *
- * @contract docs/contracts/extract-subtitle-plain-text-action.md
+ * @contract docs/contracts/subtitle.md
  */
 class ExtractSubtitlePlainTextAction
 {

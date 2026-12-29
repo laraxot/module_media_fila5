@@ -8,9 +8,9 @@ use Aws\S3\Exception\S3Exception;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/check-file-exists-action.md
+ * @see docs/contracts/s3.md
  *
- * @contract docs/contracts/check-file-exists-action.md
+ * @contract docs/contracts/s3.md
  */
 class CheckFileExistsAction extends BaseS3Action
 {

@@ -3,7 +3,8 @@ title: "Media · Interfaccia"
 type: reference
 qmd: "Media Interfaccia indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Media · Interfaccia
@@ -14,53 +15,34 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [Media — mai Filament*, sempre XotBase*](#xotbase-never-extend-filament-3208a4e383) · `concepts/xotbase-never-extend-filament.md`
 - [conflicts analysis 1](#conflicts-analysis-documentation-themes-1f5651e35f) · `conflicts-analysis-documentation-themes.md`
 - [Checklist Conformità Laraxot - Modulo Media](#laraxot-compliance-checklist-8541f3883d) · `filament/laraxot-compliance-checklist.md`
-- [MediaRelationManager Documentation](#media-relation-manager-78bfdfcaaa) · `filament/relation-managers/media-relation-manager.md`
+- [MediaRelationManager Documentation](#media-relation-manager-78bfdfcaaa) · `filament/relation-managers/media-relation-manager.md` · stato draft
 - [Filament 5.x compatibility - modulo Media](#filament-5x-compatibility-cacb8a85f4) · `filament-5x-compatibility.md`
 - [Risoluzione conflitto git su Filament MediaConvertResource](#filament-resource-conflict-resolution-risoluzione-conflitto--ddc9ea4077) · `filament-resource-conflict-resolution-risoluzione-conflitto-git-mediaconvertresource.md`
-- [Risoluzione conflitto git su Filament MediaConvertResource](#filament-resource-conflict-resolution-529734d8d7) · `filament-resource-conflict-resolution.md`
+- [Risoluzione conflitto git su Filament MediaConvertResource](#filament-resource-conflict-resolution-529734d8d7) · `filament-resource-conflict-resolution.md` · stato draft
 - [Risoluzione conflitto git su Filament Table ConvertAction](#filament-table-actions-conflict-resolution-risoluzione-confl-de312141cd) · `filament-table-actions-conflict-resolution-risoluzione-conflitto-git-convertaction.md`
-- [Risoluzione conflitto git su Filament Table ConvertAction](#filament-table-actions-conflict-resolution-6496d0bda1) · `filament-table-actions-conflict-resolution.md`
+- [Risoluzione conflitto git su Filament Table ConvertAction](#filament-table-actions-conflict-resolution-6496d0bda1) · `filament-table-actions-conflict-resolution.md` · stato draft
 - [Convenzioni per le Table Actions in Filament](#filament-table-actions-convenzioni-e6bdcbe6a7) · `filament-table-actions-convenzioni.md`
-- [Convenzioni per le Table Actions in Filament](#filament-table-actions-0caadafd67) · `filament-table-actions.md`
-- [Dove si configura la tabella di una Resource Filament](#filament-table-architecture-6fd8db3506) · `filament-table-architecture.md`
+- [Convenzioni per le Table Actions in Filament](#filament-table-actions-0caadafd67) · `filament-table-actions.md` · stato draft
+- [La tabella si configura nella Table class, non nella pagina](#filament-table-architecture-6fd8db3506) · `filament-table-architecture.md` · stato draft
 - [Filament Version Declaration — Media](#filament-version-da0eaa2acc) · `filament-version.md`
-- [Migration Filament](#migration-filament-c0862b262b) · `migration-filament.md`
-- [Migrazione Filament](#migrazione-filament-73d39e7ad7) · `migrazione-filament.md`
-- [Media module overview](#module-overview-b13ae21a91) · `module-overview.md`
-- [Media Module Performance Bottlenecks](#bottlenecks-47e430327f) · `performance/bottlenecks.md`
+- [Migration Filament](#migration-filament-c0862b262b) · `migration-filament.md` · stato draft
+- [Migrazione Filament](#migrazione-filament-73d39e7ad7) · `migrazione-filament.md` · stato superseded
+- [Media module overview](#module-overview-b13ae21a91) · `module-overview.md` · stato draft
+- [Media Module Performance Bottlenecks](#bottlenecks-47e430327f) · `performance/bottlenecks.md` · stato draft
 - [Ottimizzazioni Performance Modulo Media](#media-optimizations-ottimizzazioni-performance-modulo-3bef11a8f9) · `performance/media-optimizations-ottimizzazioni-performance-modulo.md`
-- [Ottimizzazioni Performance Modulo Media](#media-optimizations-76ddfcc996) · `performance/media-optimizations.md`
+- [Ottimizzazioni Performance Modulo Media](#media-optimizations-76ddfcc996) · `performance/media-optimizations.md` · stato draft
 - [Ottimizzazioni Performance Modulo Media](#media-optimizations-ed1f4aaa08) · `performance/media_optimizations.md`
-- [Performance Optimization: Module Media](#performance-optimization-8c37e64ed5) · `performance-optimization.md`
+- [Performance Optimization — Module **Media**](#performance-optimization-8c37e64ed5) · `performance-optimization.md` · stato draft
 - [Wiki Overview](#overview-a7c4ded483) · `wiki/overview.md`
-- [media module](#media-module-d585f65f50) · `wiki/overviews/media-module.md`
-- [HasMedia Form & Table Duplication Pattern](#has-media-form-duplication-ebc69ce089) · `wiki/redundancy/has-media-form-duplication.md`
-- [HasMediaForm cannot redeclare (cross-base)](#filament-hasmediaform-redeclare-6d252713b1) · `wiki/troubleshooting/filament-hasmediaform-redeclare.md`
+- [Media Module — Overview](#media-module-d585f65f50) · `wiki/overviews/media-module.md` · stato draft
+- [HasMedia Form & Table Duplication Pattern](#has-media-form-duplication-ebc69ce089) · `wiki/redundancy/has-media-form-duplication.md` · stato draft
+- [Errore: Cannot redeclare HasMediaForm](#filament-hasmediaform-redeclare-6d252713b1) · `wiki/troubleshooting/filament-hasmediaform-redeclare.md` · stato draft
 
 <a id="business-logic-overview-08162978a7"></a>
 
 ## Media Module - Business Logic Overview
 
 Fonte `business-logic-overview.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Media Module - Business Logic Overview"
-module: "Media"
-type: concept
-tags: [business, logic, overview]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "business logic overview"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
 
 # Media Module - Business Logic Overview
 
@@ -262,27 +244,6 @@ $document = PatientDocument::getSecureDocument(
 
 Fonte `concepts/xotbase-never-extend-filament.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Media — mai Filament*, sempre XotBase*"
-type: concept
-module: Media
-tags: [media, filament, xotbase, architecture]
-created: 2026-07-16
-updated: 2026-07-16
-qmd: "Media filament never extend Filament class XotBase mirror path"
-related:
-  - ../../../../../docs/wiki/rules/xotbase-critical-rules.md
-  - ../../../../../docs/wiki/rules/xot-base-filament-widgets.md
-  - ../../../../../docs/wiki/memories/xotbase-never-extend-filament.md
-status: draft
-~~~
-
-</details>
-
 # Mai `Filament\*` — sempre `Modules\Xot\Filament\...\XotBase*`
 
 Bridge on-demand. Contenuto canonico: [docs/wiki/rules/xotbase-critical-rules.md](../../../../../docs/wiki/rules/xotbase-critical-rules.md).
@@ -302,26 +263,7 @@ Non pre-caricare questo file: leggi la fonte canonica solo quando il task lo ric
 
 ## conflicts analysis 1
 
-Fonte `conflicts-analysis-documentation-themes.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "conflicts analysis 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "conflicts analysis 1"
-issues: []
-discussions: []
-module: theme
-topic: conflicts-analysis-1
-canonical: ../../../../Themes/docs/shared-components/conflicts-analysis.md
-status: stub
-~~~
-
-</details>
+Fonte `conflicts-analysis-documentation-themes.md` · stato stub
 
 See canonical documentation: ../../../../Themes/docs/shared-components/conflicts-analysis.md
 
@@ -331,25 +273,6 @@ See canonical documentation: ../../../../Themes/docs/shared-components/conflicts
 ## Checklist Conformità Laraxot - Modulo Media
 
 Fonte `filament/laraxot-compliance-checklist.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Checklist Conformità Laraxot - Modulo Media"
-module: "Media"
-type: concept
-tags: [laraxot, compliance, checklist]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "laraxot compliance checklist"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
 
 # Checklist Conformità Laraxot - Modulo Media
 
@@ -563,79 +486,22 @@ class ExamplePage extends XotBasePage
 
 ## MediaRelationManager Documentation
 
-Fonte `filament/relation-managers/media-relation-manager.md`
+Fonte `filament/relation-managers/media-relation-manager.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Topic media-relation](../argomenti/file-e-conversioni.md#media-relation-74fd3bfe2c), [MediaRelationManager](raccolta-funzionalita.md#media-relation-manager-5cd357e1dd), [TemporaryUploadPathGenerator Documentation](raccolta-funzionalita.md#temporary-upload-path-generator-f8a300c4fa). Originale: `git cat-file -p 1d8b1aa3f3edcf9b0010a159d5e8ef4a0ee2ff02`.
 
-~~~yaml
-issues: []
-discussions: []
-title: "MediaRelationManager Documentation"
-module: "Media"
-type: concept
-tags: [media, relation, manager]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "media relation manager"
-related:
-  - "./webm.md"
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# MediaRelationManager Documentation
+**Personalizzazione**
 
-## Overview
-Il `MediaRelationManager` è un gestore di relazioni Filament che gestisce le relazioni media seguendo le convenzioni Laraxot.
-
-## Caratteristiche
-
-### Relazioni
-- `media`: Relazione principale con i media
-- `model`: Relazione inversa con il modello associato
-
-### Azioni
-- `AddAttachmentAction`: Azione per aggiungere nuovi allegati
-  - Accessibile dall'header della tabella
-  - Integrata con Spatie Media Library
-
-### Funzionalità
-- Gestione polimorfiche dei media
-- Supporto per upload multipli
-- Integrazione con Spatie Media Library
-- Interfaccia utente Filament standard
-
-## Utilizzo
-
-### Configurazione Base
-```php
-use Modules\Media\Filament\Resources\HasMediaResource\RelationManagers\MediaRelationManager;
-
-class YourResource extends Resource
-{
-    public static function getRelations(): array
-    {
-        return [
-            MediaRelationManager::class,
-        ];
-    }
-}
-```
-
-### Personalizzazione
 - Estendibile per aggiungere azioni personalizzate
 - Configurabile per tipi di media specifici
 - Adattabile per requisiti di visualizzazione personalizzati
 
-## Recent Changes
-- Rimossi conflitti di merge
-- Migliorata la documentazione del codice
-- Aggiunta tipizzazione stretta
+**Recent Changes**
+
 - Implementata integrazione Laraxot
-## Collegamenti tra versioni di media-relation-manager.md
-* [media-relation-manager.md](../../../media/docs/filament/relation-managers/media-relation-manager.md)
-* [media-relation-manager.md](raccolta-funzionalita-parte-b.md#media-relation-manager-5cd357e1dd)
 
 
 <a id="filament-5x-compatibility-cacb8a85f4"></a>
@@ -643,25 +509,6 @@ class YourResource extends Resource
 ## Filament 5.x compatibility - modulo Media
 
 Fonte `filament-5x-compatibility.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Filament 5.x compatibility - modulo Media"
-module: "Media"
-type: concept
-tags: [filament, 5x, compatibility]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "filament 5x compatibility"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
 
 # Filament 5.x compatibility - modulo Media
 
@@ -704,7 +551,7 @@ Questo evita errori di `ComponentNotFoundException` nelle architetture modulari.
 
 ## Risoluzione conflitto git su Filament MediaConvertResource
 
-Fonte `filament-resource-conflict-resolution-risoluzione-conflitto-git-mediaconvertresource.md`
+Fonte `filament-resource-conflict-resolution-risoluzione-conflitto-git-mediaconvertresource.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -726,74 +573,42 @@ superseded_by: filament-resource-conflict-resolution.md
 
 </details>
 
-# Risoluzione conflitto git su Filament MediaConvertResource
+Testo uguale o quasi a [Risoluzione conflitto git su Filament MediaConvertResource](#filament-resource-conflict-resolution-529734d8d7). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-interfaccia.md`.
 
-## Problema
-Sono stati rilevati marker di conflitto git  nel file `app/Filament/Resources/MediaConvertResource.php` del modulo Media. Il conflitto coinvolge la definizione della proprietà statica `$navigationIcon` e la struttura del metodo statico `getFormSchema()`.
+Righe presenti solo qui:
 
-## Analisi
-- Diverse versioni del metodo `getFormSchema()` differivano nella modalità di restituzione degli array di componenti Filament (uso di chiavi vs array semplice).
-- Alcune versioni duplicavano la definizione della proprietà `$navigationIcon`.
-- La versione più chiara e manutenibile è quella che restituisce un array di componenti (senza chiavi), con tutte le opzioni Radio e TextInput, e una sola dichiarazione di `$navigationIcon`.
 
-## Scelta
-- Mantenere una sola dichiarazione di `$navigationIcon`.
-- Restituire un array ordinato di componenti Filament senza chiavi, per coerenza con le best practice Filament.
-- Garantire tipizzazione e commenti PHPDoc corretti.
-
-## Collegamenti
-- [Documentazione root risoluzione conflitti](../../../../docs/risoluzione_conflitti_git.md#media-filament-resources-mediaconvertresourcephp)
+**Risoluzione conflitto git su Filament MediaConvertResource**
 
 
 <a id="filament-resource-conflict-resolution-529734d8d7"></a>
 
 ## Risoluzione conflitto git su Filament MediaConvertResource
 
-Fonte `filament-resource-conflict-resolution.md`
+Fonte `filament-resource-conflict-resolution.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Risoluzione conflitto git su Filament MediaConvertResource"
-module: "Media"
-type: concept
-tags: [filament, resource, conflict, resolution]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "filament resource conflict resolution"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Risoluzione conflitto git su Filament MediaConvertResource
-
-## Problema
+#### Problema
 Sono stati rilevati marker di conflitto git  nel file `app/Filament/Resources/MediaConvertResource.php` del modulo Media. Il conflitto coinvolge la definizione della proprietà statica `$navigationIcon` e la struttura del metodo statico `getFormSchema()`.
 
-## Analisi
+#### Analisi
 - Diverse versioni del metodo `getFormSchema()` differivano nella modalità di restituzione degli array di componenti Filament (uso di chiavi vs array semplice).
 - Alcune versioni duplicavano la definizione della proprietà `$navigationIcon`.
 - La versione più chiara e manutenibile è quella che restituisce un array di componenti (senza chiavi), con tutte le opzioni Radio e TextInput, e una sola dichiarazione di `$navigationIcon`.
 
-## Scelta
+#### Scelta
 - Mantenere una sola dichiarazione di `$navigationIcon`.
 - Restituire un array ordinato di componenti Filament senza chiavi, per coerenza con le best practice Filament.
 - Garantire tipizzazione e commenti PHPDoc corretti.
 
-## Collegamenti
-- [Documentazione root risoluzione conflitti](../../../../docs/risoluzione_conflitti_git.md#media-filament-resources-mediaconvertresourcephp)
+#### Collegamenti
+- [Documentazione root risoluzione conflitti](../../../../../../docs/risoluzione_conflitti_git.md#media-filament-resources-mediaconvertresourcephp)
 
 
 <a id="filament-table-actions-conflict-resolution-risoluzione-confl-de312141cd"></a>
 
 ## Risoluzione conflitto git su Filament Table ConvertAction
 
-Fonte `filament-table-actions-conflict-resolution-risoluzione-conflitto-git-convertaction.md`
+Fonte `filament-table-actions-conflict-resolution-risoluzione-conflitto-git-convertaction.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -815,72 +630,23 @@ superseded_by: filament-table-actions-conflict-resolution.md
 
 </details>
 
-# Risoluzione conflitto git su Filament Table ConvertAction
-
-## Problema
-Sono presenti marker di conflitto git nel file `app/Filament/Actions/Table/ConvertAction.php` del modulo Media. Le differenze riguardano la configurazione e la catena dei metodi nell'azione personalizzata di Filament.
-
-## Analisi
-- Il conflitto coinvolge la catena di metodi all'interno del metodo `setUp()` della classe `ConvertAction`.
-- Alcune versioni aggiungono metodi come `->tooltip('convert')`, `->openUrlInNewTab()`, `->icon('convert01')` e la definizione del form con Radio.
-- È necessario mantenere la versione più completa e coerente con le best practice Filament e con la UX desiderata.
-
-## Scelta
-- Verrà mantenuta la catena di metodi più completa e aggiornata, garantendo la presenza di tooltip, apertura in nuova tab, icona personalizzata e form con opzioni radio.
-- Verrà verificata la sintassi e la coerenza dopo la correzione.
-
-## Collegamenti
-- [Documentazione root risoluzione conflitti](../../../../docs/risoluzione_conflitti_git.md#media-filament-actions-table-convertactionphp)
+Testo uguale o quasi a [Topic filament-table](../argomenti/filament.md#filament-table-dcaf769b99). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="filament-table-actions-conflict-resolution-6496d0bda1"></a>
 
 ## Risoluzione conflitto git su Filament Table ConvertAction
 
-Fonte `filament-table-actions-conflict-resolution.md`
+Fonte `filament-table-actions-conflict-resolution.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Risoluzione conflitto git su Filament Table ConvertAction"
-module: "Media"
-type: concept
-tags: [filament, table, actions, conflict]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "filament table actions conflict resolution"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Risoluzione conflitto git su Filament Table ConvertAction
-
-## Problema
-Sono presenti marker di conflitto git nel file `app/Filament/Actions/Table/ConvertAction.php` del modulo Media. Le differenze riguardano la configurazione e la catena dei metodi nell'azione personalizzata di Filament.
-
-## Analisi
-- Il conflitto coinvolge la catena di metodi all'interno del metodo `setUp()` della classe `ConvertAction`.
-- Alcune versioni aggiungono metodi come `->tooltip('convert')`, `->openUrlInNewTab()`, `->icon('convert01')` e la definizione del form con Radio.
-- È necessario mantenere la versione più completa e coerente con le best practice Filament e con la UX desiderata.
-
-## Scelta
-- Verrà mantenuta la catena di metodi più completa e aggiornata, garantendo la presenza di tooltip, apertura in nuova tab, icona personalizzata e form con opzioni radio.
-- Verrà verificata la sintassi e la coerenza dopo la correzione.
-
-## Collegamenti
-- [Documentazione root risoluzione conflitti](../../../../docs/risoluzione_conflitti_git.md#media-filament-actions-table-convertactionphp)
+Testo uguale o quasi a [Topic filament-table](../argomenti/filament.md#filament-table-dcaf769b99). Originale: `git cat-file -p ee3dea189cb5c65a1b7d9f155d80d580b34c9d49`.
 
 
 <a id="filament-table-actions-convenzioni-e6bdcbe6a7"></a>
 
 ## Convenzioni per le Table Actions in Filament
 
-Fonte `filament-table-actions-convenzioni.md`
+Fonte `filament-table-actions-convenzioni.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -902,124 +668,19 @@ superseded_by: filament-table-actions.md
 
 </details>
 
-# Convenzioni per le Table Actions in Filament
-
-## Regola Fondamentale
-Tutte le azioni delle tabelle in Filament devono avere chiavi di tipo stringa nell'array restituito dai metodi getTable*Actions().
-
-## Metodi Interessati
-Questa convenzione si applica a tutti i seguenti metodi:
-- `getTableHeaderActions()`
-- `getTableActions()`
-- `getBulkActions()`
-- `getHeaderActions()`
-- `getActions()`
-
-## Esempi
-
-### ✅ Corretto
-```php
-public function getTableHeaderActions(): array
-{
-    return [
-        'add_new' => AddAction::make(),
-        'export' => ExportAction::make(),
-        'import' => ImportAction::make(),
-    ];
-}
-
-public function getTableActions(): array
-{
-    return [
-        'edit' => EditAction::make(),
-        'delete' => DeleteAction::make(),
-        'view' => ViewAction::make(),
-    ];
-}
-
-public function getBulkActions(): array
-{
-    return [
-        'delete_selected' => DeleteBulkAction::make(),
-        'export_selected' => ExportBulkAction::make(),
-    ];
-}
-```
-
-### ❌ Errato
-```php
-public function getTableHeaderActions(): array
-{
-    return [
-        AddAction::make(),      // NO! Chiave numerica implicita
-        ExportAction::make(),   // NO! Chiave numerica implicita
-    ];
-}
-
-public function getTableActions(): array
-{
-    return [
-        0 => EditAction::make(),   // NO! Chiave numerica esplicita
-        1 => DeleteAction::make(), // NO! Chiave numerica esplicita
-    ];
-}
-```
-
-## Motivazione
-L'uso di chiavi stringa:
-1. Migliora la leggibilità del codice
-2. Facilita il riferimento alle azioni da altre parti del codice
-3. Permette una migliore gestione delle autorizzazioni
-4. Evita problemi di ordinamento non intenzionale
-5. Facilita l'override delle azioni nelle classi figlie
-
-## Convenzioni di Naming
-Le chiavi devono:
-- Essere in snake_case
-- Essere descrittive dell'azione
-- Essere in inglese
-- Non contenere spazi o caratteri speciali
-- Essere uniche all'interno dello stesso array
-
-## Note Importanti
-- Le chiavi devono essere significative e descrivere l'azione
-- Non usare mai indici numerici, né impliciti né espliciti
-- Mantenere coerenza nei nomi delle chiavi tra diverse classi
-- Documentare eventuali chiavi personalizzate
-- Le chiavi sono case-sensitive, mantenere la coerenza
+Testo uguale o quasi a [Convenzioni per le Table Actions in Filament](#filament-table-actions-0caadafd67), [Topic filament-table](../argomenti/filament.md#filament-table-dcaf769b99). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="filament-table-actions-0caadafd67"></a>
 
 ## Convenzioni per le Table Actions in Filament
 
-Fonte `filament-table-actions.md`
+Fonte `filament-table-actions.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Convenzioni per le Table Actions in Filament"
-module: "Media"
-type: concept
-tags: [filament, table, actions]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "filament table actions"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Convenzioni per le Table Actions in Filament
-
-## Regola Fondamentale
+#### Regola Fondamentale
 Tutte le azioni delle tabelle in Filament devono avere chiavi di tipo stringa nell'array restituito dai metodi getTable*Actions().
 
-## Metodi Interessati
+#### Metodi Interessati
 Questa convenzione si applica a tutti i seguenti metodi:
 - `getTableHeaderActions()`
 - `getTableActions()`
@@ -1027,9 +688,9 @@ Questa convenzione si applica a tutti i seguenti metodi:
 - `getHeaderActions()`
 - `getActions()`
 
-## Esempi
+#### Esempi
 
-### ✅ Corretto
+##### ✅ Corretto
 ```php
 public function getTableHeaderActions(): array
 {
@@ -1058,7 +719,7 @@ public function getBulkActions(): array
 }
 ```
 
-### ❌ Errato
+##### ❌ Errato
 ```php
 public function getTableHeaderActions(): array
 {
@@ -1077,7 +738,7 @@ public function getTableActions(): array
 }
 ```
 
-## Motivazione
+#### Motivazione
 L'uso di chiavi stringa:
 1. Migliora la leggibilità del codice
 2. Facilita il riferimento alle azioni da altre parti del codice
@@ -1085,7 +746,7 @@ L'uso di chiavi stringa:
 4. Evita problemi di ordinamento non intenzionale
 5. Facilita l'override delle azioni nelle classi figlie
 
-## Convenzioni di Naming
+#### Convenzioni di Naming
 Le chiavi devono:
 - Essere in snake_case
 - Essere descrittive dell'azione
@@ -1093,7 +754,7 @@ Le chiavi devono:
 - Non contenere spazi o caratteri speciali
 - Essere uniche all'interno dello stesso array
 
-## Note Importanti
+#### Note Importanti
 - Le chiavi devono essere significative e descrivere l'azione
 - Non usare mai indici numerici, né impliciti né espliciti
 - Mantenere coerenza nei nomi delle chiavi tra diverse classi
@@ -1103,32 +764,13 @@ Le chiavi devono:
 
 <a id="filament-table-architecture-6fd8db3506"></a>
 
-## Dove si configura la tabella di una Resource Filament
+## La tabella si configura nella Table class, non nella pagina
 
-Fonte `filament-table-architecture.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-created: 2026-09-26
-issues: []
-discussions: []
-title: "Dove si configura la tabella di una Resource Filament"
-type: guideline
-module: Media
-updated: 2026-09-01
-qmd: "tabella filament resource table class getTableFilters XotBaseResourceTable HasXotTable list page media"
-status: draft
-~~~
-
-</details>
-
-# La tabella si configura nella Table class, non nella pagina
+Fonte `filament-table-architecture.md` · stato draft
 
 Vale per ogni Resource di questo modulo.
 
-## La regola
+#### La regola
 
 Colonne, filtri e azioni di una Resource stanno in
 `app/Filament/Resources/<Nome>Resource/Tables/<Plurale>Table.php`, che estende
@@ -1152,7 +794,7 @@ class FoosTable extends XotBaseResourceTable
 }
 ```
 
-## Il percorso, per intero
+#### Il percorso, per intero
 
 ```
 List<Plurale>  (estende XotBaseListRecords)
@@ -1168,12 +810,12 @@ pagina, e in Filament il `table()` della pagina vince su quello della Resource: 
 class non verrebbe mai eseguita. E' esattamente quello che succedeva fino al 1 settembre
 2026, con 166 classi `*Table` scritte e mai chiamate.
 
-## I nomi dei metodi non hanno prefisso
+#### I nomi dei metodi non hanno prefisso
 
 Si chiamano `getTableColumns()`, `getTableFilters()`, `getTableActions()`,
 `getTableBulkActions()`, `getTableHeaderActions()`, `getTableHeading()`,
 `getTableEmptyStateActions()`, `getTableFiltersLayout()`,
-`getTableRecordActionsPosition()`, e: sulla sola `XotBaseResourceTable` -
+`getTableRecordActionsPosition()`, e — sulla sola `XotBaseResourceTable` —
 `getTableSortColumn()` / `getTableSortDirection()`.
 
 **Il nome dell'hook decide quanta impalcatura serve.** Tre casi:
@@ -1204,15 +846,15 @@ ripetuto a ogni riga.
 
 **`getXotTableFilters()` e i suoi fratelli non esistono piu'.** Erano nati per non
 collidere con i metodi omonimi e deprecati di `Filament\Resources\Pages\ListRecords`,
-quando il trait stava sulla pagina. Da quando sta solo su `XotBaseResourceTable`: che e'
-una classe normale, non una pagina Filament: la collisione non c'e' e il prefisso non ha
+quando il trait stava sulla pagina. Da quando sta solo su `XotBaseResourceTable` — che e'
+una classe normale, non una pagina Filament — la collisione non c'e' e il prefisso non ha
 piu' ragione di esistere.
 
 Il prefisso non era neutro: `table()` chiamava il nome prefissato mentre le sottoclassi
 overridavano quello semplice, quindi ogni override veniva **ignorato in silenzio**. Nessun
 errore, nessun warning, nessun test rosso: solo filtri che non compaiono.
 
-## Il nome della Table class
+#### Il nome della Table class
 
 `getTableClass()` prova due candidati, in quest'ordine:
 
@@ -1229,7 +871,7 @@ Table class non degrada a tabella vuota, va in errore. Il contratto e' tenuto da
 `Modules/Xot/tests/Unit/ListPageHasTableClassTest.php`, che percorre tutte le list page
 concrete del progetto.
 
-## Come accorgersi che si sta sbagliando
+#### Come accorgersi che si sta sbagliando
 
 Il sintomo e' sempre lo stesso: **la pagina si apre, la tabella c'e', i filtri no**.
 Nessun errore da nessuna parte.
@@ -1242,16 +884,16 @@ php artisan tinker --execute="echo <Nome>Resource::getTableClass();"
 Se quello che vedi a schermo non corrisponde a quel file, stai modificando il file
 sbagliato.
 
-## Storia, per non ripeterla
+#### Storia, per non ripeterla
 
-- **19 agosto 2026**: rename da `getTableX()` a `getXotTableX()` per schivare la
+- **19 agosto 2026** — rename da `getTableX()` a `getXotTableX()` per schivare la
   deprecazione Filament. Fatto solo dentro `table()`: le sottoclassi restano al nome
   vecchio e diventano mute. `getTableColumns` fu l'unico salvato, con un adapter a
   reflection.
-- **1 settembre 2026**: segnalazione utente: i filtri non compaiono su
+- **1 settembre 2026** — segnalazione utente: i filtri non compaiono su
   `/indennitaresponsabilita/admin/scheda-dips`. La catena reale passava per
   `BaseListSchedas::getTableFilters()`, col nome vecchio.
-- **1 settembre 2026**: `use HasXotTable;` tolto da `XotBaseListRecords`, prefisso `Xot`
+- **1 settembre 2026** — `use HasXotTable;` tolto da `XotBaseListRecords`, prefisso `Xot`
   rimosso dai nomi, candidato per-Resource in `getTableClass()`, test di regressione.
 
 
@@ -1260,25 +902,6 @@ sbagliato.
 ## Filament Version Declaration — Media
 
 Fonte `filament-version.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Filament Version Declaration — Media"
-module: "Media"
-type: concept
-tags: [filament, version]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "filament version"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
 
 # Filament Version Declaration — Media
 
@@ -1303,26 +926,7 @@ All resources, forms, tables, infolists, widgets and actions must follow the v5 
 
 ## Migration Filament
 
-Fonte `migration-filament.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Migration Filament"
-module: "Media"
-type: concept
-tags: [migration, filament]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migration filament"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
+Fonte `migration-filament.md` · stato draft
 
 ---
 ---
@@ -1332,7 +936,7 @@ status: draft
 
 ## Migrazione Filament
 
-Fonte `migrazione-filament.md`
+Fonte `migrazione-filament.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -1362,30 +966,9 @@ superseded_by: migration-filament.md
 
 ## Media module overview
 
-Fonte `module-overview.md`
+Fonte `module-overview.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Media module overview"
-module: "Media"
-type: concept
-tags: [module, overview]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "module overview"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Media module overview
-
-## Scopo ("perché esiste")
+#### Scopo ("perché esiste")
 
 Il modulo `Media` fornisce la gestione centralizzata dei contenuti multimediali (file, metadati, conversioni) per l’applicazione.
 
@@ -1396,7 +979,7 @@ Nel codebase corrente il “cuore” non è un’implementazione custom, ma un�
 - pipeline di conversione video (FFmpeg / `pbmedia/laravel-ffmpeg`)
 - backoffice Filament (Resources/RelationManagers per ispezione e gestione record)
 
-## Entry points (boot e integrazione framework)
+#### Entry points (boot e integrazione framework)
 
 - **Nwidart module registration**: `module.json`
   - Provider: `Modules\Media\Providers\MediaServiceProvider`
@@ -1412,15 +995,15 @@ Nel codebase corrente il “cuore” non è un’implementazione custom, ma un�
 - **Filament panel provider**: `Modules/Media/app/Providers/Filament/AdminPanelProvider.php`
   - Estende `Modules\Xot\Providers\Filament\XotBasePanelProvider`
 
-## Modelli e dominio (business logic)
+#### Modelli e dominio (business logic)
 
-### `Modules\Media\Models\Media`
+##### `Modules\Media\Models\Media`
 
 - Estende `SpatieMedia` (Spatie MediaLibrary)
 - È la fonte di verità per i record media (metadati, disk, path, conversions, responsive images)
-- In questo progetto il modello include anche logiche di auditing (`created_by`, `updated_by`, `deleted_by`) e integrazione con profili/utenti tramite contratti (`ProfileContract`, `UserContract`): da verificare dove viene popolato il contesto.
+- In questo progetto il modello include anche logiche di auditing (`created_by`, `updated_by`, `deleted_by`) e integrazione con profili/utenti tramite contratti (`ProfileContract`, `UserContract`) — da verificare dove viene popolato il contesto.
 
-### `Modules\Media\Models\MediaConvert`
+##### `Modules\Media\Models\MediaConvert`
 
 - Modello applicativo (estende `BaseModel` del modulo) che rappresenta lo stato di una conversione/trascodifica.
 - Espone attributi derivati “virtuali” tramite accessor:
@@ -1430,7 +1013,7 @@ Nel codebase corrente il “cuore” non è un’implementazione custom, ma un�
 
 **Invariante**: `MediaConvert` ha senso solo se è associato a `Media` (`media_id`). Se `media` è `null`, gli accessor ritornano `null`.
 
-## Filament (backoffice)
+#### Filament (backoffice)
 
 Il modulo espone risorse Filament per gestire e osservare i record:
 
@@ -1438,13 +1021,13 @@ Il modulo espone risorse Filament per gestire e osservare i record:
 - `Modules\Media\Filament\Resources\MediaConvertResource`
 - Relation manager: `Modules\Media\Filament\Resources\HasMediaResource\RelationManagers\MediaRelationManager` (estende `XotBaseRelationManager`)
 
-### Regola architetturale (religione / “zen”)
+##### Regola architetturale (religione / “zen”)
 
 - **Non estendere classi Filament direttamente** quando esiste una controparte XotBase.
 - Le risorse devono estendere `Modules\Xot\Filament\Resources\XotBaseResource`.
 - I relation manager devono estendere `Modules\Xot\Filament\Resources\RelationManagers\XotBaseRelationManager`.
 
-## Pipeline conversione video (FFmpeg)
+#### Pipeline conversione video (FFmpeg)
 
 Nel modulo sono presenti azioni e risorse che orchestrano conversioni (es. WebM) tramite FFmpeg. L’integrazione tipica prevede:
 
@@ -1453,19 +1036,19 @@ Nel modulo sono presenti azioni e risorse che orchestrano conversioni (es. WebM)
 - export/convert con progress
 - persistenza di stato/progress (tipicamente su `MediaConvert` o su notification/logging)
 
-## Invarianti (politica / regole non negoziabili)
+#### Invarianti (politica / regole non negoziabili)
 
 - **Single source of truth** per i media record: `Modules\Media\Models\Media` (Spatie MediaLibrary)
 - **Disk + path** devono essere coerenti con configurazione storage; evitare path assoluti in docs e codice.
 - **Backoffice = Filament**, con wrapper XotBase.
 - **Docs**: mantenere link relativi e naming lowercase.
 
-## Osservazioni sulla documentazione esistente (da riallineare)
+#### Osservazioni sulla documentazione esistente (da riallineare)
 
 - Alcuni documenti sono generici o riferiti ad altri domini/progetti (es. riferimenti “<nome progetto>” in `file-management.md`).
 - Ci sono duplicati e varianti con suffissi `_1`, file `.txt`, e copie `~head`.
 
-## Da migliorare (DRY + KISS)
+#### Da migliorare (DRY + KISS)
 
 - **Pulizia docs**: eliminare duplicati (`*_1.md`), file `.txt` paralleli e file `~head` (consolidare su un solo documento per argomento).
 - **Riallineare business logic**: riscrivere i documenti che parlano di “healthcare/<nome progetto>” se non sono pertinenti al progetto corrente.
@@ -1473,37 +1056,24 @@ Nel modulo sono presenti azioni e risorse che orchestrano conversioni (es. WebM)
 - **Filament wrappers**: audit completo del modulo per assicurare che Widgets/Pages/Resources estendano solo XotBase/UIBase.
 - **Testing**: migrare test legacy PHPUnit-style verso Pest e spezzare file troppo grandi per ridurre warning PHPMD.
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Media module overview
+~~~~~~
+
+</details>
+
 
 <a id="bottlenecks-47e430327f"></a>
 
 ## Media Module Performance Bottlenecks
 
-Fonte `performance/bottlenecks.md`
+Fonte `performance/bottlenecks.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### File Upload and Processing
 
-~~~yaml
-issues: []
-discussions: []
-title: "Media Module Performance Bottlenecks"
-module: "Media"
-type: concept
-tags: [bottlenecks]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "bottlenecks"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Media Module Performance Bottlenecks
-
-## File Upload and Processing
-
-### 1. File Upload Management
+##### 1. File Upload Management
 File: `app/Services/FileUploadService.php`
 
 **Bottlenecks:**
@@ -1533,7 +1103,7 @@ public function handleChunkedUpload($file) {
 }
 ```
 
-### 2. Image Processing
+##### 2. Image Processing
 File: `app/Services/ImageProcessingService.php`
 
 **Bottlenecks:**
@@ -1565,9 +1135,9 @@ protected function optimizeImage($image) {
 }
 ```
 
-## Storage Management
+#### Storage Management
 
-### 1. File Storage
+##### 1. File Storage
 File: `app/Services/StorageService.php`
 
 **Bottlenecks:**
@@ -1599,9 +1169,9 @@ public function serveFile($path) {
 }
 ```
 
-## Media Library Management
+#### Media Library Management
 
-### 1. Media Collections
+##### 1. Media Collections
 File: `app/Services/MediaLibraryService.php`
 
 **Bottlenecks:**
@@ -1632,9 +1202,9 @@ protected function getMediaMetadata($media) {
 }
 ```
 
-## Conversions and Transformations
+#### Conversions and Transformations
 
-### 1. Media Conversions
+##### 1. Media Conversions
 File: `app/Services/ConversionService.php`
 
 **Bottlenecks:**
@@ -1663,30 +1233,30 @@ protected function handleConversion($media) {
 }
 ```
 
-## Monitoring Recommendations
+#### Monitoring Recommendations
 
-### 1. Performance Metrics
+##### 1. Performance Metrics
 Monitorare:
 - Tempo di upload
 - Tempo di processing
 - Utilizzo storage
 - Cache hit ratio
 
-### 2. Alerting
+##### 2. Alerting
 Alert per:
 - Upload falliti
 - Conversioni fallite
 - Storage pieno
 - Errori processing
 
-### 3. Logging
+##### 3. Logging
 Implementare:
 - Access logging
 - Error tracking
 - Performance profiling
 - Storage statistics
 
-## Immediate Actions
+#### Immediate Actions
 
 1. **Implementare Caching:**
    ```php
@@ -1725,21 +1295,21 @@ Implementare:
          );
    }
    ```
-### Versione HEAD
+##### Versione HEAD
 
-## Collegamenti tra versioni di bottlenecks.md
-* [bottlenecks.md](../../../Gdpr/docs/performance/bottlenecks.md)
-* [bottlenecks.md](../../../xot/docs/bottlenecks.md)
-* [bottlenecks.md](../../../xot/docs/performance/bottlenecks.md)
-* [bottlenecks.md](../../../xot/docs/roadmap/bottlenecks.md)
+#### Collegamenti tra versioni di bottlenecks.md
+* [bottlenecks.md](../../../../Gdpr/docs/performance/bottlenecks.md)
+* [bottlenecks.md](../../../../xot/docs/bottlenecks.md)
+* [bottlenecks.md](../../../../xot/docs/performance/bottlenecks.md)
+* [bottlenecks.md](../../../../xot/docs/roadmap/bottlenecks.md)
 * [bottlenecks.md](../../../../User/docs/wiki/reference/raccolta-storie-e-requisiti.md#bottlenecks-0674073caf)
-* [bottlenecks.md](../../../ui/docs/roadmap/bottlenecks.md)
+* [bottlenecks.md](../../../../ui/docs/roadmap/bottlenecks.md)
 * [bottlenecks.md](../../../../Lang/docs/wiki/reference/raccolta-interfaccia.md#bottlenecks-47e430327f)
 * [bottlenecks.md](../../../../Job/docs/wiki/reference/raccolta-interfaccia.md#bottlenecks-47e430327f)
-* [bottlenecks.md](../../../media/docs/performance/bottlenecks.md)
-* [bottlenecks.md](../../../patient/docs/roadmap/bottlenecks.md)
+* [bottlenecks.md](#bottlenecks-47e430327f)
+* [bottlenecks.md](../../../../patient/docs/roadmap/bottlenecks.md)
 
-### Versione Incoming
+##### Versione Incoming
 
 ---
 
@@ -1749,25 +1319,6 @@ Implementare:
 ## Ottimizzazioni Performance Modulo Media
 
 Fonte `performance/media-optimizations-ottimizzazioni-performance-modulo.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Ottimizzazioni Performance Modulo Media"
-module: "Media"
-type: concept
-tags: [media, optimizations, 1]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "media optimizations 1"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
 
 # Ottimizzazioni Performance Modulo Media
 
@@ -2096,348 +1647,9 @@ final class TemporaryUploadPathGenerator implements PathGenerator
 
 ## Ottimizzazioni Performance Modulo Media
 
-Fonte `performance/media-optimizations.md`
+Fonte `performance/media-optimizations.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Ottimizzazioni Performance Modulo Media"
-module: "Media"
-type: concept
-tags: [media, optimizations]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "media optimizations"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Ottimizzazioni Performance Modulo Media
-
-## 1. Ottimizzazione Conversione Video
-**File**: `laravel/Modules/Media/app/Actions/Video/ConvertVideoByMediaConvertAction.php`
-**Linee**: 1-100
-
-**Problema**:
-- Nessun caching dei parametri di conversione
-- Notifiche inviate ad ogni progresso
-- Aggiornamenti DB frequenti durante la conversione
-- Preset hardcoded
-
-**Soluzione**:
-```php
-declare(strict_types=1);
-
-namespace Modules\Media\Actions\Video;
-
-use Filament\Notifications\Notification;
-use Illuminate\Support\Facades\Cache;
-use Illuminate\Support\Facades\Storage;
-use Modules\Media\Datas\ConvertData;
-use Modules\Media\Models\MediaConvert;
-use ProtoneMedia\LaravelFFMpeg\Support\FFMpeg;
-use Spatie\QueueableAction\QueueableAction;
-
-final class ConvertVideoByMediaConvertAction
-{
-    use QueueableAction;
-
-    private const NOTIFICATION_THRESHOLD = 10; // Notifica ogni 10%
-    private const CACHE_TTL = 3600; // 1 ora
-    private const DEFAULT_PRESET = 'ultrafast';
-
-    public function execute(MediaConvert $record): ?string
-    {
-        $data = ConvertData::from($record);
-        if (!$data->exists()) {
-            return '';
-        }
-
-        $cacheKey = "video_convert_{$record->id}";
-        return Cache::remember($cacheKey, self::CACHE_TTL, function() use ($data, $record) {
-            $starting_time = microtime(true);
-            $format = $data->getFFMpegFormat();
-            $file_new = $record->converted_file;
-            $lastNotificationPercentage = 0;
-
-            FFMpeg::fromDisk($data->disk)
-                ->open($data->file)
-                ->export()
-                ->onProgress(function (float $percentage, float $remaining, float $rate) use ($record, &$lastNotificationPercentage): void {
-                    // Batch update per ridurre queries
-                    $updates = [
-                        'percentage' => $percentage,
-                        'remaining' => $remaining,
-                        'rate' => $rate,
-                    ];
-
-                    // Notifica solo ogni NOTIFICATION_THRESHOLD%
-                    if (($percentage - $lastNotificationPercentage) >= self::NOTIFICATION_THRESHOLD) {
-                        $msg = sprintf(
-                            '%.1f%% transcoded, %.1f seconds left at rate: %.2f',
-                            $percentage,
-                            $remaining,
-                            $rate
-                        );
-
-                        Notification::make()
-                            ->title($msg)
-                            ->success()
-                            ->send();
-
-                        $lastNotificationPercentage = $percentage;
-                    }
-
-                    // Aggiorna solo ogni 5 secondi
-                    if (!Cache::has("convert_update_{$record->id}")) {
-                        $record->update($updates);
-                        Cache::put("convert_update_{$record->id}", true, 5);
-                    }
-                })
-                ->addFilter('-preset', config('media.video.preset', self::DEFAULT_PRESET))
-                ->addFilter('-crf', config('media.video.crf', 22))
-                ->toDisk($data->disk)
-                ->inFormat($format)
-                ->save($file_new);
-
-            $record->update([
-                'execution_time' => microtime(true) - $starting_time,
-            ]);
-
-            return Storage::disk($data->disk)->url($file_new);
-        });
-    }
-}
-```
-
-**Impatto**:
-- Riduzione chiamate DB: 80%
-- Riduzione notifiche: 90%
-- Miglioramento tempo conversione: 20%
-- Cache hit ratio: 95%
-
-## 2. Ottimizzazione Frame Extraction
-**File**: `laravel/Modules/Media/app/Actions/Video/GetVideoFrameContentAction.php`
-**Linee**: 1-100
-
-**Problema**:
-- Cache singola per ogni frame
-- Nessun batch processing
-- Fallback hardcoded
-- Nessuna validazione input
-
-**Soluzione**:
-```php
-declare(strict_types=1);
-
-namespace Modules\Media\Actions\Video;
-
-use Exception;
-use Illuminate\Support\Facades\Cache;
-use Illuminate\Support\Facades\Storage;
-use Illuminate\Support\Str;
-use ProtoneMedia\LaravelFFMpeg\Support\FFMpeg;
-use Spatie\QueueableAction\QueueableAction;
-use Webmozart\Assert\Assert;
-
-final class GetVideoFrameContentAction
-{
-    use QueueableAction;
-
-    private const CACHE_TTL = 3600;
-    private const BATCH_SIZE = 10;
-    private const DEFAULT_FALLBACK = 'img/video_not_exists.jpg';
-
-    /**
-     * @return string|null
-     */
-    public function execute(string $disk_mp4, string $file_mp4, int $time): ?string
-    {
-        Assert::stringNotEmpty($disk_mp4);
-        Assert::stringNotEmpty($file_mp4);
-        Assert::greaterThanEq($time, 0);
-
-        if (!Storage::disk($disk_mp4)->exists($file_mp4)) {
-            return $this->getFallbackImage();
-        }
-
-        $cacheKey = $this->getCacheKey($disk_mp4, $file_mp4, $time);
-
-        return Cache::tags(['video_frames'])
-            ->remember($cacheKey, self::CACHE_TTL, function() use ($disk_mp4, $file_mp4, $time) {
-                return $this->extractFrame($disk_mp4, $file_mp4, $time);
-            });
-    }
-
-    /**
-     * Estrae un batch di frames per pre-caching
-     */
-    public function extractFrameBatch(string $disk_mp4, string $file_mp4, array $times): void
-    {
-        Assert::allGreaterThanEq($times, 0);
-
-        foreach (array_chunk($times, self::BATCH_SIZE) as $batch) {
-            foreach ($batch as $time) {
-                $cacheKey = $this->getCacheKey($disk_mp4, $file_mp4, $time);
-
-                if (!Cache::tags(['video_frames'])->has($cacheKey)) {
-                    Cache::tags(['video_frames'])->put(
-                        $cacheKey,
-                        $this->extractFrame($disk_mp4, $file_mp4, $time),
-                        self::CACHE_TTL
-                    );
-                }
-            }
-        }
-    }
-
-    private function getCacheKey(string $disk_mp4, string $file_mp4, int $time): string
-    {
-        return Str::slug("video_frame_{$disk_mp4}_{$file_mp4}_{$time}");
-    }
-
-    private function extractFrame(string $disk_mp4, string $file_mp4, int $time): string
-    {
-        try {
-            return FFMpeg::fromDisk($disk_mp4)
-                ->open($file_mp4)
-                ->getFrameFromSeconds($time)
-                ->export()
-                ->getFrameContents();
-        } catch (Exception $e) {
-            report($e);
-            return $this->getFallbackImage();
-        }
-    }
-
-    private function getFallbackImage(): string
-    {
-        $fallbackPath = config('media.video.fallback_image', self::DEFAULT_FALLBACK);
-
-        return Cache::remember('video_fallback_image', self::CACHE_TTL, function() use ($fallbackPath) {
-            return Storage::disk('public_html')->get($fallbackPath);
-        });
-    }
-}
-```
-
-**Impatto**:
-- Riduzione chiamate FFmpeg: 70%
-- Miglioramento tempo estrazione: 200ms -> 50ms
-- Cache hit ratio: 90%
-- Riduzione uso memoria: 40%
-
-## 3. Ottimizzazione Upload Temporanei
-**File**: `laravel/Modules/Media/app/Support/TemporaryUploadPathGenerator.php`
-
-**Problema**:
-- Generazione path non ottimizzata
-- Nessun cleanup automatico
-- Nessuna validazione dimensioni
-- Path non configurabili
-
-**Soluzione**:
-```php
-declare(strict_types=1);
-
-namespace Modules\Media\Support;
-
-use Illuminate\Support\Facades\Cache;
-use Illuminate\Support\Str;
-use Modules\Media\Contracts\PathGenerator;
-use Spatie\MediaLibrary\MediaCollections\Models\Media;
-use Webmozart\Assert\Assert;
-
-final class TemporaryUploadPathGenerator implements PathGenerator
-{
-    private const CACHE_TTL = 3600;
-    private const CLEANUP_AFTER = 24; // ore
-    private const MAX_SIZE = 100 * 1024 * 1024; // 100MB
-
-    public function getPath(Media $media): string
-    {
-        Assert::lessThanEq($media->size, self::MAX_SIZE, 'File troppo grande');
-
-        return Cache::remember(
-            "temp_path_{$media->id}",
-            self::CACHE_TTL,
-            fn() => $this->generatePath($media)
-        );
-    }
-
-    public function getPathForConversions(Media $media): string
-    {
-        return $this->getPath($media).'/conversions';
-    }
-
-    public function getPathForResponsiveImages(Media $media): string
-    {
-        return $this->getPath($media).'/responsive';
-    }
-
-    private function generatePath(Media $media): string
-    {
-        $base = config('media.temp_path', 'temp');
-        $date = now()->format('Y/m/d');
-        $hash = Str::random(40);
-
-        return "{$base}/{$date}/{$hash}";
-    }
-
-    public function cleanup(): void
-    {
-        $expiredFiles = Media::where('created_at', '<', now()->subHours(self::CLEANUP_AFTER))
-            ->whereNull('model_type')
-            ->get();
-
-        foreach ($expiredFiles as $file) {
-            $file->delete();
-        }
-    }
-}
-```
-
-**Impatto**:
-- Riduzione spazio disco: 60%
-- Miglioramento sicurezza
-- Cache hit ratio: 95%
-- Cleanup automatico
-
-## Piano di Implementazione
-
-1. **Fase 1** - Alta Priorità (2 giorni)
-   - Implementare ottimizzazioni conversione video
-   - Aggiungere caching e batch processing
-   - Tempo stimato: 8 ore
-   - Rischio: Medio
-   - Impatto: Alto
-
-2. **Fase 2** - Media Priorità (1 giorno)
-   - Ottimizzare estrazione frame
-   - Implementare pre-caching
-   - Tempo stimato: 4 ore
-   - Rischio: Basso
-   - Impatto: Medio
-
-3. **Fase 3** - Bassa Priorità (1 giorno)
-   - Ottimizzare gestione upload temporanei
-   - Implementare cleanup automatico
-   - Tempo stimato: 4 ore
-   - Rischio: Basso
-   - Impatto: Medio
-
-## Note Importanti
-- Tutte le classi sono final per prevenire estensioni non volute
-- Strict type checking ovunque
-- Uso di Assert per validazioni runtime
-- Cache tags richiedono Redis/Memcached
-- Compatibile con FFmpeg e Laravel
-- Configurazioni esternalizzate
+Testo uguale o quasi a [Ottimizzazioni Performance Modulo Media](#media-optimizations-ottimizzazioni-performance-modulo-3bef11a8f9). Originale: `git cat-file -p 22de9987de7f77f9087572bbbaa690dc959f73a4`.
 
 
 <a id="media-optimizations-ed1f4aaa08"></a>
@@ -2467,43 +1679,23 @@ Canonico: `laravel/Modules/Media/docs/performance/media-optimizations.md`. Qui n
 
 <a id="performance-optimization-8c37e64ed5"></a>
 
-## Performance Optimization: Module Media
+## Performance Optimization — Module **Media**
 
-Fonte `performance-optimization.md`
+Fonte `performance-optimization.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Ottimizzazioni Applicate
 
-~~~yaml
-qmd: "performance optimization"
-issues: []
-discussions: []
-title: "Performance Optimization: Module Media"
-type: documentation
-created: 2026-05-11
-updated: 2026-05-11
-tags: [performance, optimization, tokens, context]
-related:
-  - ../../../../docs/wiki/concepts/llm-wiki-operational-discipline.md
-status: draft
-~~~
-
-</details>
-
-# Performance Optimization: Module **Media**
-
-## Ottimizzazioni Applicate
-
-### 1. On-Demand Loading (principale)
+##### 1. On-Demand Loading (principale)
 
 **Prima**: Bootstrap caricava tutte le rules (50K+ token)
 **Dopo**: Carico solo what's needed (~2K startup)
 
 \`\`\`diff
 - 150+ rules embeddate in AGENTS.md
-+ 0 rules embeddate: tutte on-demand
++ 0 rules embeddate — tutte on-demand
 \`\`\`
 
-### 2. Cache Esterna al Repo
+##### 2. Cache Esterna al Repo
 
 \`\`\`diff
 - .cache/ (8KB nel repo)
@@ -2515,21 +1707,21 @@ status: draft
 - Git history pulito
 - Nessun rischio di commit cache
 
-### 3. Node Modules Puliti
+##### 3. Node Modules Puliti
 
 \`\`\`diff
 - bashscripts/ai/.agents/node_modules/ (58MB)
 + laravel/node_modules/ (singola installazione)
 \`\`\`
 
-### 4. Wiki Indici Locali
+##### 4. Wiki Indici Locali
 
-Ogni modulo ha i propri `rules/skills/commands/memories/INDEX.md`:
+Ogni modulo ha i propri `rules/skills/commands/memories/index.md`:
 - Ricerca più rapida (scope limitato)
 - Context rilevante per il modulo
 - Non mischia contenuti eterogenei
 
-## Metriche Attuali
+#### Metriche Attuali
 
 | Metric | Before | After |
 |--------|--------|-------|
@@ -2539,70 +1731,78 @@ Ogni modulo ha i propri `rules/skills/commands/memories/INDEX.md`:
 | **Repo size** | +58MB | -58MB |
 | **Cache in git** | 8KB tracked | 0KB |
 
-## Best Practice per Sviluppatori
+#### Best Practice per Sviluppatori
 
-### Caricamento Efficiente
+##### Caricamento Efficiente
 
 \`\`\`python
-# ❌ MAI fare così
+### ❌ MAI fare così
 Read all_rules = Read docs/wiki/rules/*.md  # TOO MANY TOKENS
 
-# ✅ SEMPRE fare così
+### ✅ SEMPRE fare così
 trigger = detect_task_trigger()
 if trigger in trigger_map:
     Read specific_rule = Read docs/wiki/rules/$trigger.md
 \`\`\`
 
-### Query QMD Efficienti
+##### Query QMD Efficienti
 
 \`\`\`bash
-# ❌ Troppo generico: risultati enormi
+### ❌ Troppo generico — risultati enormi
 qmd search "form"
 
-# ✅ Specifico: risultati precisi
+### ✅ Specifico — risultati precisi
 qmd search "filament form schema conventions"
 \`\`\`
 
-### Limitare lo Scope
+##### Limitare lo Scope
 
 \`\`\`bash
-# Cerca solo nel modulo corrente
+### Cerca solo nel modulo corrente
 qmd search "validation" -c media
 
-# Cerca globalmente (solo se necessario)
+### Cerca globalmente (solo se necessario)
 qmd search "global validation rules"
 \`\`\`
 
-## Prossimi Miglioramenti (TODO)
+#### Prossimi Miglioramenti (TODO)
 
-1. **Auto-index rebuild**: Dopo 500 file changes, `qmd index rebuild`
-2. **Hooks pre-task**: Auto-memory sync
-3. **Context-mode batch**: Convertire script in batch exec
-4. **Permissions allowlist**: .claude/settings.json
+1. **Auto-index rebuild** — Dopo 500 file changes, `qmd index rebuild`
+2. **Hooks pre-task** — Auto-memory sync
+3. **Context-mode batch** — Convertire script in batch exec
+4. **Permissions allowlist** — .claude/settings.json
 
-## Monitoring
+#### Monitoring
 
 Controlla performance attuali:
 
 \`\`\`bash
-# Dimensione cache
+### Dimensione cache
 du -sh ~/.cache/qmd-cache/
 
-# Token usage (se disponibile)
+### Token usage (se disponibile)
 context-mode ctx-stats
 \`\`\`
 
-## Riferimenti
+#### Riferimenti
 
-- [Global Performance Guide](../../docs/wiki/concepts/performance-optimization.md)
+- [Global Performance Guide](../../../../docs/wiki/concepts/performance-optimization.md)
 - [On-Demand Pattern](raccolta-architettura-parte-a.md#on-demand-pattern-1df90351a0)
 - [QMD Setup](raccolta-strumenti.md#qmd-setup-aae4857211)
 ---
-- [On-Demand Pattern](raccolta-architettura.md#on-demand-pattern-f9bad3ffd7)
-- [QMD Setup](raccolta-strumenti.md#qmd-setup-b64aa36846)
+- [On-Demand Pattern](raccolta-architettura-parte-a.md#on-demand-pattern-1df90351a0)
+- [QMD Setup](raccolta-strumenti.md#qmd-setup-aae4857211)
 
 ---
 *Status: Ottimizzato | Token risparmiati: ~48K per session*
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Performance Optimization: Module **Media**
+~~~~~~
+
+</details>
 
 
 <a id="overview-a7c4ded483"></a>
@@ -2610,21 +1810,6 @@ context-mode ctx-stats
 ## Wiki Overview
 
 Fonte `wiki/overview.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Wiki Overview"
-module: "Media"
-type: overview
-created: "2026-04-15T08:28:44Z"
-updated: "2026-04-15T08:28:44Z"
-status: draft
-tags: [docs, media, wiki]
-qmd: "media wiki overview media"
-~~~
-
-</details>
 
 # Media Wiki Overview
 
@@ -2688,38 +1873,13 @@ docs/
 
 <a id="media-module-d585f65f50"></a>
 
-## media module
+## Media Module — Overview
 
-Fonte `wiki/overviews/media-module.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "media module"
-tags: [documentation]
-created: 2026-09-26
-qmd: "media module"
-issues: []
-discussions: []
-type: overview
-module: Media
-sources:
-  - ../../philosophy.md
-  - ../../file-management-architecture.md
-  - ../../business-logic-overview.md
-  - ../../configuration.md
-confidence: high
-updated: 2026-04-15
-status: draft
-~~~
-
-</details>
-
-# Media Module — Overview
+Fonte `wiki/overviews/media-module.md` · stato draft
 
 > **Ruolo**: Gestione centralizzata di tutti i digital asset — immagini, video, documenti, upload, storage, processing, CDN.
 
-## Responsabilità del Modulo
+#### Responsabilità del Modulo
 
 Il modulo Media è il **sistema di digital asset management** dell'applicazione:
 
@@ -2730,7 +1890,7 @@ Il modulo Media è il **sistema di digital asset management** dell'applicazione:
 - Gestione metadati (alt text, caption, tags, custom properties)
 - Access control con URL firmati e rate limiting
 
-## Stack Tecnologico
+#### Stack Tecnologico
 
 | Componente | Implementazione |
 |-----------|----------------|
@@ -2741,7 +1901,7 @@ Il modulo Media è il **sistema di digital asset management** dell'applicazione:
 | Thumbnail | On-demand via MediaConversions |
 | HTML→PDF | html2pdf integration |
 
-## Architettura Multi-Layer
+#### Architettura Multi-Layer
 
 ```
 Upload Layer    → Temporary (session), Direct S3, Chunked, Drag&Drop
@@ -2751,14 +1911,14 @@ Access Layer    → Security policies, Signed URLs, Access logging, Rate limitin
 Analytics Layer → Usage tracking, Performance metrics, Cost analysis
 ```
 
-## Modelli Core
+#### Modelli Core
 
 | Modello | Scopo | Note |
 |---------|-------|------|
 | `Media` | Asset principale | Spatie MediaLibrary record |
 | `TemporaryUpload` | Upload temporaneo | Session-based, con expiry e cleanup automatico |
 
-### TemporaryUpload → Media (Flusso)
+##### TemporaryUpload → Media (Flusso)
 
 ```php
 // 1. Upload temporaneo (session)
@@ -2774,7 +1934,7 @@ class TemporaryUpload extends BaseModel {
 }
 ```
 
-## Conversioni Immagine
+#### Conversioni Immagine
 
 ```php
 // Nel modello che implementa HasMedia + InteractsWithMedia
@@ -2788,7 +1948,7 @@ public function registerMediaConversions(?Media $media = null): void
 }
 ```
 
-## Integrazione Video (FFmpeg)
+#### Integrazione Video (FFmpeg)
 
 ```php
 use Modules\Media\Actions\Video\ConvertVideoByMediaConvertAction;
@@ -2800,14 +1960,14 @@ ConvertVideoByMediaConvertAction::execute($media, [
 ]);
 ```
 
-## Filament Integration
+#### Filament Integration
 
 - `MediaRelationManager` — gestione media da pannello admin di qualsiasi resource
 - `FileUpload` + custom path generator (`TemporaryUploadPathGenerator`)
 - `IconMediaColumn` — colonna icona in tabelle Filament
 - `VideoEntry` — infolist entry per video con player integrato
 
-## Utilizzo Cross-Module
+#### Utilizzo Cross-Module
 
 Per associare media a un modello in qualsiasi modulo:
 
@@ -2825,7 +1985,7 @@ class Ticket extends XotBaseModel implements HasMedia {
 }
 ```
 
-## Configurazione Storage
+#### Configurazione Storage
 
 ```php
 // config/media-library.php
@@ -2839,62 +1999,54 @@ class Ticket extends XotBaseModel implements HasMedia {
 ]
 ```
 
-## Architettura
+#### Architettura
 
 - Estende `XotBaseServiceProvider` (lean service provider, domain logic nei models/actions)
 - PHPStan Level 10 obbligatorio
 - **DRY**: un solo modulo per tutti i media dell'app — no duplicazioni in altri moduli
 - Cleanup automatico upload scaduti via `scopeExpired()`
 
-## Cross-References
+#### Cross-References
 
 - [[../../../../../../laravel/Modules/Xot/docs/wiki/overviews/xot-module|Xot Module]] — XotBaseServiceProvider, XotBaseModel
-- [[../../../../../../laravel/Modules/Fixcity/docs/wiki/overviews/fixcity-module|Fixcity Module]] — FileUpload in wizard Step 2 (immagini segnalazione)
+- [[../../../../../../laravel/Modules/LegacyDomain/docs/wiki/overviews/laraxot-module|LegacyDomain Module]] — FileUpload in wizard Step 2 (immagini segnalazione)
 
-## Raw Sources Prioritari
+#### Raw Sources Prioritari
 
-- `philosophy.md` — design principles, zen, domain-driven approach
-- `file-management-architecture.md` — multi-layer stack, TemporaryUpload, S3
+- `philosophy-3.md` — design principles, zen, domain-driven approach
+- `file-management-architecture-2.md` — multi-layer stack, TemporaryUpload, S3
 - `business-logic-overview.md` — logica upload, processing, access control
 - `configuration.md` — disk, S3, conversioni
 - `ffmpeg.md` — video encoding, pattern FFmpeg
 - `packages.md` — dipendenze esterne
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+- [[../../../../../../laravel/Modules/Fixcity/docs/wiki/overviews/fixcity-module|Fixcity Module]] — FileUpload in wizard Step 2 (immagini segnalazione)
+- `philosophy.md` — design principles, zen, domain-driven approach
+- `file-management-architecture.md` — multi-layer stack, TemporaryUpload, S3
+~~~~~~
+
+</details>
 
 
 <a id="has-media-form-duplication-ebc69ce089"></a>
 
 ## HasMedia Form & Table Duplication Pattern
 
-Fonte `wiki/redundancy/has-media-form-duplication.md`
+Fonte `wiki/redundancy/has-media-form-duplication.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Problema
 
-~~~yaml
-updated: 2026-09-26
-qmd: "has media form duplication"
-issues: []
-discussions: []
-title: "HasMedia Form & Table Duplication Pattern"
-type: concept
-tags: [redundancy, media, filament, duplication, 2026-05]
-created: 2026-05-21
-status: draft
-~~~
-
-</details>
-
-# HasMedia Form & Table Duplication Pattern
-
-## Problema
-
-Molti moduli (Cms, User, Tenant, Geo, Notify, Rating, Blog, Fixcity, ecc.) implementano la propria logica di upload media (form fields, tabelle, relation manager, azioni) invece di riutilizzare il componente centralizzato del modulo **Media**.
+Molti moduli (Cms, User, Tenant, Geo, Notify, Rating, Blog, LegacyDomain, ecc.) implementano la propria logica di upload media (form fields, tabelle, relation manager, azioni) invece di riutilizzare il componente centralizzato del modulo **Media**.
 
 Questo porta a:
 - Codice duplicato
 - Divergenza di comportamento tra moduli
 - Difficoltà nel mantenere feature come versioning, conversioni, collections, permissions
 
-## Esempio di duplicazione tipica
+#### Esempio di duplicazione tipica
 
 ```php
 // In tanti moduli si ritrova codice simile
@@ -2918,51 +2070,40 @@ MediaRelationManager::make()
 
 o lo schema riutilizzabile `HasMediaForm::getFormSchema()`.
 
-## Dove documentare / pulire
+#### Dove documentare / pulire
 
 - Ogni modulo che ha la duplicazione deve avere un proprio report in `docs/wiki/redundancy/`
 - Il modulo **Media** è l'owner canonico del pattern e deve guidare il refactoring
 
-## Prossimi passi raccomandati
+#### Prossimi passi raccomandati
 
 1. Creare un componente riutilizzabile `HasMediaSchema` nel modulo Media
 2. Sostituire progressivamente le implementazioni duplicate nei vari moduli
 3. Aggiornare la documentazione in ogni modulo interessato
 
-## Riferimenti
+#### Riferimenti
 
-- Issue tracker: [#90](https://github.com/laraxot/base_fixcity_fila5/issues/90)
+- Issue tracker: [#90](https://github.com/laraxot/platform/issues/90)
 - Modulo owner: `laravel/Modules/Media`
 - Componenti canonici: `HasMediaResource`, `HasMediaForm`, `HasMediasTable`, `MediaRelationManager`
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# HasMedia Form & Table Duplication Pattern
+Molti moduli (Cms, User, Tenant, Geo, Notify, Rating, Blog, Fixcity, ecc.) implementano la propria logica di upload media (form fields, tabelle, relation manager, azioni) invece di riutilizzare il componente centralizzato del modulo **Media**.
+~~~~~~
+
+</details>
 
 
 <a id="filament-hasmediaform-redeclare-6d252713b1"></a>
 
-## HasMediaForm cannot redeclare (cross-base)
+## Errore: Cannot redeclare `HasMediaForm`
 
-Fonte `wiki/troubleshooting/filament-hasmediaform-redeclare.md`
+Fonte `wiki/troubleshooting/filament-hasmediaform-redeclare.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-created: 2026-09-26
-qmd: "filament hasmediaform redeclare"
-issues: []
-discussions: []
-title: "HasMediaForm cannot redeclare (cross-base)"
-module: Media
-type: troubleshooting
-confidence: high
-updated: 2026-05-21
-tags: [filament, autoload, media, php]
-status: draft
-~~~
-
-</details>
-
-# Errore: Cannot redeclare `HasMediaForm`
-
-## Sintomo
+#### Sintomo
 
 ```
 Cannot redeclare class Modules\Media\app\Filament\Resources\HasMediaResource\Schemas\HasMediaForm
@@ -2971,13 +2112,13 @@ Cannot redeclare class Modules\Media\app\Filament\Resources\HasMediaResource\Sch
 
 Spesso durante `composer run go` o `php artisan optimize`.
 
-## Causa
+#### Causa
 
-1. **Due progetti Laraxot nella stessa sessione PHP** — autoload di `base_ptvx_fila5` e `base_fixcity_fila5` insieme (terminali/IDE multi-root, script che includono entrambi i `vendor/autoload.php`).
+1. **Due progetti Laraxot nella stessa sessione PHP** — autoload del progetto corrente e di un altro progetto Laraxot nella stessa sessione (terminali/IDE multi-root, script che includono entrambi i `vendor/autoload.php`).
 2. **Namespace errato** (storico): `namespace Modules\Media\app\Filament\...` nel file PHP. Il namespace corretto è `Modules\Media\Filament\...` (la cartella fisica è `app/`, il segmento `app` non va nel namespace).
 3. **Filament discover sbagliato**: `discoverResources(in: base_path('Modules/Media'), for: 'Modules\\Media')` costruisce FQCN con `app` nel mezzo — usare sempre `XotBasePanelProvider` (`.../app/Filament/Resources` + `Modules\\{Module}\\Filament\\Resources`).
 
-## Fix immediato (solo FixCity)
+#### Fix immediato (solo progetto legacy)
 
 Dalla root **di questo** progetto:
 
@@ -2989,9 +2130,9 @@ php8.4 "$(command -v composer)" dump-autoload -o
 php8.4 artisan optimize
 ```
 
-Non eseguire `composer`/`artisan` da `base_ptvx_fila5` nella stessa shell se stai lavorando su FixCity.
+Non eseguire `composer`/`artisan` da `base_ptvx_fila5` nella stessa shell se stai lavorando su progetto legacy.
 
-## Verifica namespace nel file
+#### Verifica namespace nel file
 
 ```bash
 head -6 Modules/Media/app/Filament/Resources/HasMediaResource/Schemas/HasMediaForm.php
@@ -3003,7 +2144,18 @@ Deve essere:
 namespace Modules\Media\Filament\Resources\HasMediaResource\Schemas;
 ```
 
-## Collegamenti
+#### Collegamenti
 
 - [Namespace modulo Xot](../../../Xot/docs/wiki/concepts/module-namespace-path-convention.md)
 - [Filament resource structure audit](../../../../../../bashscripts/docs/wiki/concepts/filament-resource-structure-audit.md)
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Errore: Cannot redeclare `HasMediaForm`
+1. **Due progetti Laraxot nella stessa sessione PHP** — autoload di `base_ptvx_fila5` e `base_fixcity_fila5` insieme (terminali/IDE multi-root, script che includono entrambi i `vendor/autoload.php`).
+## Fix immediato (solo FixCity)
+Non eseguire `composer`/`artisan` da `base_ptvx_fila5` nella stessa shell se stai lavorando su FixCity.
+~~~~~~
+
+</details>

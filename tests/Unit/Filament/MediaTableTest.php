@@ -4,8 +4,11 @@ declare(strict_types=1);
 
 namespace Modules\Media\Tests\Unit\Filament;
 
+use Filament\Actions\Action;
+use Filament\Actions\ActionGroup;
 use Filament\Tables\Columns\TextColumn;
 use Modules\Media\Filament\Resources\MediaResource\Tables\MediaTable;
+use Modules\Media\Models\Media;
 use Modules\Media\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
@@ -21,18 +24,18 @@ test('the table exposes the media columns in a stable order', function (): void 
     $columns = (new MediaTable)->getTableColumns();
 
     Assert::assertSame([
-        'id',
         'name',
         'file_name',
         'mime_type',
-        'collection_name',
-        'disk',
         'size',
-        'order_column',
+        'collection_name',
         'model_type',
-        'model_id',
         'created_at',
+        'model_id',
+        'disk',
+        'order_column',
         'updated_at',
+        'id',
     ], array_keys($columns));
 });
 
@@ -55,9 +58,34 @@ test('the searchable columns are the descriptive ones, not the numeric ones', fu
     }
 });
 
-test('updated_at is the only column hidden behind the toggle', function (): void {
+test('le colonne tecniche sono nascoste, quelle leggibili no', function (): void {
     $columns = (new MediaTable)->getTableColumns();
 
-    Assert::assertTrue($columns['updated_at']->isToggledHiddenByDefault());
-    Assert::assertFalse($columns['created_at']->isToggledHiddenByDefault());
+    foreach (['id', 'model_id', 'disk', 'order_column', 'updated_at'] as $key) {
+        Assert::assertTrue($columns[$key]->isToggledHiddenByDefault(), $key);
+    }
+
+    foreach (['name', 'file_name', 'size', 'created_at'] as $key) {
+        Assert::assertFalse($columns[$key]->isToggledHiddenByDefault(), $key);
+    }
+});
+
+test('nella riga solo icone con descrizione, il resto nel menu', function (): void {
+    $actions = (new MediaTable)->getTableActions();
+
+    Assert::assertSame(['view', 'view_attachment', 'download', 'more'], array_keys($actions));
+
+    foreach (['view', 'view_attachment', 'download'] as $key) {
+        Assert::assertInstanceOf(Action::class, $actions[$key]);
+        Assert::assertTrue($actions[$key]->isIconButton(), $key);
+        Assert::assertNotEmpty($actions[$key]->getTooltip(), $key);
+    }
+
+    Assert::assertInstanceOf(ActionGroup::class, $actions['more']);
+});
+
+test('la conversione riguarda solo i video', function (): void {
+    Assert::assertTrue((new Media(['mime_type' => 'video/mp4']))->isVideo());
+    Assert::assertFalse((new Media(['mime_type' => 'image/png']))->isVideo());
+    Assert::assertFalse((new Media)->isVideo());
 });

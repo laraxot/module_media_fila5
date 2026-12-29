@@ -23,7 +23,7 @@ class ViewMedia extends XotBaseViewRecord
     protected function getHeaderActions(): array
     {
         return [
-            'delete' => DeleteAction::make(),
+            'delete' => DeleteAction::make()->icon('heroicon-o-trash'),
         ];
     }
 
@@ -35,6 +35,11 @@ class ViewMedia extends XotBaseViewRecord
         $record = $this->getRecord();
         if (! $record instanceof Media) {
             throw new UnexpectedValueException('The media view requires a Media record.');
+        }
+
+        // Il riquadro avvia la conversione in WebM: su un file che non e' un video dava solo errore.
+        if (! $record->isVideo()) {
+            return [];
         }
 
         return [

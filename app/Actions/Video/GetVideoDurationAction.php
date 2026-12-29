@@ -12,9 +12,9 @@ use ProtoneMedia\LaravelFFMpeg\Support\FFMpeg;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/get-video-duration-action.md
+ * @see docs/contracts/video.md
  *
- * @contract docs/contracts/get-video-duration-action.md
+ * @contract docs/contracts/video.md
  */
 class GetVideoDurationAction
 {

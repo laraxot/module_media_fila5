@@ -17,10 +17,10 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Classe per convertire video utilizzando i dati di conversione specificati.
  *
- * @see docs/contracts/convert-video-by-convert-data-action.md
+ * @see docs/contracts/video.md
  * @see docs/stories/0019-video-convert-phpstan-ignore.story.md
  *
- * @contract docs/contracts/convert-video-by-convert-data-action.md
+ * @contract docs/contracts/video.md
  */
 class ConvertVideoByConvertDataAction
 {

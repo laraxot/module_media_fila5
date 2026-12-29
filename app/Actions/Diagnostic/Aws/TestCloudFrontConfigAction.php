@@ -8,9 +8,9 @@ use Exception;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/test-cloud-front-config-action.md
+ * @see docs/contracts/diagnostic.md
  *
- * @contract docs/contracts/test-cloud-front-config-action.md
+ * @contract docs/contracts/diagnostic.md
  */
 class TestCloudFrontConfigAction
 {

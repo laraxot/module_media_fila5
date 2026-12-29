@@ -4,12 +4,26 @@ declare(strict_types=1);
 ?>
 <x-filament-widgets::widget>
     <x-filament::section>
-        {{-- Widget content --}}
+        <x-slot name="heading">
+            {{ __('media::convert_widget.heading') }}
+        </x-slot>
 
-        <x-filament::button wire:click="begin">{{ __('media::common.actions.start_stop.label') }}</x-filament::button>
+        <x-slot name="description">
+            {{ __('media::convert_widget.description') }}
+        </x-slot>
 
-        <h1>{{ __('media::common.fields.time.label') }}: <span wire:stream="count">{{ $time }}</span></h1>
-        {{ __('media::convert_widget.fields.percentage.label') }} {{ $percentage }}
+        <p>
+            {{ __('media::convert_widget.fields.percentage.label') }}: {{ $percentage }} %
+            <span wire:stream="count">{{ $time }}</span>
+        </p>
 
+        <x-slot name="footer">
+            <div class="flex items-center justify-end gap-x-3">
+                <x-filament::loading-indicator class="h-5 w-5" wire:loading wire:target="begin" />
+                <x-filament::button wire:click="begin" icon="heroicon-o-play">
+                    {{ __('media::convert_widget.actions.begin.label') }}
+                </x-filament::button>
+            </div>
+        </x-slot>
     </x-filament::section>
 </x-filament-widgets::widget>

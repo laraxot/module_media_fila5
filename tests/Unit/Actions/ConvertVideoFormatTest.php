@@ -9,8 +9,8 @@ declare(strict_types=1);
  * Senza ffmpeg sul server di sviluppo la catena FFMpeg e' simulata: il test controlla quale
  * formato arriva all'esportatore, non l'encoding.
  *
- * @see Modules/Media/docs/contracts/convert-video-by-convert-data-action.md
- * @see Modules/Media/docs/contracts/convert-video-by-media-convert-action.md
+ * @see Modules/Media/docs/contracts/video.md
+ * @see Modules/Media/docs/contracts/video.md
  */
 
 use FFMpeg\Format\Video\DefaultVideo;

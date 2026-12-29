@@ -11,9 +11,9 @@ use Modules\Media\Actions\Diagnostic\Aws\CreateFilesystemS3ClientAction;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/test-bucket-permissions-action.md
+ * @see docs/contracts/diagnostic.md
  *
- * @contract docs/contracts/test-bucket-permissions-action.md
+ * @contract docs/contracts/diagnostic.md
  */
 class TestBucketPermissionsAction
 {

@@ -15,18 +15,28 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Classe per convertire video utilizzando MediaConvert e tenere traccia del progresso.
  *
- * @see docs/contracts/convert-video-by-media-convert-action.md
+ * @see docs/contracts/video.md
  * @see docs/stories/0019-video-convert-phpstan-ignore.story.md
  *
- * @contract docs/contracts/convert-video-by-media-convert-action.md
+ * @contract docs/contracts/video.md
  */
 class ConvertVideoByMediaConvertAction
 {
     use QueueableAction;
 
+    /** Un solo tentativo: un secondo giro rifarebbe la conversione da capo. */
+    public int $tries = 1;
+
+    /**
+     * Il limite del worker `database` (retry_after 90), scritto qui (#1343). Un video lungo lo supera e la conversione
+     * si interrompe: per quei video serve una connessione dedicata con retry_after piu' alto.
+     */
+    public int $timeout = 60;
+
     public function __construct(
         private readonly ConvertVideoByConvertDataAction $converter = new ConvertVideoByConvertDataAction,
-    ) {}
+    ) {
+    }
 
     /**
      * Converte nel percorso `$record->converted_file`, registra il progresso e la fine (`percentage = 100`).

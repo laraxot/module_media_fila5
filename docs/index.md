@@ -16,7 +16,7 @@ discussions: []
 
 ## Quick Start
 
-- [Glossario](./glossary.md) - termini e classi del modulo
+- [Glossario](wiki/argomenti/altri-argomenti.md#glossary-d3ab3df725) - termini e classi del modulo
 
 ## Core Features
 
@@ -44,7 +44,7 @@ Vedi anche: [bashscripts/ai/.agents/docs/architecture-rules.md#critical-rules](.
 ### Architettura e Struttura
 - [README](./README.md) - Panoramica generale del modulo
 - [Architettura](./architecture/README.md) - Architettura generale del modulo
-- [Struttura](./structure.md) - Struttura delle directory e dei componenti
+- [Struttura](wiki/reference/raccolta-funzionalita.md#structure-762facfb81) - Struttura delle directory e dei componenti
 - [Modelli](wiki/reference/raccolta-architettura.md#data-models-597474d653) - Documentazione dei modelli Eloquent
 - [Eventi](./events.md) - Eventi e listeners
 
@@ -58,9 +58,9 @@ Vedi anche: [bashscripts/ai/.agents/docs/architecture-rules.md#critical-rules](.
 
 ### Filament UI
 - [Risorse Filament](../../Activity/docs/filament-resources-3.md) - Componenti Filament Resources
-- [Pagine Filament](../../Notify/docs/filament-pages-2.md) - Componenti Filament Pages
+- [Pagine Filament](../../Notify/docs/wiki/argomenti/filament.md#filament-pages-2-18c197587a) - Componenti Filament Pages
 - [Azioni Filament](./filament-actions.md) - Azioni personalizzate
-- [Convenzioni Filament](../../Notify/docs/filament-extension-pattern-2.md) - Pattern di estensione per Filament
+- [Convenzioni Filament](../../Notify/docs/wiki/argomenti/filament.md#filament-extension-pattern-2-f75a70cb94) - Pattern di estensione per Filament
 
 ### API e Integrazione
 - [API RESTful](../../User/docs/api-2.md) - API per la gestione media
@@ -73,18 +73,18 @@ Vedi anche: [bashscripts/ai/.agents/docs/architecture-rules.md#critical-rules](.
 - [Principi di Configurazione](../../Notify/docs/configurations-usage-principles-2.md) - Principi per l'utilizzo delle configurazioni
 
 ### Pattern e Architettura
-- [Pattern Factory](../../Notify/docs/factory-pattern-analysis-2.md) - Analisi del pattern Factory
+- [Pattern Factory](../../Notify/docs/wiki/argomenti/dati.md#factory-pattern-analysis-2-049cfd8bff) - Analisi del pattern Factory
 - [Risoluzione Dinamica delle Classi](../../Notify/docs/dynamic-class-resolution-2.md) - Pattern di risoluzione dinamica delle classi
 - [Queueable Actions](../../Notify/docs/queueable-action-2.md) - Utilizzo di Spatie Queueable Actions
 
 ### Standard e Traduzioni
 - [Convenzioni di Naming](./naming-conventions.md) - Standard per i nomi di file e classi
-- [Traduzioni](./translations.md) - Sistema di traduzioni
+- [Traduzioni](wiki/reference/raccolta-funzionalita.md#translations-103e91a802) - Sistema di traduzioni
 - [Standard Traduzioni](../../Lang/docs/translation-standards-3.md) - Standard per le chiavi di traduzione
 
 ### Testing e Qualità
 - [PHPStan Level 10](wiki/reference/raccolta-verifiche.md#phpstan-level10-fixes-c1ed0cd6f2) - Correzioni per PHPStan Level 10
-- [Testing](./testing.md) - Strategie e approcci per il testing
+- [Testing](wiki/reference/raccolta-verifiche.md#testing-c7f6993de0) - Strategie e approcci per il testing
 
 ## Linee Guida per l'Implementazione
 
@@ -151,11 +151,11 @@ Implementare una gestione robusta degli errori per gestire i fallimenti nell'upl
 - [Index](./support/index.md) - Indice della documentazione sui componenti di supporto
 
 ## Collegamenti alla Documentazione Correlata
-- [Panoramica Architettura](./architecture.md)
+- [Panoramica Architettura](wiki/argomenti/architettura.md#architecture-b82bfe7e81)
 - [Funzionalità Core](wiki/reference/raccolta-funzionalita.md#core-functionality-8818d7d702)
-- [Gestione File](wiki/reference/raccolta-funzionalita-parte-b.md#file-management-0d0dceda50)
-- [Ottimizzazione](wiki/reference/raccolta-funzionalita-parte-b.md#optimization-analysis-ef2845b0e8)
-- [Troubleshooting](./troubleshooting.md)
+- [Gestione File](wiki/reference/raccolta-funzionalita.md#file-management-0d0dceda50)
+- [Ottimizzazione](wiki/reference/raccolta-funzionalita.md#optimization-analysis-ef2845b0e8)
+- [Troubleshooting](wiki/argomenti/errori-risolti.md#troubleshooting-9f50835d85)
 
 ## Note sulla Manutenzione
 Questa documentazione viene aggiornata regolarmente. Prima di apportare modifiche al codice, consultare la documentazione pertinente e aggiornare i documenti correlati.
@@ -172,7 +172,7 @@ Questa documentazione viene aggiornata regolarmente. Prima di apportare modifich
 ### Architettura e Struttura
 - [README](README.md) - Panoramica generale del modulo
 - [Architettura](./architecture/README.md) - Architettura generale del modulo
-- [Struttura](./structure.md) - Struttura delle directory e dei componenti
+- [Struttura](wiki/reference/raccolta-funzionalita.md#structure-762facfb81) - Struttura delle directory e dei componenti
 - [Modelli](wiki/reference/raccolta-architettura.md#data-models-597474d653) - Documentazione dei modelli Eloquent
 - [Eventi](./events.md) - Eventi e listeners
 
@@ -207,12 +207,12 @@ Questa documentazione viene aggiornata regolarmente. Prima di apportare modifich
 
 ### Standard e Traduzioni
 - [Convenzioni di Naming](./naming-conventions.md) - Standard per i nomi di file e classi
-- [Traduzioni](./translations.md) - Sistema di traduzioni
+- [Traduzioni](wiki/reference/raccolta-funzionalita.md#translations-103e91a802) - Sistema di traduzioni
 - [Standard Traduzioni](./translation_standards.md) - Standard per le chiavi di traduzione
 
 ### Testing e Qualità
 - [PHPStan Level 10](wiki/reference/raccolta-verifiche.md#phpstan-level10-fixes-c1ed0cd6f2) - Correzioni per PHPStan Level 10
-- [Testing](./testing.md) - Strategie e approcci per il testing
+- [Testing](wiki/reference/raccolta-verifiche.md#testing-c7f6993de0) - Strategie e approcci per il testing
 
 ## Linee Guida per l'Implementazione
 
@@ -230,19 +230,19 @@ Modulo: Media
 <!-- auto-generato: elencare i file .md presenti -->
 ---
 Doc verificati e presenti in `docs/` utili per approfondimenti puntuali (non un indice esaustivo):
-- [structure.md](./structure.md)
+- [structure.md](wiki/reference/raccolta-funzionalita.md#structure-762facfb81)
 - [data-models.md](wiki/reference/raccolta-architettura.md#data-models-597474d653)
 - [core-functionality.md](wiki/reference/raccolta-funzionalita.md#core-functionality-8818d7d702)
 - [file-management-architecture.md](wiki/reference/raccolta-architettura.md#file-management-architecture-250fc52b31)
 - [phpstan_level10_fixes.md](wiki/reference/raccolta-verifiche.md#phpstan-level10-fixes-c1ed0cd6f2) / [phpstan-report.md](wiki/reference/raccolta-verifiche.md#phpstan-report-bf58385cb2)
-- [testing.md](./testing.md)
-- [troubleshooting.md](./troubleshooting.md)
+- [testing.md](wiki/reference/raccolta-verifiche.md#testing-c7f6993de0)
+- [troubleshooting.md](wiki/argomenti/errori-risolti.md#troubleshooting-9f50835d85)
 - [wiki/index.md](./wiki/index.md)
 
 ## Altre voci
 
-- [Purpose](./purpose.md)
-- [BMAD](./bmad/00-index.md)
-- [ECC](./ecc/00-index.md)
-- [Audit](./bmad/audit.md)
-- [Piano di miglioramento](./bmad/piano-miglioramento.md)
+- [Purpose](wiki/argomenti/architettura.md#purpose-bba1d8888c)
+- [BMAD](wiki/reference/raccolta-storie-e-requisiti.md#00-index-0e6117235f)
+- [ECC](wiki/reference/raccolta-funzionalita.md#00-index-747cd20276)
+- [Audit](wiki/argomenti/documentazione-e-agenti.md#audit-47e20ca7c9)
+- [Piano di miglioramento](wiki/argomenti/prodotto-e-roadmap.md#piano-miglioramento-de30e1ee26)

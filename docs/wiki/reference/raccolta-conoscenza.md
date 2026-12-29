@@ -3,7 +3,8 @@ title: "Media · Conoscenza"
 type: reference
 qmd: "Media Conoscenza indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Media · Conoscenza
@@ -11,11 +12,11 @@ updated: 2026-12-23
 Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vanno confrontate con le decisioni e i contratti correnti.
 
 - [Media Module: Complete Philosophy](#philosophy-0ecf9cd08d) · `PHILOSOPHY.md`
-- [Best Practices](#best-practices-85c42c903f) · `best-practices.md`
+- [Best Practices](#best-practices-85c42c903f) · `best-practices.md` · stato draft
 - [Massimizzare il livello di confidenza](#confidence-guidelines-610b14ddfd) · `confidence-guidelines.md`
 - [Massimizzare il livello di confidenza](#confidence-guidelines-84640a1bd6) · `confidence_guidelines.md`
-- [Custom Properties: spatie/laravel-medialibrary](#custom-properties-guide-c6855f49e1) · `custom-properties-guide.md`
-- [Decision Log: Media](#decision-log-bb8b5a454e) · `decision-log.md`
+- [Custom Properties — spatie/laravel-medialibrary](#custom-properties-guide-c6855f49e1) · `custom-properties-guide.md` · stato draft
+- [Decision Log — Media](#decision-log-bb8b5a454e) · `decision-log.md` · stato draft
 - [Laravel Folio + Volt - Best Practices and Patterns Analysis](#folio-volt-best-practices-c484da2994) · `folio-volt-best-practices.md`
 - [Guida Migrazione Step By Step](#guida-migrazione-step-by-step-43b16640f8) · `guida-migrazione-step-by-step.md`
 - [Media Module Icon Usage Guidelines](#icon-usage-guidelines-23cef0238b) · `icon-usage-guidelines.md`
@@ -23,13 +24,13 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [Untitled Concept](#concept-1a4b3dc422) · `llm-wiki/_templates/concept.md`
 - [Entity Name](#entity-72908149a3) · `llm-wiki/_templates/entity.md`
 - [Source Title](#source-4d9fbb52d8) · `llm-wiki/_templates/source.md`
-- [Media Module Wiki Index](#index-f8a87b09f0) · `llm-wiki/index.md`
-- [Media Activity Log](#log-83653df804) · `llm-wiki/log.md`
-- [Media - Filosofia Completa: Logica, Religione, Politica, Zen](#philosophy-complete-6549b50b88) · `philosophy-complete.md`
-- [Media Module: Philosophy, Purpose, and Design Principles](#philosophy-7b0270b522) · `philosophy.md`
+- [Media Module Wiki Index](#index-f8a87b09f0) · `llm-wiki/index.md` · stato draft
+- [Media Activity Log](#log-83653df804) · `llm-wiki/log.md` · stato draft
+- [Media - Filosofia Completa: Logica, Religione, Politica, Zen](#philosophy-complete-6549b50b88) · `philosophy-complete.md` · stato draft
+- [Media Module — Complete Philosophy](#philosophy-7b0270b522) · `philosophy.md` · stato draft
 - [Linee Guida Prevenzione Problemi - Modulo Media](#prevention-guidelines-a0ecfc6aeb) · `prevention-guidelines.md`
 - [Linee Guida Prevenzione Problemi - Modulo Media](#prevention-guidelines-49a7e1b046) · `prevention_guidelines.md`
-- [Indice Documentazione Modulo Media (superseded)](#00-index-eac342271c) · `wiki/00-index.md`
+- [📚 **Indice Documentazione Modulo Media**](#00-index-eac342271c) · `wiki/00-index.md` · stato superseded
 - [Rimando a schema.md](#schema-910fd7b160) · `wiki/SCHEMA.md`
 - [__stream](#stream-3a62f09c50) · `wiki/_integration/--stream.md`
 - [_competitors](#competitors-45f7f29c7b) · `wiki/_integration/-competitors.md`
@@ -37,7 +38,7 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [competitors](#competitors-eaeef9b309) · `wiki/_integration/_competitors.md`
 - [aws](#aws-6a1ccca355) · `wiki/_integration/aws.md`
 - [_competitors](#competitors-bfc6d7d8ba) · `wiki/_integration/competitors.md`
-- [convert](#convert-d31e5981fc) · `wiki/_integration/convert.md`
+- [convert](#convert-d31e5981fc) · `wiki/_integration/convert.md` · stato superseded
 - [ffmpeg](#ffmpeg-0a10367d52) · `wiki/_integration/ffmpeg.md`
 - [player](#player-45f8e7c356) · `wiki/_integration/player.md`
 - [__stream](#stream-0b3f8dfeee) · `wiki/_integration/stream.md`
@@ -46,69 +47,52 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [Untitled Concept](#concept-edb7cbf03a) · `wiki/_templates/concept.md`
 - [Entity Name](#entity-922e32c903) · `wiki/_templates/entity.md`
 - [Source Title](#source-5f481e8442) · `wiki/_templates/source.md`
-- [AI Methodologies Handbook](#ai-methodologies-12cad6adbb) · `wiki/ai-methodologies.md`
-- [Media Module Analysis](#analysis-60f2254562) · `wiki/analysis.md`
+- [AI Methodologies Handbook](#ai-methodologies-12cad6adbb) · `wiki/ai-methodologies.md` · stato draft
+- [Media Module Analysis](#analysis-60f2254562) · `wiki/analysis.md` · stato draft
 - [API Integration](#api-integration-aacbfe1d08) · `wiki/api-integration.md`
 - [Aws](#aws-bcbbd4e4c5) · `wiki/aws.md`
 - [bad practices](#bad-practices-2e221a312f) · `wiki/bad-practices.md`
-- [Bad Practices – Media Module](#bad-practices-b2d7da3cb0) · `wiki/bad_practices.md`
+- [Bad Practices – Media Module](#bad-practices-b2d7da3cb0) · `wiki/bad_practices.md` · stato superseded
 - [Asset binari](#binary-assets-5d5abc8340) · `wiki/binary-assets.md`
 - [Boost Skill Fix Summary - Media Module](#boost-skill-fix-summary-5b92659efe) · `wiki/boost_skill_fix_summary.md`
 - [Analisi Dettagliata dei Colli di Bottiglia - Modulo Media](#bottlenecks-detailed-analisi-dettagliata-colli-bottiglia-e8b0ef5fd7) · `wiki/bottlenecks-detailed-analisi-dettagliata-colli-bottiglia.md`
-- [Analisi Dettagliata dei Colli di Bottiglia - Modulo Media](#bottlenecks-detailed-17176ed973) · `wiki/bottlenecks-detailed.md`
-- [Colli di Bottiglia e Soluzioni - Modulo Media](#bottlenecks-3f5e27368e) · `wiki/bottlenecks.md`
-- [Case Sensitivity Rules - Media Module](#case-sensitivity-rules-d5df4c6967) · `wiki/case-sensitivity-rules.md`
+- [Analisi Dettagliata dei Colli di Bottiglia - Modulo Media](#bottlenecks-detailed-17176ed973) · `wiki/bottlenecks-detailed.md` · stato superseded
+- [Colli di Bottiglia e Soluzioni - Modulo Media](#bottlenecks-3f5e27368e) · `wiki/bottlenecks.md` · stato draft
+- [Case Sensitivity Rules - Media Module](#case-sensitivity-rules-d5df4c6967) · `wiki/case-sensitivity-rules.md` · stato draft
 - [Media Module - commands Index](#index-a9e785de64) · `wiki/commands/index.md`
-- [Competitors — risorse esterne](#competitors-5b7e16e3f9) · `wiki/competitors.md`
-- [Composer root minimale — modulo Media](#composer-root-minimal-nwidart-c5951a656e) · `wiki/concepts/composer-root-minimal-nwidart.md`
+- [Competitors — risorse esterne](#competitors-5b7e16e3f9) · `wiki/competitors.md` · stato superseded
+- [Media e composer root minimale](#composer-root-minimal-nwidart-c5951a656e) · `wiki/concepts/composer-root-minimal-nwidart.md` · stato draft
 - [context-overflow-prevention: puntatore](#context-overflow-prevention-4338d12e44) · `wiki/concepts/context-overflow-prevention.md`
-- [corpi metodo duplicati: Media](#duplicate-method-bodies-c883e659c6) · `wiki/concepts/duplicate-method-bodies.md`
-- [Media Module - concepts Index](#index-8b9cfb3d76) · `wiki/concepts/index.md`
-- [censimento omonimi metodi: modulo Media](#method-name-homonyms-baee367848) · `wiki/concepts/method-name-homonyms.md`
+- [Corpi metodo duplicati — Media](#duplicate-method-bodies-c883e659c6) · `wiki/concepts/duplicate-method-bodies.md` · stato draft
+- [Media Module - concepts Index](#index-8b9cfb3d76) · `wiki/concepts/index.md` · stato draft
+- [Censimento omonimi metodi — Media](#method-name-homonyms-baee367848) · `wiki/concepts/method-name-homonyms.md` · stato draft
 - [organizzativa-money: puntatore](#organizzativa-money-a937a371c7) · `wiki/concepts/organizzativa-money.md`
 - [PSR-4 e casing dei path Media](#psr4-path-case-40519ba51f) · `wiki/concepts/psr4-path-case.md`
 - [second-brain-local-discipline: puntatore](#second-brain-local-discipline-3dfc91984d) · `wiki/concepts/second-brain-local-discipline.md`
 - [XotBaseResourceTable Columns Enforcement: Media Module](#xotbase-table-columns-enforcement-4342b35c33) · `wiki/concepts/xotbase-table-columns-enforcement.md`
-- [Gitmodules sync session: note modulo/tema](#gitmodules-sync-session-b904326997) · `wiki/how-to/gitmodules-sync-session.md`
+- [Gitmodules sync session](#gitmodules-sync-session-b904326997) · `wiki/how-to/gitmodules-sync-session.md` · stato draft
 - [API Integration](#api-integration-f2162809f5) · `wiki/integrations/api-integration.md`
 - [Integrazione di FFmpeg nel Modulo Media](#ffmpeg-integration-integrazione-modulo-media-3a859f9a4f) · `wiki/integrations/ffmpeg-integration-integrazione-modulo-media.md`
-- [Integrazione di FFmpeg nel Modulo Media](#ffmpeg-integration-8cc31decf1) · `wiki/integrations/ffmpeg-integration.md`
-- [Upgrade Laravel 13 - Media 🐄✨](#laravel-13-upgrade-09aec60b79) · `wiki/integrations/laravel-13-upgrade.md`
+- [Integrazione di FFmpeg nel Modulo Media](#ffmpeg-integration-8cc31decf1) · `wiki/integrations/ffmpeg-integration.md` · stato draft
+- [Upgrade Laravel 13 - Media 🐄✨](#laravel-13-upgrade-09aec60b79) · `wiki/integrations/laravel-13-upgrade.md` · stato superseded
 - [Media Wiki Activity Log](#log-4440800135) · `wiki/log.md`
-- [Media Module - memories Index](#index-ea9abe25cb) · `wiki/memories/index.md`
-- [Media — scopo del modulo e come raggiungerlo meglio](#purpose-cdcef9b403) · `wiki/purpose.md`
-- [🖼️ Media: English presentation](#readme-en-08ffe3d403) · `wiki/readme-en.md`
+- [Media Module - memories Index](#index-ea9abe25cb) · `wiki/memories/index.md` · stato draft
+- [Media — perche' esiste](#purpose-cdcef9b403) · `wiki/purpose.md` · stato superseded
+- [🖼️ Media — English presentation](#readme-en-08ffe3d403) · `wiki/readme-en.md` · stato draft
 - [Duplicated MediaRelationManager (3 occurrences)](#duplicated-media-relation-manager-7447f6c119) · `wiki/redundancy/duplicated-media-relation-manager.md`
 - [HasMedia Logic Implemented Outside the Canonical Media Module](#hasmedia-logic-scattered-3643f8d703) · `wiki/redundancy/hasmedia-logic-scattered.md`
 - [resource table columns](#resource-table-columns-05dd232eca) · `wiki/resource-table-columns.md`
-- [Indice regole: Modulo Media](#index-fb08723a83) · `wiki/rules/index.md`
+- [Indice regole — Modulo Media](#index-fb08723a83) · `wiki/rules/index.md` · stato draft
 - [Commit & push dopo modifiche al modulo](#module-commit-push-after-change-a7b5931953) · `wiki/rules/module-commit-push-after-change.md`
 - [Wiki Schema](#schema-ea76a1bc83) · `wiki/schema.md`
 - [Media Module - skills Index](#index-2816e1273d) · `wiki/skills/index.md`
-- [Stream](#stream-2acecfe4d7) · `wiki/stream.md`
+- [Stream](#stream-2acecfe4d7) · `wiki/stream.md` · stato superseded
 
 <a id="philosophy-0ecf9cd08d"></a>
 
 ## Media Module: Complete Philosophy
 
 Fonte `PHILOSOPHY.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "PHILOSOPHY"
-issues: []
-discussions: []
-title: "Media Module: Complete Philosophy"
-module: "Media"
-type: philosophy
-tags: [philosophy, architecture, design, storage, media, ffmpeg]
-created: 2026-09-06
-updated: 2026-09-06
-status: draft
-~~~
-
-</details>
 
 # Media Module: Complete Philosophy
 
@@ -1189,28 +1173,7 @@ Respect the dogmas. Use the patterns. The module will reward you.
 
 ## Best Practices
 
-Fonte `best-practices.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Best Practices"
-module: "Media"
-type: concept
-tags: [best, practices]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "best practices"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Best Practices
+Fonte `best-practices.md` · stato draft
 
 
 <a id="confidence-guidelines-610b14ddfd"></a>
@@ -1218,25 +1181,6 @@ status: draft
 ## Massimizzare il livello di confidenza
 
 Fonte `confidence-guidelines.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Massimizzare il livello di confidenza"
-module: "Media"
-type: how-to
-tags: [confidence, guidelines]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "confidence guidelines"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
 
 # Massimizzare il livello di confidenza
 
@@ -1253,7 +1197,7 @@ status: draft
 
 ## Massimizzare il livello di confidenza
 
-Fonte `confidence_guidelines.md`
+Fonte `confidence_guidelines.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -1275,56 +1219,27 @@ superseded_by: confidence-guidelines.md
 
 </details>
 
-# Massimizzare il livello di confidenza
-
-1. **Test automatizzati**: copertura >90%, includi test unitari, integrazione, e fine‑to‑end.
-2. **CI/CD**: esegui tutti i test su ogni commit, blocca merge se falliscono.
-3. **Analisi statica**: PHPStan, Psalm e Laravel Pint al livello massimo.
-4. **Revisione del codice**: code‑review obbligatoria con checklist di qualità.
-5. **Monitoraggio in produzione**: New Relic / Sentry per errori e performance.
-6. **Documentazione**: mantieni aggiornati doc e changelog.
-7. **Rollback rapido**: feature flags e versioni per tornare indietro.
+Testo uguale o quasi a [Massimizzare il livello di confidenza](#confidence-guidelines-610b14ddfd). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-conoscenza.md`.
 
 
 <a id="custom-properties-guide-c6855f49e1"></a>
 
-## Custom Properties: spatie/laravel-medialibrary
+## Custom Properties — spatie/laravel-medialibrary
 
-Fonte `custom-properties-guide.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Custom Properties: spatie/laravel-medialibrary"
-module: "Media"
-type: how-to
-tags: [custom, properties, guide]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "custom properties guide"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Custom Properties: spatie/laravel-medialibrary
+Fonte `custom-properties-guide.md` · stato draft
 
 **Package**: [`spatie/laravel-medialibrary`](https://spatie.be/docs/laravel-medialibrary/v11/advanced-usage/using-custom-properties)
-**Relation**: Conceptually similar to `spatie/laravel-schemaless-attributes`: both store JSON metadata
+**Relation**: Conceptually similar to `spatie/laravel-schemaless-attributes` — both store JSON metadata
 
 ---
 
-## Overview
+#### Overview
 
 Custom properties let you attach arbitrary metadata to media items as JSON. They are stored in the `custom_properties` column of the `media` table.
 
 ---
 
-## Setting Custom Properties
+#### Setting Custom Properties
 
 ```php
 // During upload
@@ -1348,7 +1263,7 @@ $mediaItem->save();
 
 ---
 
-## Getting Custom Properties
+#### Getting Custom Properties
 
 ```php
 // Single property
@@ -1368,7 +1283,7 @@ if ($mediaItem->hasCustomProperty('primary_color')) {
 
 ---
 
-## Filtering by Custom Properties
+#### Filtering by Custom Properties
 
 ```php
 // Filter media collection by custom properties
@@ -1382,7 +1297,7 @@ $filteredMedia = $model->getMedia('images', function ($media) {
 
 ---
 
-## ZIP Folder Support
+#### ZIP Folder Support
 
 When exporting media as ZIP, custom properties control the folder structure:
 
@@ -1394,7 +1309,7 @@ $model->addMedia($pathToFile)
 
 ---
 
-## PHPStan Compliance
+#### PHPStan Compliance
 
 ```php
 // ✅ Type-safe access
@@ -1408,7 +1323,7 @@ assert(is_string($color));
 
 ---
 
-## Comparison with SchemalessAttributes
+#### Comparison with SchemalessAttributes
 
 | Feature | `custom_properties` (Media) | `extra_attributes` (Schemaless) |
 |---------|---------------------------|-------------------------------|
@@ -1421,30 +1336,25 @@ assert(is_string($color));
 
 ---
 
-## References
+#### References
 
 - [Official Docs: Custom Properties](https://spatie.be/docs/laravel-medialibrary/v11/advanced-usage/using-custom-properties)
-- [Xot Schemaless Guide](../../xot/docs/spatie-schemaless-attributes.md)
+- [Xot Schemaless Guide](../../../../xot/docs/spatie-schemaless-attributes.md)
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Custom Properties: spatie/laravel-medialibrary
+~~~~~~
+
+</details>
 
 
 <a id="decision-log-bb8b5a454e"></a>
 
-## Decision Log: Media
+## Decision Log — Media
 
-Fonte `decision-log.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Decision Log: Media"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, media]
-qmd: "decision log   media media"
-~~~
-
-</details>
+Fonte `decision-log.md` · stato draft
 
 # Decision Log: Media
 
@@ -1473,25 +1383,6 @@ or delete past entries: supersede them with a new entry that references the old 
 ## Laravel Folio + Volt - Best Practices and Patterns Analysis
 
 Fonte `folio-volt-best-practices.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Laravel Folio + Volt - Best Practices and Patterns Analysis"
-module: "Media"
-type: concept
-tags: [folio, volt, best, practices]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "folio volt best practices"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
 
 # Laravel Folio + Volt - Best Practices and Patterns Analysis
 
@@ -1634,25 +1525,6 @@ superseded_by: migration-filament.md
 
 Fonte `icon-usage-guidelines.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Media Module Icon Usage Guidelines"
-module: "Media"
-type: how-to
-tags: [icon, usage, guidelines]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "icon usage guidelines"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
 # Media Module Icon Usage Guidelines
 
 ## File Location
@@ -1711,25 +1583,6 @@ When adding new icons:
 ## Laravel-FFMpeg – API Reference Completa
 
 Fonte `laravel-ffmpeg-api-reference.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Laravel-FFMpeg – API Reference Completa"
-module: "Media"
-type: concept
-tags: [laravel, ffmpeg, api, reference]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "laravel ffmpeg api reference"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
 
 # Laravel-FFMpeg – API Reference Completa
 
@@ -2231,25 +2084,6 @@ Nota: `FFMpeg::open()` restituisce `MediaOpener`, non `static`. Tipizzare corret
 
 Fonte `llm-wiki/_templates/concept.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "concept"
-issues: []
-discussions: []
-title: "Untitled Concept"
-type: concept
-sources: ["raw/articles/source-filename.md"]
-confidence: medium
-created: {{date}}
-updated: {{date}}
-tags: [tag1, tag2]
-related: []
-status: draft
-~~~
-
-</details>
-
 # {{title}}
 
 ## Summary
@@ -2286,25 +2120,6 @@ _How this concept is implemented in our codebase (with file references)._
 
 Fonte `llm-wiki/_templates/entity.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "entity"
-issues: []
-discussions: []
-title: "Entity Name"
-type: entity
-sources: ["raw/articles/source-filename.md"]
-confidence: high
-created: {{date}}
-updated: {{date}}
-tags: [person, organization, module]
-related: []
-status: draft
-~~~
-
-</details>
-
 # {{title}}
 
 ## Summary
@@ -2339,25 +2154,6 @@ _How this entity relates to the project, what role it plays._
 ## Source Title
 
 Fonte `llm-wiki/_templates/source.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "source"
-issues: []
-discussions: []
-title: "Source Title"
-type: source
-sources: ["raw/articles/source-filename.md"]
-confidence: high
-created: {{date}}
-updated: {{date}}
-tags: [article, paper, documentation]
-related: []
-status: draft
-~~~
-
-</details>
 
 # {{title}}
 
@@ -2402,28 +2198,7 @@ _Any additional notes, context, or observations._
 
 ## Media Module Wiki Index
 
-Fonte `llm-wiki/index.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Media Module Wiki Index"
-module: "Media"
-type: concept
-tags: [index]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "index"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Media Module Wiki Index
+Fonte `llm-wiki/index.md` · stato draft
 
 > **Module**: Media
 > **Purpose**: Module-specific knowledge catalog
@@ -2431,47 +2206,47 @@ status: draft
 
 ---
 
-## Concepts
+#### Concepts
 
 _No concept pages created yet_
 
-## Entities
+#### Entities
 
 _No entity pages created yet_
 
-## Sources
+#### Sources
 
 _No source summaries created yet_
 
-## Patterns
+#### Patterns
 
 _No pattern pages created yet_
 
-## Decisions
+#### Decisions
 
 _No architecture decision records yet_
 
-## Troubleshooting
+#### Troubleshooting
 
 _No troubleshooting pages created yet_
 
 ---
 
-## Statistics
+#### Statistics
 
 - **Total Pages**: 0
 - **Last Ingestion**: None yet
 - **Last Lint**: None yet
 
-## Project Wiki Cross-References
+#### Project Wiki Cross-References
 
-### Related Project Concepts
+##### Related Project Concepts
 
-- [Laraxot Architecture](../../docs/wiki/concepts/laraxot-architecture.md)
-- [Actions Over Services](../../../../../docs/wiki/concepts/actions-over-services.md)
-- [PHPStan Level 10](../../docs/wiki/concepts/phpstan-level10.md)
+- [Laraxot Architecture](../concepts/laraxot-architecture.md)
+- [Actions Over Services](../concepts/0017-actions-over-services.md)
+- [PHPStan Level 10](../concepts/phpstan-level10.md)
 
-## Module's Role in Project
+#### Module's Role in Project
 
 _Media provides specific functionality for the Laraxot ecosystem._
 
@@ -2482,28 +2257,7 @@ See [project wiki](../index.md) for cross-module integration.
 
 ## Media Activity Log
 
-Fonte `llm-wiki/log.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Media Activity Log"
-module: "Media"
-type: concept
-tags: [log]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "log"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Media Activity Log
+Fonte `llm-wiki/log.md` · stato draft
 
 > **Module**: Media
 > **Purpose**: Append-only chronological record of wiki activity
@@ -2511,9 +2265,9 @@ status: draft
 
 ---
 
-## [2026-04-15] maintenance | Initial wiki setup
+#### [2026-04-15] maintenance | Initial wiki setup
 - Created: llm-wiki/ directory structure
-- Created: AGENTS.md (agent instructions)
+- Created: agents-2.md (agent instructions)
 - Created: index.md (content catalog)
 - Created: log.md (this file)
 - Directories initialized:
@@ -2526,55 +2280,42 @@ status: draft
 
 _Log entries appended chronologically below_
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+- Created: AGENTS.md (agent instructions)
+~~~~~~
+
+</details>
+
 
 <a id="philosophy-complete-6549b50b88"></a>
 
 ## Media - Filosofia Completa: Logica, Religione, Politica, Zen
 
-Fonte `philosophy-complete.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Media - Filosofia Completa: Logica, Religione, Politica, Zen"
-module: "Media"
-type: concept
-tags: [philosophy, complete]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "philosophy complete"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Media - Filosofia Completa: Logica, Religione, Politica, Zen
+Fonte `philosophy-complete.md` · stato draft
 
 **Data Creazione**: [DATE]
 **Status**: Documentazione Filosofica Completa
 **Versione**: 1.0.0
 
-## 📋 Indice Filosofico
+#### 📋 Indice Filosofico
 
-1. [Logica (Logic)](#logica-logic)
-2. [Religione (Religion)](#religione-religion)
-3. [Politica (Politics)](#politica-politics)
-4. [Zen (Zen)](#zen-zen)
-5. [Manifestazioni Pratiche](#manifestazioni-pratiche)
+1. [Logica (Logic)](#philosophy-complete-6549b50b88)
+2. [Religione (Religion)](#philosophy-complete-6549b50b88)
+3. [Politica (Politics)](#philosophy-complete-6549b50b88)
+4. [Zen (Zen)](#philosophy-complete-6549b50b88)
+5. [Manifestazioni Pratiche](#philosophy-complete-6549b50b88)
 
 ---
 
-## 🧠 Logica (Logic)
+#### 🧠 Logica (Logic)
 
-### Principio Fondamentale
+##### Principio Fondamentale
 
 **Media gestisce tutti i file e asset multimediali. Upload sicuro, storage intelligente, processing automatico.**
 
-### Dominio di Business
+##### Dominio di Business
 
 Il modulo fornisce **gestione completa file** per:
 - Upload sicuro con validazione
@@ -2584,7 +2325,7 @@ Il modulo fornisce **gestione completa file** per:
 - Conversions on-demand
 - Access control e signed URLs
 
-### Entità Core
+##### Entità Core
 
 ```
 Media (File Registrato)
@@ -2596,7 +2337,7 @@ Media (File Registrato)
 └── Custom Properties (Metadati) - JSON
 ```
 
-### Business Workflow Principale
+##### Business Workflow Principale
 
 1. **Upload**
    - Validazione file (tipo, dimensione)
@@ -2616,7 +2357,7 @@ Media (File Registrato)
    - Lazy loading per ottimizzazione
    - Access control per sicurezza
 
-### Manifestazione nel Codice
+##### Manifestazione nel Codice
 
 ```php
 // Media model (presumibilmente Spatie Media Library)
@@ -2639,9 +2380,9 @@ class Media extends BaseModel
 
 ---
 
-## 📜 Religione (Religion)
+#### 📜 Religione (Religion)
 
-### Comandamenti Sacri
+##### Comandamenti Sacri
 
 1. **Spatie Media Library è la Base** - Utilizzare sempre Spatie come foundation
 2. **Collections Organizzate** - Ogni file appartiene a una collection logica
@@ -2650,7 +2391,7 @@ class Media extends BaseModel
 5. **Validation Obbligatoria** - Ogni upload deve essere validato (tipo, dimensione, contenuto)
 6. **Access Control** - File privati richiedono signed URLs o auth
 
-### Best Practices
+##### Best Practices
 
 - Usare **Trait `HasMedia`** per modelli che hanno file
 - **Collections** per organizzare file (es. 'avatars', 'documents', 'gallery')
@@ -2658,11 +2399,11 @@ class Media extends BaseModel
 - **Custom Properties** per metadata estesi
 - **Signed URLs** per file privati con scadenza
 
-### Integrazione Moduli
+##### Integrazione Moduli
 
 Il modulo Media **è utilizzato da** tutti i moduli che gestiscono file:
 - **User**: Avatar, documenti profilo
-- **TechPlanner**: Documenti clienti, certificazioni dispositivi
+- **Dominio operativo**: Documenti clienti, certificazioni dispositivi
 - **Cms**: Immagini contenuti, media gallery
 - **Employee**: Documenti dipendenti, foto profilo
 
@@ -2670,23 +2411,23 @@ Il modulo Media **è utilizzato da** tutti i moduli che gestiscono file:
 
 ---
 
-## 🏛️ Politica (Politics)
+#### 🏛️ Politica (Politics)
 
-### Decisioni Architetturali
+##### Decisioni Architetturali
 
 1. **Spatie Media Library** - Foundation solida e testata
 2. **Multi-Disk Storage** - Supporto locale, S3, CDN
 3. **Lazy Processing** - Conversions on-demand per performance
 4. **Security First** - Access control e validation rigorosi
 
-### Governance del Modulo
+##### Governance del Modulo
 
 - **File Validation**: Tipo, dimensione, contenuto sempre validati
 - **Storage Policies**: Pubblici vs privati su storage diversi
 - **Retention Policies**: Gestione lifecycle file (archiviazione, eliminazione)
 - **Cost Optimization**: CDN per file pubblici, storage economico per archivi
 
-### Pattern Implementativi
+##### Pattern Implementativi
 
 ```php
 // Pattern: HasMedia Trait
@@ -2714,9 +2455,9 @@ $user->addMediaFromRequest('avatar')
 
 ---
 
-## 🧘 Zen (Zen)
+#### 🧘 Zen (Zen)
 
-### Il Vuoto dello Storage
+##### Il Vuoto dello Storage
 
 Apprezziamo il concetto zen del **"vuoto che contiene tutto"**:
 
@@ -2725,7 +2466,7 @@ Apprezziamo il concetto zen del **"vuoto che contiene tutto"**:
 - **Smart Delivery**: Sistema "sa" quale file servire (originale vs conversion)
 - **Self-Organization**: Collections organizzano automaticamente file
 
-### Flusso Naturale
+##### Flusso Naturale
 
 La gestione file deve essere **trasparente e semplice**:
 
@@ -2734,7 +2475,7 @@ La gestione file deve essere **trasparente e semplice**:
 3. Accesso privato → Signed URL generato automaticamente
 4. Cleanup → File orfani gestiti automaticamente
 
-### Semplicità nella Complessità
+##### Semplicità nella Complessità
 
 Il modulo gestisce complessità (multi-disk, conversions, CDN) ma:
 - **Simple API**: `addMedia()` per upload
@@ -2744,9 +2485,9 @@ Il modulo gestisce complessità (multi-disk, conversions, CDN) ma:
 
 ---
 
-## 🎯 Manifestazioni Pratiche
+#### 🎯 Manifestazioni Pratiche
 
-### 1. HasMedia Trait - Integrazione Modelli
+##### 1. HasMedia Trait - Integrazione Modelli
 
 ```php
 // Modello con supporto media
@@ -2764,7 +2505,7 @@ class Client extends BaseModel
 }
 ```
 
-### 2. Media Collections - Organizzazione
+##### 2. Media Collections - Organizzazione
 
 ```php
 // Upload organizzato
@@ -2776,7 +2517,7 @@ $documentUrl = $client->getFirstMediaUrl('documents');
 $certificate = $client->getFirstMedia('certificates');
 ```
 
-### 3. Conversions - Ottimizzazione Automatica
+##### 3. Conversions - Ottimizzazione Automatica
 
 ```php
 // Conversions configurate in ServiceProvider
@@ -2790,104 +2531,91 @@ Media::registerMediaConversions(function ($media) {
 
 ---
 
-## 🔗 Collegamenti
+#### 🔗 Collegamenti
 
 - [File Management Architecture](raccolta-architettura.md#file-management-architecture-250fc52b31)
 - [Business Logic Overview](raccolta-interfaccia.md#business-logic-overview-08162978a7)
-- [Xot Module Foundation](../../xot/docs/philosophy-complete.md)
+- [Xot Module Foundation](../../../../xot/docs/philosophy-complete.md)
 
 ---
 
 **Filosofia**: Secure Upload, Smart Storage, Automatic Processing, Simple Access
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
 
-<a id="philosophy-7b0270b522"></a>
-
-## Media Module: Philosophy, Purpose, and Design Principles
-
-Fonte `philosophy.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Media Module: Philosophy, Purpose, and Design Principles"
-module: "Media"
-type: concept
-tags: [philosophy]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "philosophy"
-related:
-  - "./webm.md"
-status: draft
-~~~
+~~~~~~text
+# Media - Filosofia Completa: Logica, Religione, Politica, Zen
+- **TechPlanner**: Documenti clienti, certificazioni dispositivi
+~~~~~~
 
 </details>
 
+
+<a id="philosophy-7b0270b522"></a>
+
+## Media Module — Complete Philosophy
+
+Fonte `philosophy.md` · stato draft
+
+Testo uguale o quasi a [Media Module: Complete Philosophy](#philosophy-0ecf9cd08d). Originale: `git cat-file -p a94586372bf8187886b498e7e3b9568917853eab`.
+
+Righe presenti solo qui:
+
+
+**AWS/S3/CloudFront Diagnostics (21 actions)**
+
+- **Diagnostics & Resolution (5):** `RunFullAwsDiagnosticAction`, `RunS3SaveTestAction`, `GetAwsS3ErrorSolutionAction`, `BuildConfigDebugDataAction`, `FormatDebugOutputAction`
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
 # Media Module: Philosophy, Purpose, and Design Principles
-
-
 ## 🎯 Purpose and Core Responsibilities
-
 The `Media` module is the dedicated component for managing all digital assets within the application, including images, videos, documents, and other files. Its core purpose is to provide a standardized, robust, and efficient infrastructure for handling the entire lifecycle of media files. Given the minimalist nature of its `ServiceProvider`, the module is designed to:
-
 1.  **Encapsulate Media Domain Logic:** Serve as the dedicated container for all models, actions, services, and Filament resources directly pertaining to media assets.
 2.  **Module Registration:** Register itself with the application, allowing its resources (models, views, migrations, Filament components) to be discovered and utilized.
 3.  **Leverage `Xot` Base Functionality:** By extending `XotBaseServiceProvider`, it implicitly inherits and utilizes the foundational bootstrapping, configuration, and architectural patterns provided by the `Xot` module. This ensures consistency and reduces boilerplate code within the `Media` module itself, allowing it to focus purely on its domain.
-
 ## 💡 Philosophy & Zen (Guiding Principles)
-
 The `Media` module, while concise in its service provider, embodies several key design principles:
-
 *   **Domain-Driven Design Focus:** The existence of a dedicated `Media` module reinforces a design philosophy where distinct business domains are encapsulated into separate, manageable units. This approach enhances clarity, reduces complexity, and promotes reusability for media-related concerns.
 *   **Lean and Focused Implementation:** The minimalist `MediaServiceProvider` indicates an intention for the module to be lean, with its core logic residing closer to its specific media domain (models, actions, Filament resources) rather than in complex service provider bootstrapping. This promotes efficiency and minimizes overhead.
 *   **Architectural Conformity and Consistency (`Xot` Alignment):** The module's adherence to `XotBaseServiceProvider` signifies its commitment to the project's overarching modular architecture. It operates in harmony with other modules, benefiting from `Xot`'s established patterns without needing to redefine them.
 *   **"Politics" (Centralized Digital Asset Management):** The "politics" of this module dictate that the management of all digital assets must be centralized and standardized. This ensures consistency in how media is uploaded, stored, processed, and retrieved across the entire application, maintaining data integrity and efficient resource utilization.
 *   **"Religion" (The Visual & Digital Content as Essential):** The "religion" here is a fundamental belief in the critical role of visual and digital content in enriching the user experience, conveying information, and enhancing the application's overall value. The module is built on the principle that providing a robust and accessible system for these essential elements is paramount.
 *   **"Zen" (Effortless Asset Handling):** The "zen" of the `Media` module is to provide an effortless, robust, and reliable system for handling all types of media assets. It aims for a state where media is seamlessly uploaded, efficiently stored, intelligently processed (e.g., image transformations), and beautifully displayed, allowing for a smooth and visually rich application experience that enhances user engagement without friction.
-
 ## 🤝 Business Logic (Core Digital Asset Management)
-
 The `Media` module is designed to hold the core business logic related to **digital asset management**. This would typically include functionalities such as:
-
 *   **File Upload and Storage:** Handling the secure upload, storage, and organization of various file types (images, videos, documents, audio).
 *   **Media Processing:** Implementing image manipulation (resizing, cropping, watermarking, format conversion), video encoding, or document conversion as needed.
 *   **Model Association:** Providing mechanisms to easily associate media files with other application models (e.g., product images, user avatars).
 *   **Media Retrieval and Serving:** Optimizing the delivery of media assets, potentially integrating with CDNs or external storage solutions.
 *   **Metadata Management:** Storing and managing descriptive information about media files (e.g., alt text, captions, tags).
 *   **Access Control:** Defining permissions for who can upload, view, or modify media assets.
-
 Thus, the `Media` module is a fundamental building block for any application that relies heavily on rich digital content to deliver its value proposition.
-
 ## 🤖 Integration with Model Context Protocol (MCP)
-
 The `Media` module, as the guardian of digital assets, can significantly benefit from integration with Model Context Protocol (MCP) servers. MCPs offer enhanced capabilities for inspecting, managing, and debugging media assets and their associated metadata, aligning perfectly with `Media`'s philosophy of effortless asset handling and centralized management.
-
 ### Alignment with `Media`'s Philosophy:
-
 *   **Centralized Digital Asset Management:** MCPs provide tools to inspect and validate media asset configurations, storage paths, and metadata. Filesystem MCP is crucial for verifying the physical presence and integrity of media files.
 *   **Effortless Asset Handling:** For developers working with media, quickly inspecting media models, their transformations, or storage configurations via Laravel Boost can significantly accelerate development and debugging cycles related to media processing.
 *   **Developer Experience (DX) Enhancement:** Debugging media upload issues, image transformations, or asset serving problems can be complex. MCPs, particularly Laravel Boost and Filesystem MCP, offer powerful insights into the media pipeline, simplifying development and troubleshooting.
 *   **"Zen" (Effortless Asset Handling):** MCPs contribute to this zen by making media asset management more transparent, verifiable, and manageable, leading to a calmer and more confident development and operational environment for rich digital content.
-
 ### Key MCPs for `Media`'s Operations:
-
 1.  **Laravel Boost (MCP)**: Invaluable for querying media models, inspecting their associated files, transformations, and metadata. It can help debug issues with media associations or custom property handling.
 2.  **Filesystem (MCP)**: Essential for navigating media storage directories, inspecting uploaded files, generated thumbnails, and verifying access permissions.
 3.  **Memory (MCP)**: Can store and retrieve best practices for media optimization, common transformation pitfalls, and architectural decisions related to storage strategies, enhancing knowledge transfer and consistency.
 4.  **Git (MCP)**: Aids in reviewing changes to media models, transformation recipes, or storage configurations, ensuring robust and reliable digital asset management.
 5.  **Sequential Thinking (MCP)**: Crucial for analyzing complex media processing workflows (e.g., chained image manipulations, video encoding pipelines), helping to break down and understand intricate asset handling processes.
-
 By leveraging these MCPs, the `Media` module can ensure its critical role in managing digital assets is more efficient, verifiable, and transparent, ultimately contributing to a richer and more engaging application experience.
+~~~~~~
+
+</details>
 
 
 <a id="prevention-guidelines-a0ecfc6aeb"></a>
 
 ## Linee Guida Prevenzione Problemi - Modulo Media
 
-Fonte `prevention-guidelines.md`
+Fonte `prevention-guidelines.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -2909,390 +2637,7 @@ superseded_by: preventionlines.md
 
 </details>
 
-# Linee Guida Prevenzione Problemi - Modulo Media
-
-## 🚨 Problemi Critici Risolti in S3Test.php
-
-### 1. **Violazioni Architetturali - MAI PIÙ**
-
-#### ❌ **Problema Risolto**
-```php
-// VIETATO - Import diretti tra moduli
-use Modules\Notify\Datas\EmailData;
-use Modules\Notify\Emails\EmailDataEmail;
-
-// VIETATO - Accoppiamento stretto
-$emailData = new EmailData($data);
-$email = new EmailDataEmail($emailData);
-```
-
-#### ✅ **Soluzione Implementata**
-```php
-// CORRETTO - Logging semplice per test
-Log::info('S3 Test completato', [
-    'bucket' => $bucket,
-    'result' => $result
-]);
-
-// CORRETTO - Notifiche Filament native
-Notification::make()
-    ->title(__('media::s3test.notifications.success.title'))
-    ->body(__('media::s3test.notifications.success.body'))
-    ->success()
-    ->send();
-```
-
-### 2. **Tipizzazione PHPStan - SEMPRE RIGOROSA**
-
-#### ❌ **Problema Risolto**
-```php
-// VIETATO - Uso di mixed
-public function testCredentials(): mixed
-{
-    return $this->s3Client->listBuckets();
-}
-
-// VIETATO - Mancanza type hints
-public function getTestResults()
-{
-    return $this->results;
-}
-```
-
-#### ✅ **Soluzione Implementata**
-```php
-// CORRETTO - Tipi specifici
-public function testCredentials(): array
-{
-    try {
-        $result = $this->s3Client->listBuckets();
-        return $result->toArray();
-    } catch (AwsException $e) {
-        Log::error('AWS Credentials test failed', [
-            'error' => $e->getMessage(),
-            'code' => $e->getAwsErrorCode()
-        ]);
-        return [];
-    }
-}
-
-// CORRETTO - Type hints completi
-/**
- * @return array<string, mixed>
- */
-public function getTestResults(): array
-{
-    return $this->results;
-}
-```
-
-### 3. **Traduzioni - SEMPRE COMPLETE**
-
-#### ❌ **Problema Risolto**
-```php
-// VIETATO - Stringhe hardcoded
-$this->label('Test Credenziali AWS')
-    ->tooltip('Verifica le credenziali AWS');
-
-// VIETATO - Struttura piatta
-'label' => 'Test Credenziali AWS',
-```
-
-#### ✅ **Soluzione Implementata**
-```php
-// CORRETTO - Traduzioni da file
-$this->label(__('media::s3test.actions.testCredentials.label'))
-    ->tooltip(__('media::s3test.actions.testCredentials.tooltip'));
-
-// CORRETTO - Struttura espansa
-'actions' => [
-    'testCredentials' => [
-        'label' => 'Test Credenziali AWS',
-        'tooltip' => 'Verifica le credenziali AWS configurate',
-        'success' => 'Credenziali AWS valide',
-        'error' => 'Errore nelle credenziali AWS',
-    ],
-],
-```
-
-## 🔧 **Regole di Prevenzione**
-
-### 1. **Architettura Modulare**
-
-#### ✅ **Regole da Seguire**
-- **MAI** importare classi da altri moduli direttamente
-- **SEMPRE** usare interfacce e contratti per comunicazione tra moduli
-- **SEMPRE** mantenere i moduli disaccoppiati
-- **SEMPRE** usare eventi per comunicazione asincrona
-
-#### 📋 **Checklist Architettura**
-- [ ] Nessun import diretto tra moduli
-- [ ] Uso di interfacce per comunicazione
-- [ ] Eventi per comunicazione asincrona
-- [ ] Logging appropriato per debug
-- [ ] Gestione errori robusta
-
-### 2. **Tipizzazione PHPStan**
-
-#### ✅ **Regole da Seguire**
-- **SEMPRE** usare `declare(strict_types=1);`
-- **MAI** usare `mixed` se non strettamente necessario
-- **SEMPRE** specificare tipi di ritorno espliciti
-- **SEMPRE** usare type hints per parametri
-- **SEMPRE** documentare con PHPDoc
-
-#### 📋 **Checklist Tipizzazione**
-- [ ] `declare(strict_types=1);` presente
-- [ ] Nessun `mixed` non necessario
-- [ ] Tipi di ritorno espliciti
-- [ ] Type hints per parametri
-- [ ] PHPDoc completo
-- [ ] PHPStan Level 9+ passa
-
-### 3. **Sistema Traduzioni**
-
-#### ✅ **Regole da Seguire**
-- **MAI** usare stringhe hardcoded
-- **SEMPRE** usare file di traduzione
-- **SEMPRE** struttura espansa per campi e azioni
-- **SEMPRE** traduzioni in IT/EN/DE
-- **SEMPRE** helper_text diverso da placeholder
-
-#### 📋 **Checklist Traduzioni**
-- [ ] Nessuna stringa hardcoded
-- [ ] File traduzione creati
-- [ ] Struttura espansa completa
-- [ ] Traduzioni IT/EN/DE
-- [ ] Helper_text appropriato
-- [ ] Sintassi `[]` moderna
-
-### 4. **Gestione Errori**
-
-#### ✅ **Regole da Seguire**
-- **SEMPRE** usare try-catch appropriati
-- **SEMPRE** loggare errori con contesto
-- **SEMPRE** gestire casi edge
-- **SEMPRE** notifiche utente appropriate
-- **SEMPRE** fallback graceful
-
-#### 📋 **Checklist Errori**
-- [ ] Try-catch per operazioni critiche
-- [ ] Logging con contesto completo
-- [ ] Gestione casi edge
-- [ ] Notifiche utente
-- [ ] Fallback graceful
-- [ ] Test error scenarios
-
-## 🧪 **Testing di Prevenzione**
-
-### 1. **Test Architettura**
-```php
-public function test_no_direct_module_imports(): void
-{
-    $file = file_get_contents(__DIR__ . '/../../app/Filament/Clusters/Test/Pages/S3Test.php');
-
-    // Verifica che non ci siano import diretti tra moduli
-    $this->assertStringNotContainsString('use Modules\\Notify', $file);
-    $this->assertStringNotContainsString('use Modules\\User', $file);
-    $this->assertStringNotContainsString('use Modules\\Performance', $file);
-}
-```
-
-### 2. **Test Tipizzazione**
-```php
-public function test_phpstan_compliance(): void
-{
-    $output = shell_exec('./vendor/bin/phpstan analyse Modules/Media --level=9 --no-progress');
-
-    $this->assertStringNotContainsString('ERROR', $output);
-    $this->assertStringNotContainsString('mixed', $output);
-}
-```
-
-### 3. **Test Traduzioni**
-```php
-public function test_translation_completeness(): void
-{
-    $languages = ['it', 'en', 'de'];
-    $translationFiles = ['s3test.php'];
-
-    foreach ($languages as $lang) {
-        foreach ($translationFiles as $file) {
-            $path = "Modules/Media/lang/{$lang}/{$file}";
-            $this->assertFileExists($path);
-
-            $translations = require $path;
-            $this->assertIsArray($translations);
-            $this->assertNotEmpty($translations);
-        }
-    }
-}
-```
-
-## 📚 **Documentazione Prevenzione**
-
-### 1. **Template per Nuovi File**
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Modules\Media\Filament\Pages;
-
-use Modules\Xot\Filament\Pages\XotBasePage;
-use Illuminate\Support\Facades\Log;
-
-class NewTestPage extends XotBasePage
-{
-    protected static ?string $navigationIcon = 'heroicon-o-cog';
-
-    protected static string $view = 'media::filament.pages.new-test-page';
-
-    /**
-     * Test method with proper typing.
-     *
-     * @return array<string, mixed>
-     */
-    public function performTest(): array
-    {
-        try {
-            // Test logic here
-            $result = $this->executeTest();
-
-            Log::info('Test completed successfully', [
-                'test' => static::class,
-                'result' => $result
-            ]);
-
-            return $result;
-        } catch (\Exception $e) {
-            Log::error('Test failed', [
-                'test' => static::class,
-                'error' => $e->getMessage()
-            ]);
-
-            return ['error' => $e->getMessage()];
-        }
-    }
-}
-```
-
-### 2. **Template Traduzioni**
-```php
-<?php
-
-declare(strict_types=1);
-
-return [
-    'actions' => [
-        'testAction' => [
-            'label' => 'Test Action',
-            'tooltip' => 'Perform test action',
-            'success' => 'Test completed successfully',
-            'error' => 'Test failed',
-        ],
-    ],
-    'fields' => [
-        'testField' => [
-            'label' => 'Test Field',
-            'placeholder' => 'Enter test value',
-            'help' => 'This field is used for testing',
-        ],
-    ],
-    'notifications' => [
-        'success' => [
-            'title' => 'Success',
-            'body' => 'Operation completed successfully',
-        ],
-        'error' => [
-            'title' => 'Error',
-            'body' => 'Operation failed',
-        ],
-    ],
-];
-```
-
-## 🚨 **Controlli Automatici**
-
-### 1. **Pre-commit Hook**
-```bash
-#!/bin/bash
-# .git/hooks/pre-commit
-
-# Controllo PHPStan
-./vendor/bin/phpstan analyse Modules/Media --level=9 --no-progress
-
-# Controllo traduzioni
-php artisan translation:check --module=Media
-
-# Controllo import diretti
-grep -r "use Modules\\" Modules/Media/app/ --include="*.php" | grep -v "use Modules\\Media" && exit 1
-```
-
-### 2. **CI/CD Pipeline**
-```yaml
-# .github/workflows/media-checks.yml
-name: Media Module Checks
-
-on: [push, pull_request]
-
-jobs:
-  media-checks:
-    runs-on: ubuntu-latest
-
-    steps:
-    - uses: actions/checkout@v3
-
-    - name: Setup PHP
-      uses: shivammathur/setup-php@v2
-      with:
-        php-version: '8.2'
-
-    - name: Install dependencies
-      run: composer install
-
-    - name: PHPStan check
-      run: ./vendor/bin/phpstan analyse Modules/Media --level=9
-
-    - name: Translation check
-      run: php artisan translation:check --module=Media
-
-    - name: Architecture check
-      run: |
-        if grep -r "use Modules\\" Modules/Media/app/ --include="*.php" | grep -v "use Modules\\Media"; then
-          echo "Direct module imports detected!"
-          exit 1
-        fi
-```
-
-## 📊 **Metriche Prevenzione**
-
-### 1. **Indicatori di Qualità**
-- **Architettura**: 0 import diretti tra moduli
-- **Tipizzazione**: 100% PHPStan Level 9 compliance
-- **Traduzioni**: 100% file traduzione completi
-- **Errori**: 0 errori runtime critici
-- **Performance**: < 2s per operazioni test
-
-### 2. **Monitoraggio Continuo**
-- **Daily Checks**: Controlli automatici giornalieri
-- **Weekly Reviews**: Revisioni settimanali codice
-- **Monthly Audits**: Audit mensili architettura
-- **Quarterly Updates**: Aggiornamenti trimestrali
-
-## 🔗 **Collegamenti**
-
-- [Correzioni S3Test.php](raccolta-verifiche.md#s3test-corrections-5dd2aa71cc)
-- [PHPStan Fixes](raccolta-verifiche.md#phpstan-level10-fixes-9ce6efe9a4)
-- [Translation Standards](raccolta-funzionalita-parte-b.md#translations-103e91a802)
-- [Architecture Guidelines](../../architecture.md)
-
----
-
-**🔄 Ultimo aggiornamento**: 27 Gennaio 2025
-**📦 Versione**: 3.1.0
-**🎯 Obiettivo**: Prevenzione completa problemi futuri
-**✅ Status**: Linee guida implementate e testate
+Testo uguale o quasi a [Linee Guida Prevenzione Problemi - Modulo Media](#prevention-guidelines-49a7e1b046). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-conoscenza.md`.
 
 
 <a id="prevention-guidelines-49a7e1b046"></a>
@@ -3301,25 +2646,6 @@ jobs:
 
 Fonte `prevention_guidelines.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Linee Guida Prevenzione Problemi - Modulo Media"
-module: "Media"
-type: how-to
-tags: [prevention, guidelines]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "prevention guidelines"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
 # Linee Guida Prevenzione Problemi - Modulo Media
 
 ## 🚨 Problemi Critici Risolti in S3Test.php
@@ -3695,8 +3021,8 @@ jobs:
 
 - [Correzioni S3Test.php](raccolta-verifiche.md#s3test-corrections-5dd2aa71cc)
 - [PHPStan Fixes](raccolta-verifiche.md#phpstan-level10-fixes-9ce6efe9a4)
-- [Translation Standards](raccolta-funzionalita-parte-b.md#translations-103e91a802)
-- [Architecture Guidelines](../../ARCHITECTURE.md)
+- [Translation Standards](raccolta-funzionalita.md#translations-103e91a802)
+- [Architecture Guidelines](../argomenti/architettura.md#architecture-b82bfe7e81)
 
 ---
 
@@ -3708,9 +3034,9 @@ jobs:
 
 <a id="00-index-eac342271c"></a>
 
-## Indice Documentazione Modulo Media (superseded)
+## 📚 **Indice Documentazione Modulo Media**
 
-Fonte `wiki/00-index.md`
+Fonte `wiki/00-index.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -3738,18 +3064,18 @@ superseded_by: ../README.md
 
 ## 🎯 **Lettura Essenziale**
 1. [README.md](../README.md) - Panoramica completa, Upload e Processing.
-2. [roadmap.md](raccolta-storie-e-requisiti-parte-a.md#roadmap-51abe96bc4) - Obiettivi di trasformazione e AI 2026.
+2. [roadmap.md](raccolta-storie-e-requisiti.md#roadmap-51abe96bc4) - Obiettivi di trasformazione e AI 2026.
 3. [philosophy.md](raccolta-conoscenza.md#philosophy-7b0270b522) - "Il file come entità": la nostra visione del media.
 
 ## 🎞️ **Video & Image Processing**
-- 🎥 **[FFmpeg Integration](raccolta-funzionalita-parte-a.md#ffmpeg-integration-89b365a883)** - Guida alla gestione video e codec.
+- 🎥 **[FFmpeg Integration](raccolta-funzionalita.md#ffmpeg-integration-89b365a883)** - Guida alla gestione video e codec.
 - 🖼️ **[Image Optimization](raccolta-architettura.md#file-management-architecture-250fc52b31)** - Architettura di trasformazione immagini.
 - 🔄 **[Auto Conversions](raccolta-funzionalita.md#conversione-media-7d6aa0b79a)** - Logic per preview e watermark.
 
 ## ☁️ **Cloud & Storage**
 - ☁️ **[S3 Integration](raccolta-verifiche.md#s3test-corrections-8d42c8c50b)** - Guida alla configurazione AWS S3/Minio.
-- 📁 **[File Management](raccolta-funzionalita-parte-b.md#file-management-0d0dceda50)** - Organizzazione directory e disk strategy.
-- 📄 **[Responsive Images](raccolta-funzionalita-parte-b.md#webm-fb8ae4fe9f)** - Gestione formati moderni (WebP, AVIF).
+- 📁 **[File Management](raccolta-funzionalita.md#file-management-0d0dceda50)** - Organizzazione directory e disk strategy.
+- 📄 **[Responsive Images](raccolta-funzionalita.md#webm-fb8ae4fe9f)** - Gestione formati moderni (WebP, AVIF).
 
 ## 🎨 **Filament & UI**
 - 🖼️ **Media Library (`filament.md` non presente)** - La libreria media in Filament.
@@ -3758,7 +3084,7 @@ superseded_by: ../README.md
 ## 🧪 **Qualità e Sviluppo**
 - ✅ **[PHPStan Level 10](raccolta-verifiche.md#phpstan-level10-fixes-9ce6efe9a4)** - Report di conformità totale.
 - 🔬 **[Testing Guidelines](raccolta-verifiche.md#testing-c7f6993de0)** - Strategie per testare upload e stream.
-- 🧹 **[PHPMD Analysis](raccolta-funzionalita-parte-a.md#cyclomatic-complexity-report-021c74e22e)** - Pulizia degli algoritmi di conversione.
+- 🧹 **[PHPMD Analysis](raccolta-funzionalita.md#cyclomatic-complexity-report-021c74e22e)** - Pulizia degli algoritmi di conversione.
 
 ## 📦 **Pacchetti Composer**
 - Riferimento completo (`composer-packages-reference.md` non presente) | Inventario 312 pacchetti (`composer-packages-full-inventory.md` non presente)
@@ -3775,7 +3101,7 @@ superseded_by: ../README.md
 
 ## Dependency Intelligence
 
-- [Dependency intelligence](raccolta-funzionalita-parte-a.md#dependency-intelligence-535a24e29f)
+- [Dependency intelligence](raccolta-funzionalita.md#dependency-intelligence-535a24e29f)
 
 ---
 
@@ -3817,24 +3143,7 @@ superseded_by: ../README.md
 
 ## Rimando a schema.md
 
-Fonte `wiki/SCHEMA.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "SCHEMA"
-issues: []
-discussions: []
-title: "Rimando a schema.md"
-description: "Documento unificato: il contenuto canonico vive in schema.md."
-status: merged
-tags: [merge, duplicato, case-only]
-~~~
-
-</details>
+Fonte `wiki/SCHEMA.md` · stato merged
 
 # Wiki Schema - Media
 
@@ -3867,7 +3176,7 @@ docs/
 
 ## __stream
 
-Fonte `wiki/_integration/--stream.md`
+Fonte `wiki/_integration/--stream.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -3886,46 +3195,16 @@ superseded_by: ../../_integration/--stream.md
 
 </details>
 
-# __stream
+Testo uguale o quasi a [Topic stream](../argomenti/documentazione-e-agenti.md#stream-3720e75819), [Media Module - File Management Architecture](raccolta-architettura.md#file-management-architecture-250fc52b31). Originale: `git cat-file -p a31f3b57209f31753ee153f6bebdd38e3eb656b4`.
 
-See canonical documentation: ../../../../Themes/docs/shared-components/.gitkeep-Modules
+Righe presenti solo qui:
+
+
+**__stream**
+
 title: "__stream"
-module: "Media"
-type: concept
 tags: [, stream]
-created: 2026-07-14
-updated: 2026-07-14
 qmd: " stream"
-related:
-  - "./webm.md"
----
-# __stream
-
-<!-- Contenuto migrato da _docs/__stream.txt -->
-
-https://laravel-news.com/temporary-directory
-
-
------------------------------------------------
-
-use Illuminate\Support\Facades\Http;
-use Spatie\TemporaryDirectory\TemporaryDirectory;
-
-// Normalize the video and get the filename
-$videoUrl = str($videoUrl)->replace(' ', '%20');
-$tmpFile = $videoUrl->afterLast('/');
-
-// Create a temporary directory and download a file to that path
-$tmpDir = TemporaryDirectory::make();
-$tmpPath = $tmpDir->path($tmpFile);
-Http::sink($tmpPath)->throw()->get($videoUrl->toString());
-
-// Process the file
-
-// Cleanup the temporary file
-$tmpFile->delete();
-
-----------------------------------------------------------------------------
 
 
 <a id="competitors-45f7f29c7b"></a>
@@ -3975,23 +3254,7 @@ https://github.com/outer-web/filament-image-library
 
 ## stream
 
-Fonte `wiki/_integration/__stream.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-module: theme
-topic: __stream
-canonical: ../../../../Themes/docs/shared-components/.gitkeep-Modules
-title: "  stream"
-type: note
-status: stub
-updated: 2026-10-08
-tags: [docs, media, wiki]
-qmd: "  stream media"
-~~~
-
-</details>
+Fonte `wiki/_integration/__stream.md` · stato stub
 
 See canonical documentation: ../../../../Themes/docs/shared-components/.gitkeep-Modules
 
@@ -4000,23 +3263,7 @@ See canonical documentation: ../../../../Themes/docs/shared-components/.gitkeep-
 
 ## competitors
 
-Fonte `wiki/_integration/_competitors.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-module: theme
-topic: _competitors
-canonical: ../../../../Themes/docs/shared-components/.gitkeep-Modules
-title: " competitors"
-type: note
-status: stub
-updated: 2026-10-08
-tags: [docs, media, wiki]
-qmd: " competitors media"
-~~~
-
-</details>
+Fonte `wiki/_integration/_competitors.md` · stato stub
 
 See canonical documentation: ../../../../Themes/docs/shared-components/.gitkeep-Modules
 
@@ -4087,7 +3334,7 @@ https://github.com/outer-web/filament-image-library
 
 ## convert
 
-Fonte `wiki/_integration/convert.md`
+Fonte `wiki/_integration/convert.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -4204,7 +3451,7 @@ https://github.com/nWidart/laravel-videoable/blob/master/resources/views/sources
 
 ## __stream
 
-Fonte `wiki/_integration/stream.md`
+Fonte `wiki/_integration/stream.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -4224,39 +3471,14 @@ superseded_by: ../../_integration/stream.md
 
 </details>
 
-# __stream
-
-<!-- Contenuto migrato da _docs/__stream.txt -->
-
-https://laravel-news.com/temporary-directory
-
------------------------------------------------
-
-use Illuminate\Support\Facades\Http;
-use Spatie\TemporaryDirectory\TemporaryDirectory;
-
-// Normalize the video and get the filename
-$videoUrl = str($videoUrl)->replace(' ', '%20');
-$tmpFile = $videoUrl->afterLast('/');
-
-// Create a temporary directory and download a file to that path
-$tmpDir = TemporaryDirectory::make();
-$tmpPath = $tmpDir->path($tmpFile);
-Http::sink($tmpPath)->throw()->get($videoUrl->toString());
-
-// Process the file
-
-// Cleanup the temporary file
-$tmpFile->delete();
-
-----------------------------------------------------------------------------
+Testo uguale o quasi a [Topic stream](../argomenti/documentazione-e-agenti.md#stream-3720e75819). Originale: `git cat-file -p abfce532bdc70eb2869aa24c9a66b3ffddf47ccf`.
 
 
 <a id="webm-c22ea36f01"></a>
 
 ## webm
 
-Fonte `wiki/_integration/webm.md`
+Fonte `wiki/_integration/webm.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -4269,57 +3491,14 @@ created: 2026-07-14
 updated: 2026-07-14
 qmd: "webm"
 related:
-  - "../../migrazione-filament.md"
+  - "./migrazione-filament.md"
 status: superseded
 superseded_by: ../../_integration/webm.md
 ~~~
 
 </details>
 
-# webm
-
-<!-- Contenuto migrato da _docs/webm.txt -->
-
-https://pixelpoint.io/blog/web-optimized-video-ffmpeg/
-
-ffmpeg -i in.mp4 -c:v libvpx-vp9 -threads 4 out.mp4
-
-ffmpeg -i input.mp4 -c:v libvpx-vp9 -preset ultrafast -b:v 1M -c:a libvorbis output.webm
-ffmpeg -i input.mp4 -c:v libvpx-vp9 -preset ultrafast -b:v 1M -c:a libvorbis -threads 4 -speed 4 output.webm
-
--i input.mp4: Specifica il file di input.
--c:v libvpx-vp9: Utilizza il codec video VP9 per WebM.
--preset ultrafast: Imposta il preset di velocità su ultrafast.
--b:v 1M: Imposta il bitrate video a 1 Mbps (puoi modificarlo in base alle tue esigenze).
--c:a libvorbis: Utilizza il codec audio Vorbis
--threads 4: utilizza 4 thread per l'elaborazione, aumentando la velocità di conversione sfruttando il multi-threading.
--speed 4: imposta la velocità del codec VP9 a 4, che è un valore elevato per massimizzare la velocità di codifica.
-
--------------------------------------------
-
-ffmpeg -h encoder=hevc_nvenc
-
-/usr/bin/ffmpeg -y -i input.mp4 -f webm
-    -preset ultrafast
-    -threads 12
-    -vcodec libvpx-vp9
-    -acodec libvorbis
-    -b:v 1000k
-    -refs 6
-    -coder 1
-    -sc_threshold 40
-    -flags +loop
-    -me_range 16
-    -subq 7
-    -i_qfactor 0.71
-    -qcomp 0.6
-    -qdiff 4
-    -trellis 1
-    -b:a 128k
-    output.webm
-
-----------------------------------
-ffmpeg -h encoder=hevc_nvenc
+Testo uguale o quasi a [webm](raccolta-funzionalita.md#webm-799765b2be). Originale: `git cat-file -p ed0d4cf3ec569a2c349ed8b9419c0c0e4dfaacaa`.
 
 
 <a id="youtube-8bf52f6d18"></a>
@@ -4376,7 +3555,7 @@ updated: {{date}}
 tags: [tag1, tag2]
 related: []
 status: superseded
-superseded_by: ../../llm-wiki/_templates/concept.md
+superseded_by: ../llm-wiki/_templates/concept.md
 ~~~
 
 </details>
@@ -4432,7 +3611,7 @@ updated: {{date}}
 tags: [person, organization, module]
 related: []
 status: superseded
-superseded_by: ../../llm-wiki/_templates/entity.md
+superseded_by: ../llm-wiki/_templates/entity.md
 ~~~
 
 </details>
@@ -4470,7 +3649,7 @@ _How this entity relates to the project, what role it plays._
 
 ## Source Title
 
-Fonte `wiki/_templates/source.md`
+Fonte `wiki/_templates/source.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -4487,125 +3666,33 @@ updated: {{date}}
 tags: [article, paper, documentation]
 related: []
 status: superseded
-superseded_by: ../../llm-wiki/_templates/source.md
+superseded_by: ../llm-wiki/_templates/source.md
 ~~~
 
 </details>
 
-# {{title}}
-
-## Source
-
-- **URL**: _[original URL if applicable]_
-- **Author**: _Author name_
-- **Date**: _Publication date_
-- **Type**: _Article | Paper | Documentation | Book Chapter_
-
-## Summary
-
-_2-3 sentence summary of what this source covers._
-
-## Key Takeaways
-
-1. **Takeaway 1**: Brief explanation
-2. **Takeaway 2**: Brief explanation
-3. **Takeaway 3**: Brief explanation
-
-## Key Concepts Extracted
-
-- [[concept-1]] - Concept created/updated from this source
-- [[concept-2]] - Concept created/updated from this source
-
-## Relevant Quotes
-
-> "Important quote from source" (Section/Paragraph)
-
-## Notes
-
-_Any additional notes, context, or observations._
-
-## Action Items
-
-- [ ] Create concept page for: _concept name_
-- [ ] Cross-reference with: _existing page_
-- [ ] Verify claim: _specific claim that needs verification_
+Testo uguale o quasi a [Source Title](#source-4d9fbb52d8). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-conoscenza.md`.
 
 
 <a id="ai-methodologies-12cad6adbb"></a>
 
 ## AI Methodologies Handbook
 
-Fonte `wiki/ai-methodologies.md`
+Fonte `wiki/ai-methodologies.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "AI Methodologies Handbook"
-module: "Media"
-type: concept
-tags: [ai, methodologies]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "ai methodologies"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# AI Methodologies Handbook
-
-This file is a DRY local index for AI workflows in this module or theme.
-
-## Canonical Sources
-
-- [OpenViking Integration Guide](../../../../../../docs/openviking-integration.md)
-- [AI Methodologies Integration](../../../../docs/project/ai-methodologies-integration.md)
-- [Root Docs Index](../../../../../../docs/index.md)
-
-## Local Workflow
-
-1. Read the local docs index before changing anything in this module or theme.
-2. Update the relevant local docs file.
-3. Update the local docs index (`README.md`, `index.md`, or `00-index.md`).
-4. Only then index the docs folder with OpenViking.
-5. Use BMAD for requirements, GSD for execution, and Ralph Loop for longer autonomous iterations.
-
-## OpenViking Rule
-
-Do not duplicate installation or runtime setup here. Keep operational details only in the canonical guide and use this file as a local routing document.
+Testo uguale o quasi a [AI Methodologies Handbook](raccolta-funzionalita.md#ai-methodologies-10cbe47840). Originale: `git cat-file -p a98f711986f7e8c3e95115998967422cae942b21`.
 
 
 <a id="analysis-60f2254562"></a>
 
 ## Media Module Analysis
 
-Fonte `wiki/analysis.md`
+Fonte `wiki/analysis.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Media Module Analysis"
-module: "Media"
-type: concept
-tags: [analysis]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "analysis"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Media Module Analysis
-
-## Overview
+#### Overview
 The Media module provides specialized functionality within the Laravel application.
 
-## Directory Structure
+#### Directory Structure
 ```
 Modules/Media/
 ├── app/
@@ -4618,66 +3705,77 @@ Modules/Media/
 └── routes/
 ```
 
-## Key Components
+#### Key Components
 
-### Models
+##### Models
 - Must extend BaseModel from the module's namespace
 - Follow Laravel Model Array Properties Rules
 - PHPStan Level 7 compliance required
 
-### Features
+##### Features
 1. Core Media Management
 2. Integration with Related Modules
 3. Data Processing and Validation
 
-## Dependencies
+#### Dependencies
 - Laravel Framework
 - Xot Module: Core functionality
 - User Module: Authentication and authorization
 
-## Integration Points
+#### Integration Points
 - Xot Module: Base functionality and core services
 - User Module: User management and permissions
 - Activity Module: Action logging
 - Media Module: File handling (if applicable)
 
-## Security Considerations
+#### Security Considerations
 - Access control via policies
 - Input validation and sanitization
 - CSRF protection
 - XSS prevention
 - SQL injection prevention
 
-## Performance Considerations
+#### Performance Considerations
 - Database query optimization
 - Eager loading relationships
 - Caching implementation
 - Resource optimization
 
-## Testing Strategy
+#### Testing Strategy
 - Unit tests for models and services
 - Feature tests for controllers
 - Integration tests with dependent modules
 - Security testing
 - Performance testing
-### Versione HEAD
+##### Versione HEAD
 
-## Collegamenti tra versioni di analysis.md
+#### Collegamenti tra versioni di analysis.md
+* [analysis.md](../../../../notify/docs/analysis.md)
+* [analysis.md](../../../../notify/docs/phpstan/analysis.md)
+* [analysis.md](../../../../xot/docs/analysis.md)
+* [analysis.md](../../../../xot/docs/phpstan/analysis.md)
+* [analysis.md](../../../../user/docs/analysis.md)
+* [analysis.md](../../../../user/docs/phpstan/analysis.md)
+* [analysis.md](../../../../ui/docs/analysis.md)
+* [analysis.md](../../../../ui/docs/phpstan/analysis.md)
+* [analysis.md](../../../../job/docs/analysis.md)
+* [analysis.md](../../../../job/docs/phpstan/analysis.md)
+* [analysis.md](../../../../media/docs/analysis.md)
 * [analysis.md](../../../../Notify/docs/wiki/reference/raccolta-funzionalita.md#analysis-431b190096)
-* [analysis.md](../../../notify/docs/phpstan/analysis.md)
-* [analysis.md](../../../xot/docs/analysis.md)
-* [analysis.md](../../../xot/docs/phpstan/analysis.md)
+* [analysis.md](../../../../notify/docs/phpstan/analysis.md)
+* [analysis.md](../../../../xot/docs/analysis.md)
+* [analysis.md](../../../../xot/docs/phpstan/analysis.md)
 * [analysis.md](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#analysis-431b190096)
-* [analysis.md](../../../user/docs/phpstan/analysis.md)
-* [analysis.md](../../../ui/docs/analysis.md)
-* [analysis.md](../../../ui/docs/phpstan/analysis.md)
+* [analysis.md](../../../../user/docs/phpstan/analysis.md)
+* [analysis.md](../../../../ui/docs/analysis.md)
+* [analysis.md](../../../../ui/docs/phpstan/analysis.md)
 * [analysis.md](../../../../Job/docs/wiki/reference/raccolta-funzionalita.md#analysis-431b190096)
-* [analysis.md](../../../job/docs/phpstan/analysis.md)
+* [analysis.md](../../../../job/docs/phpstan/analysis.md)
 * [analysis.md](raccolta-funzionalita.md#analysis-431b190096)
-* [analysis.md](../../../media/docs/phpstan/analysis.md)
-* [analysis.md](../../../../themes/one/docs/analysis.md)
+* [analysis.md](../../../../media/docs/phpstan/analysis.md)
+* [analysis.md](../../../../../themes/one/docs/analysis.md)
 
-### Versione Incoming
+##### Versione Incoming
 
 ---
 
@@ -4696,6 +3794,8 @@ type: alias
 status: superseded
 canonical: "bmad/api-integration.md"
 qmd: "api-integration alias superseded"
+related:
+  - "./webm.md"
 ~~~
 
 </details>
@@ -4713,23 +3813,6 @@ Canonico: `laravel/Modules/Media/docs/bmad/api-integration.md`. Qui non ci sono 
 
 Fonte `wiki/aws.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Aws"
-module: "Media"
-type: concept
-tags: [aws]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "aws"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
 https://github.com/kefabean/lambda-transcoder/blob/master/transcoder/transcode.js
 
 
@@ -4738,19 +3821,6 @@ https://github.com/kefabean/lambda-transcoder/blob/master/transcoder/transcode.j
 ## bad practices
 
 Fonte `wiki/bad-practices.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "bad practices"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, media, wiki]
-qmd: "bad practices media"
-~~~
-
-</details>
 
 ```
 
@@ -4761,7 +3831,7 @@ qmd: "bad practices media"
 
 ## Bad Practices – Media Module
 
-Fonte `wiki/bad_practices.md`
+Fonte `wiki/bad_practices.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -4817,7 +3887,7 @@ Regole:
 
 ## Boost Skill Fix Summary - Media Module
 
-Fonte `wiki/boost_skill_fix_summary.md`
+Fonte `wiki/boost_skill_fix_summary.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -4837,59 +3907,7 @@ superseded_by: boost-skill-fix-summary.md
 
 </details>
 
-# Boost Skill Fix Summary - Media Module
-
-**Date**: 2026-03-02
-**Module**: Media (Media File Management)
-
-## Issue Overview
-
-The Media module was unable to function due to missing Laravel framework dependencies.
-
-## Root Cause
-
-Missing Laravel framework dependencies prevented media file operations.
-
-## Impact on Media Module
-
-The Media module couldn't:
-- Upload files
-- Generate thumbnails
-- Serve media
-- Manage media collections
-- Integrate with other modules
-
-## Solution Applied
-
-See `/docs/BOOST_SKILL_SOLUTION_PLAN.md` for complete solution details.
-
-## Dependencies Restored
-
-Critical dependencies for Media module:
-- `laravel/framework: ^12.0` - Core Laravel
-- Filesystem services
-- Storage services
-
-## Media Module Status
-
-✅ **Restored functionality**:
-- File uploads
-- Thumbnail generation
-- Media serving
-- Collection management
-- Module integration
-
-## Related Documentation
-
-- `/docs/BOOST_SKILL_INSTALLATION_ERROR.md` - Issue analysis
-- `/docs/BOOST_SKILL_SOLUTION_PLAN.md` - Solution plan
-
-## Lessons Learned
-
-1. **Media operations require Laravel services**
-   - Filesystem needs framework
-   - Storage needs config
-   - Cannot operate in isolation
+Testo uguale o quasi a [Boost Skill Fix Summary - Media Module](../argomenti/prodotto-e-roadmap.md#boost-skill-fix-summary-variante-del-modulo-d7a04c4f62). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-conoscenza.md`.
 
 
 <a id="bottlenecks-detailed-analisi-dettagliata-colli-bottiglia-e8b0ef5fd7"></a>
@@ -4921,7 +3939,7 @@ Canonico: `laravel/Modules/Media/docs/bmad/bottlenecks-detailed-analisi-dettagli
 
 ## Analisi Dettagliata dei Colli di Bottiglia - Modulo Media
 
-Fonte `wiki/bottlenecks-detailed.md`
+Fonte `wiki/bottlenecks-detailed.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -4946,42 +3964,23 @@ Canonico: `laravel/Modules/Media/docs/bmad/bottlenecks-detailed.md`. Qui non ci 
 
 ## Colli di Bottiglia e Soluzioni - Modulo Media
 
-Fonte `wiki/bottlenecks.md`
+Fonte `wiki/bottlenecks.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Colli di Bottiglia e Soluzioni - Modulo Media"
-module: "Media"
-type: concept
-tags: [bottlenecks]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "bottlenecks"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Colli di Bottiglia e Soluzioni - Modulo Media
-
-## Panoramica
+#### Panoramica
 Questo documento identifica i principali colli di bottiglia nel modulo Media e fornisce soluzioni dettagliate passo per passo per risolverli.
 
-## 1. Elaborazione Sincrona delle Immagini
+#### 1. Elaborazione Sincrona delle Immagini
 
-### Problema
+##### Problema
 Il modulo Media elabora le immagini in modo sincrono durante l'upload, causando tempi di attesa lunghi per gli utenti e possibili timeout per immagini di grandi dimensioni.
 
-### Impatto
+##### Impatto
 - Tempi di attesa elevati durante l'upload di immagini
 - Timeout per immagini di grandi dimensioni
 - Utilizzo eccessivo di CPU durante l'elaborazione
 - Esperienze utente degradate durante upload multipli
 
-### Soluzione Passo-Passo
+##### Soluzione Passo-Passo
 
 1. **Implementare Elaborazione Asincrona con Code**
 
@@ -5298,17 +4297,17 @@ export default {
 </script>
 ```
 
-## 2. Storage Inefficiente
+#### 2. Storage Inefficiente
 
-### Problema
+##### Problema
 Il modulo Media memorizza tutti i file in un'unica directory, causando problemi di performance con l'aumentare del numero di file.
 
-### Impatto
+##### Impatto
 - Rallentamento delle operazioni di filesystem con molti file
 - Difficoltà nella gestione e backup dei file
 - Problemi di scalabilità con l'aumentare dei media
 
-### Soluzione Passo-Passo
+##### Soluzione Passo-Passo
 
 1. **Implementare una Struttura di Directory Gerarchica**
 
@@ -5546,17 +4545,17 @@ class ReorganizeMediaFiles extends Command
 }
 ```
 
-## 3. Caricamento Inefficiente di Gallerie di Immagini
+#### 3. Caricamento Inefficiente di Gallerie di Immagini
 
-### Problema
+##### Problema
 Il modulo Media carica tutte le immagini di una galleria contemporaneamente, causando tempi di caricamento lunghi per gallerie con molte immagini.
 
-### Impatto
+##### Impatto
 - Tempi di caricamento pagina elevati per gallerie con molte immagini
 - Utilizzo eccessivo di banda
 - Esperienze utente degradate su dispositivi mobili
 
-### Soluzione Passo-Passo
+##### Soluzione Passo-Passo
 
 1. **Implementare Caricamento Lazy per Gallerie**
 
@@ -5776,50 +4775,50 @@ class Gallery extends Model
 }
 ```
 
-## Conclusione
+#### Conclusione
 
 Implementando queste soluzioni, il modulo Media potrà superare i principali colli di bottiglia e migliorare significativamente le performance dell'applicazione. È consigliabile implementare le soluzioni in modo incrementale, misurando l'impatto di ciascuna modifica per garantire miglioramenti effettivi.
 
-## Collegamenti
-- [Roadmap Principale](./roadmap.md)
-- [Sintesi Colli di Bottiglia](../../../docs/performance_bottlenecks.md)
-- [Best Practices](../xot/docs/best-practices.md)
-- [Struttura Moduli](../xot/docs/module_structure.md)
+#### Collegamenti
+- [Roadmap Principale](../roadmap.md)
+- [Sintesi Colli di Bottiglia](../../../../docs/performance_bottlenecks.md)
+- [Best Practices](../../xot/docs/best-practices.md)
+- [Struttura Moduli](../../xot/docs/module_structure.md)
 
-## Collegamenti tra versioni di BOTTLENECKS.md
-* [BOTTLENECKS.md](../../../xot/docs/bottlenecks.md)
+#### Collegamenti tra versioni di BOTTLENECKS.md
+* [BOTTLENECKS.md](../../../../xot/docs/bottlenecks.md)
 * [BOTTLENECKS.md](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#bottlenecks-162feaeb51)
 * [BOTTLENECKS.md](raccolta-funzionalita.md#bottlenecks-162feaeb51)
-* [BOTTLENECKS.md](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-a.md#bottlenecks-162feaeb51)
+* [BOTTLENECKS.md](../../../../Cms/docs/wiki/reference/raccolta-funzionalita.md#bottlenecks-162feaeb51)
 
-## Collegamenti tra versioni di bottlenecks.md
-* [bottlenecks.md](../../../../bashscripts/docs/bottlenecks.md)
-* [bottlenecks.md](../../chart/docs/bottlenecks.md)
-* [bottlenecks.md](../../chart/docs/performance/bottlenecks.md)
-* [bottlenecks.md](../../../../Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-a.md#bottlenecks-162feaeb51)
-* [bottlenecks.md](../../../Gdpr/docs/performance/bottlenecks.md)
-* [bottlenecks.md](../../xot/docs/bottlenecks.md)
-* [bottlenecks.md](../../xot/docs/performance/bottlenecks.md)
-* [bottlenecks.md](../../xot/docs/roadmap/bottlenecks.md)
-* [bottlenecks.md](../../dental/docs/bottlenecks.md)
-* [bottlenecks.md](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#bottlenecks-162feaeb51)
-* [bottlenecks.md](../../../../User/docs/wiki/reference/raccolta-storie-e-requisiti.md#bottlenecks-0674073caf)
-* [bottlenecks.md](../../ui/docs/bottlenecks.md)
-* [bottlenecks.md](../../ui/docs/roadmap/bottlenecks.md)
-* [bottlenecks.md](../../../../Lang/docs/wiki/reference/raccolta-funzionalita.md#bottlenecks-162feaeb51)
-* [bottlenecks.md](../../../../Lang/docs/wiki/reference/raccolta-interfaccia.md#bottlenecks-47e430327f)
-* [bottlenecks.md](../../../../Job/docs/wiki/reference/raccolta-interfaccia.md#bottlenecks-47e430327f)
-* [bottlenecks.md](raccolta-interfaccia.md#bottlenecks-47e430327f)
-* [bottlenecks.md](../../../../Activity/docs/wiki/reference/raccolta-funzionalita.md#bottlenecks-162feaeb51)
-* [bottlenecks.md](../../patient/docs/roadmap/bottlenecks.md)
-* [bottlenecks.md](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-a.md#bottlenecks-162feaeb51)
+#### Collegamenti tra versioni di bottlenecks.md
+* [bottlenecks.md](../../../../../bashscripts/docs/bottlenecks.md)
+* [bottlenecks.md](../../../chart/docs/bottlenecks.md)
+* [bottlenecks.md](../../../chart/docs/performance/bottlenecks.md)
+* [bottlenecks.md](../../../gdpr/docs/bottlenecks.md)
+* [bottlenecks.md](../../../gdpr/docs/performance/bottlenecks.md)
+* [bottlenecks.md](../../../xot/docs/bottlenecks.md)
+* [bottlenecks.md](../../../xot/docs/performance/bottlenecks.md)
+* [bottlenecks.md](../../../xot/docs/roadmap/bottlenecks.md)
+* [bottlenecks.md](../../../dental/docs/bottlenecks.md)
+* [bottlenecks.md](../../../user/docs/bottlenecks.md)
+* [bottlenecks.md](../../../user/docs/roadmap/bottlenecks.md)
+* [bottlenecks.md](../../../ui/docs/bottlenecks.md)
+* [bottlenecks.md](../../../ui/docs/roadmap/bottlenecks.md)
+* [bottlenecks.md](../../../lang/docs/bottlenecks.md)
+* [bottlenecks.md](../../../lang/docs/performance/bottlenecks.md)
+* [bottlenecks.md](../../../job/docs/performance/bottlenecks.md)
+* [bottlenecks.md](../performance/bottlenecks.md)
+* [bottlenecks.md](../../../activity/docs/bottlenecks.md)
+* [bottlenecks.md](../../../patient/docs/roadmap/bottlenecks.md)
+* [bottlenecks.md](../../../cms/docs/bottlenecks.md)
 
 
 <a id="case-sensitivity-rules-d5df4c6967"></a>
 
 ## Case Sensitivity Rules - Media Module
 
-Fonte `wiki/case-sensitivity-rules.md`
+Fonte `wiki/case-sensitivity-rules.md` · stato draft
 
 <details><summary>Metadati della fonte</summary>
 
@@ -5838,15 +4837,13 @@ status: draft
 
 </details>
 
-# Case Sensitivity Rules - Media Module
-
-## Problema / Problem
+#### Problema / Problem
 
 **NON possono esistere file con lo stesso nome che differiscono solo per maiuscole/minuscole nella stessa directory.**
 
-Riferimento completo: [Xot Module Case Sensitivity Rules](../../xot/docs/case-sensitivity-rules.md)
+Riferimento completo: [Xot Module Case Sensitivity Rules](../../../xot/docs/case-sensitivity-rules.md)
 
-## File Rimossi da Media Module
+#### File Rimossi da Media Module
 
 I seguenti file sono stati eliminati perché violavano le regole:
 
@@ -5855,14 +4852,14 @@ I seguenti file sono stati eliminati perché violavano le regole:
 ✓ Kept:    tests/Filament/Resources/MediaConvertResourceTest.php
 ```
 
-## Convenzioni
+#### Convenzioni
 
-### Test Files (Filament Resources)
+##### Test Files (Filament Resources)
 - **Formato**: PascalCase
 - **Esempio**: `MediaConvertResourceTest.php`
 - ❌ **Errato**: `mediaconvertresourcetest.php`
 
-## Update Log
+#### Update Log
 
 - **[DATE]**: Removed `mediaconvertresourcetest.php` duplicate
 
@@ -5872,19 +4869,6 @@ I seguenti file sono stati eliminati perché violavano le regole:
 ## Media Module - commands Index
 
 Fonte `wiki/commands/index.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Media Module - commands Index"
-type: index
-status: draft
-updated: 2026-10-15
-tags: [docs, media, wiki]
-qmd: "media module - commands index media"
-~~~
-
-</details>
 
 # Media Module - commands Index
 
@@ -5909,7 +4893,7 @@ qmd search "Media commands" --limit 5
 
 ## Competitors — risorse esterne
 
-Fonte `wiki/competitors.md`
+Fonte `wiki/competitors.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -5932,50 +4916,32 @@ Canonico: `laravel/Modules/Media/docs/bmad/competitors.md`. Qui non ci sono istr
 
 <a id="composer-root-minimal-nwidart-c5951a656e"></a>
 
-## Composer root minimale — modulo Media
+## Media e composer root minimale
 
-Fonte `wiki/concepts/composer-root-minimal-nwidart.md`
+Fonte `wiki/concepts/composer-root-minimal-nwidart.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Regola
 
-~~~yaml
-title: "Composer root minimale — modulo Media"
-type: concept
-tags: [composer, media, nwidart, merge-plugin]
-created: 2026-06-29
-updated: 2026-06-29
-qmd: "Media composer dependencies root minimal nwidart merge-plugin"
-issues:
-  - "https://github.com/laraxot/base_predict_fila5/issues/214"
-discussions:
-  - "https://github.com/laraxot/base_predict_fila5/discussions/215"
-related:
-  - ../../../Xot/docs/wiki/concepts/composer-root-skeleton-modular.md
-  - ../../../../../../docs/wiki/concepts/composer-root-minimal-nwidart.md
-  - ../../../composer.json
-status: draft
-~~~
+Dipendenze del dominio **Media** in `Modules/Media/composer.json`. Il root `laravel/composer.json` resta skeleton; riferimento progetto legacy con debito noto — canonico per domini applicativi esterni in [composer-root-minimal-nwidart](../../../../../../docs/wiki/concepts/composer-root-minimal-nwidart.md).
 
-</details>
-
-# Media e composer root minimale
-
-## Regola
-
-Dipendenze del dominio **Media** in `Modules/Media/composer.json`. Il root `laravel/composer.json` resta skeleton; riferimento FixCity con debito noto — canonico Predict in [composer-root-minimal-nwidart](../../../../../../docs/wiki/concepts/composer-root-minimal-nwidart.md).
-
-
-
-
-## Merge root — solo moduli
+#### Merge root — solo moduli
 
 `laravel/composer.json` → merge **solo** `Modules/*/composer.json`. **Vietato** `Themes/*/composer.json` (nwidart owner = modulo; tema = vestito Blade/assets).
 
 Perché: [composer-merge-plugin-modules-only](../../../Xot/docs/wiki/concepts/composer-merge-plugin-modules-only.md).
 
-## Riferimento
+#### Riferimento
 
 [Composer root minimale nwidart](../../../../../../docs/wiki/concepts/composer-root-minimal-nwidart.md)
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Media e composer root minimale
+Dipendenze del dominio **Media** in `Modules/Media/composer.json`. Il root `laravel/composer.json` resta skeleton; riferimento FixCity con debito noto — canonico Predict in [composer-root-minimal-nwidart](../../../../../../docs/wiki/concepts/composer-root-minimal-nwidart.md).
+~~~~~~
+
+</details>
 
 
 <a id="context-overflow-prevention-4338d12e44"></a>
@@ -5983,24 +4949,6 @@ Perché: [composer-merge-plugin-modules-only](../../../Xot/docs/wiki/concepts/co
 ## context-overflow-prevention: puntatore
 
 Fonte `wiki/concepts/context-overflow-prevention.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-created: 2026-09-26
-qmd: "context overflow prevention"
-issues: []
-discussions: []
-title: "context-overflow-prevention: puntatore"
-type: reference
-updated: 2026-05-21
-related:
-  - "../../../../Xot/docs/wiki/concepts/context-overflow-prevention.md"
-status: draft
-~~~
-
-</details>
 
 # context overflow prevention
 
@@ -6011,37 +4959,14 @@ Stub **DRY** verso wiki modulo **Xot**. Policy: [docs-deduplication](../../../..
 
 <a id="duplicate-method-bodies-c883e659c6"></a>
 
-## corpi metodo duplicati: Media
+## Corpi metodo duplicati — Media
 
-Fonte `wiki/concepts/duplicate-method-bodies.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "corpi metodo duplicati: Media"
-type: analysis
-module: Media
-tags: [dry, duplication, census, refactoring, media]
-created: 2026-07-22
-updated: 2026-07-22
-qmd: "duplicate method bodies Media identical hash DRY"
-
-related:
-  - ../../../../../../docs/wiki/duplicate-method-bodies-census.md
-  - ./method-name-homonyms.md
-status: draft
-~~~
-
-</details>
-
-# Corpi metodo duplicati: Media
+Fonte `wiki/concepts/duplicate-method-bodies.md` · stato draft
 
 > **27** gruppi con corpo identico coinvolgono Media (su 790 totali progetto).
-> Omonimo con corpo **diverso** = configurazione, e' nel [censimento omonimi](raccolta-conoscenza.md#method-name-homonyms-baee367848); qui solo corpi **identici**.
+> Omonimo con corpo **diverso** = configurazione, e' nel [censimento omonimi](#method-name-homonyms-baee367848); qui solo corpi **identici**.
 
-## Riepilogo (solo Media)
+#### Riepilogo (solo Media)
 
 | Categoria | Gruppi | ~Righe duplicate |
 |-----------|--------|------------------|
@@ -6050,84 +4975,84 @@ status: draft
 | `C_cross_name` | 4 | 65 |
 | `S_trivial_stub` | 5 | 19716 |
 
-## Dettaglio
+#### Dettaglio
 
-### B: Business logic con corpo identico (consolidare: 1 owner)
+##### B — Business logic con corpo identico (consolidare: 1 owner)
 
-#### `processRangeHeader`: 2 classi · 27 righe · ~27 righe duplicate
+###### `processRangeHeader` — 2 classi · 27 righe · ~27 righe duplicate
 
 - `Media` · `StreamVideoAction::processRangeHeader` · `Modules/Media/app/Actions/Stream/StreamVideoAction.php:108`
 - `Media` · `VideoStream::processRangeHeader` · `Modules/Media/app/Services/VideoStream.php:102`
 
-#### `streamContent`: 2 classi · 20 righe · ~20 righe duplicate
+###### `streamContent` — 2 classi · 20 righe · ~20 righe duplicate
 
 - `Media` · `StreamVideoAction::streamContent` · `Modules/Media/app/Actions/Stream/StreamVideoAction.php:140`
 - `Media` · `VideoStream::streamContent` · `Modules/Media/app/Services/VideoStream.php:134`
 
-#### `setHeaders`: 2 classi · 17 righe · ~17 righe duplicate
+###### `setHeaders` — 2 classi · 17 righe · ~17 righe duplicate
 
 - `Media` · `StreamVideoAction::setHeaders` · `Modules/Media/app/Actions/Stream/StreamVideoAction.php:89`
 - `Media` · `VideoStream::setHeaders` · `Modules/Media/app/Services/VideoStream.php:80`
 
-#### `before`: 3 classi · 7 righe · ~14 righe duplicate
+###### `before` — 3 classi · 7 righe · ~14 righe duplicate
 
 - `Media` · `MediaBasePolicy::before` · `Modules/Media/app/Models/Policies/MediaBasePolicy.php:14`
 - `Activity` · `ActivityBasePolicy::before` · `Modules/Activity/app/Models/Policies/ActivityBasePolicy.php:14`
 - `UI` · `UiBasePolicy::before` · `Modules/UI/app/Models/Policies/UiBasePolicy.php:21`
 
-#### `secondsToHms`: 2 classi · 9 righe · ~9 righe duplicate
+###### `secondsToHms` — 2 classi · 9 righe · ~9 righe duplicate
 
 - `Media` · `SubtitleService::secondsToHms` · `Modules/Media/app/Actions/Stream/SubtitleService.php:206`
 - `Media` · `ParseSubtitleXmlAction::secondsToHms` · `Modules/Media/app/Actions/Subtitle/ParseSubtitleXmlAction.php:85`
 - `Media` · `SubtitleService::secondsToHms` · `Modules/Media/app/Services/SubtitleService.php:206`
 
-#### `closeStream`: 2 classi · 7 righe · ~7 righe duplicate
+###### `closeStream` — 2 classi · 7 righe · ~7 righe duplicate
 
 - `Media` · `StreamVideoAction::closeStream` · `Modules/Media/app/Actions/Stream/StreamVideoAction.php:162`
 - `Media` · `VideoStream::closeStream` · `Modules/Media/app/Services/VideoStream.php:159`
 
-#### `getInstance`: 2 classi · 7 righe · ~7 righe duplicate
+###### `getInstance` — 2 classi · 7 righe · ~7 righe duplicate
 
 - `Media` · `SubtitleService::getInstance` · `Modules/Media/app/Actions/Stream/SubtitleService.php:41`
 - `Media` · `SubtitleService::getInstance` · `Modules/Media/app/Services/SubtitleService.php:41`
 - `Notify` · `MailtrapEngine::getInstance` · `Modules/Notify/app/Services/MailEngines/MailtrapEngine.php:33`
 
-#### `getBasePath`: 2 classi · 6 righe · ~6 righe duplicate
+###### `getBasePath` — 2 classi · 6 righe · ~6 righe duplicate
 
 - `Media` · `GenerateTemporaryUploadPathAction::getBasePath` · `Modules/Media/app/Actions/GenerateTemporaryUploadPathAction.php:26`
 - `Media` · `TemporaryUploadPathGenerator::getBasePath` · `Modules/Media/app/Support/TemporaryUploadPathGenerator.php:34`
 
-#### `getContent`: 2 classi · 5 righe · ~5 righe duplicate
+###### `getContent` — 2 classi · 5 righe · ~5 righe duplicate
 
 - `Media` · `ExtractSubtitlePlainTextAction::getContent` · `Modules/Media/app/Actions/Subtitle/ExtractSubtitlePlainTextAction.php:33`
 - `Media` · `ParseSubtitleXmlAction::getContent` · `Modules/Media/app/Actions/Subtitle/ParseSubtitleXmlAction.php:78`
 
-### C: Corpo identico, nomi diversi (copy-paste con rename)
+##### C — Corpo identico, nomi diversi (copy-paste con rename)
 
-#### `execute` / `srtToVtt`: 2 classi · 27 righe · ~27 righe duplicate
+###### `execute` / `srtToVtt` — 2 classi · 27 righe · ~27 righe duplicate
 
 - `Media` · `SubtitleService::srtToVtt` · `Modules/Media/app/Actions/Stream/SubtitleService.php:177`
 - `Media` · `ConvertSrtToVttAction::execute` · `Modules/Media/app/Actions/Subtitle/ConvertSrtToVttAction.php:18`
 - `Media` · `SubtitleService::srtToVtt` · `Modules/Media/app/Services/SubtitleService.php:177`
 
-#### `buildConfigDebugData` / `execute`: 2 classi · 18 righe · ~18 righe duplicate
+###### `buildConfigDebugData` / `execute` — 2 classi · 18 righe · ~18 righe duplicate
 
 - `Media` · `BuildConfigDebugDataAction::execute` · `Modules/Media/app/Actions/Diagnostic/S3/BuildConfigDebugDataAction.php:16`
 - `Media` · `S3Test::buildConfigDebugData` · `Modules/Media/app/Filament/Clusters/Test/Pages/S3Test.php:266`
 
-#### `execute` / `from`: 2 classi · 11 righe · ~11 righe duplicate
+###### `execute` / `from` — 2 classi · 11 righe · ~11 righe duplicate
 
-- `Media` · `ResolveMediaExporterAction::execute` · `Modules/Media/app/Actions/Ffmpeg/ResolveMediaExporterAction.php:15`
+- `Media` · `GetMediaExporterAction::execute` · `Modules/Media/app/Actions/Ffmpeg/GetMediaExporterAction.php:15`
 - `Media` · `MediaExporterResolver::from` · `Modules/Media/app/Support/Ffmpeg/MediaExporterResolver.php:19`
 
-#### `execute` / `getAwsConfig`: 2 classi · 9 righe · ~9 righe duplicate
+###### `execute` / `getAwsConfig` — 2 classi · 9 righe · ~9 righe duplicate
 
 - `Media` · `GetAwsConfigSnapshotAction::execute` · `Modules/Media/app/Actions/Diagnostic/Aws/GetAwsConfigSnapshotAction.php:18`
 - `Media` · `AwsTest::getAwsConfig` · `Modules/Media/app/Filament/Clusters/Test/Pages/AwsTest.php:248`
 
-### A: Hook framework con corpo identico (override ridondante / candidato default XotBase)
+##### A — Hook framework con corpo identico (override ridondante / candidato default XotBase)
 
-#### `getHeaderActions`: 50 classi · 5 righe · ~245 righe duplicate
+###### `getHeaderActions` — 50 classi · 5 righe · ~245 righe duplicate
 
 - `Media` · `EditMedia::getHeaderActions` · `Modules/Media/app/Filament/Resources/MediaResource/Pages/EditMedia.php:18`
 - `Media` · `ViewMedia::getHeaderActions` · `Modules/Media/app/Filament/Resources/MediaResource/Pages/ViewMedia.php:88`
@@ -6137,7 +5062,7 @@ status: draft
 - `Incentivi` · `EditDefaultActivity::getHeaderActions` · `Modules/Incentivi/app/Filament/Resources/DefaultActivityResource/Pages/EditDefaultActivity.php:15`
 - … +46 occorrenze
 
-#### `getTableColumns`: 20 classi · 10 righe · ~190 righe duplicate
+###### `getTableColumns` — 20 classi · 10 righe · ~190 righe duplicate
 
 - `Media` · `HasMediasTable::getTableColumns` · `Modules/Media/app/Filament/Resources/HasMediaResource/Tables/HasMediasTable.php:15`
 - `Job` · `ExportsTable::getTableColumns` · `Modules/Job/app/Filament/Resources/ExportResource/Tables/ExportsTable.php:16`
@@ -6147,7 +5072,7 @@ status: draft
 - `Job` · `JobsWaitingsTable::getTableColumns` · `Modules/Job/app/Filament/Resources/JobsWaitingResource/Tables/JobsWaitingsTable.php:16`
 - … +14 occorrenze
 
-#### `getTableBulkActions`: 31 classi · 5 righe · ~150 righe duplicate
+###### `getTableBulkActions` — 31 classi · 5 righe · ~150 righe duplicate
 
 - `Media` · `ListMediaConverts::getTableBulkActions` · `Modules/Media/app/Filament/Resources/MediaConvertResource/Pages/ListMediaConverts.php:99`
 - `Media` · `ListTemporaryUploads::getTableBulkActions` · `Modules/Media/app/Filament/Resources/TemporaryUploadResource/Pages/ListTemporaryUploads.php:72`
@@ -6157,7 +5082,7 @@ status: draft
 - `Job` · `ListImports::getTableBulkActions` · `Modules/Job/app/Filament/Resources/ImportResource/Pages/ListImports.php:76`
 - … +25 occorrenze
 
-#### `getFormSchema`: 19 classi · 7 righe · ~126 righe duplicate
+###### `getFormSchema` — 19 classi · 7 righe · ~126 righe duplicate
 
 - `Media` · `HasMediaForm::getFormSchema` · `Modules/Media/app/Filament/Resources/HasMediaResource/Schemas/HasMediaForm.php:17`
 - `Job` · `ExportForm::getFormSchema` · `Modules/Job/app/Filament/Resources/ExportResource/Schemas/ExportForm.php:17`
@@ -6167,7 +5092,7 @@ status: draft
 - `Job` · `JobsWaitingForm::getFormSchema` · `Modules/Job/app/Filament/Resources/JobsWaitingResource/Schemas/JobsWaitingForm.php:17`
 - … +13 occorrenze
 
-#### `getInfolistSchema`: 12 classi · 7 righe · ~77 righe duplicate
+###### `getInfolistSchema` — 12 classi · 7 righe · ~77 righe duplicate
 
 - `Media` · `HasMediaInfolist::getInfolistSchema` · `Modules/Media/app/Filament/Resources/HasMediaResource/Schemas/HasMediaInfolist.php:15`
 - `Notify` · `NotificationLogInfolist::getInfolistSchema` · `Modules/Notify/app/Filament/Resources/NotificationLogResource/Schemas/NotificationLogInfolist.php:15`
@@ -6177,7 +5102,7 @@ status: draft
 - `User` · `OauthDeviceCodeInfolist::getInfolistSchema` · `Modules/User/app/Filament/Clusters/Passport/Resources/OauthDeviceCodeResource/Schemas/OauthDeviceCodeInfolist.php:14`
 - … +6 occorrenze
 
-#### `getTableColumns`: 8 classi · 10 righe · ~70 righe duplicate
+###### `getTableColumns` — 8 classi · 10 righe · ~70 righe duplicate
 
 - `Media` · `MediaConvertsTable::getTableColumns` · `Modules/Media/app/Filament/Resources/MediaConvertResource/Tables/MediaConvertsTable.php:15`
 - `Media` · `TemporaryUploadsTable::getTableColumns` · `Modules/Media/app/Filament/Resources/TemporaryUploadResource/Tables/TemporaryUploadsTable.php:15`
@@ -6187,53 +5112,47 @@ status: draft
 - `Xot` · `CachesTable::getTableColumns` · `Modules/Xot/app/Filament/Resources/CacheResource/Tables/CachesTable.php:12`
 - … +2 occorrenze
 
-#### `getFormSchema`: 2 classi · 38 righe · ~38 righe duplicate
+###### `getFormSchema` — 2 classi · 38 righe · ~38 righe duplicate
 
 - `Media` · `MediaConvertResource::getFormSchema` · `Modules/Media/app/Filament/Resources/MediaConvertResource.php:25`
 - `Media` · `MediaConvertForm::getFormSchema` · `Modules/Media/app/Filament/Resources/MediaConvertResource/Schemas/MediaConvertForm.php:16`
 
-#### `getTableActions`: 4 classi · 7 righe · ~21 righe duplicate
+###### `getTableActions` — 4 classi · 7 righe · ~21 righe duplicate
 
 - `Media` · `ListTemporaryUploads::getTableActions` · `Modules/Media/app/Filament/Resources/TemporaryUploadResource/Pages/ListTemporaryUploads.php:59`
 - `Activity` · `ListSnapshots::getTableActions` · `Modules/Activity/app/Filament/Resources/SnapshotResource/Pages/ListSnapshots.php:64`
 - `User` · `ListPermissions::getTableActions` · `Modules/User/app/Filament/Resources/PermissionResource/Pages/ListPermissions.php:68`
 - `User` · `ProfileRelationManager::getTableActions` · `Modules/User/app/Filament/Resources/UserResource/RelationManagers/ProfileRelationManager.php:70`
 
-#### `getFormSchema`: 2 classi · 11 righe · ~11 righe duplicate
+###### `getFormSchema` — 2 classi · 11 righe · ~11 righe duplicate
 
 - `Media` · `TemporaryUploadResource::getFormSchema` · `Modules/Media/app/Filament/Resources/TemporaryUploadResource.php:32`
 - `Media` · `TemporaryUploadForm::getFormSchema` · `Modules/Media/app/Filament/Resources/TemporaryUploadResource/Schemas/TemporaryUploadForm.php:17`
 
-### S: Stub banali (≤30 char): rumore, non debito
+##### S — Stub banali (≤30 char) — rumore, non debito
 
-5 gruppi: elenco omesso.
+5 gruppi — elenco omesso.
 
-
-## Rigenerazione
+#### Rigenerazione
 
 ```bash
 python3 bashscripts/tools/census-duplicate-method-bodies.py
 ```
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+- `Media` · `ResolveMediaExporterAction::execute` · `Modules/Media/app/Actions/Ffmpeg/ResolveMediaExporterAction.php:15`
+~~~~~~
+
+</details>
 
 
 <a id="index-8b9cfb3d76"></a>
 
 ## Media Module - concepts Index
 
-Fonte `wiki/concepts/index.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Media Module - concepts Index"
-type: index
-status: draft
-updated: 2026-10-20
-tags: [docs, media, wiki]
-qmd: "media module - concepts index media"
-~~~
-
-</details>
+Fonte `wiki/concepts/index.md` · stato draft
 
 # Media Module - concepts Index
 
@@ -6256,35 +5175,13 @@ qmd search "Media concepts" --limit 5
 
 <a id="method-name-homonyms-baee367848"></a>
 
-## censimento omonimi metodi: modulo Media
+## Censimento omonimi metodi — Media
 
-Fonte `wiki/concepts/method-name-homonyms.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-created: 2026-09-26
-qmd: "method name homonyms"
-issues: []
-discussions: []
-title: "censimento omonimi metodi: modulo Media"
-type: analysis
-module: Media
-updated: 2026-06-15
-related:
-  - ../../../../../../docs/wiki/method-name-homonym-census.md
-  - ../../../../../../bashscripts/docs/method-homonym-census.json
-status: draft
-~~~
-
-</details>
-
-# Censimento omonimi metodi: Media
+Fonte `wiki/concepts/method-name-homonyms.md` · stato draft
 
 > **59** nomi metodo omonimi coinvolgono questo modulo (su 689 totali progetto).
 
-## Riepilogo categoria (solo Media)
+#### Riepilogo categoria (solo Media)
 
 | Categoria | Metodi |
 |-----------|--------|
@@ -6293,129 +5190,134 @@ status: draft
 | `G_module_local` | 7 |
 | `H_cross_module_homonym` | 19 |
 
-## Dettaglio
+#### Dettaglio
 
-### `A_filament_framework` (29 metodi)
+##### `A_filament_framework` (29 metodi)
 
-Hook Filament/Laravel ripetuti: **non** debito. Elenco omesso.
+Hook Filament/Laravel ripetuti — **non** debito. Elenco omesso.
 
-### `E_scheda_stack`
+##### `E_scheda_stack`
 
-#### `before`: 14 classi
+###### `before` — 14 classi
 
 - `Media` · `MediaBasePolicy` · `Modules/Media/app/Models/Policies/MediaBasePolicy.php`
 
-#### `getHeaderWidgets`: 13 classi
+###### `getHeaderWidgets` — 13 classi
 
 - `Media` · `ListMediaConverts` · `Modules/Media/app/Filament/Resources/MediaConvertResource/Pages/ListMediaConverts.php`
 - `Media` · `ViewMedia` · `Modules/Media/app/Filament/Resources/MediaResource/Pages/ViewMedia.php`
 
-#### `getModel`: 10 classi
+###### `getModel` — 10 classi
 
 - `Media` · `SubtitleService` · `Modules/Media/app/Services/SubtitleService.php`
 
-#### `rules`: 6 classi
+###### `rules` — 6 classi
 
 - `Media` · `CreateTemporaryUploadFromDirectS3UploadRequest` · `Modules/Media/app/Http/Requests/CreateTemporaryUploadFromDirectS3UploadRequest.php`
 
-### `G_module_local`
+##### `G_module_local`
 
-#### `convert`: 2 classi
+###### `convert` — 2 classi
 
 - `Media` · `PowerPoint` · `Modules/Media/app/Conversions/ImageGenerators/PowerPoint.php`
 - `Media` · `Webm` · `Modules/Media/app/Conversions/VideoGenerators/Webm.php`
 
-#### `getDiskName`: 2 classi
+###### `getDiskName` — 2 classi
 
 - `Media` · `VideoEntry` · `Modules/Media/app/Filament/Infolists/VideoEntry.php`
 - `Media` · `TemporaryUpload` · `Modules/Media/app/Models/TemporaryUpload.php`
 
-#### `requirementsAreInstalled`: 2 classi
+###### `requirementsAreInstalled` — 2 classi
 
 - `Media` · `PowerPoint` · `Modules/Media/app/Conversions/ImageGenerators/PowerPoint.php`
 - `Media` · `Webm` · `Modules/Media/app/Conversions/VideoGenerators/Webm.php`
 
-#### `supportedExtensions`: 2 classi
+###### `supportedExtensions` — 2 classi
 
 - `Media` · `PowerPoint` · `Modules/Media/app/Conversions/ImageGenerators/PowerPoint.php`
 - `Media` · `Webm` · `Modules/Media/app/Conversions/VideoGenerators/Webm.php`
 
-#### `supportedMimeTypes`: 2 classi
+###### `supportedMimeTypes` — 2 classi
 
 - `Media` · `PowerPoint` · `Modules/Media/app/Conversions/ImageGenerators/PowerPoint.php`
 - `Media` · `Webm` · `Modules/Media/app/Conversions/VideoGenerators/Webm.php`
 
-#### `test_s3_connection`: 2 classi
+###### `test_s3_connection` — 2 classi
 
 - `Media` · `AwsTest` · `Modules/Media/app/Filament/Clusters/Test/Pages/AwsTest.php`
 - `Media` · `S3Test` · `Modules/Media/app/Filament/Clusters/Test/Pages/S3Test.php`
 
-#### `test_s3_permissions`: 2 classi
+###### `test_s3_permissions` — 2 classi
 
 - `Media` · `AwsTest` · `Modules/Media/app/Filament/Clusters/Test/Pages/AwsTest.php`
 - `Media` · `S3Test` · `Modules/Media/app/Filament/Clusters/Test/Pages/S3Test.php`
 
-### `H_cross_module_homonym`
+##### `H_cross_module_homonym`
 
-#### `getFormActions`: 13 classi
-
-- `Media` · `S3Test` · `Modules/Media/app/Filament/Clusters/Test/Pages/S3Test.php`
-
-#### `get`: 9 classi
-
-- `Media` · `SubtitleService` · `Modules/Media/app/Services/SubtitleService.php`
-
-#### `sendEmail`: 7 classi
+###### `getFormActions` — 13 classi
 
 - `Media` · `S3Test` · `Modules/Media/app/Filament/Clusters/Test/Pages/S3Test.php`
 
-#### `getInstance`: 6 classi
+###### `get` — 9 classi
 
 - `Media` · `SubtitleService` · `Modules/Media/app/Services/SubtitleService.php`
 
-#### `trans`: 6 classi
+###### `sendEmail` — 7 classi
+
+- `Media` · `S3Test` · `Modules/Media/app/Filament/Clusters/Test/Pages/S3Test.php`
+
+###### `getInstance` — 6 classi
+
+- `Media` · `SubtitleService` · `Modules/Media/app/Services/SubtitleService.php`
+
+###### `trans` — 6 classi
 
 - `Media` · `AddAttachmentAction` · `Modules/Media/app/Filament/Actions/AddAttachmentAction.php`
 - `Media` · `AddAttachmentAction` · `Modules/Media/app/Filament/Resources/HasMediaResource/Actions/AddAttachmentAction.php`
 
-#### `messages`: 5 classi
+###### `messages` — 5 classi
 
 - `Media` · `CreateTemporaryUploadFromDirectS3UploadRequest` · `Modules/Media/app/Http/Requests/CreateTemporaryUploadFromDirectS3UploadRequest.php`
 
-#### `begin`: 4 classi
+###### `begin` — 4 classi
 
 - `Media` · `ConvertWidget` · `Modules/Media/app/Filament/Resources/MediaResource/Widgets/ConvertWidget.php`
 
-#### `message`: 4 classi
+###### `message` — 4 classi
 
 - `Media` · `FileExtensionRule` · `Modules/Media/app/Rules/FileExtensionRule.php`
 
-#### `panel`: 4 classi
+###### `panel` — 4 classi
 
 - `Media` · `AdminPanelProvider` · `Modules/Media/app/Providers/Filament/AdminPanelProvider.php`
 
-#### `creator`: 3 classi
+###### `creator` — 3 classi
 
 - `Media` · `Media` · `Modules/Media/app/Models/Media.php`
 
-#### `getContent`: 3 classi
+###### `getContent` — 3 classi
 
 - `Media` · `SubtitleService` · `Modules/Media/app/Services/SubtitleService.php`
 
-#### `getPath`: 3 classi
+###### `getPath` — 3 classi
 
 - `Media` · `TemporaryUploadPathGenerator` · `Modules/Media/app/Support/TemporaryUploadPathGenerator.php`
 
 _… +7 metodi in questa categoria_
 
-
-
-
-## Rigenerazione
+#### Rigenerazione
 
 ```bash
 python3 bashscripts/tools/census-method-homonyms.py
 ```
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Censimento omonimi metodi: Media
+~~~~~~
+
+</details>
 
 
 <a id="organizzativa-money-a937a371c7"></a>
@@ -6423,24 +5325,6 @@ python3 bashscripts/tools/census-method-homonyms.py
 ## organizzativa-money: puntatore
 
 Fonte `wiki/concepts/organizzativa-money.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-created: 2026-09-26
-qmd: "organizzativa money"
-issues: []
-discussions: []
-title: "organizzativa-money: puntatore"
-type: reference
-updated: 2026-05-21
-related:
-  - "../../../../Xot/docs/wiki/concepts/organizzativa-money.md"
-status: draft
-~~~
-
-</details>
 
 # organizzativa money
 
@@ -6455,26 +5339,6 @@ Stub **DRY** verso wiki modulo **Xot**. Policy: [docs-deduplication](../../../..
 
 Fonte `wiki/concepts/psr4-path-case.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "PSR-4 e casing dei path Media"
-type: concept
-tags: [psr-4, composer, autoload, filesystem]
-created: 2026-07-16
-updated: 2026-07-16
-qmd: "media psr-4 casing conversions imagegenerators videogenerators"
-issues:
-  - "https://github.com/laraxot/base_workorder_fila5/issues/38"
-discussions:
-  - "https://github.com/laraxot/base_workorder_fila5/discussions/12"
-related:
-  - "../../../../Xot/docs/wiki/concepts/psr4-one-class-one-file.md"
-status: draft
-~~~
-
-</details>
-
 # PSR-4 e casing dei path Media
 
 Su filesystem case-sensitive, `Modules\\Media\\Conversions\\VideoGenerators\\Webm` deve vivere in `app/Conversions/VideoGenerators/Webm.php`; directory minuscole parallele non sono equivalenti.
@@ -6487,24 +5351,6 @@ Quando il file canonico esiste già, eliminare la copia con casing errato invece
 ## second-brain-local-discipline: puntatore
 
 Fonte `wiki/concepts/second-brain-local-discipline.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-created: 2026-09-26
-qmd: "second brain local discipline"
-issues: []
-discussions: []
-title: "second-brain-local-discipline: puntatore"
-type: reference
-updated: 2026-05-21
-related:
-  - "../../../../Xot/docs/wiki/concepts/second-brain-local-discipline.md"
-status: draft
-~~~
-
-</details>
 
 # second brain local discipline
 
@@ -6519,26 +5365,6 @@ Stub **DRY** verso wiki modulo **Xot**. Policy: [docs-deduplication](../../../..
 
 Fonte `wiki/concepts/xotbase-table-columns-enforcement.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "xotbase table columns enforcement"
-issues: []
-discussions: []
-title: "XotBaseResourceTable Columns Enforcement: Media Module"
-type: concept
-sources: []
-confidence: high
-created: 2026-05-07
-updated: 2026-05-07
-tags: [xotbase, filament, tables, enforcement]
-related:
-  - ../../../../../../docs/wiki/concepts/xotbase-table-columns-enforcement.md
-status: draft
-~~~
-
-</details>
-
 # Media Module: XotBaseResourceTable Columns
 
 3 Table files populated with columns from Spatie Media Library models and temporary uploads.
@@ -6552,45 +5378,31 @@ Resources: MediaConvert, Media, TemporaryUpload
 
 <a id="gitmodules-sync-session-b904326997"></a>
 
-## Gitmodules sync session: note modulo/tema
+## Gitmodules sync session
 
-Fonte `wiki/how-to/gitmodules-sync-session.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Gitmodules sync session: note modulo/tema"
-type: how-to
-tags: [git, gitmodules, sync, quality-gates, merge-conflict]
-created: 2026-07-21
-updated: 2026-07-21
-qmd: "gitmodules sync session module theme note story-003"
-issues:
-  - "https://github.com/provtv/base_ptv_fila5/issues/201"
-discussions: []
-related:
-  - "../../../../../../docs/stories/STORY-003-gitmodules-sync-conflict-sweep.md"
-  - "../../../../../../docs/chat/gitmodules-sync.md"
-status: draft
-~~~
-
-</details>
-
-# Gitmodules sync session
+Fonte `wiki/how-to/gitmodules-sync-session.md` · stato draft
 
 Sessione orchestrata dal prompt `bashscripts/tools/prompts/02-gitmodules-sync.md` (v5.1) e da **STORY-003**.
 
-## Cosa fare su questo owner
+#### Cosa fare su questo owner
 
-1. `git remote -v`: sync **tutte** le organizzazioni (`fetch` + `pull --ff-only` + `push`, mai `--force`).
+1. `git remote -v` — sync **tutte** le organizzazioni (`fetch` + `pull --ff-only` + `push`, mai `--force`).
 2. Quality gates da `laravel/`: phpstan → phpmd → phpinsights (`--composer=composer.lock`).
 3. Marker Git: risoluzione manuale forward-only (no `git restore`).
 
-## Canon
+#### Canon
 
-- Story: [../../../../../../docs/stories/STORY-003-gitmodules-sync-conflict-sweep.md](../../../../../../docs/stories/STORY-003-gitmodules-sync-conflict-sweep.md)
-- Report: [../../../../../../docs/chat/gitmodules-sync.md](../../../../../../docs/chat/gitmodules-sync.md)
+- Story: [../../../../../../docs/stories/STORY-003-gitmodules-sync-conflict-sweep.md](../../../../../../docs/progetto/stories/STORY-003-gitmodules-sync-conflict-sweep.md)
+- Report: [../../../../../../docs/chat/gitmodules-sync.md](../../../../../../docs/rendicontazione/chat/gitmodules-sync.md)
 - Issue base: https://github.com/provtv/base_ptv_fila5/issues/201
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Gitmodules sync session
+~~~~~~
+
+</details>
 
 
 <a id="api-integration-f2162809f5"></a>
@@ -6626,7 +5438,7 @@ superseded_by: ../../api-integration.md
 
 ## Integrazione di FFmpeg nel Modulo Media
 
-Fonte `wiki/integrations/ffmpeg-integration-integrazione-modulo-media.md`
+Fonte `wiki/integrations/ffmpeg-integration-integrazione-modulo-media.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -6645,109 +5457,19 @@ superseded_by: ffmpeg-integration.md
 
 </details>
 
-# Integrazione di FFmpeg nel Modulo Media
+Testo uguale o quasi a [Integrazione di FFmpeg nel Modulo Media](#ffmpeg-integration-8cc31decf1). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-conoscenza.md`.
 
-Questa guida documenta l'integrazione del pacchetto [protonemedia/laravel-ffmpeg](https://github.com/protonemedia/laravel-ffmpeg) all'interno del modulo Media, basandosi sulle seguenti risorse:
+Righe presenti solo qui:
 
-- GitHub: https://github.com/protonemedia/laravel-ffmpeg
-- Protone Media Blog: https://protone.media/en/blog/how-to-use-ffmpeg-in-your-laravel-projects
-- Laracasts Discuss: https://laracasts.com/discuss/channels/laravel/laravel-ffmpeg
-- Laravel News: https://laravel-news.com/laravel-ffmpeg-tools
-- Medium: https://medium.com/@rlmc/converting-videos-with-ffmpeg-and-laravel-workflow-eb1d8eb0ef7b
-- Laracasts Discuss: https://laracasts.com/discuss/channels/laravel/in-regards-to-laravel-ffmpeg
-- StackOverflow: https://stackoverflow.com/questions/65087821/how-to-use-or-import-ffmpeg-in-a-laravel-controller
-- ElegantLaravel: https://www.elegantlaravel.com/article/integrate-ffmpeg-into-laravel-a-step-by-step-guide
-- StackOverflow: https://stackoverflow.com/questions/59264745/how-can-i-use-ffmpeg-in-laravel-6-with-this-config
 
-## 1. Installazione
-```bash
-composer require protonemedia/laravel-ffmpeg
-php artisan vendor:publish --provider="ProtoneMedia\LaravelFFMpeg\Support\ServiceProvider"
-```
-
-## 2. Configurazione
-Il file di configurazione `config/laravel-ffmpeg.php` permette di definire i dischi, i formati e le opzioni di conversione.
-
-## 3. Utilizzo Base
-```php
-use ProtoneMedia\LaravelFFMpeg\Support\FFMpeg;
-
-FFMpeg::open('path/to/video.mp4')
-    ->export()
-    ->toDisk('videos')
-    ->inFormat(new \ProtoneMedia\LaravelFFMpeg\Format\Video\X264)
-    ->save('exported-video.mp4');
-```
-
-### Esempio in Action
-```php
-namespace Modules\Media\Actions;
-
-use Spatie\QueueableAction\QueueableAction;
-use ProtoneMedia\LaravelFFMpeg\Support\FFMpeg;
-
-class ConvertVideoAction extends QueueableAction
-{
-    public function handle(string $path): void
-    {
-        FFMpeg::open($path)
-            ->export()
-            ->toDisk('s3')
-            ->inFormat(new \ProtoneMedia\LaravelFFMpeg\Format\Audio\Mp3)
-            ->save($this->getOutputPath($path));
-    }
-}
-```
-
-## 4. Best Practices
-- Eseguire le conversioni in background con Spatie QueueableActions.
-- Gestire le eccezioni e monitorare il progresso.
-- Scegliere formati e bitrate adeguati.
-
-## 5. Risorse Esterne
-
-- **GitHub**: [protonemedia/laravel-ffmpeg](https://github.com/protonemedia/laravel-ffmpeg) – Codice sorgente e documentazione ufficiale.
-- **Protone Media Blog**: Guida dettagliata all'uso in Laravel con esempi pratici (https://protone.media/en/blog/how-to-use-ffmpeg-in-your-laravel-projects).
-- **Laracasts Discuss (1)**: Discussione su import e utilizzo di FFMpeg in Laravel (https://laracasts.com/discuss/channels/laravel/laravel-ffmpeg).
-- **Laravel News**: Panoramica degli strumenti Laravel FFmpeg Tools (https://laravel-news.com/laravel-ffmpeg-tools).
-- **Medium**: Workflow di conversione video con job in Laravel (https://medium.com/@rlmc/converting-videos-with-ffmpeg-and-laravel-workflow-eb1d8eb0ef7b).
-- **Laracasts Discuss (2)**: Approfondimenti e best practice per l'integrazione (https://laracasts.com/discuss/channels/laravel/in-regards-to-laravel-ffmpeg).
-- **StackOverflow (1)**: Esempio di import in controller con facade FFMpeg (https://stackoverflow.com/questions/65087821/how-to-use-or-import-ffmpeg-in-a-laravel-controller).
-- **ElegantLaravel**: Guida step-by-step all'integrazione nel progetto (https://www.elegantlaravel.com/article/integrate-ffmpeg-into-laravel-a-step-by-step-guide).
-- **StackOverflow (2)**: Configurazioni specifiche per Laravel 6 (https://stackoverflow.com/questions/59264745/how-can-i-use-ffmpeg-in-laravel-6-with-this-config).
-
-## Collegamenti Utili
-- [Guida GitHub](https://github.com/protonemedia/laravel-ffmpeg)
-- [Report PHPStan livello 1](phpstan/level_1.md)
-- [Documentazione Modulo Media](raccolta-funzionalita-parte-b.md#module-media-a76dacc68b)
+**Integrazione di FFmpeg nel Modulo Media**
 
 
 <a id="ffmpeg-integration-8cc31decf1"></a>
 
 ## Integrazione di FFmpeg nel Modulo Media
 
-Fonte `wiki/integrations/ffmpeg-integration.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Integrazione di FFmpeg nel Modulo Media"
-module: "Media"
-type: concept
-tags: [ffmpeg, integration]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "ffmpeg integration"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Integrazione di FFmpeg nel Modulo Media
+Fonte `wiki/integrations/ffmpeg-integration.md` · stato draft
 
 Questa guida documenta l'integrazione del pacchetto [protonemedia/laravel-ffmpeg](https://github.com/protonemedia/laravel-ffmpeg) all'interno del modulo Media, basandosi sulle seguenti risorse:
 
@@ -6761,16 +5483,16 @@ Questa guida documenta l'integrazione del pacchetto [protonemedia/laravel-ffmpeg
 - ElegantLaravel: https://www.elegantlaravel.com/article/integrate-ffmpeg-into-laravel-a-step-by-step-guide
 - StackOverflow: https://stackoverflow.com/questions/59264745/how-can-i-use-ffmpeg-in-laravel-6-with-this-config
 
-## 1. Installazione
+#### 1. Installazione
 ```bash
 composer require protonemedia/laravel-ffmpeg
 php artisan vendor:publish --provider="ProtoneMedia\LaravelFFMpeg\Support\ServiceProvider"
 ```
 
-## 2. Configurazione
+#### 2. Configurazione
 Il file di configurazione `config/laravel-ffmpeg.php` permette di definire i dischi, i formati e le opzioni di conversione.
 
-## 3. Utilizzo Base
+#### 3. Utilizzo Base
 ```php
 use ProtoneMedia\LaravelFFMpeg\Support\FFMpeg;
 
@@ -6781,7 +5503,7 @@ FFMpeg::open('path/to/video.mp4')
     ->save('exported-video.mp4');
 ```
 
-### Esempio in Action
+##### Esempio in Action
 ```php
 namespace Modules\Media\Actions;
 
@@ -6801,12 +5523,12 @@ class ConvertVideoAction extends QueueableAction
 }
 ```
 
-## 4. Best Practices
+#### 4. Best Practices
 - Eseguire le conversioni in background con Spatie QueueableActions.
 - Gestire le eccezioni e monitorare il progresso.
 - Scegliere formati e bitrate adeguati.
 
-## 5. Risorse Esterne
+#### 5. Risorse Esterne
 
 - **GitHub**: [protonemedia/laravel-ffmpeg](https://github.com/protonemedia/laravel-ffmpeg) – Codice sorgente e documentazione ufficiale.
 - **Protone Media Blog**: Guida dettagliata all'uso in Laravel con esempi pratici (https://protone.media/en/blog/how-to-use-ffmpeg-in-your-laravel-projects).
@@ -6818,17 +5540,17 @@ class ConvertVideoAction extends QueueableAction
 - **ElegantLaravel**: Guida step-by-step all'integrazione nel progetto (https://www.elegantlaravel.com/article/integrate-ffmpeg-into-laravel-a-step-by-step-guide).
 - **StackOverflow (2)**: Configurazioni specifiche per Laravel 6 (https://stackoverflow.com/questions/59264745/how-can-i-use-ffmpeg-in-laravel-6-with-this-config).
 
-## Collegamenti Utili
+#### Collegamenti Utili
 - [Guida GitHub](https://github.com/protonemedia/laravel-ffmpeg)
-- [Report PHPStan livello 1](phpstan/level_1.md)
-- [Documentazione Modulo Media](raccolta-funzionalita-parte-b.md#module-media-a76dacc68b)
+- [Report PHPStan livello 1](../integrations/phpstan/level_1.md)
+- [Documentazione Modulo Media](../integrations/module_media.md)
 
 
 <a id="laravel-13-upgrade-09aec60b79"></a>
 
 ## Upgrade Laravel 13 - Media 🐄✨
 
-Fonte `wiki/integrations/laravel-13-upgrade.md`
+Fonte `wiki/integrations/laravel-13-upgrade.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -6850,32 +5572,7 @@ superseded_by: ../../laravel-13-upgrade.md
 
 </details>
 
-# Upgrade Laravel 13 - Media 🐄✨
-
-## 🎯 Visione Architetturale
-L'upgrade a Laravel 13 per il modulo **Media** non è un mero aggiornamento tecnico, ma un atto di purificazione zen. Seguendo i dettami della **Super Mucca**, ogni riga di codice è stata meditata per raggiungere la massima indipendenza.
-
-## 🧘 Principi Applicati
-1.  **Isolamento (SOLID)**: Il modulo dichiara ora esplicitamente le proprie dipendenze, riducendo l'accoppiamento con il core.
-2.  **Semplicità (KISS)**: Rimossi i wrapper obsoleti e le dipendenze ridondanti.
-3.  **Memoria (Documentation)**: Questo documento funge da memoria persistente dell'evoluzione del modulo.
-
-## 🛠️ Modifiche Eseguite
-- [x] **PHP ^8.4**: Allineamento ai requisiti di Laravel 13.
-- [x] **composer.json**: Aggiornato con `laravel/framework: ^13.0` e `nwidart/laravel-modules: ^13.0`.
-- [x] **Namespacing**: Verificata la conformità PSR-4.
-- [x] **Configurazione**: Sincronizzate le nuove opzioni di Laravel 13.
-
-## 🚀 Quality Gates (Target)
-- **PHPStan**: Level 10 (Zero tolleranza errori).
-- **Complexity**: Inferiore a 10 (PHPMD).
-- **Pest**: Coverage > 80% (In progress).
-
-## 📝 Note Operative
-L'aggiornamento richiede l'esecuzione di `composer go` dalla root per consolidare le dipendenze merged.
-
----
-**Status**: Purificato e Pronto per il Futuro.
+Testo uguale o quasi a [Upgrade Laravel 13 - Media 🐄✨](raccolta-funzionalita.md#laravel-13-upgrade-9bdb8658fb). Originale: `git cat-file -p 021a713329fdff10ae791f98942c4cb92cf37d26`.
 
 
 <a id="log-4440800135"></a>
@@ -6883,23 +5580,6 @@ L'aggiornamento richiede l'esecuzione di `composer go` dalla root per consolidar
 ## Media Wiki Activity Log
 
 Fonte `wiki/log.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-10-14
-qmd: "log"
-issues: []
-discussions: []
-title: "Media Wiki Activity Log"
-module: "Media"
-status: draft
-~~~
-
-</details>
 
 # Media - Wiki Activity Log
 
@@ -6909,7 +5589,7 @@ status: draft
 - `ARCHITECTURE.md` marcato `stale` (cita `UploadMediaAction`, `ProcessMediaAction`, `DeleteMediaAction`, `MediaItem`, `CollectionResource`, tutte assenti).
 - `00-index.md`, `wiki/00-index.md`, `wiki/00-INDEX.md`, `wiki/index.md`: copie per variante di maiuscole marcate `superseded` verso l'indice canonico; `index.md` (bridge) con i link a file inesistenti ridotti a testo.
 - `vendor/bin/phpstan analyse Modules/Media` da `laravel/`: exit 0. Pest non eseguito.
-- Story: [2026-10-14 Ingressi docs Media](raccolta-storie-e-requisiti-parte-c.md#docs-ingressi-media-story-0e1ad33d71).
+- Story: [2026-10-14 Ingressi docs Media](raccolta-storie-e-requisiti-parte-a.md#docs-ingressi-media-story-0e1ad33d71).
 
 ## [2026-05-27] lint | phpstan zero
 
@@ -6940,20 +5620,7 @@ status: draft
 
 ## Media Module - memories Index
 
-Fonte `wiki/memories/index.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Media Module - memories Index"
-type: index
-status: draft
-updated: 2026-10-20
-tags: [docs, media, wiki]
-qmd: "media module - memories index media"
-~~~
-
-</details>
+Fonte `wiki/memories/index.md` · stato draft
 
 # Media Module - memories Index
 
@@ -6976,9 +5643,9 @@ qmd search "Media memories" --limit 5
 
 <a id="purpose-cdcef9b403"></a>
 
-## Media — scopo del modulo e come raggiungerlo meglio
+## Media — perche' esiste
 
-Fonte `wiki/purpose.md`
+Fonte `wiki/purpose.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -6988,6 +5655,13 @@ type: alias
 status: superseded
 canonical: "bmad/purpose.md"
 qmd: "purpose alias superseded"
+issues:
+  # DA CREARE — `gh` non autenticato: mai numeri inventati.
+  # gh issue create --repo provtv/module_media_fila5 --title "<argomento del file>"
+  - "https://github.com/provtv/module_media_fila5/issues/"
+discussions:
+  # DA CREARE — vedi sopra.
+  - "https://github.com/provtv/module_media_fila5/discussions/"
 ~~~
 
 </details>
@@ -7001,83 +5675,11 @@ Canonico: `laravel/Modules/Media/docs/bmad/purpose.md`. Qui non ci sono istruzio
 
 <a id="readme-en-08ffe3d403"></a>
 
-## 🖼️ Media: English presentation
+## 🖼️ Media — English presentation
 
-Fonte `wiki/readme-en.md`
+Fonte `wiki/readme-en.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "🖼️ Media: English presentation"
-module: "Media"
-type: concept
-tags: [readme, en]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "readme en"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# 🖼️ Media: English presentation
-
-[![Domain-Media](https://img.shields.io/badge/Domain-Media%20Library-AD1457.svg)](#)
-[![Laravel 12](https://img.shields.io/badge/Laravel-12-red.svg)](https://laravel.com/)
-[![Filament 5](https://img.shields.io/badge/Filament-5-ffab00.svg)](https://filamentphp.com/)
-[![PHP 8.4+](https://img.shields.io/badge/PHP-8.4+-777BB4.svg)](https://php.net/)
-[![PHPStan Level 10](https://img.shields.io/badge/PHPStan-Level%2010-brightgreen.svg)](https://phpstan.org/)
-[![PSR-12](https://img.shields.io/badge/Code-PSR--12-blue.svg)](https://www.php-fig.org/psr/psr-12/)
-[![Strict Types](https://img.shields.io/badge/PHP-strict__types-1-informational.svg)](#)
-[![Laraxot Modules](https://img.shields.io/badge/Architecture-Modular-purple.svg)](#)
-[![Media Module](https://img.shields.io/badge/Module-Media-008758.svg)](#)
-
-> **Attachments, report photos, PDFs.** Typed media library: uploads that don't break the wizard.
-
----
-
-## Why it exists
-
-Digital assets tied to tickets, profiles, and CMS content.
-
-## Superpowers
-
-- Filament and frontoffice uploads
-- Collections and conversions
-- Ticket/CMS integration
-- Performance and storage policies
-
-## Certifications
-
-| Certification | Status |
-|---------------|--------|
-| PHPStan level 10 | Project target |
-| `declare(strict_types=1)` | On new PHP code |
-| Filament 5 + XotBase | Enterprise admin |
-| PHPUnit / Pest tests | Module suite |
-| Wiki documentation | `docs/` folder |
-
-## Join the team
-
-Every pixel **tracked and secure**: media done right.
-
-Frontoffice stack: **Tailwind · Alpine · Lit · DaisyUI · Flowbite · Filament v5**: see [STORY-133](../../../../../docs/stories/STORY-133-frontend-stack-religion-tailwind-alpine-lit.md).
-
----
-
-## Documentation
-
-| Language | Link |
-|----------|------|
-| 🇮🇹 Presentation | [../README.md](../../../README.md) |
-| 🇬🇧 Business card | This file |
-| 📚 Technical wiki | [./](..) |
-
----
-
-**Module** `media` · **Laraxot** · **Media Module** · PHPStan 10 · Filament 5
+Testo uguale o quasi a [🖼️ Media — English presentation](raccolta-funzionalita.md#readme-en-38825943c4). Originale: `git cat-file -p 2b64f0c2f4d285f2444611455dfb6bb0eed121d7`.
 
 
 <a id="duplicated-media-relation-manager-7447f6c119"></a>
@@ -7085,24 +5687,6 @@ Frontoffice stack: **Tailwind · Alpine · Lit · DaisyUI · Flowbite · Filamen
 ## Duplicated MediaRelationManager (3 occurrences)
 
 Fonte `wiki/redundancy/duplicated-media-relation-manager.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-updated: 2026-09-26
-qmd: "duplicated media relation manager"
-issues: []
-discussions: []
-title: "Duplicated MediaRelationManager (3 occurrences)"
-type: redundancy
-owner: Modules/Media
-severity: medium-high
-created: 2026-05-21
-status: draft
-~~~
-
-</details>
 
 # Duplicated MediaRelationManager
 
@@ -7131,24 +5715,6 @@ This is a core cross-cutting component that should be canonical.
 ## HasMedia Logic Implemented Outside the Canonical Media Module
 
 Fonte `wiki/redundancy/hasmedia-logic-scattered.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-updated: 2026-09-26
-qmd: "hasmedia logic scattered"
-issues: []
-discussions: []
-title: "HasMedia Logic Implemented Outside the Canonical Media Module"
-type: redundancy
-owner: Modules/Media
-severity: high
-created: 2026-05-21
-status: draft
-~~~
-
-</details>
 
 # HasMedia Logic Scattered Across the Codebase
 
@@ -7182,22 +5748,6 @@ Evidence from static scan:
 
 Fonte `wiki/resource-table-columns.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "resource table columns"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "resource table columns"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Resource table columns
 
 ## BMAD story and evidence
@@ -7211,66 +5761,11 @@ Sources: `app/Models`, `database/migrations`, existing resource `Pages/List*.php
 
 <a id="index-fb08723a83"></a>
 
-## Indice regole: Modulo Media
+## Indice regole — Modulo Media
 
-Fonte `wiki/rules/index.md`
+Fonte `wiki/rules/index.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Indice regole: Modulo Media"
-module: "Media"
-type: concept
-tags: [index]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "index"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Indice regole: Modulo Media
-
-## Scopo
-
-Raccoglie le regole operative specifiche del modulo `Media`.
-
-## Ricerca rapida (on-demand)
-
-```bash
-qmd search "Media rules" --limit 5
-```
-
-## Regole
-
-- [commit e push dopo modifiche al modulo](raccolta-conoscenza.md#module-commit-push-after-change-a7b5931953)
-
----
-
-<!-- Merged from INDEX.md, which collided with this file on case-insensitive filesystems. -->
-
-# Media Module - rules Index
-
-## Purpose
-Index for Media module rules.
-
-## On-Demand Loading
-
-```bash
-qmd search "Media rules" --limit 5
-```
-
-## See Also
-- [Root Trigger Map](../../../../../../docs/wiki/rules/00-TRIGGER_MAP.md)
-- [Root Wiki](..)
-
----
-*Updated: 2026-05-11*
-
-- [context-overflow-prevention](../../../../../../docs/wiki/rules/context-overflow-prevention.md): prevenzione 262K token overflow; file vietati; tool output compression
+Testo uguale o quasi a [Topic index](../argomenti/documentazione-e-agenti.md#index-eb31e6d9e2). Originale: `git cat-file -p 04355cca998e3c5f8843612eab8feb1362cbed21`.
 
 
 <a id="module-commit-push-after-change-a7b5931953"></a>
@@ -7317,26 +5812,6 @@ Quando modifichi file dentro `laravel/Modules/Media/` devi:
 ## Wiki Schema
 
 Fonte `wiki/schema.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-updated: 2026-09-26
-qmd: "schema"
-issues: []
-discussions: []
-title: Wiki Schema
-description: Schema e convenzioni per la manutenzione della wiki
-tags:
-  - schema
-  - conventions
-  - llm-instructions
-created: 2026-04-15
-status: draft
-~~~
-
-</details>
 
 # Wiki Schema - Media
 
@@ -7385,19 +5860,6 @@ Questo file era un duplicato esatto che differiva solo per maiuscole/minuscole, 
 
 Fonte `wiki/skills/index.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Media Module - skills Index"
-type: index
-status: draft
-updated: 2026-10-14
-tags: [docs, media, wiki]
-qmd: "media module - skills index media"
-~~~
-
-</details>
-
 # Media Module - skills Index
 
 ## Purpose
@@ -7421,7 +5883,7 @@ qmd search "Media skills" --limit 5
 
 ## Stream
 
-Fonte `wiki/stream.md`
+Fonte `wiki/stream.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -7437,6 +5899,6 @@ qmd: "stream alias superseded"
 
 # Stream
 
-Documento identico al canonico: [stream.md](raccolta-storie-e-requisiti-parte-a.md#stream-52b62dfc65).
+Documento identico al canonico: [stream.md](raccolta-storie-e-requisiti.md#stream-52b62dfc65).
 
 Canonico: `laravel/Modules/Media/docs/bmad/stream.md`. Qui non ci sono istruzioni: seguire il file collegato.

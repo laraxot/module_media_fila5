@@ -14,13 +14,16 @@ return [
             'label' => 'Aggiornato il',
         ],
         'format' => [
-            'label' => 'Format',
+            'label' => 'Formato',
         ],
         'codec_video' => [
             'label' => 'Codec video',
         ],
         'codec_audio' => [
             'label' => 'Codec audio',
+        ],
+        'percentage' => [
+            'label' => 'Avanzamento',
         ],
     ],
     'actions' => [
@@ -37,10 +40,25 @@ return [
             'label' => 'Modifica',
         ],
         'convert' => [
-            'label' => 'Convert',
+            'label' => 'Riavvia la conversione',
         ],
         'delete' => [
             'label' => 'Elimina',
+        ],
+    ],
+    'table' => [
+        'empty_heading' => 'Nessuna conversione media',
+        'empty_description' => 'Non ci sono elementi da mostrare: rimuovi i filtri attivi.',
+    ],
+    'filters' => [
+        'format' => [
+            'label' => 'Formato',
+        ],
+        'codec_video' => [
+            'label' => 'Codec video',
+        ],
+        'codec_audio' => [
+            'label' => 'Codec audio',
         ],
     ],
 ];

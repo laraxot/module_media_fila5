@@ -7,9 +7,9 @@ namespace Modules\Media\Actions\Diagnostic\Aws;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/get-aws-config-snapshot-action.md
+ * @see docs/contracts/diagnostic.md
  *
- * @contract docs/contracts/get-aws-config-snapshot-action.md
+ * @contract docs/contracts/diagnostic.md
  */
 class GetAwsConfigSnapshotAction
 {

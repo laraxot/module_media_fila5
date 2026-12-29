@@ -10,7 +10,7 @@ decision-makers: [Media]
 related:
   - ../../app/Actions/Upload/GetEffectiveUploadLimitAction.php
   - ../../app/Filament/Pages/SettingPage.php
-  - ../contracts/get-effective-upload-limit-action.md
+  - ../contracts/operazioni-generali.md
 qmd: "effective upload limit web request limite"
 ---
 
@@ -63,7 +63,7 @@ Domanda: quale numero mostrare e far rispettare a campi e impostazioni?
 
 - `tests/Unit/Actions/Upload/GetEffectiveUploadLimitActionTest.php`: mai oltre PHP*0,9, margine multipart, limite del campo
   piu' piccolo rispettato, regola Livewire (array e stringa); invarianti `GET-EFFECTIVE-UPLOAD-LIMIT-INV-1`, `-3` e `-4` del
-  contratto [GetEffectiveUploadLimitAction](../contracts/get-effective-upload-limit-action.md); da `laravel/`:
+  contratto [GetEffectiveUploadLimitAction](../contracts/operazioni-generali.md#get-effective-upload-limit-action-313f717670); da `laravel/`:
   `vendor/bin/pest Modules/Media/tests --group=GET-EFFECTIVE-UPLOAD-LIMIT-INV-1`.
 - Il default di 12 MB senza regola Livewire non e' provato: il test «falls back to the Livewire default of 12 MB» asserisce
   solo `<= 12288 * 1024`, e il limite PHP puo' essere piu' basso (`GET-EFFECTIVE-UPLOAD-LIMIT-INV-2`, non dimostrata).

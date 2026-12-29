@@ -15,9 +15,9 @@ use ProtoneMedia\LaravelFFMpeg\Support\FFMpeg;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/convert-video-action.md
+ * @see docs/contracts/video.md
  *
- * @contract docs/contracts/convert-video-action.md
+ * @contract docs/contracts/video.md
  */
 class ConvertVideoAction
 {

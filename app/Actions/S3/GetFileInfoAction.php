@@ -8,9 +8,9 @@ use Aws\S3\Exception\S3Exception;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/get-file-info-action.md
+ * @see docs/contracts/s3.md
  *
- * @contract docs/contracts/get-file-info-action.md
+ * @contract docs/contracts/s3.md
  */
 class GetFileInfoAction extends BaseS3Action
 {

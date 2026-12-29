@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Modules\Media\Tests;
 
+use Filament\Forms\Components\Field;
+use Filament\Schemas\Components\Section;
 use Illuminate\Database\DatabaseManager;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
@@ -207,5 +209,25 @@ abstract class TestCase extends XotBaseTestCase
             UserServiceProvider::class,
             MediaServiceProvider::class,
         ];
+    }
+
+    /**
+     * Campi di un form, per nome, anche quando stanno dentro una Section.
+     *
+     * @param  array<int|string, mixed>  $schema
+     * @return array<string, Field>
+     */
+    public static function flattenSections(array $schema): array
+    {
+        $fields = [];
+        foreach ($schema as $component) {
+            if ($component instanceof Field) {
+                $fields[$component->getName()] = $component;
+            } elseif ($component instanceof Section) {
+                $fields += self::flattenSections((array) $component->getDefaultChildComponents());
+            }
+        }
+
+        return $fields;
     }
 }

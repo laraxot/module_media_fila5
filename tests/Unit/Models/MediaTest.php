@@ -156,11 +156,12 @@ describe('Media model (database)', function (): void {
     });
 
     it('can find media by disk', function (): void {
+        $before = Media::where('disk', 'public')->pluck('id');
         MediaFactory::new()->createOne(['disk' => 'public']);
         MediaFactory::new()->createOne(['disk' => 's3']);
         MediaFactory::new()->createOne(['disk' => 'local']);
 
-        $publicMedia = Media::where('disk', 'public')->get();
+        $publicMedia = Media::where('disk', 'public')->whereNotIn('id', $before)->get();
 
         expect($publicMedia)->toHaveCount(1);
         $firstPublicMedia = $publicMedia->first();
@@ -182,11 +183,12 @@ describe('Media model (database)', function (): void {
     });
 
     it('can find media by size range', function (): void {
+        $before = Media::where('size', '>', 1000)->pluck('id');
         MediaFactory::new()->createOne(['size' => 512]);
         MediaFactory::new()->createOne(['size' => 1024]);
         MediaFactory::new()->createOne(['size' => 2048]);
 
-        $largeMedia = Media::where('size', '>', 1000)->get();
+        $largeMedia = Media::where('size', '>', 1000)->whereNotIn('id', $before)->get();
 
         expect($largeMedia)->toHaveCount(2);
         expect($largeMedia->every(fn (Media $media): bool => $media->size > 1000))->toBeTrue();

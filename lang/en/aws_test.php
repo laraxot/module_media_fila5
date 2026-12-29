@@ -92,4 +92,10 @@ return [
         ],
     ],
     'title' => 'AWS diagnostics',
+    'tabs' => [
+        's3' => 'S3',
+        'cloudfront' => 'CloudFront',
+        'iam' => 'Access (IAM)',
+        'full' => 'Full diagnostics',
+    ],
 ];

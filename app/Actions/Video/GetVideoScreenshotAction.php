@@ -10,9 +10,9 @@ namespace Modules\Media\Actions\Video;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/get-video-screenshot-action.md
+ * @see docs/contracts/video.md
  *
- * @contract docs/contracts/get-video-screenshot-action.md
+ * @contract docs/contracts/video.md
  */
 class GetVideoScreenshotAction
 {

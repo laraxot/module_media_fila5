@@ -11,7 +11,7 @@ return [
             'label' => 'Nome file',
         ],
         'mime_type' => [
-            'label' => 'Tipo MIME',
+            'label' => 'Formato',
         ],
         'disk' => [
             'label' => 'Disco',

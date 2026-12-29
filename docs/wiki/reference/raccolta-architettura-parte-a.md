@@ -3,1201 +3,41 @@ title: "Media · Architettura parte a"
 type: reference
 qmd: "Media Architettura parte a indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Media · Architettura parte a
 
 Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vanno confrontate con le decisioni e i contratti correnti.
 
-- [file management architecture](#file-management-architecture-6a33d7dceb) · `file_management_architecture.md`
+- [Media Module - File Management Architecture](#file-management-architecture-6a33d7dceb) · `file_management_architecture.md` · stato draft
 - [Laravel-FFMpeg – Pattern Laraxot nel Modulo Media](#laravel-ffmpeg-patterns-laraxot-32fee61635) · `laravel-ffmpeg-patterns-laraxot.md`
 - [Migration Patterns - Media Module](#migration-patterns-737c68f22d) · `migration-patterns.md`
-- [migrations](#migrations-e1c370534d) · `migrations.md`
-- [Analisi Modelli, Factory e Seeder - Modulo Media](#modelli-factory-seeder-analisi-b248e73702) · `modelli-factory-seeder-analisi.md`
-- [Analisi Modelli, Factory e Seeder - Modulo Media](#modelli-factory-seeder-analisi-c46c4fa77f) · `modelli_factory_seeder_analisi.md`
+- [Media Module Migrations](#migrations-e1c370534d) · `migrations.md` · stato draft
+- [Analisi Modelli, Factory e Seeder - Modulo Media](#modelli-factory-seeder-analisi-b248e73702) · `modelli-factory-seeder-analisi.md` · stato draft
+- [Analisi Modelli, Factory e Seeder - Modulo Media](#modelli-factory-seeder-analisi-c46c4fa77f) · `modelli_factory_seeder_analisi.md` · stato draft
 - [Analisi Modelli, Factory e Seeder - Modulo Media](#models-factory-seeder-analysis-54cbe33bc4) · `models-factory-seeder-analysis.md`
 - [NestedSet Migration Best Practices - Media Module](#nestedset-migration-best-practices-fa92d045a3) · `nestedset-migration-best-practices.md`
-- [On-Demand Pattern: Module Media](#on-demand-pattern-1df90351a0) · `on-demand-pattern.md`
-- [Queueable Actions: Media Module](#queueable-actions-c2ff2aa791) · `queueable-actions.md`
+- [On-Demand Pattern — Module **Media**](#on-demand-pattern-1df90351a0) · `on-demand-pattern.md` · stato draft
+- [Queueable Actions — Media Module Doctrine](#queueable-actions-c2ff2aa791) · `queueable-actions.md` · stato draft
 - [ConvertVideoByMediaConvertAction](#convert-video-by-media-convert-convertvideobymediaconvertact-2a54f77985) · `wiki/actions/convert-video-by-media-convert-convertvideobymediaconvertaction.md`
-- [ConvertVideoByMediaConvertAction](#convert-video-by-media-convert-ece9be73f2) · `wiki/actions/convert-video-by-media-convert.md`
+- [ConvertVideoByMediaConvertAction](#convert-video-by-media-convert-ece9be73f2) · `wiki/actions/convert-video-by-media-convert.md` · stato superseded
 - [ConvertVideoByConvertDataAction](#convert-video-convertvideobyconvertdataaction-655aa96d53) · `wiki/actions/convert-video-convertvideobyconvertdataaction.md`
-- [ConvertVideoByConvertDataAction](#convert-video-1c13f8c1b1) · `wiki/actions/convert-video.md`
-- [architecture rules: puntatore](#architecture-rules-4d0dbdfda3) · `wiki/architecture-rules.md`
-- [no app/Support — business logic in QueueableAction](#no-app-support-queueable-actions-1051fd06fd) · `wiki/concepts/no-app-support-queueable-actions.md`
+- [ConvertVideoByConvertDataAction](#convert-video-1c13f8c1b1) · `wiki/actions/convert-video.md` · stato draft
+- [Architecture rules (puntatore)](#architecture-rules-4d0dbdfda3) · `wiki/architecture-rules.md` · stato draft
+- [no app/Support/ — business logic in QueueableAction](#no-app-support-queueable-actions-1051fd06fd) · `wiki/concepts/no-app-support-queueable-actions.md` · stato draft
 - [No Services / No Support — QueueableAction only](#no-services-no-support-queueable-actions-5a3c50107f) · `wiki/concepts/no-services-no-support-queueable-actions.md`
-- [TemporaryUpload migration consolidation: one create migration per model](#temporary-uploads-migration-consolidation-1343a0b43d) · `wiki/concepts/temporary-uploads-migration-consolidation.md`
+- [TemporaryUpload: consolidated into a single create migration](#temporary-uploads-migration-consolidation-1343a0b43d) · `wiki/concepts/temporary-uploads-migration-consolidation.md` · stato draft
 - [Ri-dichiarazione classe PHP con due basi _bases contemporanee](#multibase-class-redeclare-runtime-df08abade1) · `wiki/troubleshooting/multibase-class-redeclare-runtime.md`
 
 <a id="file-management-architecture-6a33d7dceb"></a>
 
-## file management architecture
+## Media Module - File Management Architecture
 
-Fonte `file_management_architecture.md`
+Fonte `file_management_architecture.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "file management architecture"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "file management architecture"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Media Module - File Management Architecture
-
-## 🎯 Module Overview
-
-Il modulo Media è il sistema centrale per la gestione di file, immagini, video e media assets nell'applicazione. Fornisce upload sicuro, processing automatico, storage distribuito (locale/S3), conversioni on-demand, e gestione avanzata di attachment con metadata completi.
-
-## 🏗️ Core Architecture
-
-### Multi-Layer Media System
-```
-Media Management Stack
-├── Upload Layer
-│   ├── Temporary Uploads (Session-based)
-│   ├── Direct S3 Uploads
-│   ├── Chunked Uploads (Large Files)
-│   └── Drag & Drop Interface
-├── Processing Layer
-│   ├── Image Conversions
-│   ├── Video Transcoding
-│   ├── Thumbnail Generation
-│   └── Metadata Extraction
-├── Storage Layer
-│   ├── Local Filesystem
-│   ├── AWS S3
-│   ├── CloudFront CDN
-│   └── Multi-Region Replication
-├── Access Layer
-│   ├── Security Policies
-│   ├── Signed URLs
-│   ├── Access Logging
-│   └── Rate Limiting
-└── Analytics Layer
-    ├── Usage Tracking
-    ├── Performance Metrics
-    ├── Cost Analysis
-    └── Storage Optimization
-```
-
-## 📁 File Upload System
-
-### Temporary Upload System
-```php
-// Secure temporary file handling
-class TemporaryUpload extends BaseModel
-{
-    protected $fillable = [
-        'session_id', 'file_name', 'mime_type', 'size',
-        'disk', 'path', 'hash', 'metadata', 'expires_at'
-    ];
-
-    protected function casts(): array
-    {
-        return [
-            'metadata' => 'json',
-            'expires_at' => 'datetime',
-            'uploaded_at' => 'datetime',
-        ];
-    }
-
-    // Automatic cleanup of expired uploads
-    public function scopeExpired(Builder $query): Builder
-    {
-        return $query->where('expires_at', '<', now());
-    }
-
-    // Convert temporary upload to permanent media
-    public function convertToPermanentMedia(Model $model, string $collection = 'default'): Media
-    {
-        // Move file from temporary to permanent storage
-        $permanentPath = $this->generatePermanentPath($model, $collection);
-        Storage::disk($this->disk)->move($this->path, $permanentPath);
-
-        // Create permanent media record
-        $media = $model->addMedia(Storage::disk($this->disk)->path($permanentPath))
-            ->usingName($this->file_name)
-            ->usingFileName($this->generateSafeFileName())
-            ->withCustomProperties($this->metadata ?? [])
-            ->toMediaCollection($collection);
-
-        // Clean up temporary record
-        $this->delete();
-
-        return $media;
-    }
-}
-
-// Advanced upload service
-class FileUploadService
-{
-    public function __construct(
-        private readonly StorageManager $storageManager,
-        private readonly SecurityService $securityService,
-        private readonly ConversionService $conversionService
-    ) {}
-
-    public function uploadTemporary(UploadedFile $file, array $options = []): TemporaryUpload
-    {
-        // Security validation
-        $this->validateFileUpload($file, $options);
-
-        // Generate secure paths and names
-        $sessionId = session()->getId();
-        $hash = hash_file('sha256', $file->getRealPath());
-        $safeName = $this->generateSafeFileName($file);
-        $path = $this->generateTemporaryPath($sessionId, $safeName);
-
-        // Store file
-        $disk = $options['disk'] ?? config('media.temporary_disk', 'local');
-        $storedPath = $file->storeAs(dirname($path), basename($path), $disk);
-
-        // Extract metadata
-        $metadata = $this->extractMetadata($file);
-
-        // Create temporary record
-        return TemporaryUpload::create([
-            'session_id' => $sessionId,
-            'file_name' => $file->getClientOriginalName(),
-            'safe_name' => $safeName,
-            'mime_type' => $file->getMimeType(),
-            'size' => $file->getSize(),
-            'disk' => $disk,
-            'path' => $storedPath,
-            'hash' => $hash,
-            'metadata' => $metadata,
-            'expires_at' => now()->addHours(config('media.temporary_ttl', 24)),
-        ]);
-    }
-
-    public function uploadDirect(UploadedFile $file, Model $model, string $collection = 'default'): Media
-    {
-        // Security and validation
-        $this->validateFileUpload($file, ['direct' => true]);
-
-        // Direct upload to permanent storage
-        $mediaAdder = $model->addMediaFromRequest('file');
-
-        if ($this->shouldConvert($file)) {
-            $mediaAdder->performOnConversions(function (ConversionConfiguration $conversion) {
-                $conversion->quality(85)->optimize();
-            });
-        }
-
-        return $mediaAdder->toMediaCollection($collection);
-    }
-
-    private function validateFileUpload(UploadedFile $file, array $options = []): void
-    {
-        // File size validation
-        $maxSize = $options['max_size'] ?? config('media.max_file_size', 10 * 1024 * 1024);
-        if ($file->getSize() > $maxSize) {
-            throw new FileTooLargeException("File size exceeds maximum allowed size of {$maxSize} bytes");
-        }
-
-        // MIME type validation
-        $allowedMimes = $options['allowed_mimes'] ?? config('media.allowed_mime_types', []);
-        if (!empty($allowedMimes) && !in_array($file->getMimeType(), $allowedMimes)) {
-            throw new InvalidMimeTypeException("MIME type {$file->getMimeType()} is not allowed");
-        }
-
-        // Virus scanning (if enabled)
-        if (config('media.virus_scanning_enabled', false)) {
-            $this->securityService->scanForViruses($file);
-        }
-
-        // Content validation (check file headers)
-        $this->securityService->validateFileContent($file);
-    }
-}
-```
-
-### Direct S3 Upload System
-```php
-// S3 direct upload for large files
-class S3DirectUploadService
-{
-    public function generatePresignedUrl(array $parameters): array
-    {
-        $bucket = config('filesystems.disks.s3.bucket');
-        $region = config('filesystems.disks.s3.region');
-        $key = $this->generateSecureKey($parameters);
-
-        $s3Client = new S3Client([
-            'version' => 'latest',
-            'region' => $region,
-            'credentials' => [
-                'key' => config('filesystems.disks.s3.key'),
-                'secret' => config('filesystems.disks.s3.secret'),
-            ],
-        ]);
-
-        $cmd = $s3Client->getCommand('PutObject', [
-            'Bucket' => $bucket,
-            'Key' => $key,
-            'ContentType' => $parameters['content_type'],
-            'ContentLength' => $parameters['file_size'],
-            'Metadata' => [
-                'uploaded-by' => auth()->id(),
-                'session-id' => session()->getId(),
-                'upload-timestamp' => now()->toISOString(),
-            ],
-        ]);
-
-        $presignedUrl = $s3Client->createPresignedRequest($cmd, '+20 minutes');
-
-        return [
-            'url' => (string) $presignedUrl->getUri(),
-            'key' => $key,
-            'bucket' => $bucket,
-            'expires_at' => now()->addMinutes(20)->toISOString(),
-            'fields' => [
-                'Content-Type' => $parameters['content_type'],
-                'Content-Length' => $parameters['file_size'],
-            ],
-        ];
-    }
-
-    public function confirmUpload(string $key, array $metadata = []): Media
-    {
-        // Verify file exists in S3
-        $s3Client = $this->getS3Client();
-
-        try {
-            $result = $s3Client->headObject([
-                'Bucket' => config('filesystems.disks.s3.bucket'),
-                'Key' => $key,
-            ]);
-
-            // Create media record
-            $media = new Media([
-                'file_name' => basename($key),
-                'path' => $key,
-                'disk' => 's3',
-                'mime_type' => $result['ContentType'],
-                'size' => $result['ContentLength'],
-                'metadata' => array_merge($metadata, [
-                    's3_etag' => $result['ETag'],
-                    's3_last_modified' => $result['LastModified']->toISOString(),
-                ]),
-                'uploaded_at' => now(),
-            ]);
-
-            $media->save();
-
-            // Queue post-processing if needed
-            if ($this->shouldProcessAfterUpload($media)) {
-                dispatch(new ProcessMediaJob($media));
-            }
-
-            return $media;
-
-        } catch (S3Exception $e) {
-            throw new MediaNotFoundException("File not found in S3: {$key}");
-        }
-    }
-}
-```
-
-## 🖼️ Image & Video Processing
-
-### Advanced Media Conversions
-```php
-// Media conversion system with Spatie integration
-class MediaConversionService
-{
-    public function registerConversions(Media $media): void
-    {
-        $media->addMediaConversion('thumb')
-            ->width(300)
-            ->height(300)
-            ->quality(85)
-            ->format('webp')
-            ->optimize()
-            ->performOnCollections('images');
-
-        $media->addMediaConversion('medium')
-            ->width(800)
-            ->height(600)
-            ->quality(90)
-            ->format('webp')
-            ->optimize()
-            ->performOnCollections('images');
-
-        $media->addMediaConversion('large')
-            ->width(1920)
-            ->height(1080)
-            ->quality(95)
-            ->format('webp')
-            ->optimize()
-            ->performOnCollections('images');
-
-        // Video conversions
-        if ($media->mime_type && str_starts_with($media->mime_type, 'video/')) {
-            $this->registerVideoConversions($media);
-        }
-    }
-
-    private function registerVideoConversions(Media $media): void
-    {
-        // Video thumbnail
-        $media->addMediaConversion('video-thumb')
-            ->extractVideoFrameAtSecond(5)
-            ->width(640)
-            ->height(480)
-            ->quality(85)
-            ->format('jpg');
-
-        // Video preview (animated GIF)
-        $media->addMediaConversion('video-preview')
-            ->extractVideoFrameAtSecond(5, 3) // 3 frames starting at 5 seconds
-            ->width(320)
-            ->height(240)
-            ->format('gif');
-
-        // Compressed video versions
-        $media->addMediaConversion('video-720p')
-            ->width(1280)
-            ->height(720)
-            ->videoCodec('libx264')
-            ->audioCodec('aac')
-            ->format('mp4');
-
-        $media->addMediaConversion('video-480p')
-            ->width(854)
-            ->height(480)
-            ->videoCodec('libx264')
-            ->audioCodec('aac')
-            ->format('mp4');
-    }
-
-    public function convertImage(Media $media, string $conversionName, array $options = []): string
-    {
-        $conversion = $media->getMediaConversion($conversionName);
-
-        if (!$conversion) {
-            throw new ConversionNotFoundException("Conversion '{$conversionName}' not found for media {$media->id}");
-        }
-
-        // Check if conversion already exists
-        if ($media->hasGeneratedConversion($conversionName)) {
-            return $media->getUrl($conversionName);
-        }
-
-        // Queue conversion job for large files
-        if ($media->size > config('media.sync_conversion_threshold', 5 * 1024 * 1024)) {
-            dispatch(new ConvertMediaJob($media, $conversionName, $options));
-            return $media->getUrl(); // Return original while converting
-        }
-
-        // Synchronous conversion for small files
-        $media->performConversions();
-        return $media->getUrl($conversionName);
-    }
-}
-
-// Advanced image manipulation
-class ImageProcessingService
-{
-    public function applyWatermark(Media $media, array $watermarkConfig): Media
-    {
-        $conversionName = 'watermarked';
-
-        $media->addMediaConversion($conversionName)
-            ->watermark($watermarkConfig['path'])
-            ->watermarkOpacity($watermarkConfig['opacity'] ?? 50)
-            ->watermarkPosition($watermarkConfig['position'] ?? 'bottom-right')
-            ->watermarkPadding($watermarkConfig['padding'] ?? 10)
-            ->quality($watermarkConfig['quality'] ?? 90);
-
-        $media->performConversions();
-
-        return $media;
-    }
-
-    public function cropImage(Media $media, int $width, int $height, int $x = 0, int $y = 0): Media
-    {
-        $conversionName = "cropped_{$width}x{$height}";
-
-        $media->addMediaConversion($conversionName)
-            ->crop($width, $height, $x, $y)
-            ->quality(90);
-
-        $media->performConversions();
-
-        return $media;
-    }
-
-    public function resizeImage(Media $media, int $width, int $height, bool $maintainAspectRatio = true): Media
-    {
-        $conversionName = "resized_{$width}x{$height}";
-
-        $conversion = $media->addMediaConversion($conversionName)
-            ->quality(90);
-
-        if ($maintainAspectRatio) {
-            $conversion->fit(Manipulations::FIT_CONTAIN, $width, $height);
-        } else {
-            $conversion->width($width)->height($height);
-        }
-
-        $media->performConversions();
-
-        return $media;
-    }
-}
-```
-
-### Video Processing System
-```php
-// Advanced video processing
-class VideoProcessingService
-{
-    public function extractSubtitles(Media $videoMedia): Collection
-    {
-        if (!$this->isVideo($videoMedia)) {
-            throw new InvalidMediaTypeException('Media is not a video file');
-        }
-
-        $ffmpeg = FFMpeg::create();
-        $video = $ffmpeg->open($videoMedia->getPath());
-
-        $subtitles = collect();
-
-        // Extract embedded subtitles
-        foreach ($video->getStreams()->subtitles() as $index => $subtitle) {
-            $subtitlePath = $this->extractSubtitleTrack($video, $index);
-
-            $subtitleMedia = $videoMedia->model->addMedia($subtitlePath)
-                ->usingName("Subtitles Track {$index}")
-                ->withCustomProperties([
-                    'subtitle_index' => $index,
-                    'language' => $subtitle->get('language'),
-                    'codec' => $subtitle->get('codec_name'),
-                ])
-                ->toMediaCollection('subtitles');
-
-            $subtitles->push($subtitleMedia);
-        }
-
-        return $subtitles;
-    }
-
-    public function generateVideoPreview(Media $videoMedia, int $durationSeconds = 10): Media
-    {
-        $ffmpeg = FFMpeg::create();
-        $video = $ffmpeg->open($videoMedia->getPath());
-
-        // Extract frames at regular intervals
-        $frames = [];
-        $interval = $durationSeconds / 10; // 10 frames
-
-        for ($i = 0; $i < 10; $i++) {
-            $timeCode = $i * $interval;
-            $framePath = $this->extractFrame($video, $timeCode);
-            $frames[] = $framePath;
-        }
-
-        // Create animated GIF from frames
-        $gifPath = $this->createAnimatedGif($frames);
-
-        // Add as media conversion
-        return $videoMedia->model->addMedia($gifPath)
-            ->usingName($videoMedia->name . ' - Preview')
-            ->withCustomProperties([
-                'type' => 'video_preview',
-                'duration' => $durationSeconds,
-                'parent_media_id' => $videoMedia->id,
-            ])
-            ->toMediaCollection('previews');
-    }
-
-    public function transcodeVideo(Media $videoMedia, string $format, array $options = []): Media
-    {
-        $ffmpeg = FFMpeg::create();
-        $video = $ffmpeg->open($videoMedia->getPath());
-
-        // Configure video codec
-        $videoCodec = match($format) {
-            'mp4' => new X264(),
-            'webm' => new WebM(),
-            'avi' => new X264('libxvid'),
-            default => throw new UnsupportedFormatException("Format {$format} not supported")
-        };
-
-        // Configure audio codec
-        $audioCodec = match($format) {
-            'mp4' => new AAC(),
-            'webm' => new Vorbis(),
-            'avi' => new Mp3(),
-            default => new AAC()
-        };
-
-        // Apply options
-        if (isset($options['bitrate'])) {
-            $videoCodec->setKiloBitrate($options['bitrate']);
-        }
-
-        if (isset($options['width'], $options['height'])) {
-            $video->filters()->resize(new Dimension($options['width'], $options['height']));
-        }
-
-        // Save transcoded video
-        $outputPath = $this->generateTranscodedPath($videoMedia, $format);
-        $video->save($videoCodec, $outputPath);
-
-        // Create media record for transcoded version
-        return $videoMedia->model->addMedia($outputPath)
-            ->usingName($videoMedia->name . " - {$format}")
-            ->withCustomProperties([
-                'type' => 'transcoded_video',
-                'format' => $format,
-                'parent_media_id' => $videoMedia->id,
-                'transcode_options' => $options,
-            ])
-            ->toMediaCollection('videos');
-    }
-}
-```
-
-## 🔐 Security & Access Control
-
-### Advanced Security System
-```php
-// Media security service
-class MediaSecurityService
-{
-    public function validateFileContent(UploadedFile $file): void
-    {
-        // Check file signature against MIME type
-        $expectedSignatures = $this->getMimeTypeSignatures($file->getMimeType());
-        $fileSignature = $this->getFileSignature($file);
-
-        if (!in_array($fileSignature, $expectedSignatures)) {
-            throw new SuspiciousFileException("File signature doesn't match declared MIME type");
-        }
-
-        // Scan for embedded malicious content
-        $this->scanForEmbeddedMalware($file);
-
-        // Check for suspicious metadata
-        $this->validateMetadata($file);
-    }
-
-    private function scanForEmbeddedMalware(UploadedFile $file): void
-    {
-        // Use ClamAV or similar antivirus
-        if (config('media.antivirus.enabled', false)) {
-            $scanner = new ClamAVScanner();
-            $result = $scanner->scan($file->getRealPath());
-
-            if ($result->isInfected()) {
-                throw new MalwareDetectedException("Malware detected: {$result->getVirusName()}");
-            }
-        }
-    }
-
-    public function generateSecureUrl(Media $media, array $options = []): string
-    {
-        // Check access permissions
-        if (!$this->canAccess(auth()->user(), $media)) {
-            throw new UnauthorizedAccessException("User cannot access this media");
-        }
-
-        $expiration = $options['expires'] ?? now()->addHours(1);
-        $action = $options['action'] ?? 'read';
-
-        // Generate signed URL
-        $signature = hash_hmac('sha256', implode('|', [
-            $media->id,
-            $action,
-            $expiration->timestamp,
-            auth()->id(),
-        ]), config('app.key'));
-
-        return route('media.secure', [
-            'media' => $media->id,
-            'action' => $action,
-            'expires' => $expiration->timestamp,
-            'signature' => $signature,
-            'user' => auth()->id(),
-        ]);
-    }
-
-    public function validateSecureAccess(string $mediaId, string $action, int $expires, string $signature, string $userId): bool
-    {
-        // Check expiration
-        if (now()->timestamp > $expires) {
-            throw new ExpiredUrlException("Secure URL has expired");
-        }
-
-        // Verify signature
-        $expectedSignature = hash_hmac('sha256', implode('|', [
-            $mediaId,
-            $action,
-            $expires,
-            $userId,
-        ]), config('app.key'));
-
-        if (!hash_equals($expectedSignature, $signature)) {
-            throw new InvalidSignatureException("Invalid URL signature");
-        }
-
-        // Verify user permissions
-        $media = Media::findOrFail($mediaId);
-        $user = User::findOrFail($userId);
-
-        return $this->canAccess($user, $media, $action);
-    }
-
-    private function canAccess(User $user, Media $media, string $action = 'read'): bool
-    {
-        // Check if user owns the media
-        if ($media->user_id === $user->id) {
-            return true;
-        }
-
-        // Check if user has access to the model that owns the media
-        if ($media->model && method_exists($media->model, 'canBeAccessedBy')) {
-            return $media->model->canBeAccessedBy($user, $action);
-        }
-
-        // Check permissions based on collection
-        return $user->can("{$action}_media", $media);
-    }
-}
-
-// Access logging and analytics
-class MediaAccessLogger
-{
-    public function logAccess(Media $media, User $user, string $action, array $context = []): void
-    {
-        MediaAccessLog::create([
-            'media_id' => $media->id,
-            'user_id' => $user->id,
-            'action' => $action,
-            'ip_address' => request()->ip(),
-            'user_agent' => request()->header('User-Agent'),
-            'context' => $context,
-            'accessed_at' => now(),
-        ]);
-
-        // Real-time analytics
-        $this->updateAccessMetrics($media, $action);
-    }
-
-    private function updateAccessMetrics(Media $media, string $action): void
-    {
-        // Update access counters
-        $media->increment("{$action}_count");
-        $media->touch('last_accessed_at');
-
-        // Update daily metrics
-        $today = now()->format('Y-m-d');
-        MediaMetrics::updateOrCreate([
-            'media_id' => $media->id,
-            'date' => $today,
-        ], [
-            "{$action}_count" => DB::raw("{$action}_count + 1"),
-        ]);
-    }
-
-    public function getAccessAnalytics(Media $media, string $period = '30d'): array
-    {
-        $startDate = match($period) {
-            '24h' => now()->subDay(),
-            '7d' => now()->subWeek(),
-            '30d' => now()->subMonth(),
-            '1y' => now()->subYear(),
-            default => now()->subMonth()
-        };
-
-        return [
-            'total_views' => $media->view_count,
-            'total_downloads' => $media->download_count,
-            'unique_viewers' => MediaAccessLog::where('media_id', $media->id)
-                ->where('action', 'view')
-                ->where('accessed_at', '>=', $startDate)
-                ->distinct('user_id')
-                ->count(),
-            'popular_times' => $this->getPopularAccessTimes($media, $startDate),
-            'geographic_distribution' => $this->getGeographicDistribution($media, $startDate),
-            'device_breakdown' => $this->getDeviceBreakdown($media, $startDate),
-        ];
-    }
-}
-```
-
-## 📊 Storage Management & Optimization
-
-### Multi-Storage Architecture
-```php
-// Storage manager with intelligent routing
-class StorageManager
-{
-    public function __construct(
-        private array $disks = [],
-        private StorageOptimizer $optimizer
-    ) {}
-
-    public function getBestDiskForFile(UploadedFile $file, array $requirements = []): string
-    {
-        $fileSize = $file->getSize();
-        $mimeType = $file->getMimeType();
-
-        // Route based on file type and size
-        if (str_starts_with($mimeType, 'image/') && $fileSize < 5 * 1024 * 1024) {
-            return 'images_fast'; // SSD storage for small images
-        }
-
-        if (str_starts_with($mimeType, 'video/')) {
-            return 'videos_archive'; // Archive storage for videos
-        }
-
-        if ($fileSize > 100 * 1024 * 1024) {
-            return 's3_ia'; // S3 Infrequent Access for large files
-        }
-
-        // Default to standard storage
-        return 'standard';
-    }
-
-    public function migrateToOptimalStorage(Media $media): bool
-    {
-        $currentDisk = $media->disk;
-        $optimalDisk = $this->getOptimalDiskForMedia($media);
-
-        if ($currentDisk === $optimalDisk) {
-            return true; // Already on optimal storage
-        }
-
-        try {
-            // Copy file to new storage
-            $sourceFile = Storage::disk($currentDisk)->get($media->path);
-            $newPath = $this->generatePathForDisk($media, $optimalDisk);
-
-            Storage::disk($optimalDisk)->put($newPath, $sourceFile);
-
-            // Update media record
-            $media->update([
-                'disk' => $optimalDisk,
-                'path' => $newPath,
-                'migrated_at' => now(),
-            ]);
-
-            // Clean up old file after delay (safety measure)
-            dispatch(new CleanupOldMediaFileJob($currentDisk, $media->path))
-                ->delay(now()->addHours(24));
-
-            return true;
-
-        } catch (Exception $e) {
-            Log::error('Failed to migrate media to optimal storage', [
-                'media_id' => $media->id,
-                'from_disk' => $currentDisk,
-                'to_disk' => $optimalDisk,
-                'error' => $e->getMessage(),
-            ]);
-
-            return false;
-        }
-    }
-
-    private function getOptimalDiskForMedia(Media $media): string
-    {
-        $accessFrequency = $this->getAccessFrequency($media);
-        $fileAge = $media->created_at->diffInDays(now());
-
-        // Frequently accessed recent files -> Fast storage
-        if ($accessFrequency > 10 && $fileAge < 30) {
-            return 'fast_ssd';
-        }
-
-        // Moderately accessed files -> Standard storage
-        if ($accessFrequency > 1 && $fileAge < 180) {
-            return 'standard';
-        }
-
-        // Rarely accessed old files -> Archive storage
-        return 'archive';
-    }
-}
-
-// Storage cost optimization
-class StorageCostOptimizer
-{
-    public function analyzeStorageCosts(): array
-    {
-        $disks = config('filesystems.disks');
-        $analysis = [];
-
-        foreach ($disks as $diskName => $config) {
-            $analysis[$diskName] = [
-                'total_files' => Media::where('disk', $diskName)->count(),
-                'total_size' => Media::where('disk', $diskName)->sum('size'),
-                'estimated_monthly_cost' => $this->calculateMonthlyCost($diskName),
-                'optimization_opportunities' => $this->getOptimizationOpportunities($diskName),
-            ];
-        }
-
-        return $analysis;
-    }
-
-    public function getOptimizationRecommendations(): array
-    {
-        return [
-            'migrate_to_archive' => $this->getFilesForArchive(),
-            'compress_images' => $this->getImagesForCompression(),
-            'delete_unused' => $this->getUnusedFiles(),
-            'cleanup_temp' => $this->getTempFilesForCleanup(),
-        ];
-    }
-
-    private function getFilesForArchive(): Collection
-    {
-        return Media::where('created_at', '<', now()->subMonths(6))
-            ->whereHas('accessLogs', function ($query) {
-                $query->where('accessed_at', '<', now()->subMonths(3));
-            }, '<', 5) // Less than 5 accesses in last 3 months
-            ->where('disk', '!=', 'archive')
-            ->get();
-    }
-
-    private function getImagesForCompression(): Collection
-    {
-        return Media::where('mime_type', 'like', 'image/%')
-            ->where('size', '>', 1024 * 1024) // Larger than 1MB
-            ->whereNull('compressed_at')
-            ->get();
-    }
-}
-```
-
-## 🎨 Media Collections & Organization
-
-### Advanced Collection System
-```php
-// Media collection with advanced features
-class MediaCollectionManager
-{
-    public function createSmartCollection(string $name, array $rules): MediaCollection
-    {
-        $collection = MediaCollection::create([
-            'name' => $name,
-            'rules' => $rules,
-            'auto_organize' => true,
-        ]);
-
-        // Apply rules to existing media
-        $this->applyCollectionRules($collection);
-
-        return $collection;
-    }
-
-    public function applyCollectionRules(MediaCollection $collection): void
-    {
-        $rules = $collection->rules;
-
-        $query = Media::query();
-
-        // Apply MIME type filters
-        if (isset($rules['mime_types'])) {
-            $query->whereIn('mime_type', $rules['mime_types']);
-        }
-
-        // Apply size filters
-        if (isset($rules['min_size'])) {
-            $query->where('size', '>=', $rules['min_size']);
-        }
-        if (isset($rules['max_size'])) {
-            $query->where('size', '<=', $rules['max_size']);
-        }
-
-        // Apply date filters
-        if (isset($rules['created_after'])) {
-            $query->where('created_at', '>=', $rules['created_after']);
-        }
-
-        // Apply custom metadata filters
-        if (isset($rules['metadata'])) {
-            foreach ($rules['metadata'] as $key => $value) {
-                $query->whereJsonContains("custom_properties->{$key}", $value);
-            }
-        }
-
-        // Add matching media to collection
-        $matchingMedia = $query->get();
-        foreach ($matchingMedia as $media) {
-            $media->update(['collection_name' => $collection->name]);
-        }
-    }
-
-    public function organizeByAI(Collection $mediaItems): array
-    {
-        // Use AI/ML to automatically categorize media
-        $categories = [];
-
-        foreach ($mediaItems as $media) {
-            if ($media->isImage()) {
-                $category = $this->categorizeImage($media);
-            } elseif ($media->isVideo()) {
-                $category = $this->categorizeVideo($media);
-            } else {
-                $category = $this->categorizeDocument($media);
-            }
-
-            $categories[$category][] = $media;
-        }
-
-        // Create collections for each category
-        foreach ($categories as $categoryName => $items) {
-            $this->createOrUpdateCollection($categoryName, $items);
-        }
-
-        return $categories;
-    }
-
-    private function categorizeImage(Media $media): string
-    {
-        // Extract image features and categorize
-        $metadata = $media->custom_properties;
-
-        // Check for faces
-        if (isset($metadata['faces_detected']) && $metadata['faces_detected'] > 0) {
-            return 'people';
-        }
-
-        // Check dimensions for category
-        if ($media->width > $media->height && ($media->width / $media->height) > 2) {
-            return 'panoramic';
-        }
-
-        // Use image analysis service
-        return $this->analyzeImageContent($media);
-    }
-}
-```
-
-## 📈 Analytics & Performance Monitoring
-
-### Comprehensive Media Analytics
-```php
-// Media analytics service
-class MediaAnalyticsService
-{
-    public function getUsageStatistics(string $period = '30d'): array
-    {
-        $startDate = $this->getPeriodStartDate($period);
-
-        return [
-            'storage_usage' => $this->getStorageUsage($startDate),
-            'bandwidth_usage' => $this->getBandwidthUsage($startDate),
-            'popular_media' => $this->getPopularMedia($startDate),
-            'upload_trends' => $this->getUploadTrends($startDate),
-            'conversion_metrics' => $this->getConversionMetrics($startDate),
-            'cost_analysis' => $this->getCostAnalysis($startDate),
-        ];
-    }
-
-    private function getStorageUsage(Carbon $startDate): array
-    {
-        $disks = config('filesystems.disks');
-        $usage = [];
-
-        foreach (array_keys($disks) as $diskName) {
-            $diskUsage = Media::where('disk', $diskName)
-                ->where('created_at', '>=', $startDate)
-                ->select([
-                    DB::raw('COUNT(*) as file_count'),
-                    DB::raw('SUM(size) as total_size'),
-                    DB::raw('AVG(size) as average_size'),
-                ])
-                ->first();
-
-            $usage[$diskName] = [
-                'file_count' => $diskUsage->file_count,
-                'total_size' => $diskUsage->total_size,
-                'average_size' => $diskUsage->average_size,
-                'size_formatted' => $this->formatBytes($diskUsage->total_size),
-            ];
-        }
-
-        return $usage;
-    }
-
-    private function getBandwidthUsage(Carbon $startDate): array
-    {
-        return [
-            'downloads' => MediaAccessLog::where('action', 'download')
-                ->where('accessed_at', '>=', $startDate)
-                ->join('media', 'media_access_logs.media_id', '=', 'media.id')
-                ->sum('media.size'),
-            'streams' => MediaAccessLog::where('action', 'stream')
-                ->where('accessed_at', '>=', $startDate)
-                ->join('media', 'media_access_logs.media_id', '=', 'media.id')
-                ->sum('media.size'),
-            'previews' => MediaAccessLog::where('action', 'preview')
-                ->where('accessed_at', '>=', $startDate)
-                ->count(),
-        ];
-    }
-
-    public function generateOptimizationReport(): array
-    {
-        return [
-            'duplicate_files' => $this->findDuplicateFiles(),
-            'large_unused_files' => $this->findLargeUnusedFiles(),
-            'conversion_opportunities' => $this->findConversionOpportunities(),
-            'archive_candidates' => $this->findArchiveCandidates(),
-            'cost_optimization' => $this->getCostOptimizationSuggestions(),
-        ];
-    }
-
-    private function findDuplicateFiles(): Collection
-    {
-        return Media::select('hash', DB::raw('COUNT(*) as count'))
-            ->whereNotNull('hash')
-            ->groupBy('hash')
-            ->having('count', '>', 1)
-            ->with('media')
-            ->get();
-    }
-
-    private function findConversionOpportunities(): Collection
-    {
-        return Media::where('mime_type', 'like', 'image/%')
-            ->where('size', '>', 500 * 1024) // Larger than 500KB
-            ->whereDoesntHave('conversions', function ($query) {
-                $query->where('conversion_name', 'webp');
-            })
-            ->get();
-    }
-}
-```
-
-## 🚀 Modern Laravel 12 + PHP 8.3 Optimizations
-
-### Enhanced Type Safety & Enums
-```php
-// Modern media enums
-enum MediaType: string
-{
-    case IMAGE = 'image';
-    case VIDEO = 'video';
-    case AUDIO = 'audio';
-    case DOCUMENT = 'document';
-    case ARCHIVE = 'archive';
-
-    public function allowedMimeTypes(): array
-    {
-        return match($this) {
-            self::IMAGE => ['image/jpeg', 'image/png', 'image/gif', 'image/webp'],
-            self::VIDEO => ['video/mp4', 'video/webm', 'video/quicktime'],
-            self::AUDIO => ['audio/mpeg', 'audio/wav', 'audio/ogg'],
-            self::DOCUMENT => ['application/pdf', 'application/msword'],
-            self::ARCHIVE => ['application/zip', 'application/x-rar'],
-        };
-    }
-
-    public function maxFileSize(): int
-    {
-        return match($this) {
-            self::IMAGE => 10 * 1024 * 1024,    // 10MB
-            self::VIDEO => 500 * 1024 * 1024,   // 500MB
-            self::AUDIO => 50 * 1024 * 1024,    // 50MB
-            self::DOCUMENT => 25 * 1024 * 1024, // 25MB
-            self::ARCHIVE => 100 * 1024 * 1024, // 100MB
-        };
-    }
-}
-
-enum StorageTier: string
-{
-    case HOT = 'hot';           // Frequently accessed
-    case WARM = 'warm';         // Occasionally accessed
-    case COLD = 'cold';         // Rarely accessed
-    case ARCHIVE = 'archive';   // Long-term storage
-
-    public function diskName(): string
-    {
-        return match($this) {
-            self::HOT => 'fast_ssd',
-            self::WARM => 'standard',
-            self::COLD => 's3_standard',
-            self::ARCHIVE => 's3_glacier',
-        };
-    }
-
-    public function costPerGB(): float
-    {
-        return match($this) {
-            self::HOT => 0.25,
-            self::WARM => 0.15,
-            self::COLD => 0.10,
-            self::ARCHIVE => 0.05,
-        };
-    }
-}
-```
-
-### Readonly Configuration Objects
-```php
-// Immutable upload configuration
-readonly class UploadConfiguration
-{
-    public function __construct(
-        public MediaType $mediaType,
-        public StorageTier $storageTier,
-        public bool $virusScanning,
-        public bool $autoConversions,
-        public array $allowedMimes,
-        public int $maxFileSize,
-        public string $uploadPath,
-        public ?int $expiresAfterDays = null
-    ) {}
-}
-
-readonly class ConversionConfiguration
-{
-    public function __construct(
-        public string $name,
-        public int $width,
-        public int $height,
-        public int $quality,
-        public string $format,
-        public bool $optimize,
-        public array $filters = []
-    ) {}
-}
-```
-
-## 🎯 Success Metrics & Monitoring
-
-### Performance Targets
-- **Upload Speed**: <5s for files up to 10MB
-- **Conversion Time**: <30s for standard image conversions
-- **Storage Efficiency**: >95% utilization
-- **Access Speed**: <200ms for cached files
-- **Uptime**: 99.9% availability
-
-### Quality Metrics
-- **File Integrity**: 100% (hash verification)
-- **Security Compliance**: Zero breaches
-- **Storage Cost Optimization**: 20% reduction through tiering
-- **User Satisfaction**: >95% upload success rate
-- **System Performance**: <2GB memory usage per worker
-
-Il modulo Media rappresenta un componente critico per user experience e richiede particolare attenzione per security, performance e scalabilità, specialmente con grandi volumi di file e traffico elevato.
+Testo uguale o quasi a [Media Module - File Management Architecture](raccolta-architettura.md#file-management-architecture-250fc52b31). Originale: `git cat-file -p 92b119179372968ccf9c44ed181e9974b50a2932`.
 
 
 <a id="laravel-ffmpeg-patterns-laraxot-32fee61635"></a>
@@ -1205,25 +45,6 @@ Il modulo Media rappresenta un componente critico per user experience e richiede
 ## Laravel-FFMpeg – Pattern Laraxot nel Modulo Media
 
 Fonte `laravel-ffmpeg-patterns-laraxot.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Laravel-FFMpeg – Pattern Laraxot nel Modulo Media"
-module: "Media"
-type: pattern
-tags: [laravel, ffmpeg, patterns, laraxot]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "laravel ffmpeg patterns laraxot"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
 
 # Laravel-FFMpeg – Pattern Laraxot nel Modulo Media
 
@@ -1616,25 +437,6 @@ $format->setKiloBitrate(1500);
 
 Fonte `migration-patterns.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Migration Patterns - Media Module"
-module: "Media"
-type: pattern
-tags: [migration, patterns]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migration patterns"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
 # Migration Patterns - Media Module
 
 ## Conformità XotBaseMigration
@@ -1794,33 +596,15 @@ Anche le migrazioni che **modificano** tabelle esistenti devono usare `create_`:
 
 <a id="migrations-e1c370534d"></a>
 
-## migrations
+## Media Module Migrations
 
-Fonte `migrations.md`
+Fonte `migrations.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "migrations"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "migrations"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Media Module Migrations
-
-## Overview
+#### Overview
 
 The Media module manages file storage, conversion, and temporary uploads. All migrations follow the `XotBaseMigration` pattern with explicit model-to-migration parity.
 
-## Models and Migrations Parity
+#### Models and Migrations Parity
 
 | Model | Migration File | Status | Purpose |
 |-------|----------------|--------|---------|
@@ -1830,7 +614,7 @@ The Media module manages file storage, conversion, and temporary uploads. All mi
 
 **Parity**: 3 models, 3 migrations (100% coverage).
 
-## Migration Pattern: XotBaseMigration
+#### Migration Pattern: XotBaseMigration
 
 All migrations in this module extend `XotBaseMigration` with an explicit `$model_class` property:
 
@@ -1863,7 +647,7 @@ return new class extends XotBaseMigration
 };
 ```
 
-## Key Methods
+#### Key Methods
 
 | Method | Purpose |
 |--------|---------|
@@ -1874,9 +658,9 @@ return new class extends XotBaseMigration
 | `$this->getTable()` | Get table name (derived from model) |
 | `$this->getConn()` | Get connection (derived from model) |
 
-## Migration Lifecycle
+#### Migration Lifecycle
 
-### Adding a New Model
+##### Adding a New Model
 
 1. **Create model** in `app/Models/ModelName.php` extending `BaseModel` or `SpatieMedia`
 2. **Create migration** with naming: `YYYY_MM_DD_HHMMSS_create_<table>_table.php`
@@ -1890,7 +674,7 @@ return new class extends XotBaseMigration
    ```
 7. **Run migration**: `php artisan migrate`
 
-### Modifying Existing Schema
+##### Modifying Existing Schema
 
 For adding/altering columns after initial creation:
 
@@ -1899,7 +683,7 @@ $this->tableUpdate(function (Blueprint $table): void {
     if (! $this->hasColumn('new_column')) {
         $table->string('new_column')->nullable();
     }
-
+    
     if ($this->hasColumn('old_column')) {
         $table->dropColumn('old_column');
     }
@@ -1908,7 +692,7 @@ $this->tableUpdate(function (Blueprint $table): void {
 
 Always use `$this->hasColumn()` to ensure idempotency.
 
-## Quality Checklist
+#### Quality Checklist
 
 Before committing a migration:
 
@@ -1923,9 +707,9 @@ Before committing a migration:
 - [ ] PHPStan L10: `phpstan analyse Modules/Media/database/migrations/ --level=10`
 - [ ] PHPMD: `tools/phpmd.sh Modules/Media/database/migrations/`
 
-## Common Patterns
+#### Common Patterns
 
-### Soft Deletes
+##### Soft Deletes
 
 If the model uses `SoftDeletes` trait:
 
@@ -1936,7 +720,7 @@ $this->tableUpdate(function (Blueprint $table): void {
 });
 ```
 
-### UUID Primary Keys
+##### UUID Primary Keys
 
 For models using UUID instead of auto-increment:
 
@@ -1947,7 +731,7 @@ $this->tableCreate(function (Blueprint $table): void {
 });
 ```
 
-### Foreign Keys
+##### Foreign Keys
 
 ```php
 $this->tableCreate(function (Blueprint $table): void {
@@ -1957,17 +741,17 @@ $this->tableCreate(function (Blueprint $table): void {
 });
 ```
 
-## References
+#### References
 
 - **XotBaseMigration class**: `laravel/Modules/Xot/app/Database/Migrations/XotBaseMigration.php`
 - **Pattern documentation**: `docs/wiki/patterns/migration-xot-base-pattern.md`
 - **Naming standard**: `bashscripts/ai/.agents/rules/migration-naming-standard.md`
 - **Migration standard**: `bashscripts/ai/.agents/rules/migration-xot-base-standard.md`
 
-## Status
+#### Status
 
-**Last Updated**: 2026-07-15
-**Compliance**: 100% (3/3 models have migrations)
+**Last Updated**: 2026-07-15  
+**Compliance**: 100% (3/3 models have migrations)  
 **PHPStan L10**: ✅ Pass
 
 
@@ -1975,49 +759,28 @@ $this->tableCreate(function (Blueprint $table): void {
 
 ## Analisi Modelli, Factory e Seeder - Modulo Media
 
-Fonte `modelli-factory-seeder-analisi.md`
+Fonte `modelli-factory-seeder-analisi.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Analisi Modelli, Factory e Seeder - Modulo Media"
-module: "Media"
-type: concept
-tags: [modelli, factory, seeder, analisi]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "modelli factory seeder analisi"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Analisi Modelli, Factory e Seeder - Modulo Media
-
-## Panoramica
+#### Panoramica
 Questo documento analizza tutti i modelli del modulo Media verificando la presenza di factory e seeder corrispondenti, identificando modelli non utilizzati nella business logic principale.
 
-## Modelli Attivi e Business Logic
+#### Modelli Attivi e Business Logic
 
-### Modelli Core Media (Utilizzati)
+##### Modelli Core Media (Utilizzati)
 | Modello | Factory | Seeder | Utilizzo Business Logic |
 |---------|---------|---------|------------------------|
 | **Media** | ✅ MediaFactory | ✅ MediaDatabaseSeeder | Core - Gestione file multimediali |
 | **MediaConvert** | ✅ MediaConvertFactory | ❌ | Core - Conversioni formato media |
 | **TemporaryUpload** | ✅ TemporaryUploadFactory | ❌ | Core - Upload temporanei |
 
-### Modelli Base (Utilizzati)
+##### Modelli Base (Utilizzati)
 | Modello | Factory | Seeder | Utilizzo Business Logic |
 |---------|---------|---------|------------------------|
 | **BaseModel** | ❌ | ❌ | Abstract - Non necessita factory/seeder |
 
-## Analisi Dettagliata Modelli
+#### Analisi Dettagliata Modelli
 
-### Media - Modello Core
+##### Media - Modello Core
 **Utilizzo**: Gestione completa file multimediali del sistema
 **Caratteristiche**:
 - **Storage Management**: Gestione file su filesystem/cloud
@@ -2037,7 +800,7 @@ Questo documento analizza tutti i modelli del modulo Media verificando la presen
 - **Cms**: Immagini contenuti, allegati pagine
 - **Notify**: Allegati notifiche email
 
-### MediaConvert - Sistema Conversioni
+##### MediaConvert - Sistema Conversioni
 **Utilizzo**: Conversione automatica formati media
 **Caratteristiche**:
 - **Format Conversion**: Conversione tra formati (PDF, immagini, video)
@@ -2053,7 +816,7 @@ Questo documento analizza tutti i modelli del modulo Media verificando la presen
 - **Thumbnail Generation**: Generazione anteprime automatiche
 - **Archive Processing**: Elaborazione archivi compressi
 
-### TemporaryUpload - Upload Temporanei
+##### TemporaryUpload - Upload Temporanei
 **Utilizzo**: Gestione upload temporanei prima della conferma
 **Caratteristiche**:
 - **Temporary Storage**: Storage temporaneo sicuro
@@ -2069,78 +832,78 @@ Questo documento analizza tutti i modelli del modulo Media verificando la presen
 - **Medical Records**: Upload referti medici temporanei
 - **Profile Pictures**: Upload avatar temporanei
 
-## Seeder Mancanti Necessari
+#### Seeder Mancanti Necessari
 
-### Seeder Core da Creare
+##### Seeder Core da Creare
 1. **MediaConvertSeeder** - Per configurazioni conversione standard
 2. **TemporaryUploadSeeder** - Per test upload temporanei (opzionale)
 
-### Seeder Specializzati (Opzionali)
+##### Seeder Specializzati (Opzionali)
 1. **MediaTypeSeeder** - Per tipologie media predefinite
 2. **MediaConfigSeeder** - Per configurazioni processing
 
-## Factory Mancanti (Nessuna)
+#### Factory Mancanti (Nessuna)
 Tutti i modelli attivi hanno le factory corrispondenti.
 
-## Raccomandazioni
+#### Raccomandazioni
 
-### Azioni Immediate
+##### Azioni Immediate
 1. **Creare MediaConvertSeeder**: Per configurazioni standard conversione
 2. **Documentare integrazione**: Aggiornare documentazione integrazioni moduli
 3. **Test coverage**: Implementare test completi per upload e conversioni
 4. **Security audit**: Verificare sicurezza upload file
 
-### Azioni Future
+##### Azioni Future
 1. **Cloud Integration**: Valutare integrazione storage cloud (S3, Azure)
 2. **Performance Optimization**: Ottimizzare processing file grandi
 3. **Monitoring**: Implementare monitoraggio conversioni e storage
 4. **Backup Strategy**: Strategia backup file multimediali
 
-## Struttura Seeder Esistenti
+#### Struttura Seeder Esistenti
 
-### Seeder Principali
+##### Seeder Principali
 - **MediaDatabaseSeeder** - Seeder principale del modulo
 
-### Dati Gestiti
+##### Dati Gestiti
 - **File Types**: Configurazione tipi file supportati
 - **Processing Rules**: Regole elaborazione automatica
 - **Storage Paths**: Percorsi storage organizzati
 - **Security Policies**: Policy sicurezza upload
 
-## Note Tecniche
+#### Note Tecniche
 
-### Pattern Architetturali
+##### Pattern Architetturali
 - **Strategy Pattern**: Diverse strategie storage (local, cloud)
 - **Observer Pattern**: Eventi processing file
 - **Factory Pattern**: Creazione processor specifici per tipo file
 - **Queue Pattern**: Processing asincrono conversioni
 
-### Integrazione Storage
+##### Integrazione Storage
 - **Local Storage**: File system locale
 - **Cloud Storage**: Supporto S3, Azure Blob, Google Cloud
 - **CDN Integration**: Distribuzione contenuti via CDN
 - **Backup Storage**: Storage backup automatico
 
-### Security Features
+##### Security Features
 - **File Validation**: Validazione rigorosa file upload
 - **Virus Scanning**: Integrazione antivirus (opzionale)
 - **Access Control**: Controllo accesso file
 - **Encryption**: Crittografia file sensibili
 - **Audit Trail**: Log accessi e modifiche
 
-### Performance Optimization
+##### Performance Optimization
 - **Lazy Loading**: Caricamento lazy metadati
 - **Caching**: Cache anteprime e metadati
 - **Compression**: Compressione automatica
 - **Streaming**: Streaming file grandi
 
-### File Processing
-- **Image Processing**:
+##### File Processing
+- **Image Processing**: 
   - Resize, crop, rotate
   - Filters e effetti
   - Format conversion
   - Quality optimization
-
+  
 - **Document Processing**:
   - PDF generation
   - Text extraction
@@ -2153,293 +916,56 @@ Tutti i modelli attivi hanno le factory corrispondenti.
   - Quality adjustment
   - Streaming optimization
 
-### Validazione PHPStan
+##### Validazione PHPStan
 Tutti i file factory devono essere validati con PHPStan livello 9:
 ```bash
 ./vendor/bin/phpstan analyze Modules/Media/database/factories --level=9
 ```
 
-## Configurazione Tipi File Supportati
+#### Configurazione Tipi File Supportati
 
-### Immagini
+##### Immagini
 - **JPEG/JPG**: Fotografie, immagini mediche
 - **PNG**: Immagini con trasparenza, screenshot
 - **GIF**: Animazioni semplici
 - **WebP**: Formato ottimizzato web
 - **SVG**: Icone e grafica vettoriale
 
-### Documenti
+##### Documenti
 - **PDF**: Referti medici, documenti ufficiali
 - **DOC/DOCX**: Documenti Microsoft Word
 - **XLS/XLSX**: Fogli di calcolo
 - **TXT**: File di testo semplice
 - **RTF**: Rich Text Format
 
-### Archivi
+##### Archivi
 - **ZIP**: Archivi compressi
 - **RAR**: Archivi WinRAR
 - **7Z**: Archivi 7-Zip
 
-### Limiti e Restrizioni
+##### Limiti e Restrizioni
 - **Max File Size**: 50MB per file singolo
 - **Total Storage**: Limite per utente/tenant
 - **Concurrent Uploads**: Massimo 5 upload simultanei
 - **Virus Scanning**: Scansione automatica file
 
-## Collegamenti
+#### Collegamenti
 
-### Documentazione Correlata
-- [Media Processing](./media_processing.md)
-- [Storage Strategy](./storage_strategy.md)
-- [Security Policy](./security_policy.md)
-- [Performance Optimization](./performance_optimization.md)
+##### Documentazione Correlata
+- [Media Processing](../../media_processing.md)
+- [Storage Strategy](../../storage_strategy.md)
+- [Security Policy](../../security_policy.md)
+- [Performance Optimization](../../performance_optimization.md)
 
-### Moduli Collegati
+##### Moduli Collegati
 - Modulo sanitario legacy - Documenti medici
 ---
-- [SaluteOra Module](../../SaluteOra/docs/modelli_factory_seeder_analisi.md) - Documenti medici
+- [SaluteOra Module](../../../../SaluteOra/docs/modelli_factory_seeder_analisi.md) - Documenti medici
 - [User Module](../../../../User/docs/wiki/reference/raccolta-strumenti.md#modelli-factory-seeder-analisi-c46c4fa77f) - Avatar e documenti utente
 - [Cms Module](../../../../Cms/docs/wiki/reference/raccolta-architettura.md#modelli-factory-seeder-analisi-c46c4fa77f) - Contenuti multimediali
 - [Notify Module](../../../../Notify/docs/wiki/reference/raccolta-architettura.md#modelli-factory-seeder-analisi-c46c4fa77f) - Allegati notifiche
 
-### Librerie e Servizi
-- [Intervention Image](http://image.intervention.io/) - Image processing
-- [Spatie Media Library](https://spatie.be/docs/laravel-medialibrary) - Media management
-- [FFmpeg](https://ffmpeg.org/) - Video/Audio processing
-- [ImageMagick](https://imagemagick.org/) - Advanced image processing
-
-*Analisi completa di 4 modelli attivi, sistema media completo*
-*Supporto upload, conversioni, storage locale/cloud*
-
-
-<a id="modelli-factory-seeder-analisi-c46c4fa77f"></a>
-
-## Analisi Modelli, Factory e Seeder - Modulo Media
-
-Fonte `modelli_factory_seeder_analisi.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Analisi Modelli, Factory e Seeder - Modulo Media"
-module: "Media"
-type: concept
-tags: [modelli, factory, seeder, analisi]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "modelli factory seeder analisi"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Analisi Modelli, Factory e Seeder - Modulo Media
-
-## Panoramica
-Questo documento analizza tutti i modelli del modulo Media verificando la presenza di factory e seeder corrispondenti, identificando modelli non utilizzati nella business logic principale.
-
-## Modelli Attivi e Business Logic
-
-### Modelli Core Media (Utilizzati)
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **Media** | ✅ MediaFactory | ✅ MediaDatabaseSeeder | Core - Gestione file multimediali |
-| **MediaConvert** | ✅ MediaConvertFactory | ❌ | Core - Conversioni formato media |
-| **TemporaryUpload** | ✅ TemporaryUploadFactory | ❌ | Core - Upload temporanei |
-
-### Modelli Base (Utilizzati)
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **BaseModel** | ❌ | ❌ | Abstract - Non necessita factory/seeder |
-
-## Analisi Dettagliata Modelli
-
-### Media - Modello Core
-**Utilizzo**: Gestione completa file multimediali del sistema
-**Caratteristiche**:
-- **Storage Management**: Gestione file su filesystem/cloud
-- **Metadata Extraction**: Estrazione metadati automatica
-- **Image Processing**: Elaborazione immagini (resize, crop, filters)
-- **MIME Type Detection**: Rilevamento automatico tipo file
-- **Security**: Validazione e sanitizzazione file
-- **Relationships**: Collegamento polimorfico con altri modelli
-- **Thumbnails**: Generazione automatica anteprime
-- **Versioning**: Gestione versioni multiple file
-
-**Relazioni Business Logic**:
-- **SaluteOra**: Documenti pazienti, referti medici, immagini profilo
-- **User**: Avatar utenti, documenti identità
-- **Cms**: Immagini contenuti, allegati pagine
-- **Notify**: Allegati notifiche email
-
-### MediaConvert - Sistema Conversioni
-**Utilizzo**: Conversione automatica formati media
-**Caratteristiche**:
-- **Format Conversion**: Conversione tra formati (PDF, immagini, video)
-- **Queue Processing**: Elaborazione asincrona via code
-- **Progress Tracking**: Monitoraggio avanzamento conversioni
-- **Error Handling**: Gestione errori e retry automatici
-- **Quality Settings**: Configurazione qualità output
-- **Batch Processing**: Conversioni multiple simultanee
-
-**Business Logic**:
-- **Medical Documents**: Conversione referti in PDF/A
-- **Image Optimization**: Ottimizzazione immagini per web
-- **Thumbnail Generation**: Generazione anteprime automatiche
-- **Archive Processing**: Elaborazione archivi compressi
-
-### TemporaryUpload - Upload Temporanei
-**Utilizzo**: Gestione upload temporanei prima della conferma
-**Caratteristiche**:
-- **Temporary Storage**: Storage temporaneo sicuro
-- **Session Management**: Collegamento con sessione utente
-- **Auto Cleanup**: Pulizia automatica file scaduti
-- **Security Validation**: Validazione file pre-conferma
-- **Progress Tracking**: Monitoraggio upload in tempo reale
-- **Chunked Upload**: Support per upload file grandi
-
-**Business Logic**:
-- **Form Uploads**: Upload in form multi-step
-- **Drag & Drop**: Supporto upload drag-and-drop
-- **Medical Records**: Upload referti medici temporanei
-- **Profile Pictures**: Upload avatar temporanei
-
-## Seeder Mancanti Necessari
-
-### Seeder Core da Creare
-1. **MediaConvertSeeder** - Per configurazioni conversione standard
-2. **TemporaryUploadSeeder** - Per test upload temporanei (opzionale)
-
-### Seeder Specializzati (Opzionali)
-1. **MediaTypeSeeder** - Per tipologie media predefinite
-2. **MediaConfigSeeder** - Per configurazioni processing
-
-## Factory Mancanti (Nessuna)
-Tutti i modelli attivi hanno le factory corrispondenti.
-
-## Raccomandazioni
-
-### Azioni Immediate
-1. **Creare MediaConvertSeeder**: Per configurazioni standard conversione
-2. **Documentare integrazione**: Aggiornare documentazione integrazioni moduli
-3. **Test coverage**: Implementare test completi per upload e conversioni
-4. **Security audit**: Verificare sicurezza upload file
-
-### Azioni Future
-1. **Cloud Integration**: Valutare integrazione storage cloud (S3, Azure)
-2. **Performance Optimization**: Ottimizzare processing file grandi
-3. **Monitoring**: Implementare monitoraggio conversioni e storage
-4. **Backup Strategy**: Strategia backup file multimediali
-
-## Struttura Seeder Esistenti
-
-### Seeder Principali
-- **MediaDatabaseSeeder** - Seeder principale del modulo
-
-### Dati Gestiti
-- **File Types**: Configurazione tipi file supportati
-- **Processing Rules**: Regole elaborazione automatica
-- **Storage Paths**: Percorsi storage organizzati
-- **Security Policies**: Policy sicurezza upload
-
-## Note Tecniche
-
-### Pattern Architetturali
-- **Strategy Pattern**: Diverse strategie storage (local, cloud)
-- **Observer Pattern**: Eventi processing file
-- **Factory Pattern**: Creazione processor specifici per tipo file
-- **Queue Pattern**: Processing asincrono conversioni
-
-### Integrazione Storage
-- **Local Storage**: File system locale
-- **Cloud Storage**: Supporto S3, Azure Blob, Google Cloud
-- **CDN Integration**: Distribuzione contenuti via CDN
-- **Backup Storage**: Storage backup automatico
-
-### Security Features
-- **File Validation**: Validazione rigorosa file upload
-- **Virus Scanning**: Integrazione antivirus (opzionale)
-- **Access Control**: Controllo accesso file
-- **Encryption**: Crittografia file sensibili
-- **Audit Trail**: Log accessi e modifiche
-
-### Performance Optimization
-- **Lazy Loading**: Caricamento lazy metadati
-- **Caching**: Cache anteprime e metadati
-- **Compression**: Compressione automatica
-- **Streaming**: Streaming file grandi
-
-### File Processing
-- **Image Processing**:
-  - Resize, crop, rotate
-  - Filters e effetti
-  - Format conversion
-  - Quality optimization
-
-- **Document Processing**:
-  - PDF generation
-  - Text extraction
-  - Metadata extraction
-  - Digital signatures
-
-- **Video Processing** (se abilitato):
-  - Format conversion
-  - Thumbnail extraction
-  - Quality adjustment
-  - Streaming optimization
-
-### Validazione PHPStan
-Tutti i file factory devono essere validati con PHPStan livello 9:
-```bash
-./vendor/bin/phpstan analyze Modules/Media/database/factories --level=9
-```
-
-## Configurazione Tipi File Supportati
-
-### Immagini
-- **JPEG/JPG**: Fotografie, immagini mediche
-- **PNG**: Immagini con trasparenza, screenshot
-- **GIF**: Animazioni semplici
-- **WebP**: Formato ottimizzato web
-- **SVG**: Icone e grafica vettoriale
-
-### Documenti
-- **PDF**: Referti medici, documenti ufficiali
-- **DOC/DOCX**: Documenti Microsoft Word
-- **XLS/XLSX**: Fogli di calcolo
-- **TXT**: File di testo semplice
-- **RTF**: Rich Text Format
-
-### Archivi
-- **ZIP**: Archivi compressi
-- **RAR**: Archivi WinRAR
-- **7Z**: Archivi 7-Zip
-
-### Limiti e Restrizioni
-- **Max File Size**: 50MB per file singolo
-- **Total Storage**: Limite per utente/tenant
-- **Concurrent Uploads**: Massimo 5 upload simultanei
-- **Virus Scanning**: Scansione automatica file
-
-## Collegamenti
-
-### Documentazione Correlata
-- [Media Processing](./media_processing.md)
-- [Storage Strategy](./storage_strategy.md)
-- [Security Policy](./security_policy.md)
-- [Performance Optimization](./performance_optimization.md)
-
-### Moduli Collegati
-- [SaluteOra Module](../../SaluteOra/docs/modelli_factory_seeder_analisi.md) - Documenti medici
-- [User Module](../../../../User/docs/wiki/reference/raccolta-strumenti.md#modelli-factory-seeder-analisi-c46c4fa77f) - Avatar e documenti utente
-- [Cms Module](../../../../Cms/docs/wiki/reference/raccolta-architettura.md#modelli-factory-seeder-analisi-c46c4fa77f) - Contenuti multimediali
-- [Notify Module](../../../../Notify/docs/wiki/reference/raccolta-architettura.md#modelli-factory-seeder-analisi-c46c4fa77f) - Allegati notifiche
-
-### Librerie e Servizi
+##### Librerie e Servizi
 - [Intervention Image](http://image.intervention.io/) - Image processing
 - [Spatie Media Library](https://spatie.be/docs/laravel-medialibrary) - Media management
 - [FFmpeg](https://ffmpeg.org/) - Video/Audio processing
@@ -2450,30 +976,20 @@ Tutti i file factory devono essere validati con PHPStan livello 9:
 *Supporto upload, conversioni, storage locale/cloud*
 
 
+<a id="modelli-factory-seeder-analisi-c46c4fa77f"></a>
+
+## Analisi Modelli, Factory e Seeder - Modulo Media
+
+Fonte `modelli_factory_seeder_analisi.md` · stato draft
+
+Testo uguale o quasi a [Analisi Modelli, Factory e Seeder - Modulo Media](#modelli-factory-seeder-analisi-b248e73702). Originale: `git cat-file -p 7615cb51befc3d3b793d61111f4e226b5dc9609f`.
+
+
 <a id="models-factory-seeder-analysis-54cbe33bc4"></a>
 
 ## Analisi Modelli, Factory e Seeder - Modulo Media
 
 Fonte `models-factory-seeder-analysis.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Analisi Modelli, Factory e Seeder - Modulo Media"
-module: "Media"
-type: concept
-tags: [models, factory, seeder, analysis]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "models factory seeder analysis"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
 
 # Analisi Modelli, Factory e Seeder - Modulo Media
 
@@ -2515,25 +1031,6 @@ status: draft
 ## NestedSet Migration Best Practices - Media Module
 
 Fonte `nestedset-migration-best-practices.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "NestedSet Migration Best Practices - Media Module"
-module: "Media"
-type: concept
-tags: [nestedset, migration, best, practices]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "nestedset migration best practices"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
 
 # NestedSet Migration Best Practices - Media Module
 
@@ -3002,83 +1499,62 @@ return new class extends XotBaseMigration
 
 <a id="on-demand-pattern-1df90351a0"></a>
 
-## On-Demand Pattern: Module Media
+## On-Demand Pattern — Module **Media**
 
-Fonte `on-demand-pattern.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "on demand pattern"
-issues: []
-discussions: []
-title: "On-Demand Pattern: Module Media"
-type: documentation
-created: 2026-05-11
-updated: 2026-05-11
-tags: [on-demand, pattern, wiki, qmd]
-related:
-  - ../../../../docs/wiki/rules/on-demand-pattern.md
-  - ../../../../docs/wiki/concepts/llm-wiki-operational-discipline.md
-status: draft
-~~~
-
-</details>
-
-# On-Demand Pattern: Module **Media**
+Fonte `on-demand-pattern.md` · stato draft
 
 **Fonte canonica**: [../../docs/wiki/rules/on-demand-pattern.md](../../../../docs/wiki/rules/on-demand-pattern.md)
 
-## Principio
+#### Principio
 
 Questo module segue il **pattern on-demand** per rules, skills, commands e memories:
 
-- ✅ **Vivono solo nel wiki**: ../../docs/wiki/
-- ✅ **Caricati on-demand**: via trigger map o `qmd search`
-- ❌ **NON pre-caricati**: mai embeddare nei bootstrap files
-- ❌ **Nessuna duplicazione**: wiki = sorgente di verità unica
+- ✅ **Vivono solo nel wiki** — ../../docs/wiki/
+- ✅ **Caricati on-demand** — via trigger map o `qmd search`
+- ❌ **NON pre-caricati** — mai embeddare nei bootstrap files
+- ❌ **Nessuna duplicazione** — wiki = sorgente di verità unica
 
-## Perché On-Demand?
+#### Perché On-Demand?
 
-1. **Contesto minimo**: Carico solo le regole pertinenti al task corrente
-2. **Token efficient**: Nessun carico inutile all'avvio (~50K → ~2K token)
-3. **Scalabile**: Aggiungere nuove rules non richiede modifiche ai bootstrap
-4. **Manutenibile**: Una sola fonte di verità (wiki)
+1. **Contesto minimo** — Carico solo le regole pertinenti al task corrente
+2. **Token efficient** — Nessun carico inutile all'avvio (~50K → ~2K token)
+3. **Scalabile** — Aggiungere nuove rules non richiede modifiche ai bootstrap
+4. **Manutenibile** — Una sola fonte di verità (wiki)
 
-## Come Funziona
+#### Come Funziona
 
-### Step-by-Step
+##### Step-by-Step
 
 \`\`\`bash
-# 1. Identifico il trigger nel task
-# 2. Consulto la trigger map globale
+### 1. Identifico il trigger nel task
+### 2. Consulto la trigger map globale
 Read ../../docs/wiki/rules/00-TRIGGER_MAP.md
 
-# 3. Carico on-demand la risorsa
+### 3. Carico on-demand la risorsa
 Read docs/wiki/rules/<file>.md
-# OPPURE
+### OPPURE
 qmd search "<topic>"
 
-# 4. Applico la regola/skill/command/memory
+### 4. Applico la regola/skill/command/memory
 \`\`\`
 
-### Local vs Global
+##### Local vs Global
 
 - **Locali** → Usa `docs/wiki/<type>/<file>.md` (module-specific)
 - **Globali** → Usa `../../docs/wiki/<type>/<file>.md` (project-wide)
 
-## Struttura di Questo Module
+#### Struttura di Questo Module
 
 \`\`\`
 ./laravel/Modules/Media/docs/
 └── wiki/                    # Knowledge base locale
-    ├── rules/INDEX.md      # Indice rules modulo-specifiche
-    ├── skills/INDEX.md     # Indice skills modulo-specifiche
-    ├── commands/INDEX.md   # Indici commands
-    └── memories/INDEX.md   # Indice memories
+    ├── rules/index.md      # Indice rules modulo-specifiche
+    ├── skills/index.md     # Indice skills modulo-specifiche
+    ├── commands/index.md   # Indici commands
+    └── memories/index.md   # Indice memories
 \`\`\`
 
-## Quick Reference
+#### Quick Reference
 
 | Bisogno | Azione |
 |---------|--------|
@@ -3087,18 +1563,18 @@ qmd search "<topic>"
 | Ricerca locale | `qmd search "topic" -c media` |
 | Wiki locale | `Read ./laravel/Modules/Media/docs/wiki/index.md` |
 
-## Regole Critiche per Module
+#### Regole Critiche per Module
 
-1. **Nessun bootstrap pesante**: Non elencare rules in AGENTS.md o CLAUDE.md
-2. **Carica only what you need**: Ogni task carica max 3-5 file
-3. **Mantieni la wiki aggiornata**: Dopo ogni task, aggiorna ./laravel/Modules/Media/docs/wiki/log.md
-4. **Rispetta la trigger map**: Se esiste, usala; altrimenti usa qmd search
+1. **Nessun bootstrap pesante** — Non elencare rules in AGENTS.md o CLAUDE.md
+2. **Carica only what you need** — Ogni task carica max 3-5 file
+3. **Mantieni la wiki aggiornata** — Dopo ogni task, aggiorna ./laravel/Modules/Media/docs/wiki/log.md
+4. **Rispetta la trigger map** — Se esiste, usala; altrimenti usa qmd search
 
-## Riferimenti
+#### Riferimenti
 
 - [Global On-Demand Pattern](../../../../docs/wiki/rules/on-demand-pattern.md)
 - [LLM Wiki Operational Discipline](../../../../docs/wiki/concepts/llm-wiki-operational-discipline.md)
-- [Trigger Map](../../../../../../docs/wiki/rules/00-TRIGGER_MAP.md)
+- [Trigger Map](../../../../docs/wiki/rules/00-TRIGGER_MAP.md)
 - [Module Wiki Index](../index.md)
 
 ---
@@ -3107,44 +1583,23 @@ qmd search "<topic>"
 
 <a id="queueable-actions-c2ff2aa791"></a>
 
-## Queueable Actions: Media Module
+## Queueable Actions — Media Module Doctrine
 
-Fonte `queueable-actions.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "queueable actions"
-issues: []
-discussions: []
-title: "Queueable Actions: Media Module"
-type: concept
-created: 2026-07-12
-updated: 2026-07-13
-confidence: high
-tags: [queueable-action, spatie, architecture, laraxot, media]
-related:
-  - Modules/Xot/docs/queueable-actions.md
-status: draft
-~~~
-
-</details>
-
-# Queueable Actions: Media Module Doctrine
+Fonte `queueable-actions.md` · stato draft
 
 > The full doctrine lives in `Modules/Xot/docs/queueable-actions.md`.
 > This module follows the same rules.
 
-## Rules
+#### Rules
 
 1. Every class under `app/Actions/` is a [Spatie Laravel Queueable Action](https://github.com/spatie/laravel-queueable-action).
 2. The only public entry point is `execute()`.
-3. No repository pattern: no `*Repository` classes, no repository injection.
+3. No repository pattern — no `*Repository` classes, no repository injection.
 4. No inline `new ...Action` or `new ...Repository` in constructor default parameters.
 5. Retire files by renaming with `.old` suffix; do not `rm` and do not create `archive/` directories.
 6. YAGNI: reuse existing code, prefer stdlib/native Laravel, keep it minimal.
 
-## Example
+#### Example
 
 ```php
 <?php
@@ -3166,13 +1621,13 @@ class DoSomethingAction
 }
 ```
 
-## Calling Convention
+#### Calling Convention
 
 ```php
 app(DoSomethingAction::class)->execute();
 ```
 
-## Streaming video
+#### Streaming video
 
 `StreamVideoAction` (`app/Actions/Stream/StreamVideoAction.php`) sostituisce il legacy `app/Services/VideoStream.php`:
 
@@ -3182,7 +1637,7 @@ app(StreamVideoAction::class)->execute($disk, $path, $media);
 
 HTTP range, auth su `Media` e `exit` post-stream restano nell'Action (endpoint Folio/API futuro).
 
-## Verification
+#### Verification
 
 After every change:
 
@@ -3192,12 +1647,20 @@ php -d memory_limit=2048M vendor/bin/phpstan analyse Modules/Media --no-progress
 vendor/bin/pint Modules/Media/app/Actions
 ```
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Queueable Actions: Media Module Doctrine
+~~~~~~
+
+</details>
+
 
 <a id="convert-video-by-media-convert-convertvideobymediaconvertact-2a54f77985"></a>
 
 ## ConvertVideoByMediaConvertAction
 
-Fonte `wiki/actions/convert-video-by-media-convert-convertvideobymediaconvertaction.md`
+Fonte `wiki/actions/convert-video-by-media-convert-convertvideobymediaconvertaction.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -3217,88 +1680,14 @@ superseded_by: ../../actions/convert-video-by-media-convert-convertvideobymediac
 
 </details>
 
-# ConvertVideoByMediaConvertAction
-
-## Panoramica
-Azione per la conversione di video utilizzando FFMpeg con tracciamento del progresso tramite il modello MediaConvert.
-
-## Caratteristiche
-- Conversione video con FFMpeg
-- Tracciamento del progresso in tempo reale
-- Notifiche Filament integrate
-- Logging dettagliato
-- Gestione delle code con QueueableAction
-- Validazione dei dati di input
-
-## Miglioramenti PHPStan Livello 9
-Le seguenti modifiche sono state apportate per soddisfare PHPStan livello 9:
-
-1. Tipizzazione stretta dei parametri
-2. Gestione type-safe dei formati video
-3. Validazione dei dati di input in metodo dedicato
-4. Gestione del progresso in metodo dedicato
-5. Documentazione PHPDoc completa
-
-## Metodo Execute
-```php
-public function execute(ConvertData $data, MediaConvert $record): string
-```
-
-### Parametri
-- `$data`: Oggetto ConvertData contenente:
-  - `disk`: Il disco di storage
-  - `file`: Il file video da convertire
-  - `format`: Il formato di output desiderato
-- `$record`: Modello MediaConvert per il tracciamento del progresso
-
-### Return
-- `string`: Il percorso del file convertito
-
-### Eccezioni
-- `\Exception`: Se il file non esiste o il nome del file convertito non è specificato
-
-## Tracciamento del Progresso
-Il progresso della conversione viene tracciato attraverso:
-1. Aggiornamento del record MediaConvert
-2. Logging con Laravel Log
-3. Notifiche Filament (quando disponibili)
-
-## Best Practices
-1. Validare sempre i dati di input
-2. Utilizzare formati video appropriati
-3. Monitorare il progresso della conversione
-4. Implementare logging appropriato
-5. Gestire le eccezioni FFMpeg
-
-## Esempi di Utilizzo
-```php
-use Modules\Media\Actions\Video\ConvertVideoByMediaConvertAction;
-use Modules\Media\Datas\ConvertData;
-use Modules\Media\Models\MediaConvert;
-
-$data = new ConvertData([
-    'disk' => 'local',
-    'file' => 'videos/input.mp4',
-    'format' => 'mp4'
-]);
-
-$record = MediaConvert::create([
-    'converted_file' => 'videos/output.mp4',
-    'status' => 'pending'
-]);
-
-$action = new ConvertVideoByMediaConvertAction();
-$convertedPath = $action->execute($data, $record);
-```
-
-[Torna alla documentazione Media](/docs/modules/module_media.md#actions)
+Testo uguale o quasi a [ConvertVideoByMediaConvertAction](raccolta-architettura.md#convert-video-by-media-convert-9b2c4fe0bc). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
 
 <a id="convert-video-by-media-convert-ece9be73f2"></a>
 
 ## ConvertVideoByMediaConvertAction
 
-Fonte `wiki/actions/convert-video-by-media-convert.md`
+Fonte `wiki/actions/convert-video-by-media-convert.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -3318,92 +1707,7 @@ superseded_by: ../../actions/convert-video-by-media-convert.md
 
 </details>
 
-# ConvertVideoByMediaConvertAction
-
-## Panoramica
-Azione per la conversione di video utilizzando FFMpeg con tracciamento del progresso tramite il modello MediaConvert.
-
-## Caratteristiche
-- Conversione video con FFMpeg
-- Tracciamento del progresso in tempo reale
-- Notifiche Filament integrate
-- Logging dettagliato
-- Gestione delle code con QueueableAction
-- Validazione dei dati di input
-
-## Miglioramenti PHPStan Livello 9
-Le seguenti modifiche sono state apportate per soddisfare PHPStan livello 9:
-
-1. Tipizzazione stretta dei parametri
-2. Gestione type-safe dei formati video
-3. Validazione dei dati di input in metodo dedicato
-4. Gestione del progresso in metodo dedicato
-5. Documentazione PHPDoc completa
-
-## Metodo Execute
-```php
-public function execute(ConvertData $data, MediaConvert $record): string
-```
-
-### Parametri
-- `$data`: Oggetto ConvertData contenente:
-  - `disk`: Il disco di storage
-  - `file`: Il file video da convertire
-  - `format`: Il formato di output desiderato
-- `$record`: Modello MediaConvert per il tracciamento del progresso
-
-### Return
-- `string`: Il percorso del file convertito
-
-### Eccezioni
-- `\Exception`: Se il file non esiste o il nome del file convertito non è specificato
-
-## Tracciamento del Progresso
-Il progresso della conversione viene tracciato attraverso:
-1. Aggiornamento del record MediaConvert
-2. Logging con Laravel Log
-3. Notifiche Filament (quando disponibili)
-
-## Best Practices
-1. Validare sempre i dati di input
-2. Utilizzare formati video appropriati
-3. Monitorare il progresso della conversione
-4. Implementare logging appropriato
-5. Gestire le eccezioni FFMpeg
-
-## Esempi di Utilizzo
-```php
-use Modules\Media\Actions\Video\ConvertVideoByMediaConvertAction;
-use Modules\Media\Datas\ConvertData;
-use Modules\Media\Models\MediaConvert;
-
-$data = new ConvertData([
-    'disk' => 'local',
-    'file' => 'videos/input.mp4',
-    'format' => 'mp4'
-]);
-
-$record = MediaConvert::create([
-    'converted_file' => 'videos/output.mp4',
-    'status' => 'pending'
-]);
-
-$action = new ConvertVideoByMediaConvertAction();
-$convertedPath = $action->execute($data, $record);
-```
-
-## Fix PHPStan (2026-07-15)
-
-`->addFilter()` viene inoltrato al driver `PHPFFMpeg` sottostante tramite
-`__call`/`@mixin` (trait `InteractsWithFilters`, usato solo da `PHPFFMpeg`, non
-da `MediaExporter`): la sua firma dichiarata restituisce l'istanza del driver,
-non del `MediaExporter`. Concatenare `->addFilter(...)->inFormat(...)->save(...)`
-dopo `->export()` rompeva quindi la chiamata (metodo `inFormat`/`save` inesistente
-sul tipo restituito). Fix: si mantiene il riferimento a `$export` (il
-`MediaExporter`) in una variabile, si applica `->inFormat()` in chain, e si
-chiama `addFilter()` e `save()` come chiamate separate su `$export`, non concatenate.
-
-[Torna alla documentazione Media](/docs/modules/module_media.md#actions)
+Testo uguale o quasi a [ConvertVideoByMediaConvertAction](raccolta-architettura.md#convert-video-by-media-convert-9b2c4fe0bc). Originale: `git cat-file -p 8825f6e85e2edec18e2894269c498c88370d2fcb`.
 
 
 <a id="convert-video-convertvideobyconvertdataaction-655aa96d53"></a>
@@ -3412,222 +1716,47 @@ chiama `addFilter()` e `save()` come chiamate separate su `$export`, non concate
 
 Fonte `wiki/actions/convert-video-convertvideobyconvertdataaction.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [ConvertVideoByMediaConvertAction](raccolta-architettura.md#convert-video-by-media-convert-9b2c4fe0bc), [Topic convert-video](../argomenti/file-e-conversioni.md#convert-video-7cdb65cbbe). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
-~~~yaml
-title: "ConvertVideoByConvertDataAction"
-module: "Media"
-type: concept
-tags: [convert, video, 1]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "convert video 1"
-related:
-  - "./webm.md"
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# ConvertVideoByConvertDataAction
+**Best Practices**
 
-## Panoramica
-Azione per la conversione di video utilizzando FFMpeg e dati di conversione specificati.
-
-## Caratteristiche
-- Conversione video con FFMpeg
-- Supporto per formati video personalizzati
-- Monitoraggio del progresso della conversione
-- Gestione delle code con QueueableAction
-- Validazione dei dati di input
-
-## Miglioramenti PHPStan Livello 9
-Le seguenti modifiche sono state apportate per soddisfare PHPStan livello 9:
-
-1. Tipizzazione stretta dei parametri
-2. Gestione type-safe dei formati video
-3. Validazione dei dati di input
-4. Gestione corretta delle eccezioni
-5. Implementazione delle interfacce FFMpeg
-
-## Metodo Execute
-```php
-public function execute(ConvertData $data): string
-```
-
-### Parametri
-- `$data`: Oggetto ConvertData contenente:
-  - `disk`: Il disco di storage
-  - `file`: Il file video da convertire
-  - `format`: Il formato di output desiderato
-
-### Return
-- `string`: Il percorso del file convertito
-
-### Eccezioni
-- `\Exception`: Se il file non esiste o il nome del file convertito non è specificato
-
-## Best Practices
-1. Validare sempre i dati di input
-2. Utilizzare formati video appropriati
 3. Gestire il progresso della conversione
-4. Implementare logging appropriato
-5. Gestire le eccezioni FFMpeg
 
-## Esempi di Utilizzo
-```php
+**Esempi di Utilizzo**
+
+```text
 use Modules\Media\Actions\Video\ConvertVideoByConvertDataAction;
-use Modules\Media\Datas\ConvertData;
-
-$data = new ConvertData([
-    'disk' => 'local',
-    'file' => 'videos/input.mp4',
-    'format' => 'mp4'
-]);
-
 $action = new ConvertVideoByConvertDataAction();
 $convertedPath = $action->execute($data);
 ```
-
-[Torna alla documentazione Media](/docs/modules/module_media.md#actions)
 
 
 <a id="convert-video-1c13f8c1b1"></a>
 
 ## ConvertVideoByConvertDataAction
 
-Fonte `wiki/actions/convert-video.md`
+Fonte `wiki/actions/convert-video.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "ConvertVideoByConvertDataAction"
-module: "Media"
-type: concept
-tags: [convert, video]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "convert video"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# ConvertVideoByConvertDataAction
-
-## Panoramica
-Azione per la conversione di video utilizzando FFMpeg e dati di conversione specificati.
-
-## Caratteristiche
-- Conversione video con FFMpeg
-- Supporto per formati video personalizzati
-- Monitoraggio del progresso della conversione
-- Gestione delle code con QueueableAction
-- Validazione dei dati di input
-
-## Miglioramenti PHPStan Livello 9
-Le seguenti modifiche sono state apportate per soddisfare PHPStan livello 9:
-
-1. Tipizzazione stretta dei parametri
-2. Gestione type-safe dei formati video
-3. Validazione dei dati di input
-4. Gestione corretta delle eccezioni
-5. Implementazione delle interfacce FFMpeg
-
-## Metodo Execute
-```php
-public function execute(ConvertData $data): string
-```
-
-### Parametri
-- `$data`: Oggetto ConvertData contenente:
-  - `disk`: Il disco di storage
-  - `file`: Il file video da convertire
-  - `format`: Il formato di output desiderato
-
-### Return
-- `string`: Il percorso del file convertito
-
-### Eccezioni
-- `\Exception`: Se il file non esiste o il nome del file convertito non è specificato
-
-## Best Practices
-1. Validare sempre i dati di input
-2. Utilizzare formati video appropriati
-3. Gestire il progresso della conversione
-4. Implementare logging appropriato
-5. Gestire le eccezioni FFMpeg
-
-## Esempi di Utilizzo
-```php
-use Modules\Media\Actions\Video\ConvertVideoByConvertDataAction;
-use Modules\Media\Datas\ConvertData;
-
-$data = new ConvertData([
-    'disk' => 'local',
-    'file' => 'videos/input.mp4',
-    'format' => 'mp4'
-]);
-
-$action = new ConvertVideoByConvertDataAction();
-$convertedPath = $action->execute($data);
-```
-
-[Torna alla documentazione Media](/docs/modules/module_media.md#actions)
+Testo uguale o quasi a [ConvertVideoByMediaConvertAction](raccolta-architettura.md#convert-video-by-media-convert-9b2c4fe0bc), [Topic convert-video](../argomenti/file-e-conversioni.md#convert-video-7cdb65cbbe), [ConvertVideoByConvertDataAction](#convert-video-convertvideobyconvertdataaction-655aa96d53). Originale: `git cat-file -p 30eb425e4d60aaa05c63b357860ebcb06dd0f89d`.
 
 
 <a id="architecture-rules-4d0dbdfda3"></a>
 
-## architecture rules: puntatore
+## Architecture rules (puntatore)
 
-Fonte `wiki/architecture-rules.md`
+Fonte `wiki/architecture-rules.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: architecture rules: puntatore
-type: reference
-updated: 2026-05-21
-status: draft
-tags: [docs, media, wiki]
-qmd: "architecture rules (puntatore) media"
-~~~
-
-</details>
-
-# Architecture rules (puntatore)
-
-Regole globali: [../../../../docs/wiki/rules/00-TRIGGER_MAP.md](../../../../../../docs/wiki/rules/00-TRIGGER_MAP.md).
+Regole globali: [../../../../docs/wiki/rules/00-TRIGGER_MAP.md](../../../../../docs/wiki/rules/00-TRIGGER_MAP.md).
 
 
 <a id="no-app-support-queueable-actions-1051fd06fd"></a>
 
-## no app/Support — business logic in QueueableAction
+## no `app/Support/` — business logic in QueueableAction
 
-Fonte `wiki/concepts/no-app-support-queueable-actions.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "no app/Support — business logic in QueueableAction"
-type: concept
-tags: [media, actions, queueable-action, support, refactor]
-created: 2026-07-12
-updated: 2026-10-23
-qmd: "Media module no app Support TemporaryUploadPathGenerator MediaExporter QueueableAction"
-issues:
-  - "https://github.com/laraxot/base_fixcity_fila5/issues/372"
-discussions:
-  - "https://github.com/laraxot/base_fixcity_fila5/discussions/273"
-related:
-  - ../../../../../../docs/second-brain/process/no-app-support-queueable-actions.md
-  - ../../../../../../docs/wiki/rules/queueable-action-trait-mandatory.md
-status: draft
-~~~
-
-</details>
+Fonte `wiki/concepts/no-app-support-queueable-actions.md` · stato draft
 
 # no `app/Support/` — business logic in QueueableAction
 
@@ -3660,32 +1789,21 @@ Nel modulo Media **non** esiste più `app/Support/` (verificato 2026-10-23). Le 
 | `MediaExporterResolver` | `Actions/Ffmpeg/ResolveMediaExporterAction` |
 | Diagnostic AWS Support/* | `Actions/Diagnostic/Aws/*Action` |
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+| `Ffmpeg/MediaExporterResolver` | `Ffmpeg/GetMediaExporterAction` (`from()` → `execute()`) |
+- `GetMediaExporterAction` normalizza il ritorno della fluent API FFmpeg.
+~~~~~~
+
+</details>
+
 
 <a id="no-services-no-support-queueable-actions-5a3c50107f"></a>
 
 ## No Services / No Support — QueueableAction only
 
 Fonte `wiki/concepts/no-services-no-support-queueable-actions.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "No Services / No Support — QueueableAction only"
-type: concept
-module: Media
-tags: [media, services, support, actions, queueable-action, migration]
-created: 2026-07-13
-updated: 2026-07-13
-qmd: "Media module Services and Support banned use app Actions QueueableAction policy"
-related:
-  - no-app-support-queueable-actions.md
-  - ../../../Xot/docs/wiki/concepts/queueable-action-trait-mandatory.md
-status: draft
-~~~
-
-</details>
 
 # Media — Services/Support vietati: solo Actions
 
@@ -3708,53 +1826,29 @@ Vedi [no-app-support-queueable-actions.md](raccolta-architettura-parte-a.md#no-a
 
 <a id="temporary-uploads-migration-consolidation-1343a0b43d"></a>
 
-## TemporaryUpload migration consolidation: one create migration per model
+## TemporaryUpload: consolidated into a single create migration
 
-Fonte `wiki/concepts/temporary-uploads-migration-consolidation.md`
+Fonte `wiki/concepts/temporary-uploads-migration-consolidation.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "temporary uploads migration consolidation"
-issues: []
-discussions: []
-title: "TemporaryUpload migration consolidation: one create migration per model"
-type: concept
-sources: []
-confidence: high
-created: 2026-07-22
-updated: 2026-07-22
-tags: [migration, xotbase, temporary-uploads, technical-debt]
-related:
-  - ../../../../../../bashscripts/ai/.agents/rules/migration-xot-base-standard.md
-  - ../../../../../../bashscripts/ai/.agents/rules/migration-naming-standard.md
-  - ../../MIGRATIONS.md
-status: draft
-~~~
-
-</details>
-
-# TemporaryUpload: consolidated into a single create migration
-
-## Problem found
+#### Problem found
 
 Three migrations touched the `temporary_uploads` table:
 
-- `2023_01_01_000000_create_temporary_uploads_table.php`: the real create migration
+- `2023_01_01_000000_create_temporary_uploads_table.php` — the real create migration
   (`XotBaseMigration`, `tableCreate()` + `tableUpdate()` for timestamps).
-- `2026_01_18_152545_add_columns_to_temporary_uploads_table.php`: **violation**: plain
+- `2026_01_18_152545_add_columns_to_temporary_uploads_table.php` — **violation**: plain
   `Illuminate\Database\Migrations\Migration`, `Schema::table()` +
   `Schema::hasColumn('temporary_uploads', ...)`, `add_` filename prefix.
-- `2026_01_18_152545_create_temporary_uploads_table.php`: a duplicate leftover that
+- `2026_01_18_152545_create_temporary_uploads_table.php` — a duplicate leftover that
   already re-implemented the add-columns logic correctly (`XotBaseMigration`,
   `$this->hasColumn()`), but as a **second, separate** "create" file for the same
-  model: itself a violation of the "one migration per model" rule.
+  model — itself a violation of the "one migration per model" rule.
 
 This violates `migration-xot-base-standard.md` (no plain `Migration`, no
 `Schema::hasColumn`) and `migration-naming-standard.md` (no `add_` prefix, and
 column additions must live inside the model's single `create_<table>_table.php`).
 
-## Fix
+#### Fix
 
 - Merged the five columns (`user_id`, `file_name`, `file_size`, `mime_type`,
   `status`) into `2023_01_01_000000_create_temporary_uploads_table.php` as a
@@ -3764,28 +1858,36 @@ column additions must live inside the model's single `create_<table>_table.php`)
 - Columns were deliberately **not** folded directly into `tableCreate()`: since
   this migration already ran in every existing environment before these columns
   existed, `tableCreate()` is a no-op there (`XotBaseMigration::tableCreate()`
-  skips if the table already exists): the columns would never reach an
+  skips if the table already exists) — the columns would never reach an
   already-migrated database. A guarded `tableUpdate()` runs in both cases: it
   creates the columns as part of table creation on fresh installs, and alters
   the existing table on installs that already ran the old migration.
 - Deleted both the non-conforming `add_columns_to_temporary_uploads_table.php`
   and the duplicate `2026_01_18_152545_create_temporary_uploads_table.php` file
- : their logic now lives entirely in the one canonical create migration.
+  — their logic now lives entirely in the one canonical create migration.
 - Verified no other file referenced either deleted filename or the anonymous
   class they defined (`grep -rn "add_columns_to_temporary_uploads"` and
-  `2026_01_18_152545` across `Modules/`: no hits).
+  `2026_01_18_152545` across `Modules/` — no hits).
 
-## Result
+#### Result
 
 One migration per model restored: `TemporaryUpload` →
 `2023_01_01_000000_create_temporary_uploads_table.php` only. See
-[MIGRATIONS.md](raccolta-architettura-parte-a.md#migrations-e1c370534d) for the module's migration parity table.
+[MIGRATIONS.md](#migrations-e1c370534d) for the module's migration parity table.
 
 - `phpstan analyse Modules/Media` → 0 errors (174 files).
 - `phpmd` on the migration file → no violations.
 - `phpinsights analyse Modules/Media/database/migrations` → Code 98.8, Complexity
-  100, Architecture 100, Style 97.5 (the only style flags: brace-on-own-line -
+  100, Architecture 100, Style 97.5 (the only style flags — brace-on-own-line —
   are pre-existing across every migration in the module, not introduced here).
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# TemporaryUpload: consolidated into a single create migration
+~~~~~~
+
+</details>
 
 
 <a id="multibase-class-redeclare-runtime-df08abade1"></a>
@@ -3793,27 +1895,6 @@ One migration per model restored: `TemporaryUpload` →
 ## Ri-dichiarazione classe PHP con due basi _bases contemporanee
 
 Fonte `wiki/troubleshooting/multibase-class-redeclare-runtime.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "multibase class redeclare runtime"
-issues: []
-discussions: []
-title: "Ri-dichiarazione classe PHP con due basi _bases contemporanee"
-type: troubleshooting
-confidence: high
-created: "2026-05-21"
-updated: "2026-05-21"
-tags: [php, composer, opcache, multibase, filament]
-related:
-  - ../concepts/second-brain-local-discipline.md
-  - ../concepts/context-overflow-prevention.md
-  - ../../README.md
-status: draft
-~~~
-
-</details>
 
 # FatalError: Cannot redeclare class (path mix `base_*_fila5`)
 

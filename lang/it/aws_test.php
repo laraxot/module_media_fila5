@@ -7,8 +7,8 @@ return [
         'group' => 'Media',
         'label' => 'Diagnostica AWS',
     ],
-    'label' => 'Aws Test',
-    'plural_label' => 'Aws Test (Plurale)',
+    'label' => 'Diagnostica AWS',
+    'plural_label' => 'Diagnostica AWS',
     'fields' => [
         'id' => [
             'label' => 'Identificativo',
@@ -17,13 +17,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -52,13 +52,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Aws Test',
+            'label' => 'Crea AWS test',
         ],
         'edit' => [
-            'label' => 'Modifica Aws Test',
+            'label' => 'Modifica AWS test',
         ],
         'delete' => [
-            'label' => 'Elimina Aws Test',
+            'label' => 'Elimina AWS test',
         ],
         'profile' => [
             'label' => 'Profilo',
@@ -92,4 +92,10 @@ return [
         ],
     ],
     'title' => 'Diagnostica AWS',
+    'tabs' => [
+        's3' => 'S3',
+        'cloudfront' => 'CloudFront',
+        'iam' => 'Accessi (IAM)',
+        'full' => 'Diagnostica completa',
+    ],
 ];

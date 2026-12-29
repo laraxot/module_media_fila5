@@ -11,9 +11,9 @@ use Modules\Media\Models\Media;
  *
  * Definisce i metodi necessari per la generazione dei percorsi dei file media.
  *
- * @see docs/contracts/path-generator.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/path-generator.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 interface PathGenerator
 {

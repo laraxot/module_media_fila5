@@ -3,7 +3,8 @@ title: "Media · Verifiche"
 type: reference
 qmd: "Media Verifiche indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Media · Verifiche
@@ -11,16 +12,16 @@ updated: 2026-12-23
 Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vanno confrontate con le decisioni e i contratti correnti.
 
 - [Quality Report: Media](#quality-report-0e2efe55c8) · `QUALITY_REPORT.md`
-- [Code Quality Improvement Report: Media](#code-quality-improvement-report-60ee276c3c) · `code-quality-improvement-report.md`
-- [code quality report](#code-quality-report-8a6fa1e0a7) · `code-quality-report.md`
-- [Code redundancy audit: Media](#code-redundancy-audit-a490640bbe) · `code-redundancy-audit.md`
-- [Copilot Redundancy Audit](#copilot-redundancy-audit-62abfb03e3) · `copilot-redundancy-audit.md`
-- [coverage](#coverage-24dc28a0db) · `coverage.md`
+- [Code Quality Improvement Report — Media](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-b.md#code-quality-improvement-report-60ee276c3c) · `code-quality-improvement-report.md` · stato draft
+- [Code quality — modulo Media](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-b.md#code-quality-report-8a6fa1e0a7) · `code-quality-report.md` · stato draft
+- [Code redundancy audit — Media](#code-redundancy-audit-a490640bbe) · `code-redundancy-audit.md` · stato draft
+- [Copilot Redundancy Audit](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-b.md#copilot-redundancy-audit-62abfb03e3) · `copilot-redundancy-audit.md` · stato draft
+- [Media Module Test Coverage](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-b.md#coverage-24dc28a0db) · `coverage.md` · stato draft
 - [S3Test.php - Analisi Refactoring e Regole di Conformità Laraxot](#s3test-refactoring-analysis-1213ec610d) · `filament/s3test-refactoring-analysis.md`
-- [Model/Factory/Seeder Audit](#model-factory-seeder-audit-4aea3aa282) · `model-factory-seeder-audit.md`
-- [PHPStan Level 10 Compliance Status](#phpstan-compliance-status-b169b42b5a) · `phpstan-compliance-status.md`
-- [PHPStan Compliance - Media Module](#phpstan-compliance-75fe8cc31c) · `phpstan-compliance.md`
-- [Correzioni PHPStan Livello 7 - Modulo Media](#phpstan-fixes-90094e7873) · `phpstan-fixes.md`
+- [Model/Factory/Seeder Audit](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-b.md#model-factory-seeder-audit-4aea3aa282) · `model-factory-seeder-audit.md` · stato draft
+- [PHPStan Level 10 Compliance Status](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-a.md#phpstan-compliance-status-b169b42b5a) · `phpstan-compliance-status.md`
+- [PHPStan Compliance - Media Module](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-a.md#phpstan-compliance-75fe8cc31c) · `phpstan-compliance.md`
+- [Correzioni PHPStan Livello 7 - Modulo Media](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-a.md#phpstan-fixes-90094e7873) · `phpstan-fixes.md`
 - [Correzioni PHPStan Livello 10 - Modulo Media](#phpstan-level10-fixes-conflict-8c1d8e140f) · `phpstan-level10-fixes-conflict.md`
 - [Correzioni PHPStan Livello 10 - Modulo Media](#phpstan-level10-fixes-9ce6efe9a4) · `phpstan-level10-fixes.md`
 - [Report PHPStan - Modulo Media](#phpstan-report-bf58385cb2) · `phpstan-report.md`
@@ -28,32 +29,32 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [PHPStan zero-error: modulo Media](#phpstan-zero-errors-26cdcbe310) · `phpstan-zero-errors.md`
 - [PHPStan Configuration](#phpstan-5f25bad4ca) · `phpstan.md`
 - [phpstan level10 fixes](#phpstan-level10-fixes-c1ed0cd6f2) · `phpstan_level10_fixes.md`
-- [Ponytail audit: Media (over-engineering)](#ponytail-audit-over-engineering-3b0962b141) · `ponytail-audit-over-engineering.md`
-- [ponytail audit](#ponytail-audit-8070bc19a5) · `ponytail-audit.md`
-- [Quality Analysis Report - Media Module](#quality-analysis-d82dd04df2) · `quality-analysis-.md`
+- [Ponytail audit — Media (over-engineering)](#ponytail-audit-over-engineering-3b0962b141) · `ponytail-audit-over-engineering.md` · stato draft
+- [Ponytail-audit 2026-07-02: Media module findings](#ponytail-audit-8070bc19a5) · `ponytail-audit.md` · stato draft
+- [Quality Analysis Report - Media Module](#quality-analysis-d82dd04df2) · `quality-analysis-.md` · stato draft
 - [Quality Analysis Report - Media Module](#quality-analysis-report-media-module-da49e547f1) · `quality-analysis-report-media-module.md`
-- [Quality Analysis Report - Media Module](#quality-analysis-0beb0a3894) · `quality-analysis.md`
-- [Audit di qualita: modulo Media](#quality-audit-4f847766f7) · `quality-audit.md`
-- [Quality Report: Media](#quality-report-3893cbc165) · `quality-report.md`
-- [Quality Analysis Report - Media Module](#quality-a8cc8c1f40) · `quality.md`
+- [Quality Analysis Report - Media Module](#quality-analysis-0beb0a3894) · `quality-analysis.md` · stato draft
+- [Audit di qualita — modulo Media](#quality-audit-4f847766f7) · `quality-audit.md` · stato draft
+- [Quality Report — Media](#quality-report-3893cbc165) · `quality-report.md` · stato draft
+- [Quality Analysis Report - Media Module](#quality-a8cc8c1f40) · `quality.md` · stato draft
 - [Quality Report — Media](#quality-report-e625377a2f) · `quality_report.md`
 - [test11 1](#test11-1-0f5acb9ce2) · `raw/root-import/test11-1.md`
 - [Test11](#test11-01729453d1) · `raw/root-import/test11.md`
-- [Media redundancy audit 2026-05-21](#redundancy-audit-f3b78cc8fc) · `redundancy-audit.md`
+- [Media redundancy audit 2026-05-21](#redundancy-audit-f3b78cc8fc) · `redundancy-audit.md` · stato draft
 - [test11](#test11-a3ba826f2b) · `root-md-files/test11.md`
 - [CRITICAL ARCHITECTURE RULE: NO MIGRATE:FRESH](#rules-testing-no-migrate-fresh-3afe183566) · `rules-testing-no-migrate-fresh.md`
 - [Correzioni S3Test.php - Modulo Media](#s3test-corrections-conflict-2ece3fcbc6) · `s3test-corrections-conflict.md`
 - [Correzioni S3Test.php - Modulo Media](#s3test-corrections-correzioni-php-modulo-media-4c7d211cfb) · `s3test-corrections-correzioni-php-modulo-media.md`
-- [Correzioni S3Test.php - Modulo Media](#s3test-corrections-8d42c8c50b) · `s3test-corrections.md`
+- [Correzioni S3Test.php - Modulo Media](#s3test-corrections-8d42c8c50b) · `s3test-corrections.md` · stato draft
 - [Correzioni S3Test.php - Modulo Media](#s3test-corrections-5dd2aa71cc) · `s3test_corrections.md`
 - [Task: Aumentare Copertura Test - Media](#task-aumentare-copertura-test-86a88b196c) · `task-aumentare-copertura-test.md`
 - [Task: Ridurre Suppressioni PHPStan Inline - Media](#task-ridurre-phpstan-suppressioni-b2ae9a8331) · `task-ridurre-phpstan-suppressioni.md`
-- [Testing Rules Summary](#testing-rules-8ae8bc8cc1) · `testing-rules.md`
+- [Testing Rules Summary](#testing-rules-8ae8bc8cc1) · `testing-rules.md` · stato draft
 - [Fix: Media TestCase - Database Connection Configuration](#testing-testcase-database-connection-fix-e9bff7812a) · `testing-testcase-database-connection-fix.md`
-- [Testing Documentation](#testing-c7f6993de0) · `testing.md`
-- [claude-audit static: modulo Media](#claude-audit-static-3e7f124267) · `wiki/concepts/claude-audit-static.md`
-- [Ponytail audit: Media](#ponytail-audit-d481ec70c6) · `wiki/concepts/ponytail-audit.md`
-- [Visual Testing con Playwright e Puppeteer: Modulo Media](#visual-testing-playwright-puppeteer-24621915a1) · `wiki/concepts/visual-testing-playwright-puppeteer.md`
+- [Testing Documentation](#testing-c7f6993de0) · `testing.md` · stato draft
+- [claude-audit static (Media)](#claude-audit-static-3e7f124267) · `wiki/concepts/claude-audit-static.md` · stato draft
+- [Ponytail audit — Media](#ponytail-audit-d481ec70c6) · `wiki/concepts/ponytail-audit.md` · stato draft
+- [Visual Testing con Playwright e Puppeteer — Modulo Media](#visual-testing-playwright-puppeteer-24621915a1) · `wiki/concepts/visual-testing-playwright-puppeteer.md` · stato draft
 - [PHPStan Fixes 2026-05-06](#phpstan-fixes-ffmpeg-convertvideo-6a8fdc303d) · `wiki/troubleshooting/phpstan-fixes-ffmpeg-convertvideo.md`
 - [PHPStan Fixes 2026-05-06](#phpstan-fixes-0baf1aa2f8) · `wiki/troubleshooting/phpstan-fixes.md`
 
@@ -61,7 +62,7 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 
 ## Quality Report: Media
 
-Fonte `QUALITY_REPORT.md`
+Fonte `QUALITY_REPORT.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -81,68 +82,23 @@ superseded_by: quality-report.md
 
 </details>
 
-# Quality Report: Media
+Testo uguale o quasi a [Quality Report — Media](#quality-report-3893cbc165). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-verifiche.md`.
 
-Aggiornato: 2026-08-24. Rigenera con: `bashscripts/tools/quality-report.sh Media`
+Righe presenti solo qui:
 
-| Metrica | Valore |
-|---|---|
-| File PHP (app/) | 126 |
-| LOC app/ | 8946 |
-| File test | 41 |
-| LOC test | 5445 |
-| Test/App LOC ratio | 60.9% |
-| PHPStan (level max) |  |
 
-## Come misurare la coverage Pest
-
-```bash
-cd laravel
-XDEBUG_MODE=coverage php -d memory_limit=2G ./vendor/bin/pest Modules/Media/tests \
-  --coverage-text --colors=never
-```
-
-## Note
-
-- PHPStan gira a level max su tutto `Modules/`: il valore sopra è quello del singolo modulo.
-- Il coverage completo per tutti i moduli è costoso (~2 min/modulo con Xdebug): da eseguire selettivamente o via CI.
+**Quality Report: Media**
 
 
 <a id="code-quality-improvement-report-60ee276c3c"></a>
 
-## Code Quality Improvement Report: Media
+## Code Quality Improvement Report — Media
 
-Fonte `code-quality-improvement-report.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Code Quality Improvement Report: Media"
-type: report
-tags: [code-quality, phpstan, pest, maintainability]
-module: "Media"
-created: 2026-07-17
-updated: 2026-07-27
-qmd: "code quality baseline PHPStan Pest strict types Laraxot Media git remote"
-story: STORY-001
-# GRAVE: issue/discussion del modulo: mai base_legacy_project / base_workorder / mono.
-# Resolve: cd laravel/Modules/Media && git remote -v → laraxot/module_media_fila5
-issues: []
-discussions: []
-related:
-  - "../../../../docs/stories/STORY-001-code-quality-moduli-temi.md"
-  - "../../../../docs/wiki/memories/module-github-remote-discipline.md"
-status: draft
-~~~
-
-</details>
-
-# Code Quality Improvement Report: Media
+Fonte `code-quality-improvement-report.md` · stato draft
 
 > Baseline statica riproducibile per orientare il miglioramento. I conteggi sono segnali, non sostituiscono PHPStan, Pest o la review del flusso reale.
 
-
-## GitHub (repo del componente)
+#### GitHub (repo del componente)
 
 ```bash
 cd laravel/Modules/Media && git remote -v
@@ -151,7 +107,7 @@ cd laravel/Modules/Media && git remote -v
 
 **Lezione grave:** in un conflitto Git, *entrambe* le parti possono essere sbagliate (`base_legacy_project_*` vs `base_workorder_*`). Non scegliere a caso: `git remote -v` nella cartella del modulo/tema.
 
-## Baseline
+#### Baseline
 
 | Indicatore | Valore |
 |---|---:|
@@ -167,7 +123,7 @@ cd laravel/Modules/Media && git remote -v
 
 Rilevazione del 17 luglio 2026 sul working tree locale; esclusi vendor e dipendenze esterne.
 
-## Rischi e priorità
+#### Rischi e priorità
 
 1. **Type safety:** verificare i candidati e introdurre strict types nei file toccati, con tipi concreti e senza nuovi mixed.
 2. **Regressioni:** il rapporto file/test non misura copertura. Proteggere prima autorizzazioni, scritture DB, business rule e bug noti.
@@ -175,37 +131,36 @@ Rilevazione del 17 luglio 2026 sul working tree locale; esclusi vendor e dipende
 4. **Debito:** ogni marker residuo deve avere owner, motivazione e criterio di rimozione.
 5. **Boundary:** non aggiungere business logic in Service/Support; riusare Actions con QueueableAction.
 
-## Piano
+#### Piano
 
-### P0: baseline affidabile
+##### P0 — baseline affidabile
 
 - Eseguire PHPStan L10 e Pest sul solo componente, senza modificare phpstan.neon per occultare errori.
 - Classificare gli esiti come errore reale, dipendenza, test fragile o falso positivo documentato.
 - Conservare comando ed esito ripetibile per ogni correzione.
 
-### P1: rischio di regressione
+##### P1 — rischio di regressione
 
 - Aggiungere il test minimo che fallisce per ogni flusso critico scoperto.
 - Correggere la causa nel punto condiviso dopo aver verificato tutti i caller.
 - Sostituire estensioni Filament dirette con la base Laraxot omologa.
 
-### P2: manutenibilità
+##### P2 — manutenibilità
 
 - Eliminare codice morto, duplicati e wrapper senza valore prima di nuove astrazioni.
 - Riportare business logic dispersa nelle Actions owner già esistenti.
 - Separare metodi solo lungo responsabilità osservabili.
 
-### P3: continuità
+##### P3 — continuità
 
 - Gate CI scoped: PHPStan L10, Pest, formattazione e audit architetturali già presenti.
 - Aggiornare il report solo con metriche ripetibili e tracciamento pertinente.
 
-## Modifiche effettive da fare
+#### Modifiche effettive da fare
 
-1. **app/Filament/Clusters/极est/Pages/AwsTest.php: strict types e firme.** Inserire declare(strict_types=1) subito dopo l’apertura PHP; eseguire PHPStan e sostituire i tipi impliciti o mixed emersi con tipi concreti. Verifica: PHPStan scoped e test che esercita la prima API pubblica del file.
-3. **app/Http/Controllers/BaseController.php: confine HTTP.** Cercare route e caller. Se serve il front office, sostituire il controller con pagina Folio/Volt e spostare la logica in una Action owner; se è API/back office, mantenere solo validazione e delega alla Action. Aggiungere un test HTTP della route reale.
+1. **app/Filament/Clusters/极est/Pages/AwsTest.php — strict types e firme.** Inserire declare(strict_types=1) subito dopo l’apertura PHP; eseguire PHPStan e sostituire i tipi impliciti o mixed emersi con tipi concreti. Verifica: PHPStan scoped e test che esercita la prima API pubblica del file.
+3. **app/Http/Controllers/BaseController.php — confine HTTP.** Cercare route e caller. Se serve il front office, sostituire il controller con pagina Folio/Volt e spostare la logica in una Action owner; se è API/back office, mantenere solo validazione e delega alla Action. Aggiungere un test HTTP della route reale.
 6. **app/Conversions/VideoGenerators/Webm.php:15.** Correggere il suffisso .webmXXX in .webm e aggiungere un test unitario sul path risultante, inclusi filename con più punti.
-
 
 - [x] PHPStan L10 scoped senza errori non giustificati. (Modules 2026-07-27)
 - [ ] Pest scoped verde sui flussi critici.
@@ -214,14 +169,14 @@ Rilevazione del 17 luglio 2026 sul working tree locale; esclusi vendor e dipende
 - [ ] File PHP modificati con strict types e tipi concreti.
 - [ ] Debito residuo con owner e criterio di rimozione.
 
-## Criteri di uscita
+#### Criteri di uscita
 
-## Gate PHPStan (2026-07-27)
+#### Gate PHPStan (2026-07-27)
 
 - `cd laravel && ./vendor/bin/phpstan analyse Modules --memory-limit=-1` → **0 errori**.
-- Themes: solo insieme a Modules: [phpstan-stale-ignore-pattern](../../../../docs/wiki/troubleshooting/phpstan-stale-ignore-pattern.md).
+- Themes: solo insieme a Modules — [phpstan-stale-ignore-pattern](../../../../../../docs/wiki/troubleshooting/phpstan-stale-ignore-pattern.md).
 
-## Verifica
+#### Verifica
 
 Dalla cartella laravel/:
 
@@ -230,43 +185,33 @@ Dalla cartella laravel/:
 
 Limite deliberato: niente coverage, mutation score o metriche di complessità finché PHPStan, Pest e review mirata bastano a decidere.
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
 
-<a id="code-quality-report-8a6fa1e0a7"></a>
-
-## code quality report
-
-Fonte `code-quality-report.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "code quality report"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "code quality report"
-issues: []
-discussions: []
-status: draft
-~~~
+~~~~~~text
+# Code Quality Improvement Report: Media
+~~~~~~
 
 </details>
 
-# Code quality: modulo Media
+
+<a id="code-quality-report-8a6fa1e0a7"></a>
+
+## Code quality — modulo Media
+
+Fonte `code-quality-report.md` · stato draft
 
 Report locale (2026-07-17). Metodo: `phpstan analyse` livello max, `phpmd` (ruleset codesize+unusedcode), grep mirati (TODO/FIXME/@deprecated, dd()/dump(), facade in app/Actions, extends Filament diretto), rapporto file test/app.
 
-## Numeri
+#### Numeri
 
 - File in `app/`: 117
-- File di test: 14: rapporto test/app: 11%
+- File di test: 14 — rapporto test/app: 11%
 - File con TODO/FIXME/@deprecated: 0
 - PHPStan: 0 errori (livello max, sweep repo-wide 2026-07-16/17)
 - Violazioni PHPMD (codesize+unusedcode): 49
 - File in `app/Actions/` che importano Facade Laravel direttamente (violazione pattern QueueableAction, vedi skill `queueable-action-trait`): 10
 
-### File con Facade in Actions da convertire
+##### File con Facade in Actions da convertire
 
 - Modules/Media/app/Actions/SaveAttachmentsAction.php
 - Modules/Media/app/Actions/Diagnostic/S3/TestFileUploadDownloadAction.php
@@ -279,7 +224,7 @@ Report locale (2026-07-17). Metodo: `phpstan analyse` livello max, `phpmd` (rule
 - Modules/Media/app/Actions/Video/GetVideoFrameContentAction.php
 - Modules/Media/app/Actions/Video/ConvertVideoAction.php
 
-### Complessità / dimensione classi da rivedere
+##### Complessità / dimensione classi da rivedere
 
 - Modules/Media/app/Filament/Actions/AddAttachmentAction.php:70                                     CyclomaticComplexity      The method formHandlerCallback() has a Cyclomatic Complexity of 13. The configured cyclomatic complexity threshold is 10.
 - Modules/Media/app/Filament/Clusters/Test/Pages/S3Test.php:38                                      TooManyPublicMethods      The class S3Test has 12 public methods. Consider refactoring S3Test to keep number of public methods under 10.
@@ -290,17 +235,17 @@ Report locale (2026-07-17). Metodo: `phpstan analyse` livello max, `phpmd` (rule
 - Modules/Media/app/Filament/Tables/Columns/CloudFrontIconMediaColumn.php:13                        CyclomaticComplexity      The method setUp() has a Cyclomatic Complexity of 16. The configured cyclomatic complexity threshold is 10.
 - Modules/Media/app/Filament/Tables/Columns/IconMediaColumn.php:14                                  CyclomaticComplexity      The method setUp() has a Cyclomatic Complexity of 15. The configured cyclomatic complexity threshold is 10.
 
-## Stato architetturale
+#### Stato architetturale
 
 - Nessuna violazione `extends \Filament\...` diretto rilevata (regola XotBase rispettata).
 
-## Azioni consigliate
+#### Azioni consigliate
 
 - **Priorità alta**: copertura test sotto il 20%, aggiungere test Pest Feature/Unit sui path critici.
 - Convertire le 10 Action con Facade dirette al pattern QueueableAction (niente facade nella cartella Actions).
 - Rifattorizzare i metodi/classi elencati sopra (complessità ciclomatica/NPath oltre soglia).
 
-## Confronto con gli altri moduli (rapporto test/app)
+#### Confronto con gli altri moduli (rapporto test/app)
 
 | Modulo | app | test | % | facade-in-Actions |
 |---|---|---|---|---|
@@ -324,13 +269,11 @@ Report locale (2026-07-17). Metodo: `phpstan analyse` livello max, `phpmd` (rule
 | User | - | - | 23% | 4 |
 | Xot | - | - | 28% | 57 |
 
+#### Come migliorare — modifiche effettive da fare
 
+##### 1. Rimuovere le Facade da `app/Actions/`
 
-## Come migliorare: modifiche effettive da fare
-
-### 1. Rimuovere le Facade da `app/Actions/`
-
-Regola del progetto (skill `queueable-action-trait`): nelle Action **niente Facade**, le dipendenze si iniettano nel costruttore: il container le risolve automaticamente quando l'Action viene chiamata con `app(XxxAction::class)->execute(...)`.
+Regola del progetto (skill `queueable-action-trait`): nelle Action **niente Facade**, le dipendenze si iniettano nel costruttore — il container le risolve automaticamente quando l'Action viene chiamata con `app(XxxAction::class)->execute(...)`.
 
 Facade usate in questo modulo e relativa dipendenza da iniettare al loro posto:
 
@@ -341,7 +284,7 @@ Facade usate in questo modulo e relativa dipendenza da iniettare al loro posto:
 | `File::` | `Illuminate\Filesystem\Filesystem` |
 | `Storage::` | `Illuminate\Contracts\Filesystem\Factory` |
 
-**Esempio concreto**: `Modules/Media/app/Actions/Diagnostic/S3/TestFileUploadDownloadAction.php`:
+**Esempio concreto** — `Modules/Media/app/Actions/Diagnostic/S3/TestFileUploadDownloadAction.php`:
 
 ```php
 // PRIMA
@@ -377,11 +320,11 @@ class XxxAction
 }
 ```
 
-Vantaggio pratico: l'Action diventa testabile senza `Http::fake()` globale: nei test Pest si passa un mock/fake del client via `app()->instance(HttpFactory::class, $fakeClient)` o via binding nel service provider di test.
+Vantaggio pratico: l'Action diventa testabile senza `Http::fake()` globale — nei test Pest si passa un mock/fake del client via `app()->instance(HttpFactory::class, $fakeClient)` o via binding nel service provider di test.
 
 File da convertire in questo modulo (elenco sopra in "Numeri"), uno alla volta, con `php -l` + PHPStan L max sul singolo file dopo ogni modifica.
 
-### 2. Ridurre la complessità ciclomatica
+##### 2. Ridurre la complessità ciclomatica
 
 Metodi/classi oltre soglia (10 per metodo, 50 per classe) in questo modulo:
 
@@ -395,7 +338,7 @@ Metodi/classi oltre soglia (10 per metodo, 50 per classe) in questo modulo:
 Tecnica di refactoring consigliata: **estrarre ogni ramo condizionale in un metodo privato dedicato**, o sostituire lunghe catene if/elseif con una `match()` che delega a metodi/Action più piccoli. Esempio:
 
 ```php
-// PRIMA: un metodo con 15+ rami
+// PRIMA — un metodo con 15+ rami
 public function resolveType(string $type): string
 {
     if ($type === "a") { /* ... */ }
@@ -403,7 +346,7 @@ public function resolveType(string $type): string
     // ... altri 10+ rami
 }
 
-// DOPO: dispatch table, ogni ramo è un metodo testabile singolarmente
+// DOPO — dispatch table, ogni ramo è un metodo testabile singolarmente
 public function resolveType(string $type): string
 {
     return match ($type) {
@@ -416,7 +359,7 @@ public function resolveType(string $type): string
 
 Ogni `resolveX()` estratto scende sotto soglia 10 e diventa testabile in isolamento con un test Pest dedicato.
 
-### 3. Alzare la copertura test (attualmente 11%)
+##### 3. Alzare la copertura test (attualmente 11%)
 
 Struttura minima di un test Pest per un'Action di questo modulo (adattare namespace/nome):
 
@@ -440,38 +383,26 @@ it('gestisce input non valido senza eccezioni non gestite', function () {
 
 Priorità di stesura: prima le Action richiamate da Filament Resource/Livewire (più esposte a input utente), poi i Model con business logic negli accessor/scope, infine helper puri.
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
 
-<a id="code-redundancy-audit-a490640bbe"></a>
-
-## Code redundancy audit: Media
-
-Fonte `code-redundancy-audit.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "code redundancy audit"
-issues: []
-discussions: []
-title: "Code redundancy audit: Media"
-type: source
-status: draft
-tags: [code-audit, redundancy, dry, second-brain, module]
-created: "2026-05-26"
-updated: "2026-05-26"
-owner: "Media"
-issue: "https://github.com/provtv/base_ptv_fila5_mono/issues/150"
-~~~
+~~~~~~text
+# Code quality: modulo Media
+~~~~~~
 
 </details>
 
-# Code redundancy audit: Media
 
-## Scopo
+<a id="code-redundancy-audit-a490640bbe"></a>
+
+## Code redundancy audit — Media
+
+Fonte `code-redundancy-audit.md` · stato draft
+
+#### Scopo
 
 Ridurre rumore, duplicazione e ambiguita' nel codice di questo module, senza perdere conoscenza storica.
 
-## Metriche
+#### Metriche
 
 | Voce | Valore |
 |---|---:|
@@ -483,20 +414,20 @@ Ridurre rumore, duplicazione e ambiguita' nel codice di questo module, senza per
 | File grandi >=350 righe | 4 |
 | File PHP con marker Git | 0 |
 
-## Evidenze
+#### Evidenze
 
-### Basename duplicati locali
+##### Basename duplicati locali
 - `AddAttachmentAction.php` x2
 - `MediaRelationManager.php` x2
 - `AwsTest.php` x2
 
-### File grandi
+##### File grandi
 - `app/Filament/Clusters/Test/Pages/S3Test.php`: 835 righe
 - `app/Filament/Clusters/Test/Pages/AwsTest.php`: 519 righe
 - `app/Filament/Infolists/VideoEntry.php`: 448 righe
 - `app/Models/Media.php`: 356 righe
 
-### Nomi classe ripetuti
+##### Nomi classe ripetuti
 - `RouteServiceProvider`
 - `EventServiceProvider`
 - `extends`
@@ -509,63 +440,52 @@ Ridurre rumore, duplicazione e ambiguita' nel codice di questo module, senza per
 - `SvgExistsAction`
 - `wit`
 
-## Consigli
+#### Consigli
 
 - Unificare codice uguale in classi base Xot, trait o action riusabili.
 - Prima di estrarre astrazioni, verificare se la duplicazione rappresenta differenze di dominio reali.
 - Spostare decisioni stabili nel wiki owner; lasciare nei docs solo puntatori DRY.
 
-## Dubbi e perplessita
+#### Dubbi e perplessita
 
 - Alcuni duplicati possono essere intenzionali per isolamento modulare.
 - I file grandi non sono automaticamente sbagliati: sono priorita' di review, non condanne.
 - Evitare refactor globali senza test o issue dedicata.
 
-## Zen, politica, religione, filosofia
+#### Zen, politica, religione, filosofia
 
 - Zen: togliere il superfluo prima di inventare architettura.
 - Politica: ogni modulo deve custodire il proprio confine; la base comune non deve diventare dominio nascosto.
 - Religione: DRY e KISS sono dogmi utili solo se servono lo scopo.
 - Filosofia: il codice e' memoria operativa; la documentazione spiega perche' esiste.
 
-## Second Brain 2026: note operative
+#### Second Brain 2026 — note operative
 
 - Markdown locale + Git restano la base piu' portabile: gli agenti leggono/scrivono file senza database esterni.
 - AGENTS.md/SKILL.md devono restare manifest leggeri, con YAML/front matter e routing on-demand.
 - I descrittori architetturali navigabili riducono i passi di localizzazione: ogni owner dovrebbe avere mappa scopo -> file chiave.
 - AI utile = recupero mirato, non pre-caricamento: report atomici, QMD, issue e log.
 
-## Prossimo passo
+#### Prossimo passo
 
 Aprire issue mirata per i primi 3 file grandi o per il duplicato cross-owner piu' evidente, poi validare con PHPStan/PHPMD/PHPInsights se si modifica codice.
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Code redundancy audit: Media
+~~~~~~
+
+</details>
 
 
 <a id="copilot-redundancy-audit-62abfb03e3"></a>
 
 ## Copilot Redundancy Audit
 
-Fonte `copilot-redundancy-audit.md`
+Fonte `copilot-redundancy-audit.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Copilot Redundancy Audit"
-module: "Media"
-type: concept
-tags: [copilot, redundancy, audit]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "copilot redundancy audit"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-Copilot Redundancy Audit: 2026-05-25
+Copilot Redundancy Audit — 2026-05-25
 
 Sintesi
 - Presenza di file e documenti simili in molti moduli; suggerisce opportunità di consolidamento (es.: upload.txt, image.txt, README.md).
@@ -579,54 +499,36 @@ Autore: Copilot CLI
 
 <a id="coverage-24dc28a0db"></a>
 
-## coverage
+## Media Module Test Coverage
 
-Fonte `coverage.md`
+Fonte `coverage.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Coverage Results
 
-~~~yaml
-title: "coverage"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "coverage"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Media Module Test Coverage
-
-## Coverage Results
-
-**Date**: [DATE]
-**Module**: Media
+**Date**: [DATE]  
+**Module**: Media  
 **Status**: Tests pass but 0.00% per-module code coverage
 
-## Test Execution Summary
+#### Test Execution Summary
 
 - **Tests Passed**: 59
 - **Tests Skipped**: 5
 - **Assertions**: 122
 - **Coverage (Modules/Media/app)**: 0.00% (0/2140 statements)
 
-## Running Tests
+#### Running Tests
 
 ```bash
 ./vendor/bin/pest Modules/Media/tests
 ```
 
-## Running Coverage (Clover)
+#### Running Coverage (Clover)
 
 ```bash
 ./vendor/bin/pest Modules/Media/tests --coverage-clover /tmp/media-clover.xml
 ```
 
-## Compute per-module coverage
+#### Compute per-module coverage
 
 Filter the Clover report on `Modules/Media/app` and compute statement coverage:
 
@@ -655,7 +557,7 @@ print(f'statements_total={total}')
 PY
 ```
 
-## Notes
+#### Notes
 
 - The Media module test suite is now stable and reflects the actual runtime schema.
 - Coverage is currently 0% because the executed tests do not hit code paths under `Modules/Media/app` that are counted as executable statements by the coverage driver.
@@ -666,25 +568,6 @@ PY
 ## S3Test.php - Analisi Refactoring e Regole di Conformità Laraxot
 
 Fonte `filament/s3test-refactoring-analysis.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "S3Test.php - Analisi Refactoring e Regole di Conformità Laraxot"
-module: "Media"
-type: concept
-tags: [s3test, refactoring, analysis]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "s3test refactoring analysis"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
 
 # S3Test.php - Analisi Refactoring e Regole di Conformità Laraxot
 
@@ -839,32 +722,11 @@ protected function getFormSchema(): array
 
 ## Model/Factory/Seeder Audit
 
-Fonte `model-factory-seeder-audit.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Model/Factory/Seeder Audit"
-module: "Media"
-type: concept
-tags: [model, factory, seeder, audit]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "model factory seeder audit"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Model/Factory/Seeder Audit
+Fonte `model-factory-seeder-audit.md` · stato draft
 
 Generated: [DATE] 16:29
 
-## Coverage
+#### Coverage
 | Model | Factory | Seeded |
 |---|---|---|
 | Media | yes | no |
@@ -873,10 +735,10 @@ Generated: [DATE] 16:29
 
 Seeder: `database/seeders/MediaDatabaseSeeder.php`
 
-## Missing / Actions
+#### Missing / Actions
 - Add exemplar seeding for Media, TemporaryUpload (small count) in `MediaDatabaseSeeder` or dedicated seeders.
 
-## Likely non-business-critical
+#### Likely non-business-critical
 - None; all three are concrete but can be optionally seeded for demos/tests.
 
 
@@ -885,19 +747,6 @@ Seeder: `database/seeders/MediaDatabaseSeeder.php`
 ## PHPStan Level 10 Compliance Status
 
 Fonte `phpstan-compliance-status.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "PHPStan Level 10 Compliance Status"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, media]
-qmd: "phpstan level 10 compliance status media"
-~~~
-
-</details>
 
 # PHPStan Level 10 Compliance Status
 
@@ -962,19 +811,6 @@ To maintain PHPStan compliance:
 
 Fonte `phpstan-compliance.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "PHPStan Compliance - Media Module"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, media]
-qmd: "phpstan compliance - media module media"
-~~~
-
-</details>
-
 # PHPStan Compliance - Media Module
 
 ## Status: ✅ FULLY COMPLIANT
@@ -1033,19 +869,6 @@ The module adheres to:
 ## Correzioni PHPStan Livello 7 - Modulo Media
 
 Fonte `phpstan-fixes.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Correzioni PHPStan Livello 7 - Modulo Media"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, media]
-qmd: "correzioni phpstan livello 7 - modulo media media"
-~~~
-
-</details>
 
 # Correzioni PHPStan Livello 7 - Modulo Media
 
@@ -1137,137 +960,14 @@ protected function getHeaderActions(): array
 
 Fonte `phpstan-level10-fixes-conflict.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Correzioni PHPStan Livello 10 - Modulo Media](#phpstan-level10-fixes-9ce6efe9a4). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-verifiche.md`.
 
-~~~yaml
-title: "Correzioni PHPStan Livello 10 - Modulo Media"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, media]
-qmd: "correzioni phpstan livello 10 - modulo media media"
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Correzioni PHPStan Livello 10 - Modulo Media
+**5. Risoluzione dei conflitti di merge nei file del modulo Media**
 
-> **Collegamento globale:** Per le strategie generali e le best practices sulla risoluzione dei conflitti git, vedi [docs/git_conflict_resolution.md](../../../../../docs/git_conflict_resolution.md).
-
-Questo documento traccia gli errori PHPStan di livello 10 identificati nel modulo Media e le relative soluzioni implementate.
-
-## Errori Identificati
-
-### 1. Uso del tipo mixed per risorsa di file in VideoStream.php
-
-```php
-private mixed $stream; // File stream resource
-```
-
-**Problema**: Utilizzo del tipo `mixed` per la proprietà `$stream` che rappresenta una risorsa di file. In PHP, le risorse hanno un tipo specifico che non può essere correttamente rappresentato come scalare o oggetto.
-
-**Soluzione**:
-1. Utilizzato un'annotazione PHPDoc per specificare il tipo `resource|null` e inizializzato la proprietà a `null`:
-   ```php
-   /** @var resource|null */
-   private $stream = null; // File stream resource
-   ```
-
-   Questo approccio è necessario perché PHP non supporta direttamente il tipo `resource` come tipo di dichiarazione, ma PHPStan può comprenderlo attraverso l'annotazione PHPDoc.
-
-### 2. Altri problemi di tipo in SubtitleService.php
-
-Il file `SubtitleService.php` contiene un'annotazione PHPDoc con tipi complessi che potrebbero generare errori a livello 10:
-
-```php
-* @return (float|int|mixed|string)[][]
-* @psalm-return list{0?: array{sentence_i: int<0, max>, item_i: int<0, max>, start: float|int, end: float|int, time: string, text: mixed},...}
-```
-
-**Problema**: L'uso di `mixed` e tipizzazioni complesse può rendere difficile per PHPStan analizzare correttamente il codice.
-
-**Soluzione da implementare**:
-1. Rivedere e semplificare le tipizzazioni quando possibile
-2. Sostituire i tipi `mixed` con tipi più specifici in base al contesto
-
-### 3. Proprietà con tipo mixed in Media.php
-
-Il modello `Media.php` contiene diverse proprietà documentate con tipo `mixed`:
-
-```php
-* @property mixed $extension
-* @property mixed $human_readable_size
-* @property mixed $original_url
-* @property mixed $preview_url
-```
-
-**Soluzione da implementare**:
-1. Specificare tipi più precisi per queste proprietà in base ai valori effettivi che possono assumere
-
-### 4. Errori con le API fluenti di FFMpeg in azioni di conversione video
-
-**Problema**: Le classi `ConvertVideoByMediaConvertAction` e `ConvertVideoByConvertDataAction` presentavano errori PHPStan relativi all'utilizzo dell'API fluente di FFMpeg, in particolare:
-- `Call to an undefined method ProtoneMedia\LaravelFFMpeg\Drivers\PHPFFMpeg::inFormat()`
-- `Call to an undefined method ProtoneMedia\LaravelFFMpeg\Drivers\PHPFFMpeg::save()` o `Cannot call method save() on mixed`
-
-**Soluzione implementata**:
-1. Sostituzione del metodo `inFormat()` problematico
-2. Istanziazione esplicita dell'oggetto formato prima di usarlo:
-   ```php
-   // Instanziamo il formato prima di usarlo
-   $formatInstance = new $format();
-
-   // @phpstan-ignore-next-line
-   FFMpeg::fromDisk($data->disk)
-       ->open($data->file)
-       ->export()
-       // ...
-       // Utilizziamo il formato istanziato come parametro
-       ->save($file_new, $formatInstance);
-   ```
-
-**Motivazione**:
-- L'API di Laravel-FFMpeg utilizza una catena di metodi fluenti che PHPStan non riesce a seguire correttamente
-- L'istanziazione esplicita del formato e il passaggio diretto al metodo `save()` fornisce a PHPStan un tipo concreto che può analizzare
-- L'annotazione `@phpstan-ignore-next-line` è utilizzata solo dove strettamente necessario per gestire le limitazioni dell'analisi statica su API fluenti complesse
-
-Questa soluzione mantiene la funzionalità originale migliorando al contempo la chiarezza del codice e la compatibilità con l'analisi statica di PHPStan a livello 10.
-
-### 5. Risoluzione dei conflitti di merge nei file del modulo Media
-
-**Problema**: Diversi file del modulo Media contenevano conflitti di merge non risolti, indicati da marcatori git . Questi conflitti impedivano la corretta esecuzione del codice e causavano errori di sintassi.
 **Problema**: Diversi file del modulo Media contenevano conflitti di merge non risolti, indicati da marcatori git (`=======`, `>>>>>>>`, ecc.). Questi conflitti impedivano la corretta esecuzione del codice e causavano errori di sintassi.
-**Problema**: Diversi file del modulo Media contenevano conflitti di merge non risolti, indicati da marcatori git . Questi conflitti impedivano la corretta esecuzione del codice e causavano errori di sintassi.
-
-**Soluzione implementata**:
-1. Analisi sistematica dei conflitti di merge in ciascun file
-2. Risoluzione dei conflitti mantenendo la versione più completa e documentata del codice
-3. Verifica della coerenza delle modifiche con le best practices del progetto
-4. Backup dei file originali prima delle modifiche per sicurezza
-
-**File corretti**:
-- `TemporaryUploadPathGenerator.php`
-- `ConvertVideoByMediaConvertAction.php`
-- `ConvertVideoByConvertDataAction.php`
-- `MediaRelationManager.php`
-- `PHPSTAN_LEVEL10_FIXES.md`
-
-## Principi Applicati
-
-1. **Uso appropriato di PHPDoc per tipi speciali**: Quando PHP non supporta nativamente un tipo (come `resource`), utilizzare annotazioni PHPDoc per fornire informazioni di tipo a PHPStan.
-2. **Inizializzazione appropriata**: Inizializzare le proprietà con valori appropriati per il loro tipo.
-3. **Documentazione chiara**: Fornire commenti esplicativi che indicano lo scopo e il tipo atteso delle proprietà.
-
-## Prossimi Passi
-
-1. Completare la revisione di `SubtitleService.php` per risolvere i problemi di tipo complessi.
-2. Aggiornare il modello `Media.php` per specificare tipi più precisi per le proprietà attualmente documentate come `mixed`.
-3. Eseguire l'analisi PHPStan a livello 10 per verificare che le correzioni risolvano effettivamente gli errori.
-4. Documentare pattern e soluzioni standard per gestire risorse di file e altri tipi speciali nel progetto.
-
----
-
-> **Collegamento globale:** Questa documentazione locale dettaglia i casi concreti e le decisioni architetturali adottate nel modulo Media. Per le strategie generali e le best practices, consulta sempre anche la documentazione globale in [docs/git_conflict_resolution.md](../../../../../docs/git_conflict_resolution.md).
 
 
 <a id="phpstan-level10-fixes-9ce6efe9a4"></a>
@@ -1275,19 +975,6 @@ Questa soluzione mantiene la funzionalità originale migliorando al contempo la 
 ## Correzioni PHPStan Livello 10 - Modulo Media
 
 Fonte `phpstan-level10-fixes.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Correzioni PHPStan Livello 10 - Modulo Media"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, media]
-qmd: "correzioni phpstan livello 10 - modulo media media"
-~~~
-
-</details>
 
 # Correzioni PHPStan Livello 10 - Modulo Media
 
@@ -1529,19 +1216,6 @@ Questa soluzione mantiene la funzionalità originale migliorando al contempo la 
 
 Fonte `phpstan-report.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Report PHPStan - Modulo Media"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, media]
-qmd: "report phpstan - modulo media media"
-~~~
-
-</details>
-
 # Report PHPStan - Modulo Media
 
 ## Stato Attuale
@@ -1615,19 +1289,6 @@ L'analisi PHPStan di livello 1 non ha rilevato errori nel modulo Media. Questo �
 ## PHPStan S3 Actions Critical Errors Analysis
 
 Fonte `phpstan-s3-actions-critical-errors.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "PHPStan S3 Actions Critical Errors Analysis"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, media]
-qmd: "phpstan s3 actions critical errors analysis media"
-~~~
-
-</details>
 
 # PHPStan S3 Actions Critical Errors Analysis
 
@@ -1816,27 +1477,6 @@ $effectiveUri = is_array($metadata) && isset($metadata['effectiveUri'])
 
 Fonte `phpstan-zero-errors.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "PHPStan zero-error: modulo Media"
-type: concept
-tags: [phpstan, testing, pest]
-created: 2026-06-10
-updated: 2026-10-28
-qmd: "media phpstan pest assert database helper"
-issues:
-  - "https://github.com/laraxot/base_fixcity_fila5/issues/330"
-discussions:
-  - "https://github.com/laraxot/base_fixcity_fila5/discussions/331"
-related:
-  - "phpstan.md"
-  - "../../../../docs/wiki/troubleshooting/phpstan-test-assertion-chaining.md"
-status: draft
-~~~
-
-</details>
-
 # PHPStan zero-error: modulo Media
 
 ## Verifica
@@ -1887,19 +1527,6 @@ STORY-304 · issue [#330](https://github.com/laraxot/base_fixcity_fila5/issues/3
 
 Fonte `phpstan.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "PHPStan Configuration"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, media]
-qmd: "phpstan configuration media"
-~~~
-
-</details>
-
 # PHPStan Configuration
 
 This module adheres to PHPStan Level 10.
@@ -1913,101 +1540,26 @@ This module adheres to PHPStan Level 10.
 
 Fonte `phpstan_level10_fixes.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "phpstan level10 fixes"
-type: note
-status: draft
-updated: 2026-10-15
-tags: [docs, media]
-qmd: "phpstan level10 fixes media"
-~~~
-
-</details>
-
-
-
 
 <a id="ponytail-audit-over-engineering-3b0962b141"></a>
 
-## Ponytail audit: Media (over-engineering)
+## Ponytail audit — Media (over-engineering)
 
-Fonte `ponytail-audit-over-engineering.md`
+Fonte `ponytail-audit-over-engineering.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Ponytail audit: Media (over-engineering)"
-module: "Media"
-type: concept
-tags: [ponytail, audit, over, engineering]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "ponytail audit over engineering"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Ponytail audit: Media (over-engineering)
-
-**Ultimo run:** 2026-06-30
-**Modulo:** upload, library, media Filament.
-**Hub:** [../../../../docs/audit/ponytail-audit.md](../../../../../../docs/audit/ponytail-audit.md)
-**Remediation:** [../../../../docs/project/ponytail-audit-remediation.md](../../../../../../docs/project/ponytail-audit-remediation.md)
-**GitHub monorepo:** [Issue #221](https://github.com/laraxot/base_predict_fila5/issues/221) · [Discussion #222](https://github.com/laraxot/base_predict_fila5/discussions/222) · [Discussion #228](https://github.com/laraxot/base_predict_fila5/discussions/228)
-
-## Findings
-
-| # | Tag | Cosa | Sostituzione | Path |
-|---|-----|------|--------------|------|
-| M1 | `delete`→`.bak` | `BaseController` abstract vuoto, zero `extends` nel modulo | `Illuminate\Routing\Controller` o nessun base | `app/Http/Controllers/BaseController.php` |
-| M2 | `stdlib` | `intervention/image` (da valutare in hub) | GD/Imagick se copertura sufficiente | `composer.json` |
-
-## Azione proposta
-
-Rename `.bak` su `BaseController.php` dopo grep globale. Nessun impatto se nessun riferimento.
-
-## Collegamenti
-
-- [00-INDEX.md](../../00-index.md)
----
-- [00-INDEX.md](../../00-index.md)
+Testo uguale o quasi a [Topic ponytail-audit](../argomenti/documentazione-e-agenti.md#ponytail-audit-01faf2e5aa). Originale: `git cat-file -p 13572eadd0310794376903aa40536252b50a3e6d`.
 
 
 <a id="ponytail-audit-8070bc19a5"></a>
 
-## ponytail audit
+## Ponytail-audit 2026-07-02: Media module findings
 
-Fonte `ponytail-audit.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "ponytail audit"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "ponytail audit"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Ponytail-audit 2026-07-02: Media module findings
+Fonte `ponytail-audit.md` · stato draft
 
 Source: repo-wide ponytail-audit pattern (same pass as Xot and Notify module findings, see
-`Modules/Xot/docs/ponytail-audit-storico.md` (removed from Xot on 2026-10-05) and `Modules/Notify/docs/ponytail-audit-notify-module.md`).
+`Modules/Xot/docs/ponytail-audit-2026-07-02.md` and `Modules/Notify/docs/ponytail-audit-2026-07-02.md`).
 
-## Finding
+#### Finding
 
 `Modules/Media/app/Contracts/PathGenerator.php` was an interface with a single near-implementer,
 `Modules/Media/app/Support/TemporaryUploadPathGenerator.php`, whose `implements PathGenerator`
@@ -2016,20 +1568,20 @@ line was already commented out (along with the `use` imports for the interface a
 across `Modules/` confirmed no other class implements it and nothing binds it in a service
 container/provider.
 
-## Why this is yagni
+#### Why this is yagni
 
 Per ponytail YAGNI rung: an interface earns its keep only when there are two or more concrete
 consumers sharing a boundary. Here there was exactly zero live implementers (the one candidate
 implementation had already opted out, in code, via the commented `implements`). The interface
 was dead weight: an abstraction with no callers and no swap-need.
 
-## Fix
+#### Fix
 
 Deleted `Modules/Media/app/Contracts/PathGenerator.php`. No replacement introduced.
 `TemporaryUploadPathGenerator.php` left as-is (still works standalone, commented-out lines
 left in place as a minimal-diff choice).
 
-## Verification
+#### Verification
 
 - `./vendor/bin/phpstan analyse Modules/Media`: no errors.
 - `php tools/phpmd.phar Modules/Media/app text cleancode,codesize,controversial,design,naming,unusedcode`:
@@ -2041,247 +1593,29 @@ left in place as a minimal-diff choice).
 - Pest: skipped, DB unreachable in this environment.
 - Puppeteer/Playwright: skipped, no UI changes in this change.
 
-## Related
+#### Related
 
+- Same audit pass as `Modules/Xot/docs/ponytail-audit-2026-07-02.md` (19 similar single-implementer
+  Contracts identified in Xot, issue #102) and `Modules/Notify/docs/ponytail-audit-2026-07-02.md`.
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+`Modules/Xot/docs/ponytail-audit-storico.md` (removed from Xot on 2026-10-05) and `Modules/Notify/docs/ponytail-audit-notify-module.md`).
 - Same audit pass as `Modules/Xot/docs/ponytail-audit-storico.md` (removed from Xot on 2026-10-05; 19 similar single-implementer
   Contracts identified in Xot, issue #102) and `Modules/Notify/docs/ponytail-audit-notify-module.md`.
+~~~~~~
+
+</details>
 
 
 <a id="quality-analysis-d82dd04df2"></a>
 
 ## Quality Analysis Report - Media Module
 
-Fonte `quality-analysis-.md`
+Fonte `quality-analysis-.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Quality Analysis Report - Media Module"
-module: "Media"
-type: concept
-tags: [quality, analysis]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "quality analysis "
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Quality Analysis Report - Media Module
-**Date**: 2025-11-11
-**Status**: ✅ **ILLUMINATED** - PHPStan Level 10 PASS
-
----
-
-## Executive Summary
-
-The Media module successfully passes **PHPStan Level 10** with **0 errors** out of the box, demonstrating excellent type safety and code quality.
-
-**Overall Scores**:
-- PHPStan Level 10: ✅ **PASS (0 errors)**
-- PHPInsights Code: 77/100 🟡
-- PHPInsights Complexity: 88.7/100 🟢
-- PHPInsights Architecture: 88.2/100 🟢
-- PHPInsights Style: 83.1/100 🟢
-- Security Issues: 0 ✅
-
----
-
-## PHPStan Level 10 Analysis
-
-### Status: ✅ PASSED (0 errors)
-
-The Media module achieved Level 10 compliance without requiring any fixes. This is remarkable and indicates:
-- Strong type safety from the start
-- Proper PHPDoc annotations
-- No mixed types or ambiguous returns
-- Well-structured code architecture
-
----
-
-## PHPInsights Analysis
-
-### Key Findings
-
-#### 🟡 Issues Requiring Attention
-
-1. **Forbidden Public Properties** (38 occurrences)
-   - Most in DTOs: `CloudFrontData`, `ConvertData`
-   - Note: DTOs often need public properties by design
-
-2. **Disallow Mixed Type Hint** (20 occurrences)
-   - Replace with specific types or union types
-
-3. **CamelCase Naming** (15+ violations)
-   - Variables: `$disk_mp4`, `$file_mp4`, `$cache_key`
-   - Properties: `$base_url`, `$private_key`, `$codec_video`
-
-4. **Excessive Class Complexity**
-   - `S3Test`: Complexity 61 (threshold 50)
-   - `VideoEntry`: Complexity 77 (threshold 50)
-   - Recommendation: Split into smaller classes
-
----
-
-## PHPMD Analysis
-
-### Critical Issues
-
-**None** - No critical complexity or design issues detected
-
-### Common Issues
-
-1. **Static Access** (50+ occurrences)
-   - Facades: Config, Storage, Log, Lang
-   - Acceptable in Laravel context
-
-2. **CamelCase Variables** (snake_case usage)
-   - `$file_new`, `$data_attachments`, `$full_path`
-
-3. **Test Method Naming** (snake_case)
-   - `test_s3_connection`, `test_cloud_front_config`
-   - PSR standard allows snake_case for test methods
-
-4. **Unused Variables** (4 occurrences)
-   - `$acl`, `$full_path`, `$msg`, `$xotData`
-
----
-
-## Architecture Highlights
-
-### Strong Points ✅
-
-1. **Video Processing Pipeline**
-   - Well-structured conversion actions
-   - FFMpeg integration with proper type safety
-   - CloudFront CDN support
-
-2. **S3 Integration**
-   - Clean action-based approach
-   - Upload, delete, get operations
-   - Proper error handling
-
-3. **Attachment Management**
-   - Schema-based configuration
-   - Multiple attachment type support
-   - Temporary upload handling
-
-4. **Test Infrastructure**
-   - Comprehensive AWS testing pages
-   - S3 and CloudFront diagnostics
-   - Real-world integration tests
-
-### Areas for Improvement 🟡
-
-1. **Test Classes Too Large**
-   - `S3Test`: 12 public methods (threshold 10)
-   - `AwsTest`: Similar complexity
-   - **Recommendation**: Extract test suites
-
-2. **VideoEntry Complexity**
-   - 17 fields, 18 public methods
-   - Complexity 77
-   - **Recommendation**: Extract video player configuration
-
-3. **Service Layer**
-   - `SubtitleService` uses singleton pattern
-   - `VideoStream` has exit() calls
-   - **Recommendation**: Dependency injection
-
----
-
-## Code Quality Metrics
-
-```
-┌──────────────────────────────────────────┐
-│ Media Module Quality Report              │
-├──────────────────────────────────────────┤
-│ PHPStan Level 10:        ✅ PASS (0)     │
-│ PHPInsights Code:        77/100 🟡       │
-│ PHPInsights Complexity:  88.7/100 🟢     │
-│ PHPInsights Architecture: 88.2/100 🟢    │
-│ PHPInsights Style:       83.1/100 🟢     │
-│ Security Issues:         0 ✅            │
-│                                           │
-│ Files Analyzed:          72               │
-│ Lines of Code:           ~8000            │
-│ Test Coverage:           AWS integration  │
-└──────────────────────────────────────────┘
-```
-
----
-
-## Recommendations by Priority
-
-### 🟢 LOW PRIORITY (Cosmetic)
-
-1. **Rename Variables to camelCase** (~20 occurrences)
-   - Estimated effort: 1 hour
-   - Impact: Code style consistency
-
-2. **Add Braces to new Statements** (8 occurrences)
-   - `new X264` → `new X264()`
-   - Estimated effort: 15 minutes
-
-### 🟡 MEDIUM PRIORITY (Quality)
-
-3. **Replace Mixed Type Hints** (20 occurrences)
-   - Use specific types or union types
-   - Estimated effort: 2-3 hours
-   - Impact: Better IDE support
-
-4. **Remove Unused Variables** (4 occurrences)
-   - Quick cleanup
-   - Estimated effort: 15 minutes
-
-### 🔴 HIGH PRIORITY (Architecture)
-
-5. **Refactor Large Test Classes**
-   - Split S3Test and AwsTest
-   - Extract trait for common diagnostics
-   - Estimated effort: 3-4 hours
-   - Impact: Better maintainability
-
-6. **Refactor VideoEntry**
-   - Extract VideoPlayerConfig class
-   - Reduce complexity from 77 to <50
-   - Estimated effort: 2-3 hours
-   - Impact: Easier to maintain and test
-
----
-
-## Module Strengths
-
-1. **Type Safety**: Zero PHPStan Level 10 errors
-2. **AWS Integration**: Comprehensive S3/CloudFront support
-3. **Video Processing**: FFMpeg integration with multiple formats
-4. **Testing**: Real diagnostic tools for AWS services
-5. **Attachment System**: Flexible schema-based configuration
-
----
-
-## Conclusion
-
-The **Media module** is in **excellent condition** with PHPStan Level 10 compliance out of the box. The main areas for improvement are:
-
-1. Refactoring overly complex test and UI classes
-2. Improving variable naming consistency
-3. Reducing reliance on mixed types
-
-**Overall Grade**: A- (88/100)
-
-**Status**: 🟢 **PRODUCTION READY** with recommended refactoring for long-term maintainability
-
----
-
-**Next Review**: After high-priority refactoring (Q1 2025)
-**Documentation**: Comprehensive (63 docs files)
-**Test Coverage**: Integration tests available
+Testo uguale o quasi a [Quality Analysis Report - Media Module](#quality-analysis-0beb0a3894). Originale: `git cat-file -p c87f5a8371deb1831b439080fcf5736183ca7bf9`.
 
 
 <a id="quality-analysis-report-media-module-da49e547f1"></a>
@@ -2290,26 +1624,30 @@ The **Media module** is in **excellent condition** with PHPStan Level 10 complia
 
 Fonte `quality-analysis-report-media-module.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Quality Analysis Report - Media Module](#quality-analysis-0beb0a3894). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-verifiche.md`.
 
-~~~yaml
-title: "Quality Analysis Report - Media Module"
-type: note
-status: draft
-updated: 2026-10-22
-tags: [docs, media]
-qmd: "quality analysis report - media module media"
-~~~
 
-</details>
+<a id="quality-analysis-0beb0a3894"></a>
 
-# Quality Analysis Report - Media Module
-**Date**: 2025-11-11
+## Quality Analysis Report - Media Module
+
+Fonte `quality-analysis.md` · stato draft
+
+**Date**: [DATE]
 **Status**: ✅ **ILLUMINATED** - PHPStan Level 10 PASS
 
 ---
 
-## Executive Summary
+#### Aggiornamento verifica 2026-07-01
+
+- **PHPStan** (`level: max`): **0 errori** confermati, incluso `Http/Requests/CreateTemporaryUploadFromDirectS3UploadRequest.php:60` (il presunto errore "Cannot instantiate class using mixed" di un run precedente era un falso positivo da OOM parziale; il codice usa già `class-string<Media>` + `@var Media $mediaModel`).
+- **PHPMD**: rimossa dead code (variabili/proprietà mai lette): `Actions/SaveAttachmentsAction.php::executeOLD()` (metodo legacy non referenziato con `dddx()` di debug, rimosso), `Actions/S3/UploadFileAction.php` (`$acl` ora riusato), `Actions/Video/ConvertVideoByConvertDataAction.php` (`$msg` ora loggato), `Filament/Clusters/Test/Pages/AwsTest.php` e `S3Test.php` (variabili morte `$result`/`$tests`/`$category`), `Models/Policies/MediaBasePolicy.php` (`$xotData` mai usato). Non toccati: `StaticAccess`, naming snake_case, complessità architetturale (`AddAttachmentAction`, `VideoEntry`).
+- **PHPInsights**: punteggi sostanzialmente invariati (Code 83, Complexity 88.9, Architecture 88.2, Style 84.3); nessun `--fix` automatico eseguito su questo modulo (nel modulo Lang ha causato regressioni PHPStan).
+- **Test**: corretto bug preesistente in `tests/Unit/Actions/SaveAttachmentsActionTest.php` (`uses(Tests\TestCase::class)` con namespace non qualificato). Esecuzione `pest` bloccata in questo sandbox da un problema di infrastruttura pre-esistente (manca `database/database.sqlite`), non imputabile al codice.
+
+---
+
+#### Executive Summary
 
 The Media module successfully passes **PHPStan Level 10** with **0 errors** out of the box, demonstrating excellent type safety and code quality.
 
@@ -2323,9 +1661,9 @@ The Media module successfully passes **PHPStan Level 10** with **0 errors** out 
 
 ---
 
-## PHPStan Level 10 Analysis
+#### PHPStan Level 10 Analysis
 
-### Status: ✅ PASSED (0 errors)
+##### Status: ✅ PASSED (0 errors)
 
 The Media module achieved Level 10 compliance without requiring any fixes. This is remarkable and indicates:
 - Strong type safety from the start
@@ -2335,11 +1673,11 @@ The Media module achieved Level 10 compliance without requiring any fixes. This 
 
 ---
 
-## PHPInsights Analysis
+#### PHPInsights Analysis
 
-### Key Findings
+##### Key Findings
 
-#### 🟡 Issues Requiring Attention
+###### 🟡 Issues Requiring Attention
 
 1. **Forbidden Public Properties** (38 occurrences)
    - Most in DTOs: `CloudFrontData`, `ConvertData`
@@ -2359,13 +1697,13 @@ The Media module achieved Level 10 compliance without requiring any fixes. This 
 
 ---
 
-## PHPMD Analysis
+#### PHPMD Analysis
 
-### Critical Issues
+##### Critical Issues
 
 **None** - No critical complexity or design issues detected
 
-### Common Issues
+##### Common Issues
 
 1. **Static Access** (50+ occurrences)
    - Facades: Config, Storage, Log, Lang
@@ -2383,9 +1721,9 @@ The Media module achieved Level 10 compliance without requiring any fixes. This 
 
 ---
 
-## Architecture Highlights
+#### Architecture Highlights
 
-### Strong Points ✅
+##### Strong Points ✅
 
 1. **Video Processing Pipeline**
    - Well-structured conversion actions
@@ -2407,7 +1745,7 @@ The Media module achieved Level 10 compliance without requiring any fixes. This 
    - S3 and CloudFront diagnostics
    - Real-world integration tests
 
-### Areas for Improvement 🟡
+##### Areas for Improvement 🟡
 
 1. **Test Classes Too Large**
    - `S3Test`: 12 public methods (threshold 10)
@@ -2426,7 +1764,7 @@ The Media module achieved Level 10 compliance without requiring any fixes. This 
 
 ---
 
-## Code Quality Metrics
+#### Code Quality Metrics
 
 ```
 ┌──────────────────────────────────────────┐
@@ -2447,9 +1785,9 @@ The Media module achieved Level 10 compliance without requiring any fixes. This 
 
 ---
 
-## Recommendations by Priority
+#### Recommendations by Priority
 
-### 🟢 LOW PRIORITY (Cosmetic)
+##### 🟢 LOW PRIORITY (Cosmetic)
 
 1. **Rename Variables to camelCase** (~20 occurrences)
    - Estimated effort: 1 hour
@@ -2459,7 +1797,7 @@ The Media module achieved Level 10 compliance without requiring any fixes. This 
    - `new X264` → `new X264()`
    - Estimated effort: 15 minutes
 
-### 🟡 MEDIUM PRIORITY (Quality)
+##### 🟡 MEDIUM PRIORITY (Quality)
 
 3. **Replace Mixed Type Hints** (20 occurrences)
    - Use specific types or union types
@@ -2470,7 +1808,7 @@ The Media module achieved Level 10 compliance without requiring any fixes. This 
    - Quick cleanup
    - Estimated effort: 15 minutes
 
-### 🔴 HIGH PRIORITY (Architecture)
+##### 🔴 HIGH PRIORITY (Architecture)
 
 5. **Refactor Large Test Classes**
    - Split S3Test and AwsTest
@@ -2486,7 +1824,7 @@ The Media module achieved Level 10 compliance without requiring any fixes. This 
 
 ---
 
-## Module Strengths
+#### Module Strengths
 
 1. **Type Safety**: Zero PHPStan Level 10 errors
 2. **AWS Integration**: Comprehensive S3/CloudFront support
@@ -2496,7 +1834,229 @@ The Media module achieved Level 10 compliance without requiring any fixes. This 
 
 ---
 
-## Conclusion
+#### Conclusion
+
+The **Media module** is in **excellent condition** with PHPStan Level 10 compliance out of the box. The main areas for improvement are:
+
+1. Refactoring overly complex test and UI classes
+2. Improving variable naming consistency
+3. Reducing reliance on mixed types
+
+**Overall Grade**: A- (88/100)
+
+**Status**: 🟢 **PRODUCTION READY** with recommended refactoring for long-term maintainability
+
+---
+
+**Documentation**: Comprehensive (63 docs files)
+**Test Coverage**: Integration tests available
+
+---
+
+#### Contenuto unito da `quality-analysis.md`
+
+### Quality Analysis Report - Media Module
+**Date**: 2025-11-11
+**Status**: ✅ **ILLUMINATED** - PHPStan Level 10 PASS
+
+---
+
+title: "quality analysis 2025 11 11"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "quality analysis 2025 11 11"
+issues: []
+discussions: []
+#### Executive Summary
+
+The Media module successfully passes **PHPStan Level 10** with **0 errors** out of the box, demonstrating excellent type safety and code quality.
+
+**Overall Scores**:
+- PHPStan Level 10: ✅ **PASS (0 errors)**
+- PHPInsights Code: 77/100 🟡
+- PHPInsights Complexity: 88.7/100 🟢
+- PHPInsights Architecture: 88.2/100 🟢
+- PHPInsights Style: 83.1/100 🟢
+- Security Issues: 0 ✅
+
+---
+
+#### PHPStan Level 10 Analysis
+
+##### Status: ✅ PASSED (0 errors)
+
+The Media module achieved Level 10 compliance without requiring any fixes. This is remarkable and indicates:
+- Strong type safety from the start
+- Proper PHPDoc annotations
+- No mixed types or ambiguous returns
+- Well-structured code architecture
+
+---
+
+#### PHPInsights Analysis
+
+##### Key Findings
+
+###### 🟡 Issues Requiring Attention
+
+1. **Forbidden Public Properties** (38 occurrences)
+   - Most in DTOs: `CloudFrontData`, `ConvertData`
+   - Note: DTOs often need public properties by design
+
+2. **Disallow Mixed Type Hint** (20 occurrences)
+   - Replace with specific types or union types
+
+3. **CamelCase Naming** (15+ violations)
+   - Variables: `$disk_mp4`, `$file_mp4`, `$cache_key`
+   - Properties: `$base_url`, `$private_key`, `$codec_video`
+
+4. **Excessive Class Complexity**
+   - `S3Test`: Complexity 61 (threshold 50)
+   - `VideoEntry`: Complexity 77 (threshold 50)
+   - Recommendation: Split into smaller classes
+
+---
+
+#### PHPMD Analysis
+
+##### Critical Issues
+
+**None** - No critical complexity or design issues detected
+
+##### Common Issues
+
+1. **Static Access** (50+ occurrences)
+   - Facades: Config, Storage, Log, Lang
+   - Acceptable in Laravel context
+
+2. **CamelCase Variables** (snake_case usage)
+   - `$file_new`, `$data_attachments`, `$full_path`
+
+3. **Test Method Naming** (snake_case)
+   - `test_s3_connection`, `test_cloud_front_config`
+   - PSR standard allows snake_case for test methods
+
+4. **Unused Variables** (4 occurrences)
+   - `$acl`, `$full_path`, `$msg`, `$xotData`
+
+---
+
+#### Architecture Highlights
+
+##### Strong Points ✅
+
+1. **Video Processing Pipeline**
+   - Well-structured conversion actions
+   - FFMpeg integration with proper type safety
+   - CloudFront CDN support
+
+2. **S3 Integration**
+   - Clean action-based approach
+   - Upload, delete, get operations
+   - Proper error handling
+
+3. **Attachment Management**
+   - Schema-based configuration
+   - Multiple attachment type support
+   - Temporary upload handling
+
+4. **Test Infrastructure**
+   - Comprehensive AWS testing pages
+   - S3 and CloudFront diagnostics
+   - Real-world integration tests
+
+##### Areas for Improvement 🟡
+
+1. **Test Classes Too Large**
+   - `S3Test`: 12 public methods (threshold 10)
+   - `AwsTest`: Similar complexity
+   - **Recommendation**: Extract test suites
+
+2. **VideoEntry Complexity**
+   - 17 fields, 18 public methods
+   - Complexity 77
+   - **Recommendation**: Extract video player configuration
+
+3. **Service Layer**
+   - `SubtitleService` uses singleton pattern
+   - `VideoStream` has exit() calls
+   - **Recommendation**: Dependency injection
+
+---
+
+#### Code Quality Metrics
+
+```
+┌──────────────────────────────────────────┐
+│ Media Module Quality Report              │
+├──────────────────────────────────────────┤
+│ PHPStan Level 10:        ✅ PASS (0)     │
+│ PHPInsights Code:        77/100 🟡       │
+│ PHPInsights Complexity:  88.7/100 🟢     │
+│ PHPInsights Architecture: 88.2/100 🟢    │
+│ PHPInsights Style:       83.1/100 🟢     │
+│ Security Issues:         0 ✅            │
+│                                           │
+│ Files Analyzed:          72               │
+│ Lines of Code:           ~8000            │
+│ Test Coverage:           AWS integration  │
+└──────────────────────────────────────────┘
+```
+
+---
+
+#### Recommendations by Priority
+
+##### 🟢 LOW PRIORITY (Cosmetic)
+
+1. **Rename Variables to camelCase** (~20 occurrences)
+   - Estimated effort: 1 hour
+   - Impact: Code style consistency
+
+2. **Add Braces to new Statements** (8 occurrences)
+   - `new X264` → `new X264()`
+   - Estimated effort: 15 minutes
+
+##### 🟡 MEDIUM PRIORITY (Quality)
+
+3. **Replace Mixed Type Hints** (20 occurrences)
+   - Use specific types or union types
+   - Estimated effort: 2-3 hours
+   - Impact: Better IDE support
+
+4. **Remove Unused Variables** (4 occurrences)
+   - Quick cleanup
+   - Estimated effort: 15 minutes
+
+##### 🔴 HIGH PRIORITY (Architecture)
+
+5. **Refactor Large Test Classes**
+   - Split S3Test and AwsTest
+   - Extract trait for common diagnostics
+   - Estimated effort: 3-4 hours
+   - Impact: Better maintainability
+
+6. **Refactor VideoEntry**
+   - Extract VideoPlayerConfig class
+   - Reduce complexity from 77 to <50
+   - Estimated effort: 2-3 hours
+   - Impact: Easier to maintain and test
+
+---
+
+#### Module Strengths
+
+1. **Type Safety**: Zero PHPStan Level 10 errors
+2. **AWS Integration**: Comprehensive S3/CloudFront support
+3. **Video Processing**: FFMpeg integration with multiple formats
+4. **Testing**: Real diagnostic tools for AWS services
+5. **Attachment System**: Flexible schema-based configuration
+
+---
+
+#### Conclusion
 
 The **Media module** is in **excellent condition** with PHPStan Level 10 compliance out of the box. The main areas for improvement are:
 
@@ -2515,272 +2075,17 @@ The **Media module** is in **excellent condition** with PHPStan Level 10 complia
 **Test Coverage**: Integration tests available
 
 
-<a id="quality-analysis-0beb0a3894"></a>
-
-## Quality Analysis Report - Media Module
-
-Fonte `quality-analysis.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Quality Analysis Report - Media Module"
-module: "Media"
-type: concept
-tags: [quality, analysis]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "quality analysis"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Quality Analysis Report - Media Module
-**Date**: [DATE]
-**Status**: ✅ **ILLUMINATED** - PHPStan Level 10 PASS
-
----
-
-## Executive Summary
-
-The Media module successfully passes **PHPStan Level 10** with **0 errors** out of the box, demonstrating excellent type safety and code quality.
-
-**Overall Scores**:
-- PHPStan Level 10: ✅ **PASS (0 errors)**
-- PHPInsights Code: 77/100 🟡
-- PHPInsights Complexity: 88.7/100 🟢
-- PHPInsights Architecture: 88.2/100 🟢
-- PHPInsights Style: 83.1/100 🟢
-- Security Issues: 0 ✅
-
----
-
-## PHPStan Level 10 Analysis
-
-### Status: ✅ PASSED (0 errors)
-
-The Media module achieved Level 10 compliance without requiring any fixes. This is remarkable and indicates:
-- Strong type safety from the start
-- Proper PHPDoc annotations
-- No mixed types or ambiguous returns
-- Well-structured code architecture
-
----
-
-## PHPInsights Analysis
-
-### Key Findings
-
-#### 🟡 Issues Requiring Attention
-
-1. **Forbidden Public Properties** (38 occurrences)
-   - Most in DTOs: `CloudFrontData`, `ConvertData`
-   - Note: DTOs often need public properties by design
-
-2. **Disallow Mixed Type Hint** (20 occurrences)
-   - Replace with specific types or union types
-
-3. **CamelCase Naming** (15+ violations)
-   - Variables: `$disk_mp4`, `$file_mp4`, `$cache_key`
-   - Properties: `$base_url`, `$private_key`, `$codec_video`
-
-4. **Excessive Class Complexity**
-   - `S3Test`: Complexity 61 (threshold 50)
-   - `VideoEntry`: Complexity 77 (threshold 50)
-   - Recommendation: Split into smaller classes
-
----
-
-## PHPMD Analysis
-
-### Critical Issues
-
-**None** - No critical complexity or design issues detected
-
-### Common Issues
-
-1. **Static Access** (50+ occurrences)
-   - Facades: Config, Storage, Log, Lang
-   - Acceptable in Laravel context
-
-2. **CamelCase Variables** (snake_case usage)
-   - `$file_new`, `$data_attachments`, `$full_path`
-
-3. **Test Method Naming** (snake_case)
-   - `test_s3_connection`, `test_cloud_front_config`
-   - PSR standard allows snake_case for test methods
-
-4. **Unused Variables** (4 occurrences)
-   - `$acl`, `$full_path`, `$msg`, `$xotData`
-
----
-
-## Architecture Highlights
-
-### Strong Points ✅
-
-1. **Video Processing Pipeline**
-   - Well-structured conversion actions
-   - FFMpeg integration with proper type safety
-   - CloudFront CDN support
-
-2. **S3 Integration**
-   - Clean action-based approach
-   - Upload, delete, get operations
-   - Proper error handling
-
-3. **Attachment Management**
-   - Schema-based configuration
-   - Multiple attachment type support
-   - Temporary upload handling
-
-4. **Test Infrastructure**
-   - Comprehensive AWS testing pages
-   - S3 and CloudFront diagnostics
-   - Real-world integration tests
-
-### Areas for Improvement 🟡
-
-1. **Test Classes Too Large**
-   - `S3Test`: 12 public methods (threshold 10)
-   - `AwsTest`: Similar complexity
-   - **Recommendation**: Extract test suites
-
-2. **VideoEntry Complexity**
-   - 17 fields, 18 public methods
-   - Complexity 77
-   - **Recommendation**: Extract video player configuration
-
-3. **Service Layer**
-   - `SubtitleService` uses singleton pattern
-   - `VideoStream` has exit() calls
-   - **Recommendation**: Dependency injection
-
----
-
-## Code Quality Metrics
-
-```
-┌──────────────────────────────────────────┐
-│ Media Module Quality Report              │
-├──────────────────────────────────────────┤
-│ PHPStan Level 10:        ✅ PASS (0)     │
-│ PHPInsights Code:        77/100 🟡       │
-│ PHPInsights Complexity:  88.7/100 🟢     │
-│ PHPInsights Architecture: 88.2/100 🟢    │
-│ PHPInsights Style:       83.1/100 🟢     │
-│ Security Issues:         0 ✅            │
-│                                           │
-│ Files Analyzed:          72               │
-│ Lines of Code:           ~8000            │
-│ Test Coverage:           AWS integration  │
-└──────────────────────────────────────────┘
-```
-
----
-
-## Recommendations by Priority
-
-### 🟢 LOW PRIORITY (Cosmetic)
-
-1. **Rename Variables to camelCase** (~20 occurrences)
-   - Estimated effort: 1 hour
-   - Impact: Code style consistency
-
-2. **Add Braces to new Statements** (8 occurrences)
-   - `new X264` → `new X264()`
-   - Estimated effort: 15 minutes
-
-### 🟡 MEDIUM PRIORITY (Quality)
-
-3. **Replace Mixed Type Hints** (20 occurrences)
-   - Use specific types or union types
-   - Estimated effort: 2-3 hours
-   - Impact: Better IDE support
-
-4. **Remove Unused Variables** (4 occurrences)
-   - Quick cleanup
-   - Estimated effort: 15 minutes
-
-### 🔴 HIGH PRIORITY (Architecture)
-
-5. **Refactor Large Test Classes**
-   - Split S3Test and AwsTest
-   - Extract trait for common diagnostics
-   - Estimated effort: 3-4 hours
-   - Impact: Better maintainability
-
-6. **Refactor VideoEntry**
-   - Extract VideoPlayerConfig class
-   - Reduce complexity from 77 to <50
-   - Estimated effort: 2-3 hours
-   - Impact: Easier to maintain and test
-
----
-
-## Module Strengths
-
-1. **Type Safety**: Zero PHPStan Level 10 errors
-2. **AWS Integration**: Comprehensive S3/CloudFront support
-3. **Video Processing**: FFMpeg integration with multiple formats
-4. **Testing**: Real diagnostic tools for AWS services
-5. **Attachment System**: Flexible schema-based configuration
-
----
-
-## Conclusion
-
-The **Media module** is in **excellent condition** with PHPStan Level 10 compliance out of the box. The main areas for improvement are:
-
-1. Refactoring overly complex test and UI classes
-2. Improving variable naming consistency
-3. Reducing reliance on mixed types
-
-**Overall Grade**: A- (88/100)
-
-**Status**: 🟢 **PRODUCTION READY** with recommended refactoring for long-term maintainability
-
----
-
-**Documentation**: Comprehensive (63 docs files)
-**Test Coverage**: Integration tests available
-
-
 <a id="quality-audit-4f847766f7"></a>
 
-## Audit di qualita: modulo Media
+## Audit di qualita — modulo Media
 
-Fonte `quality-audit.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-created: 2026-09-26
-issues: []
-discussions: []
-title: "Audit di qualita: modulo Media"
-type: report
-module: Media
-updated: 2026-09-01
-qmd: "audit qualita media phpstan phpmd phpinsights pest coverage soppressioni collisioni case"
-status: draft
-~~~
-
-</details>
-
-# Audit di qualita: modulo Media
+Fonte `quality-audit.md` · stato draft
 
 Misurato il 1 settembre 2026 a tree fermo. Ogni numero viene da un comando
 eseguito, non da una stima; i comandi sono in fondo, cosi la misura si puo
 rifare e contestare.
 
-## Stato misurato
+#### Stato misurato
 
 | Metrica | Valore |
 |---|---:|
@@ -2791,10 +2096,10 @@ rifare e contestare.
 | Casi di test per file PHP | 1.27 |
 | `@phpstan-ignore` nel codice | 0 |
 | Rilievi PHPMD su `app/` | 171 |
-| PHPInsights: Code | 91.8 % |
-| PHPInsights: Complexity | 100.0 % |
-| PHPInsights: Architecture | 100.0 % |
-| PHPInsights: Style | 90.1 % |
+| PHPInsights — Code | 91.8 % |
+| PHPInsights — Complexity | 100.0 % |
+| PHPInsights — Architecture | 100.0 % |
+| PHPInsights — Style | 90.1 % |
 | File `.md` sotto `docs/` | 450 |
 | `TODO`/`FIXME`/`HACK` | 0 |
 | Test con casi che non girano (senza suffisso `Test.php`) | 0 |
@@ -2809,19 +2114,19 @@ PHPStan su tutto `Modules/` e a **0 errori, exit 0**, con `ignoreErrors` vuoto i
 soppressioni scritte nel codice come commenti `@phpstan-ignore`: quelle non passano
 da `ignoreErrors` e non vengono contate da nessun gate.
 
-## Cosa non va
+#### Cosa non va
 
 Nessuno dei controlli strutturali di questo audit segnala qualcosa.
 
 Non significa che sia perfetto: significa che i difetti che questo audit sa
 misurare non ci sono. Restano aperte le voci in "Cosa questa misura non vede".
 
-## Coverage
+#### Coverage
 
-La misura sta in [`coverage.md`](raccolta-verifiche.md#coverage-24dc28a0db), che va aggiornato a ogni run e non
+La misura sta in [`coverage.md`](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-b.md#coverage-24dc28a0db), che va aggiornato a ogni run e non
 sostituito.
 
-## Cosa questa misura non vede
+#### Cosa questa misura non vede
 
 - **Il database di test non risponde.** `10.100.200.53:3306` e irraggiungibile: i
   test che scrivono vengono saltati, non falliti. Un conteggio di test verdi qui
@@ -2840,7 +2145,7 @@ sostituito.
   ovunque non sta discriminando niente: va trattato come non informativo finche
   non se ne capisce la configurazione.
 
-## Come rifare la misura
+#### Come rifare la misura
 
 ```bash
 cd laravel
@@ -2858,33 +2163,22 @@ scrivendo sul tree, altrimenti la misura e falsa e diversa a ogni run.
 /usr/bin/find Modules -newermt '-70 seconds' -type f | wc -l   # deve dare 0
 ```
 
-Audit complessivo e confronto fra tutte le unita: [`docs/quality-audit.md`](../../../../docs/quality-audit.md) nella root del progetto.
+Audit complessivo e confronto fra tutte le unita: [`docs/quality-audit.md`](../../../../../../docs/quality-audit.md) nella root del progetto.
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Audit di qualita: modulo Media
+~~~~~~
+
+</details>
 
 
 <a id="quality-report-3893cbc165"></a>
 
-## Quality Report: Media
+## Quality Report — Media
 
-Fonte `quality-report.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Quality Report: Media"
-type: report
-tags: [quality, phpstan, pest, coverage]
-module: Media
-created: 2026-08-24
-updated: 2026-08-24
-qmd: "Media quality report phpstan pest coverage test ratio"
-status: draft
-~~~
-
-</details>
-
-# Quality Report: Media
+Fonte `quality-report.md` · stato draft
 
 Aggiornato: 2026-08-24. Rigenera con: `bashscripts/tools/quality-report.sh Media`
 
@@ -2897,7 +2191,7 @@ Aggiornato: 2026-08-24. Rigenera con: `bashscripts/tools/quality-report.sh Media
 | Test/App LOC ratio | 60.9% |
 | PHPStan (level max) |  |
 
-## Come misurare la coverage Pest
+#### Come misurare la coverage Pest
 
 ```bash
 cd laravel
@@ -2905,7 +2199,7 @@ XDEBUG_MODE=coverage php -d memory_limit=2G ./vendor/bin/pest Modules/Media/test
   --coverage-text --colors=never
 ```
 
-## Note
+#### Note
 
 - PHPStan gira a level max su tutto `Modules/`: il valore sopra è quello del singolo modulo.
 - Il coverage completo per tutti i moduli è costoso (~2 min/modulo con Xdebug): da eseguire selettivamente o via CI.
@@ -2915,236 +2209,9 @@ XDEBUG_MODE=coverage php -d memory_limit=2G ./vendor/bin/pest Modules/Media/test
 
 ## Quality Analysis Report - Media Module
 
-Fonte `quality.md`
+Fonte `quality.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Quality Analysis Report - Media Module"
-module: "Media"
-type: concept
-tags: [quality]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "quality"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Quality Analysis Report - Media Module
-**Date**: [DATE]
-**Status**: ✅ **ILLUMINATED** - PHPStan Level 10 PASS
-
----
-
-## Executive Summary
-
-The Media module successfully passes **PHPStan Level 10** with **0 errors** out of the box, demonstrating excellent type safety and code quality.
-
-**Overall Scores**:
-- PHPStan Level 10: ✅ **PASS (0 errors)**
-- PHPInsights Code: 77/100 🟡
-- PHPInsights Complexity: 88.7/100 🟢
-- PHPInsights Architecture: 88.2/100 🟢
-- PHPInsights Style: 83.1/100 🟢
-- Security Issues: 0 ✅
-
----
-
-## PHPStan Level 10 Analysis
-
-### Status: ✅ PASSED (0 errors)
-
-The Media module achieved Level 10 compliance without requiring any fixes. This is remarkable and indicates:
-- Strong type safety from the start
-- Proper PHPDoc annotations
-- No mixed types or ambiguous returns
-- Well-structured code architecture
-
----
-
-## PHPInsights Analysis
-
-### Key Findings
-
-#### 🟡 Issues Requiring Attention
-
-1. **Forbidden Public Properties** (38 occurrences)
-   - Most in DTOs: `CloudFrontData`, `ConvertData`
-   - Note: DTOs often need public properties by design
-
-2. **Disallow Mixed Type Hint** (20 occurrences)
-   - Replace with specific types or union types
-
-3. **CamelCase Naming** (15+ violations)
-   - Variables: `$disk_mp4`, `$file_mp4`, `$cache_key`
-   - Properties: `$base_url`, `$private_key`, `$codec_video`
-
-4. **Excessive Class Complexity**
-   - `S3Test`: Complexity 61 (threshold 50)
-   - `VideoEntry`: Complexity 77 (threshold 50)
-   - Recommendation: Split into smaller classes
-
----
-
-## PHPMD Analysis
-
-### Critical Issues
-
-**None** - No critical complexity or design issues detected
-
-### Common Issues
-
-1. **Static Access** (50+ occurrences)
-   - Facades: Config, Storage, Log, Lang
-   - Acceptable in Laravel context
-
-2. **CamelCase Variables** (snake_case usage)
-   - `$file_new`, `$data_attachments`, `$full_path`
-
-3. **Test Method Naming** (snake_case)
-   - `test_s3_connection`, `test_cloud_front_config`
-   - PSR standard allows snake_case for test methods
-
-4. **Unused Variables** (4 occurrences)
-   - `$acl`, `$full_path`, `$msg`, `$xotData`
-
----
-
-## Architecture Highlights
-
-### Strong Points ✅
-
-1. **Video Processing Pipeline**
-   - Well-structured conversion actions
-   - FFMpeg integration with proper type safety
-   - CloudFront CDN support
-
-2. **S3 Integration**
-   - Clean action-based approach
-   - Upload, delete, get operations
-   - Proper error handling
-
-3. **Attachment Management**
-   - Schema-based configuration
-   - Multiple attachment type support
-   - Temporary upload handling
-
-4. **Test Infrastructure**
-   - Comprehensive AWS testing pages
-   - S3 and CloudFront diagnostics
-   - Real-world integration tests
-
-### Areas for Improvement 🟡
-
-1. **Test Classes Too Large**
-   - `S3Test`: 12 public methods (threshold 10)
-   - `AwsTest`: Similar complexity
-   - **Recommendation**: Extract test suites
-
-2. **VideoEntry Complexity**
-   - 17 fields, 18 public methods
-   - Complexity 77
-   - **Recommendation**: Extract video player configuration
-
-3. **Service Layer**
-   - `SubtitleService` uses singleton pattern
-   - `VideoStream` has exit() calls
-   - **Recommendation**: Dependency injection
-
----
-
-## Code Quality Metrics
-
-```
-┌──────────────────────────────────────────┐
-│ Media Module Quality Report              │
-├──────────────────────────────────────────┤
-│ PHPStan Level 10:        ✅ PASS (0)     │
-│ PHPInsights Code:        77/100 🟡       │
-│ PHPInsights Complexity:  88.7/100 🟢     │
-│ PHPInsights Architecture: 88.2/100 🟢    │
-│ PHPInsights Style:       83.1/100 🟢     │
-│ Security Issues:         0 ✅            │
-│                                           │
-│ Files Analyzed:          72               │
-│ Lines of Code:           ~8000            │
-│ Test Coverage:           AWS integration  │
-└──────────────────────────────────────────┘
-```
-
----
-
-## Recommendations by Priority
-
-### 🟢 LOW PRIORITY (Cosmetic)
-
-1. **Rename Variables to camelCase** (~20 occurrences)
-   - Estimated effort: 1 hour
-   - Impact: Code style consistency
-
-2. **Add Braces to new Statements** (8 occurrences)
-   - `new X264` → `new X264()`
-   - Estimated effort: 15 minutes
-
-### 🟡 MEDIUM PRIORITY (Quality)
-
-3. **Replace Mixed Type Hints** (20 occurrences)
-   - Use specific types or union types
-   - Estimated effort: 2-3 hours
-   - Impact: Better IDE support
-
-4. **Remove Unused Variables** (4 occurrences)
-   - Quick cleanup
-   - Estimated effort: 15 minutes
-
-### 🔴 HIGH PRIORITY (Architecture)
-
-5. **Refactor Large Test Classes**
-   - Split S3Test and AwsTest
-   - Extract trait for common diagnostics
-   - Estimated effort: 3-4 hours
-   - Impact: Better maintainability
-
-6. **Refactor VideoEntry**
-   - Extract VideoPlayerConfig class
-   - Reduce complexity from 77 to <50
-   - Estimated effort: 2-3 hours
-   - Impact: Easier to maintain and test
-
----
-
-## Module Strengths
-
-1. **Type Safety**: Zero PHPStan Level 10 errors
-2. **AWS Integration**: Comprehensive S3/CloudFront support
-3. **Video Processing**: FFMpeg integration with multiple formats
-4. **Testing**: Real diagnostic tools for AWS services
-5. **Attachment System**: Flexible schema-based configuration
-
----
-
-## Conclusion
-
-The **Media module** is in **excellent condition** with PHPStan Level 10 compliance out of the box. The main areas for improvement are:
-
-1. Refactoring overly complex test and UI classes
-2. Improving variable naming consistency
-3. Reducing reliance on mixed types
-
-**Overall Grade**: A- (88/100)
-
-**Status**: 🟢 **PRODUCTION READY** with recommended refactoring for long-term maintainability
-
----
-
-**Documentation**: Comprehensive (63 docs files)
-**Test Coverage**: Integration tests available
+Testo uguale o quasi a [Quality Analysis Report - Media Module](#quality-analysis-0beb0a3894). Originale: `git cat-file -p 2cda9e469a2b98d899b8a8f3fa404f0556ee8319`.
 
 
 <a id="quality-report-e625377a2f"></a>
@@ -3178,23 +2245,6 @@ Canonico: `laravel/Modules/Media/docs/QUALITY_REPORT.md`. Qui non ci sono istruz
 
 Fonte `raw/root-import/test11-1.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "test11 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "test11 1"
-issues: []
-discussions: []
-~~~
-
-</details>
-
-
-
 
 <a id="test11-01729453d1"></a>
 
@@ -3202,62 +2252,20 @@ discussions: []
 
 Fonte `raw/root-import/test11.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Test11"
-module: "Media"
-type: concept
-tags: [test11]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "test11"
-related:
-  - "./webm.md"
-~~~
-
-</details>
-
-
-
 
 <a id="redundancy-audit-f3b78cc8fc"></a>
 
 ## Media redundancy audit 2026-05-21
 
-Fonte `redundancy-audit.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-updated: 2026-09-26
-qmd: "redundancy audit"
-issues: []
-discussions: []
-title: "Media redundancy audit 2026-05-21"
-type: audit
-module: Media
-tags: [redundancy, duplicate-code, filament, docs]
-created: 2026-05-21
-related:
-  - docs/wiki/troubleshooting/filament-hasmediaform-redeclare.md
-  - https://github.com/laraxot/platform/issues/89
-status: draft
-~~~
-
-</details>
-
-# Media redundancy audit 2026-05-21
+Fonte `redundancy-audit.md` · stato draft
 
 Scope: static audit from repo root over module PHP, Blade, and docs.
 
 High-risk findings:
 - Runtime file `app/Filament/Resources/HasMediaResource/Schemas/HasMediaForm.php` has canonical namespace `Modules\Media\Filament\...`, but the recent fatal reported `Modules\Media\app\Filament\...`; keep investigating stale autoload/opcache or a second checkout in the same PHP process.
 - Docs still contain wrong example namespaces with `Modules\Media\app\...` in `laravel-ffmpeg-patterns-laraxot.md`.
-- Duplicate documentation variants exist: `performance/media-optimizations.md`, `performance/media_optimizations.md`, and `performance/media-optimizations-ottimizzazioni-performance-modulo.md`.
-- Historical config copies exist in multiple old/superseded locations, including `docs/archived`, `docs/superseded`, and `docs/wiki/_archive`.
+- Duplicate documentation variants exist: `performance/media-optimizations.md`, `performance/media-optimizations.md`, and `performance/media-optimizations.md`.
+- Historical config copies exist in multiple old/superseded locations, including `docs/archived`, `docs/wiki/superseded`, and `docs/wiki/_archive`.
 - Case-only docs duplicates exist, for example `FILE_MANAGEMENT_ARCHITECTURE.md` and `file_management_architecture.md`.
 
 Risk:
@@ -3271,14 +2279,21 @@ Suggested cleanup order:
 3. Move historical evidence out of forbidden archive paths only under a dedicated docs cleanup issue.
 4. Re-run `php artisan optimize:clear` and Composer autoload checks after any namespace cleanup.
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Media redundancy audit 2026-05-21
+- Duplicate documentation variants exist: `performance/media-optimizations.md`, `performance/media_optimizations.md`, and `performance/media-optimizations-ottimizzazioni-performance-modulo.md`.
+~~~~~~
+
+</details>
+
 
 <a id="test11-a3ba826f2b"></a>
 
 ## test11
 
 Fonte `root-md-files/test11.md`
-
-
 
 
 <a id="rules-testing-no-migrate-fresh-3afe183566"></a>
@@ -3327,281 +2342,7 @@ status: draft
 
 Fonte `s3test-corrections-conflict.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Correzioni S3Test.php - Modulo Media"
-module: "Media"
-type: concept
-tags: [s3test, corrections, conflict]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "s3test corrections conflict"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Correzioni S3Test.php - Modulo Media
-
-## Problemi Identificati e Risolti
-
-### 1. **Violazioni Architetturali Critiche**
-
-#### Problema
-- **Import diretti tra moduli**: Il file importava direttamente `Modules\Notify\Datas\EmailData` e `Modules\Notify\Emails\EmailDataEmail`
-- **Accoppiamento stretto**: Il modulo Media conosceva il modulo Notify → violava il principio di disaccoppiamento
-
-#### Soluzione Implementata
-- **Rimossi gli import diretti** tra moduli
-- **Eliminata la dipendenza** dal modulo Notify
-- **Semplificata la logica email**: Rimossa la creazione di oggetti EmailData, mantenuto solo il logging per test
-
-```php
-// ❌ PRIMA (violazione architetturale)
-use Modules\Notify\Datas\EmailData;
-use Modules\Notify\Emails\EmailDataEmail;
-
-// ✅ DOPO (architettura corretta)
-// Rimossi gli import diretti tra moduli
-// Logging semplificato per test
-Log::info('S3 Test Email Data', [
-    'attachment_path' => $filePath,
-    'signed_url' => $signedUrl,
-    'timestamp' => now()->toISOString(),
-]);
-```
-
-### 2. **Problemi di Tipizzazione PHPStan**
-
-#### Problema
-- **Uso di `mixed`**: Diverse proprietà e metodi utilizzavano tipi `mixed` invece di tipi specifici
-- **Mancanza di type hints**: Alcuni metodi non avevano tipi di ritorno espliciti
-
-#### Soluzione Implementata
-- **Aggiunta tipizzazione rigorosa** per tutte le proprietà e metodi
-- **PHPDoc completi** con tipi generics appropriati
-- **Type hints espliciti** per tutti i parametri e valori di ritorno
-
-```php
-// ✅ CORRETTO - Tipizzazione rigorosa
-/** @var array<string, mixed> */
-public array $debugResults = [];
-
-/**
- * Get the form actions for this page.
- *
- * @return array<Action>
- */
-protected function getFormActions(): array
-{
-    // ...
-}
-
-/**
- * Test S3 connection details.
- *
- * @return array<string, mixed>
- */
-private function testS3ConnectionDetails(): array
-{
-    // ...
-}
-```
-
-### 3. **Violazioni delle Regole Filament**
-
-#### Problema
-- **Namespace errato**: Utilizzo di `Modules\Media\app\Filament\...` invece di `Modules\Media\Filament\...`
-- **Mancanza di documentazione**: PHPDoc incompleto per alcune proprietà
-
-#### Soluzione Implementata
-- **Corretto il namespace**: `Modules\Media\Filament\Clusters\Test\Pages`
-- **Aggiunta documentazione completa** per tutte le proprietà e metodi
-- **PHPDoc standardizzato** con tipi generics
-
-```php
-// ✅ CORRETTO - Namespace e documentazione
-namespace Modules\Media\Filament\Clusters\Test\Pages;
-
-/**
- * S3Test Page for AWS S3 testing and diagnostics.
- *
- * @property ComponentContainer $form
- * @property array<string, mixed> $debugResults
- */
-class S3Test extends XotBasePage
-{
-    // ...
-}
-```
-
-### 4. **Problemi di Traduzioni**
-
-#### Problema
-- **Stringhe hardcoded**: Alcune notifiche utilizzavano stringhe hardcoded invece di traduzioni
-- **Namespace traduzioni**: Uso di `ui::` invece di `media::` per le traduzioni
-
-#### Soluzione Implementata
-- **Creati file di traduzione completi** in tre lingue (it, en, de)
-- **Struttura espansa** per tutte le traduzioni con `label`, `placeholder`, `helper_text`
-- **Namespace corretto**: `media::s3test.` invece di `ui::s3test.`
-
-```php
-// ✅ CORRETTO - Traduzioni strutturate
-Notification::make()
-    ->title(__('media::s3test.notifications.credentials_tested'))
-    ->success()
-    ->send();
-
-Action::make('testCredentials')
-    ->label(__('media::s3test.actions.testCredentials.label'))
-    ->tooltip(__('media::s3test.actions.testCredentials.tooltip'))
-```
-
-### 5. **Problemi di Sicurezza**
-
-#### Problema
-- **Logging di dati sensibili**: Il file loggava informazioni potenzialmente sensibili
-- **Gestione errori**: Alcuni metodi non gestivano correttamente le eccezioni
-
-#### Soluzione Implementata
-- **Ridotto il logging sensibile**: Rimossi dati sensibili dai log
-- **Migliorata gestione errori**: Try-catch appropriati per tutte le operazioni AWS
-- **Logging sicuro**: Solo informazioni non sensibili nei log
-
-```php
-// ✅ CORRETTO - Logging sicuro
-Log::info('S3 Test Email Data', [
-    'attachment_path' => $filePath,
-    'signed_url' => $signedUrl,
-    'timestamp' => now()->toISOString(),
-    // NO credenziali o dati sensibili
-]);
-```
-
-## File di Traduzione Creati
-
-### 1. `laravel/Modules/Media/lang/it/s3test.php`
-- Traduzioni complete in italiano
-- Struttura espansa per tutti i campi
-- Messaggi di notifica e errori
-
-### 2. `laravel/Modules/Media/lang/en/s3test.php`
-- Traduzioni complete in inglese
-- Struttura identica alla versione italiana
-- Terminologia tecnica appropriata
-
-### 3. `laravel/Modules/Media/lang/de/s3test.php`
-- Traduzioni complete in tedesco
-- Struttura identica alle altre versioni
-- Terminologia tecnica tedesca
-
-## Struttura delle Traduzioni
-
-```php
-return [
-    'actions' => [
-        'actionName' => [
-            'label' => 'Etichetta azione',
-            'tooltip' => 'Descrizione tooltip',
-        ],
-    ],
-    'notifications' => [
-        'notification_key' => 'Messaggio notifica',
-    ],
-    'fields' => [
-        'fieldName' => [
-            'label' => 'Etichetta campo',
-            'placeholder' => 'Placeholder campo',
-            'helper_text' => 'Testo di aiuto',
-        ],
-    ],
-    'errors' => [
-        'error_key' => 'Messaggio errore',
-    ],
-    'solutions' => [
-        'solution_key' => 'Suggerimento soluzione',
-    ],
-];
-```
-
-## Compliance PHPStan
-
-### Livello 10 Raggiunto
-- **Tutti i metodi** hanno tipi di ritorno espliciti
-- **Tutti i parametri** hanno type hints
-- **Generics appropriati** per array e collection
-- **PHPDoc completi** per tutte le proprietà
-
-### Esempi di Compliance
-```php
-/**
- * Get the forms for this page.
- *
- * @return array<string>
- */
-protected function getForms(): array
-
-/**
- * Test S3 connection details.
- *
- * @return array<string, mixed>
- */
-private function testS3ConnectionDetails(): array
-
-/**
- * Get solution for AWS error.
- *
- * @param string|null $errorCode
- * @return string
- */
-private function getSolutionForError(?string $errorCode): string
-```
-
-## Best Practices Implementate
-
-### 1. **Architettura Modulare**
-- Eliminazione dipendenze dirette tra moduli
-- Utilizzo di interfacce e contratti appropriati
-- Separazione delle responsabilità
-
-### 2. **Type Safety**
-- Tipizzazione rigorosa per tutti i metodi
-- Uso di generics per array e collection
-- PHPDoc completi per documentazione
-
-### 3. **Traduzioni Centralizzate**
-- File di traduzione dedicati per il modulo
-- Struttura espansa per tutti i campi
-- Supporto multilingua completo
-
-### 4. **Sicurezza**
-- Logging sicuro senza dati sensibili
-- Gestione appropriata delle eccezioni
-- Validazione degli input
-
-### 5. **Manutenibilità**
-- Codice ben documentato
-- Struttura chiara e organizzata
-- Naming conventions coerenti
-
-## Collegamenti
-
-- [Documentazione Generale Media](../readme.md)
-- [Best Practice Traduzioni](../../../../docs/translation-standards.md)
-- [Convenzioni Laraxot](../../../../docs/laraxot_conventions.md)
-- [PHPStan Level 10 Fixes](raccolta-verifiche.md#phpstan-level10-fixes-9ce6efe9a4)
-
----
-
-**Ultimo aggiornamento**: Gennaio 2025
-**Autore**: Sistema di correzione automatica
-**Stato**: ✅ Completato e verificato
+Testo uguale o quasi a [Correzioni S3Test.php - Modulo Media](#s3test-corrections-correzioni-php-modulo-media-4c7d211cfb). Originale: `git cat-file -p b0b3204e07d903b853f06e9b91fb870ee15071ad`.
 
 
 <a id="s3test-corrections-correzioni-php-modulo-media-4c7d211cfb"></a>
@@ -3609,25 +2350,6 @@ private function getSolutionForError(?string $errorCode): string
 ## Correzioni S3Test.php - Modulo Media
 
 Fonte `s3test-corrections-correzioni-php-modulo-media.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Correzioni S3Test.php - Modulo Media"
-module: "Media"
-type: concept
-tags: [s3test, corrections, 1]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "s3test corrections 1"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
 
 # Correzioni S3Test.php - Modulo Media
 
@@ -3893,284 +2615,9 @@ private function getSolutionForError(?string $errorCode): string
 
 ## Correzioni S3Test.php - Modulo Media
 
-Fonte `s3test-corrections.md`
+Fonte `s3test-corrections.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Correzioni S3Test.php - Modulo Media"
-module: "Media"
-type: concept
-tags: [s3test, corrections]
-created: 2026-07-14
-updated: 2026-08-24
-qmd: "s3test corrections"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Correzioni S3Test.php - Modulo Media
-
-## Problemi Identificati e Risolti
-
-### 1. **Violazioni Architetturali Critiche**
-
-#### Problema
-- **Import diretti tra moduli**: Il file importava direttamente `Modules\Notify\Datas\EmailData` e `Modules\Notify\Emails\EmailDataEmail`
-- **Accoppiamento stretto**: Il modulo Media conosceva il modulo Notify → violava il principio di disaccoppiamento
-
-#### Soluzione Implementata
-- **Rimossi gli import diretti** tra moduli
-- **Eliminata la dipendenza** dal modulo Notify
-- **Semplificata la logica email**: Rimossa la creazione di oggetti EmailData, mantenuto solo il logging per test
-
-```php
-// ❌ PRIMA (violazione architetturale)
-use Modules\Notify\Datas\EmailData;
-use Modules\Notify\Emails\EmailDataEmail;
-
-// ✅ DOPO (architettura corretta)
-// Rimossi gli import diretti tra moduli
-// Logging semplificato per test
-Log::info('S3 Test Email Data', [
-    'attachment_path' => $filePath,
-    'signed_url' => $signedUrl,
-    'timestamp' => now()->toISOString(),
-]);
-```
-
-### 2. **Problemi di Tipizzazione PHPStan**
-
-#### Problema
-- **Uso di `mixed`**: Diverse proprietà e metodi utilizzavano tipi `mixed` invece di tipi specifici
-- **Mancanza di type hints**: Alcuni metodi non avevano tipi di ritorno espliciti
-
-#### Soluzione Implementata
-- **Aggiunta tipizzazione rigorosa** per tutte le proprietà e metodi
-- **PHPDoc completi** con tipi generics appropriati
-- **Type hints espliciti** per tutti i parametri e valori di ritorno
-
-```php
-// ✅ CORRETTO - Tipizzazione rigorosa
-/** @var array<string, mixed> */
-public array $debugResults = [];
-
-/**
- * Get the form actions for this page.
- *
- * @return array<Action>
- */
-protected function getFormActions(): array
-{
-    // ...
-}
-
-/**
- * Test S3 connection details.
- *
- * @return array<string, mixed>
- */
-private function testS3ConnectionDetails(): array
-{
-    // ...
-}
-```
-
-### 3. **Violazioni delle Regole Filament**
-
-#### Problema
-- **Namespace errato**: Utilizzo di `Modules\Media\app\Filament\...` invece di `Modules\Media\Filament\...`
-- **Mancanza di documentazione**: PHPDoc incompleto per alcune proprietà
-
-#### Soluzione Implementata
-- **Corretto il namespace**: `Modules\Media\Filament\Clusters\Test\Pages`
-- **Aggiunta documentazione completa** per tutte le proprietà e metodi
-- **PHPDoc standardizzato** con tipi generics
-
-```php
-// ✅ CORRETTO - Namespace e documentazione
-namespace Modules\Media\Filament\Clusters\Test\Pages;
-
-/**
- * S3Test Page for AWS S3 testing and diagnostics.
- *
- * @property ComponentContainer $form
- * @property array<string, mixed> $debugResults
- */
-class S3Test extends XotBasePage
-{
-    // ...
-}
-```
-
-### 4. **Problemi di Traduzioni**
-
-#### Problema
-- **Stringhe hardcoded**: Alcune notifiche utilizzavano stringhe hardcoded invece di traduzioni
-- **Namespace traduzioni**: Uso di `ui::` invece di `media::` per le traduzioni
-
-#### Soluzione Implementata
-- **Creati file di traduzione completi** in tre lingue (it, en, de)
-- **Struttura espansa** per tutte le traduzioni con `label`, `placeholder`, `helper_text`
-- **Namespace corretto**: `media::s3test.` invece di `ui::s3test.`
-
-```php
-// ✅ CORRETTO - Traduzioni strutturate
-Notification::make()
-    ->title(__('media::s3test.notifications.credentials_tested'))
-    ->success()
-    ->send();
-
-Action::make('testCredentials')
-    ->label(__('media::s3test.actions.testCredentials.label'))
-    ->tooltip(__('media::s3test.actions.testCredentials.tooltip'))
-```
-
-### 5. **Problemi di Sicurezza**
-
-#### Problema
-- **Logging di dati sensibili**: Il file loggava informazioni potenzialmente sensibili
-- **Gestione errori**: Alcuni metodi non gestivano correttamente le eccezioni
-
-#### Soluzione Implementata
-- **Ridotto il logging sensibile**: Rimossi dati sensibili dai log
-- **Migliorata gestione errori**: Try-catch appropriati per tutte le operazioni AWS
-- **Logging sicuro**: Solo informazioni non sensibili nei log
-
-```php
-// ✅ CORRETTO - Logging sicuro
-Log::info('S3 Test Email Data', [
-    'attachment_path' => $filePath,
-    'signed_url' => $signedUrl,
-    'timestamp' => now()->toISOString(),
-    // NO credenziali o dati sensibili
-]);
-```
-
-## File di Traduzione Creati
-
-### 1. `laravel/Modules/Media/lang/it/s3test.php`
-- Traduzioni complete in italiano
-- Struttura espansa per tutti i campi
-- Messaggi di notifica e errori
-
-### 2. `laravel/Modules/Media/lang/en/s3test.php`
-- Traduzioni complete in inglese
-- Struttura identica alla versione italiana
-- Terminologia tecnica appropriata
-
-### 3. `laravel/Modules/Media/lang/de/s3test.php`
-- Traduzioni complete in tedesco
-- Struttura identica alle altre versioni
-- Terminologia tecnica tedesca
-
-## Struttura delle Traduzioni
-
-```php
-return [
-    'actions' => [
-        'actionName' => [
-            'label' => 'Etichetta azione',
-            'tooltip' => 'Descrizione tooltip',
-        ],
-    ],
-    'notifications' => [
-        'notification_key' => 'Messaggio notifica',
-    ],
-    'fields' => [
-        'fieldName' => [
-            'label' => 'Etichetta campo',
-            'placeholder' => 'Placeholder campo',
-            'helper_text' => 'Testo di aiuto',
-        ],
-    ],
-    'errors' => [
-        'error_key' => 'Messaggio errore',
-    ],
-    'solutions' => [
-        'solution_key' => 'Suggerimento soluzione',
-    ],
-];
-```
-
-## Compliance PHPStan
-
-### Livello 10 Raggiunto
-- **Tutti i metodi** hanno tipi di ritorno espliciti
-- **Tutti i parametri** hanno type hints
-- **Generics appropriati** per array e collection
-- **PHPDoc completi** per tutte le proprietà
-
-### Esempi di Compliance
-```php
-/**
- * Get the forms for this page.
- *
- * @return array<string>
- */
-protected function getForms(): array
-
-/**
- * Test S3 connection details.
- *
- * @return array<string, mixed>
- */
-private function testS3ConnectionDetails(): array
-
-/**
- * Get solution for AWS error.
- *
- * @param string|null $errorCode
- * @return string
- */
-private function getSolutionForError(?string $errorCode): string
-```
-
-## Best Practices Implementate
-
-### 1. **Architettura Modulare**
-- Eliminazione dipendenze dirette tra moduli
-- Utilizzo di interfacce e contratti appropriati
-- Separazione delle responsabilità
-
-### 2. **Type Safety**
-- Tipizzazione rigorosa per tutti i metodi
-- Uso di generics per array e collection
-- PHPDoc completi per documentazione
-
-### 3. **Traduzioni Centralizzate**
-- File di traduzione dedicati per il modulo
-- Struttura espansa per tutti i campi
-- Supporto multilingua completo
-
-### 4. **Sicurezza**
-- Logging sicuro senza dati sensibili
-- Gestione appropriata delle eccezioni
-- Validazione degli input
-
-### 5. **Manutenibilità**
-- Codice ben documentato
-- Struttura chiara e organizzata
-- Naming conventions coerenti
-
-## Collegamenti
-
-- [Documentazione Generale Media](../../README.md)
-- [Documentazione Generale Media](../../../README.md)
-- [Best Practice Traduzioni](../../../../docs/translation-standards.md)
-- [Convenzioni Laraxot](../../../../docs/laraxot_conventions.md)
-- [PHPStan Level 10 Fixes](raccolta-verifiche.md#phpstan-level10-fixes-9ce6efe9a4)
-
----
-
-**Ultimo aggiornamento**: Gennaio 2025
-**Autore**: Sistema di correzione automatica
-**Stato**: ✅ Completato e verificato
+Testo uguale o quasi a [Correzioni S3Test.php - Modulo Media](#s3test-corrections-correzioni-php-modulo-media-4c7d211cfb). Originale: `git cat-file -p db0776fe79249d4ed35987967d0b66a37bb8fa3c`.
 
 
 <a id="s3test-corrections-5dd2aa71cc"></a>
@@ -4179,281 +2626,7 @@ private function getSolutionForError(?string $errorCode): string
 
 Fonte `s3test_corrections.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Correzioni S3Test.php - Modulo Media"
-module: "Media"
-type: concept
-tags: [s3test, corrections]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "s3test corrections"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Correzioni S3Test.php - Modulo Media
-
-## Problemi Identificati e Risolti
-
-### 1. **Violazioni Architetturali Critiche**
-
-#### Problema
-- **Import diretti tra moduli**: Il file importava direttamente `Modules\Notify\Datas\EmailData` e `Modules\Notify\Emails\EmailDataEmail`
-- **Accoppiamento stretto**: Il modulo Media conosceva il modulo Notify → violava il principio di disaccoppiamento
-
-#### Soluzione Implementata
-- **Rimossi gli import diretti** tra moduli
-- **Eliminata la dipendenza** dal modulo Notify
-- **Semplificata la logica email**: Rimossa la creazione di oggetti EmailData, mantenuto solo il logging per test
-
-```php
-// ❌ PRIMA (violazione architetturale)
-use Modules\Notify\Datas\EmailData;
-use Modules\Notify\Emails\EmailDataEmail;
-
-// ✅ DOPO (architettura corretta)
-// Rimossi gli import diretti tra moduli
-// Logging semplificato per test
-Log::info('S3 Test Email Data', [
-    'attachment_path' => $filePath,
-    'signed_url' => $signedUrl,
-    'timestamp' => now()->toISOString(),
-]);
-```
-
-### 2. **Problemi di Tipizzazione PHPStan**
-
-#### Problema
-- **Uso di `mixed`**: Diverse proprietà e metodi utilizzavano tipi `mixed` invece di tipi specifici
-- **Mancanza di type hints**: Alcuni metodi non avevano tipi di ritorno espliciti
-
-#### Soluzione Implementata
-- **Aggiunta tipizzazione rigorosa** per tutte le proprietà e metodi
-- **PHPDoc completi** con tipi generics appropriati
-- **Type hints espliciti** per tutti i parametri e valori di ritorno
-
-```php
-// ✅ CORRETTO - Tipizzazione rigorosa
-/** @var array<string, mixed> */
-public array $debugResults = [];
-
-/**
- * Get the form actions for this page.
- *
- * @return array<Action>
- */
-protected function getFormActions(): array
-{
-    // ...
-}
-
-/**
- * Test S3 connection details.
- *
- * @return array<string, mixed>
- */
-private function testS3ConnectionDetails(): array
-{
-    // ...
-}
-```
-
-### 3. **Violazioni delle Regole Filament**
-
-#### Problema
-- **Namespace errato**: Utilizzo di `Modules\Media\app\Filament\...` invece di `Modules\Media\Filament\...`
-- **Mancanza di documentazione**: PHPDoc incompleto per alcune proprietà
-
-#### Soluzione Implementata
-- **Corretto il namespace**: `Modules\Media\Filament\Clusters\Test\Pages`
-- **Aggiunta documentazione completa** per tutte le proprietà e metodi
-- **PHPDoc standardizzato** con tipi generics
-
-```php
-// ✅ CORRETTO - Namespace e documentazione
-namespace Modules\Media\Filament\Clusters\Test\Pages;
-
-/**
- * S3Test Page for AWS S3 testing and diagnostics.
- *
- * @property ComponentContainer $form
- * @property array<string, mixed> $debugResults
- */
-class S3Test extends XotBasePage
-{
-    // ...
-}
-```
-
-### 4. **Problemi di Traduzioni**
-
-#### Problema
-- **Stringhe hardcoded**: Alcune notifiche utilizzavano stringhe hardcoded invece di traduzioni
-- **Namespace traduzioni**: Uso di `ui::` invece di `media::` per le traduzioni
-
-#### Soluzione Implementata
-- **Creati file di traduzione completi** in tre lingue (it, en, de)
-- **Struttura espansa** per tutte le traduzioni con `label`, `placeholder`, `helper_text`
-- **Namespace corretto**: `media::s3test.` invece di `ui::s3test.`
-
-```php
-// ✅ CORRETTO - Traduzioni strutturate
-Notification::make()
-    ->title(__('media::s3test.notifications.credentials_tested'))
-    ->success()
-    ->send();
-
-Action::make('testCredentials')
-    ->label(__('media::s3test.actions.testCredentials.label'))
-    ->tooltip(__('media::s3test.actions.testCredentials.tooltip'))
-```
-
-### 5. **Problemi di Sicurezza**
-
-#### Problema
-- **Logging di dati sensibili**: Il file loggava informazioni potenzialmente sensibili
-- **Gestione errori**: Alcuni metodi non gestivano correttamente le eccezioni
-
-#### Soluzione Implementata
-- **Ridotto il logging sensibile**: Rimossi dati sensibili dai log
-- **Migliorata gestione errori**: Try-catch appropriati per tutte le operazioni AWS
-- **Logging sicuro**: Solo informazioni non sensibili nei log
-
-```php
-// ✅ CORRETTO - Logging sicuro
-Log::info('S3 Test Email Data', [
-    'attachment_path' => $filePath,
-    'signed_url' => $signedUrl,
-    'timestamp' => now()->toISOString(),
-    // NO credenziali o dati sensibili
-]);
-```
-
-## File di Traduzione Creati
-
-### 1. `laravel/Modules/Media/lang/it/s3test.php`
-- Traduzioni complete in italiano
-- Struttura espansa per tutti i campi
-- Messaggi di notifica e errori
-
-### 2. `laravel/Modules/Media/lang/en/s3test.php`
-- Traduzioni complete in inglese
-- Struttura identica alla versione italiana
-- Terminologia tecnica appropriata
-
-### 3. `laravel/Modules/Media/lang/de/s3test.php`
-- Traduzioni complete in tedesco
-- Struttura identica alle altre versioni
-- Terminologia tecnica tedesca
-
-## Struttura delle Traduzioni
-
-```php
-return [
-    'actions' => [
-        'actionName' => [
-            'label' => 'Etichetta azione',
-            'tooltip' => 'Descrizione tooltip',
-        ],
-    ],
-    'notifications' => [
-        'notification_key' => 'Messaggio notifica',
-    ],
-    'fields' => [
-        'fieldName' => [
-            'label' => 'Etichetta campo',
-            'placeholder' => 'Placeholder campo',
-            'helper_text' => 'Testo di aiuto',
-        ],
-    ],
-    'errors' => [
-        'error_key' => 'Messaggio errore',
-    ],
-    'solutions' => [
-        'solution_key' => 'Suggerimento soluzione',
-    ],
-];
-```
-
-## Compliance PHPStan
-
-### Livello 10 Raggiunto
-- **Tutti i metodi** hanno tipi di ritorno espliciti
-- **Tutti i parametri** hanno type hints
-- **Generics appropriati** per array e collection
-- **PHPDoc completi** per tutte le proprietà
-
-### Esempi di Compliance
-```php
-/**
- * Get the forms for this page.
- *
- * @return array<string>
- */
-protected function getForms(): array
-
-/**
- * Test S3 connection details.
- *
- * @return array<string, mixed>
- */
-private function testS3ConnectionDetails(): array
-
-/**
- * Get solution for AWS error.
- *
- * @param string|null $errorCode
- * @return string
- */
-private function getSolutionForError(?string $errorCode): string
-```
-
-## Best Practices Implementate
-
-### 1. **Architettura Modulare**
-- Eliminazione dipendenze dirette tra moduli
-- Utilizzo di interfacce e contratti appropriati
-- Separazione delle responsabilità
-
-### 2. **Type Safety**
-- Tipizzazione rigorosa per tutti i metodi
-- Uso di generics per array e collection
-- PHPDoc completi per documentazione
-
-### 3. **Traduzioni Centralizzate**
-- File di traduzione dedicati per il modulo
-- Struttura espansa per tutti i campi
-- Supporto multilingua completo
-
-### 4. **Sicurezza**
-- Logging sicuro senza dati sensibili
-- Gestione appropriata delle eccezioni
-- Validazione degli input
-
-### 5. **Manutenibilità**
-- Codice ben documentato
-- Struttura chiara e organizzata
-- Naming conventions coerenti
-
-## Collegamenti
-
-- [Documentazione Generale Media](../../../README.md)
-- [Best Practice Traduzioni](../../../../docs/translation-standards.md)
-- [Convenzioni Laraxot](../../../docs/laraxot_conventions.md)
-- [PHPStan Level 10 Fixes](raccolta-verifiche.md#phpstan-level10-fixes-9ce6efe9a4)
-
----
-
-**Ultimo aggiornamento**: Gennaio 2025
-**Autore**: Sistema di correzione automatica
-**Stato**: ✅ Completato e verificato
+Testo uguale o quasi a [Correzioni S3Test.php - Modulo Media](#s3test-corrections-correzioni-php-modulo-media-4c7d211cfb). Originale: `git cat-file -p 8f61c051d42f803a61123c2a45d59dbeaa140bb9`.
 
 
 <a id="task-aumentare-copertura-test-86a88b196c"></a>
@@ -4461,25 +2634,6 @@ private function getSolutionForError(?string $errorCode): string
 ## Task: Aumentare Copertura Test - Media
 
 Fonte `task-aumentare-copertura-test.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Task: Aumentare Copertura Test - Media"
-module: "Media"
-type: concept
-tags: [task, aumentare, copertura, test]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "task aumentare copertura test"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
 
 # Task: Aumentare Copertura Test - Media
 
@@ -4509,25 +2663,6 @@ status: draft
 ## Task: Ridurre Suppressioni PHPStan Inline - Media
 
 Fonte `task-ridurre-phpstan-suppressioni.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Task: Ridurre Suppressioni PHPStan Inline - Media"
-module: "Media"
-type: concept
-tags: [task, ridurre, phpstan, suppressioni]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "task ridurre phpstan suppressioni"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
 
 # Task: Ridurre Suppressioni PHPStan Inline - Media
 
@@ -4560,7 +2695,7 @@ status: draft
 
 ## Testing Rules Summary
 
-Fonte `testing-rules.md`
+Fonte `testing-rules.md` · stato draft
 
 <details><summary>Metadati della fonte</summary>
 
@@ -4575,64 +2710,62 @@ created: 2026-07-14
 updated: 2026-07-14
 qmd: "testing rules"
 related:
-  - "./webm.md"
+  - "wiki/reference/raccolta-funzionalita-parte-b.md#webm-fb8ae4fe9f"
 status: draft
 ~~~
 
 </details>
 
-# Testing Rules Summary
+#### Regole Fondamentali dei Test
 
-## Regole Fondamentali dei Test
-
-### 1. **Pest Testing Mandatory**
+##### 1. **Pest Testing Mandatory**
 - **MAI** usare PHPUnit class-based (`class Test extends TestCase`)
 - **SEMPRE** usare Pest functional syntax (`test()`, `it()`)
 - I test devono essere scritti in formato Pest, non PHPUnit
 
-### 2. **NO RefreshDatabase - MAI**
+##### 2. **NO RefreshDatabase - MAI**
 - **MAI** usare `use RefreshDatabase` nei test
 - **MAI** usare `RefreshDatabase` trait
 - Utilizzare `.env.testing` con SQLite in-memory
 - Usare `DatabaseTransactions` se necessario (raro)
 
-### 3. **Configurazione Testing**
+##### 3. **Configurazione Testing**
 - Tutti i test devono leggere `.env.testing`
 - PHPStan usa configurazione da `phpstan.neon` (non passare livello come parametro)
 - Script di conversione vanno in `bashscripts/`, non nella root di Laravel
 
-### 4. **XotBase/LangBase Extension**
+##### 4. **XotBase/LangBase Extension**
 - **MAI** estendere classi Filament direttamente
 - **SEMPRE** estendere `XotBase*` o `LangBase*` a seconda del modulo
 - Controllare se il modulo è multilingue prima di scegliere
 
-### 5. **property_exists() Prohibition**
+##### 5. **property_exists() Prohibition**
 - **MAI** usare `property_exists()` con modelli Eloquent
 - Usare `isset()` per proprietà magiche
 
-## Struttura dei Test
+#### Struttura dei Test
 
-### File di Configurazione
+##### File di Configurazione
 - `.env.testing` - configurazione ottimizzata per test veloci
 - `phpunit.xml` - configurazione principale
 - `phpstan.neon` - configurazione PHPStan (livello già impostato)
 
-### Directory dei Test
+##### Directory dei Test
 ```
 laravel/tests/              # Test principali
 laravel/Modules/*/tests/    # Test dei moduli
 laravel/Themes/*/tests/     # Test dei temi
 ```
 
-### File Pest
+##### File Pest
 Ogni modulo può avere il proprio `Pest.php` con:
 - Estensioni personalizzate
 - Helper functions
 - Custom expectations
 
-## Comandi Importanti
+#### Comandi Importanti
 
-### PHPStan
+##### PHPStan
 ```bash
 # ❌ ERRATO - Non passare il livello
 ./vendor/bin/phpstan analyse --level=8 Modules
@@ -4641,7 +2774,7 @@ Ogni modulo può avere il proprio `Pest.php` con:
 ./vendor/bin/phpstan analyse Modules --memory-limit=-1
 ```
 
-### Testing
+##### Testing
 ```bash
 # Run all tests
 composer test
@@ -4653,29 +2786,29 @@ composer test
 cd Modules/ModuleName && ./vendor/bin/pest
 ```
 
-### Conversione PHPUnit → Pest
+##### Conversione PHPUnit → Pest
 ```bash
 # Script di conversione (in bashscripts/)
 php bashscripts/test_conversion/convert_phpunit_to_pest.php
 ```
 
-## Errori Comuni da Evitare
+#### Errori Comuni da Evitare
 
-### ❌ Errori Gravi
+##### ❌ Errori Gravi
 1. Usare `RefreshDatabase` in qualsiasi test
 2. Scrivere test PHPUnit class-based invece di Pest
 3. Passare livello a PHPStan come parametro
 4. Mettere script nella root di Laravel invece che in `bashscripts/`
 5. Estendere classi Filament direttamente invece di XotBase/LangBase
 
-### ✅ Best Practices
+##### ✅ Best Practices
 1. Usare `.env.testing` con SQLite in-memory
 2. Scrivere test in formato Pest functional
 3. Usare `DatabaseTransactions` invece di `RefreshDatabase`
 4. Seguire la struttura esistente dei test
 5. Documentare le regole nei file `docs/` dei moduli
 
-## Documentazione
+#### Documentazione
 
 Ogni modulo e tema deve documentare:
 1. Regole specifiche del modulo
@@ -4691,25 +2824,6 @@ I file di documentazione vanno nelle cartelle `docs/` dentro ogni modulo/tema.
 ## Fix: Media TestCase - Database Connection Configuration
 
 Fonte `testing-testcase-database-connection-fix.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Fix: Media TestCase - Database Connection Configuration"
-module: "Media"
-type: concept
-tags: [testing, testcase, database, connection]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "testing testcase database connection fix"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
 
 # Fix: Media TestCase - Database Connection Configuration
 
@@ -4793,7 +2907,7 @@ protected function setUp(): void
 ## 🔗 Collegamenti
 
 - [Testing Rules](raccolta-verifiche.md#testing-rules-8ae8bc8cc1)
-- [Activity TestCase Fix](../../../../Activity/docs/wiki/reference/raccolta-verifiche-parte-d.md#testing-testcase-database-connection-fix-e9bff7812a)
+- [Activity TestCase Fix](../../../../Activity/docs/wiki/reference/raccolta-verifiche-parte-b.md#testing-testcase-database-connection-fix-e9bff7812a)
 - [Geo TestCase Fix](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-b.md#testing-testcase-database-connection-fix-e9bff7812a)
 
 ---
@@ -4806,36 +2920,15 @@ protected function setUp(): void
 
 ## Testing Documentation
 
-Fonte `testing.md`
+Fonte `testing.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Testing Documentation"
-module: "Media"
-type: concept
-tags: [testing]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "testing"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Testing Documentation
-
-## Overview
+#### Overview
 
 This document provides testing guidelines and examples for the Media module in Laraxot.
 
-## Test Structure
+#### Test Structure
 
-### Directory Structure
+##### Directory Structure
 
 ```
 Modules/Media/tests/
@@ -4847,32 +2940,32 @@ Modules/Media/tests/
 └── Pest.php
 ```
 
-### Test Files
+##### Test Files
 
 - **TestCase.php** - Base test case with database configuration
 - **Pest.php** - Pest configuration and extensions
 - **Feature/** - Feature tests for Media functionality
 - **Unit/** - Unit tests for Media components
 
-## Testing Configuration
+#### Testing Configuration
 
-### TestCase Configuration
+##### TestCase Configuration
 
 The Media TestCase extends the base testing configuration and provides:
 - Database connection setup
 - Module-specific configuration
 - Test environment setup
 
-### Database Configuration
+##### Database Configuration
 
 Media module uses the following database connections:
 - `media` - Main Media module connection
 - `mysql` - Default connection
 - All connections configured to use test database
 
-## Testing Best Practices
+#### Testing Best Practices
 
-### 1. Database Transactions
+##### 1. Database Transactions
 
 Use database transactions for test isolation:
 
@@ -4880,7 +2973,7 @@ Use database transactions for test isolation:
 use Illuminate\Foundation\Testing\DatabaseTransactions;
 ```
 
-### 2. Test Isolation
+##### 2. Test Isolation
 
 Each test should be independent:
 
@@ -4892,7 +2985,7 @@ protected function tearDown(): void
 }
 ```
 
-### 3. Module Configuration
+##### 3. Module Configuration
 
 Configure Media-specific settings:
 
@@ -4900,7 +2993,7 @@ Configure Media-specific settings:
 protected function setUp(): void
 {
     parent::setUp();
-
+    
     // Configure Media module
     config(['media.default_disk' => 'local']);
     config(['media.max_file_size' => 10240);
@@ -4908,9 +3001,9 @@ protected function setUp(): void
 }
 ```
 
-## Test Examples
+#### Test Examples
 
-### Basic Media Test
+##### Basic Media Test
 
 ```php
 test('media file can be uploaded', function () {
@@ -4922,37 +3015,37 @@ test('media file can be uploaded', function () {
         'disk' => 'local',
         'path' => 'media/test.jpg',
     ]);
-
+    
     expect($media)->toBeInstanceOf(\Modules\Media\Models\Media::class);
     expect($media->filename)->toBe('test.jpg');
 });
 ```
 
-### Configuration Test
+##### Configuration Test
 
 ```php
 test('media configuration is loaded', function () {
     $mediaConfig = config('media');
-
+    
     expect($mediaConfig['default_disk'])->toBe('local');
     expect($mediaConfig['max_file_size'])->toBe(10240);
     expect($mediaConfig['allowed_extensions'])->toBe(['jpg', 'png', 'gif']);
 });
 ```
 
-### Service Provider Test
+##### Service Provider Test
 
 ```php
 test('media service provider is registered', function () {
     $app = app();
-
+    
     expect($app->bound(\Modules\Media\Providers\MediaServiceProvider::class))->toBeTrue();
 });
 ```
 
-## Testing Commands
+#### Testing Commands
 
-### Running Tests
+##### Running Tests
 
 ```bash
 # Run all Media module tests
@@ -4965,7 +3058,7 @@ test('media service provider is registered', function () {
 ./vendor/bin/pest Modules/Media/tests --verbose
 ```
 
-### Quality Checks
+##### Quality Checks
 
 ```bash
 # Run PHPStan on Media module
@@ -4978,9 +3071,9 @@ test('media service provider is registered', function () {
 ./vendor/bin/phpinsights analyse Modules/Media
 ```
 
-## Testing Issues and Solutions
+#### Testing Issues and Solutions
 
-### 1. Configuration Issues
+##### 1. Configuration Issues
 
 **Problem**: Media configuration not loaded
 
@@ -4990,14 +3083,14 @@ test('media service provider is registered', function () {
 protected function setUp(): void
 {
     parent::setUp();
-
+    
     config(['media.default_disk' => 'local']);
     config(['media.max_file_size' => 10240);
     config(['media.allowed_extensions' => ['jpg', 'png', 'gif']);
 }
 ```
 
-### 2. Database Issues
+##### 2. Database Issues
 
 **Problem**: Database connection issues
 
@@ -5007,102 +3100,102 @@ protected function setUp(): void
 protected function createApplication()
 {
     $app = parent::createApplication();
-
+    
     $app['config']->set([
         'database.connections.media.database' => 'healthcare_app_data_test',
         'database.connections.media.database' => 'ptvx_data_test',
     ]);
-
+    
     return $app;
 }
 ```
 
-## Testing Goals
+#### Testing Goals
 
-### Coverage Requirements
+##### Coverage Requirements
 
 - Aim for 100% code coverage
 - Test all public methods
 - Test all edge cases
 - Test all error scenarios
 
-### Performance Requirements
+##### Performance Requirements
 
 - Tests should run in <200ms each
 - Use database transactions for isolation
 - Optimize database queries
 - Minimize test data
 
-### Quality Requirements
+##### Quality Requirements
 
 - All tests must pass PHPStan level 9+
 - All tests must follow DRY, KISS, SOLID principles
 - All tests must be maintainable
 - All tests must be robust
 
-## Testing Workflow
+#### Testing Workflow
 
-### 1. Setup Phase
+##### 1. Setup Phase
 
 1. Configure testing environment
 2. Set up database connections
 3. Install testing dependencies
 4. Verify configuration
 
-### 2. Development Phase
+##### 2. Development Phase
 
 1. Write tests for new features
 2. Update existing tests
 3. Add regression tests
 4. Maintain test coverage
 
-### 3. Quality Assurance
+##### 3. Quality Assurance
 
 1. Run tests
 2. Run quality checks
 3. Fix any issues
 4. Update documentation
 
-### 4. Deployment Phase
+##### 4. Deployment Phase
 
 1. Ensure all tests pass
 2. Verify coverage requirements
 3. Update documentation
 4. Commit changes
 
-## Testing Documentation
+#### Testing Documentation
 
-### Module Documentation
+##### Module Documentation
 
 - Update this file when adding new tests
 - Document any special testing requirements
 - Add examples for new test types
 - Keep documentation current
 
-### Root Documentation
+##### Root Documentation
 
 - Update root documentation when module testing changes
 - Add backlinks to this file
 - Keep documentation consistent
 - Update troubleshooting guides
 
-## Testing Resources
+#### Testing Resources
 
-### External Resources
+##### External Resources
 
 - [Laravel 12.x Testing Documentation](https://laravel.com/docs/12.x/testing)
 - [Pest Installation Guide](https://pestphp.com/docs/installation)
 - [PHPStan Documentation](https://phpstan.org/user-guide/getting-started)
 
-### Internal Resources
+##### Internal Resources
 
-- [Testing Setup Guide](../../../docs/testing-setup.md)
-- [Testing Best Practices](../../../docs/testing-best-practices.md)
-- [Troubleshooting Guide](../../../../../../docs/troubleshooting.md)
+- [Testing Setup Guide](../../../../../docs/testing-setup.md)
+- [Testing Best Practices](../../../../../docs/testing-best-practices.md)
+- [Troubleshooting Guide](../../../../../docs/troubleshooting.md)
 
-## Testing Examples
+#### Testing Examples
 
-### Model Tests
+##### Model Tests
 
 ```php
 test('media file can be created', function () {
@@ -5116,7 +3209,7 @@ test('media file can be created', function () {
         'alt_text' => 'Test image description',
         'caption' => 'Test caption',
     ]);
-
+    
     expect($media)->toBeInstanceOf(\Modules\Media\Models\Media::class);
     expect($media->filename)->toBe('test.jpg');
     expect($media->original_name)->toBe('Test Image');
@@ -5129,15 +3222,15 @@ test('media file can be created', function () {
 });
 ```
 
-### Service Tests
+##### Service Tests
 
 ```php
 test('media service can upload file', function () {
     $service = new \Modules\Media\Services\MediaService();
-
+    
     $file = UploadedFile::fake('image.jpg', 1024);
     $media = $service->uploadFile($file, 'test.jpg', 'Test Image');
-
+    
     expect($media)->toBeInstanceOf(\Modules\Media\Models\Media::class);
     expect($media->filename)->toBe('test.jpg');
     expect($media->original_name)->toBe('Test Image');
@@ -5145,18 +3238,18 @@ test('media service can upload file', function () {
 });
 ```
 
-### API Tests
+##### API Tests
 
 ```php
 test('media api can upload file', function () {
     $file = UploadedFile::fake('image.jpg', 1024);
-
+    
     $response = $this->post('/api/media/upload', [
         'file' => $file,
         'filename' => 'test.jpg',
         'alt_text' => 'Test image description',
     ]);
-
+    
     $response->assertStatus(201);
     $response->assertJson([
         'filename' => 'test.jpg',
@@ -5167,37 +3260,37 @@ test('media api can upload file', function () {
 });
 ```
 
-## Testing Checklist
+#### Testing Checklist
 
-### Before Writing Tests
+##### Before Writing Tests
 
 - [ ] Understand the feature to test
 - [ ] Review existing tests
 - [ ] Plan test scenarios
 - [ ] Prepare test data
 
-### While Writing Tests
+##### While Writing Tests
 
 - [ ] Use descriptive test names
 - [ ] Use proper assertions
 - [ ] Clean up test data
 - [ ] Document tests
 
-### After Writing Tests
+##### After Writing Tests
 
 - [ ] Run tests
 - [ ] Check coverage
 - [ ] Run quality checks
 - [ ] Update documentation
 
-### Before Committing
+##### Before Committing
 
 - [ ] All tests pass
 - [ ] Coverage requirements met
 - [ ] Quality checks pass
 - [ ] Documentation updated
 
-## Testing Conclusion
+#### Testing Conclusion
 
 Following these guidelines will ensure your Media module tests are:
 - Fast and reliable
@@ -5211,131 +3304,133 @@ Remember: Good tests are the foundation of reliable software development.
 
 *
 
+#### Baseline coverage e helper di test — 2026-08-19
+
+Comando (la sola variabile `XDEBUG_MODE` non basta: Pest esce
+`Unable to get coverage using Xdebug`):
+
+```bash
+cd laravel
+php -d xdebug.mode=coverage ./vendor/bin/pest -c Modules/Media/phpunit.xml --coverage --min=0
+```
+
+| Misura | test passati | test falliti | `Call to undefined function` | coverage |
+|---|---:|---:|---:|---:|
+| prima | 163 | 62 | 23 | non stampata |
+| dopo | **186** | **39** | **0** | non stampata |
+
+Pest stampa la tabella di coverage **solo a exit 0**: finché la suite è rossa il numero non
+esiste. I 39 rossi residui sono tutti `SQLSTATE[HY000] … no such table` su SQLite — blocco
+d'ambiente, non difetto di codice: il MySQL di progetto `10.100.200.53` è irraggiungibile e
+`XotBaseTestCase` ricade su `ptv_data.sqlite`, che non ha lo schema.
+
+##### Dove stanno gli helper, e perché non in `tests/Pest.php`
+
+`Pest\Bootstrappers\BootFiles` carica `Helpers.php`, `Pest.php` ed `Expectations.php` da un
+solo percorso per run — quello della root. Le funzioni dichiarate in
+`Modules/Media/tests/Pest.php` non venivano mai caricate: erano 12, e le due usate dai test
+di reflection producevano 23 fallimenti.
+
+Regola attuale:
+
+| Serve | Dove sta |
+|---|---|
+| assert condiviso fra moduli | `Modules\Xot\Tests\XotBasePest::` (metodo statico, PSR-4) |
+| helper di dominio Media | `Modules\Media\Tests\TestCase::` (metodo statico) |
+| funzione libera in `tests/Pest.php` | **mai** — `grep -c '^function '` deve dare `0` |
+
+Cancellati perché duplicavano `XotBasePest`: `assertMediaTableHas`, `assertMediaTableMissing`,
+`assertMediaListContains`, `assertMediaReflectionFilename`, `mediaReflectionSource`.
+Spostati come statici su `TestCase`: `mediaTableColumns`, `mediaPayloadSet`,
+`assertMediaUsesQueueableAction`, `assertMediaDeclaresStrictTypes`.
+
+#### Story 5.26 — progress verso 100% (2026-08-20)
+
+Gate: `XDEBUG_MODE=coverage ./vendor/bin/pest -c Modules/Media/phpunit.xml --coverage --min=100`.
+
+| Voce | Valore |
+|------|--------|
+| Baseline clover batch mattina | vedi tabella sotto |
+| Skip offline | pattern Activity: Feature/`media-db` skip se schema assente; Unit eseguiti |
+| Nuovi test | `*MassExecuteCoverageTest`, `*GapCloserCoverageTest` |
+| Esclusioni `<source>` | nessuna (AC-3: perimetro = tutto `app/`) |
+
+##### Misura intermedia (pre–gap closer massivo)
+
+| Coverage | Suite | Gate `--min=100` |
+|---:|---|---|
+| 59.0% | 252 pass / 34 skip / 0 fail (2 risky) | FAIL gate --min=100 (suite verde) |
+
+Interventi 2026-08-20:
+- `tests/TestCase.php`: skip offline allineato ad Activity (`$__filename` Pest).
+- Unit puri / gap closer su file a 0% (Support, Rules, Columns, Widgets instantiate).
+- Vietato `RefreshDatabase`; helper statici su `TestCase` (no funzioni in `tests/Support`).
+
+Prossimo step: coprire Filament Pages/Widgets/Livewire e Actions S3/Video rimanenti con mock; rieseguire gate in **sequenza** (sqlite condiviso si locka in parallelo).
+
 
 <a id="claude-audit-static-3e7f124267"></a>
 
-## claude-audit static: modulo Media
+## claude-audit static (Media)
 
-Fonte `wiki/concepts/claude-audit-static.md`
+Fonte `wiki/concepts/claude-audit-static.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "claude-audit static: modulo Media"
-type: concept
-module: Media
-tags: [media, quality, claude-audit, testing]
-created: 2026-07-09
-updated: 2026-07-09
-qmd: "Media claude-audit static 80 score AwsTest S3Test diagnostic actions"
-issues:
-  - "https://github.com/laraxot/base_fixcity_fila5/issues/272"
-discussions:
-  - "https://github.com/laraxot/base_fixcity_fila5/discussions/273"
-related:
-  - ../../../../../../bashscripts/tools/run-claude-audit-module-static.sh
-  - ../../../../../../bashscripts/tools/claude-audit-module-static-boost.sh
-status: draft
-~~~
-
-</details>
-
-# claude-audit static (Media)
-
-## Comandi
+#### Comandi
 
 ```bash
 bash bashscripts/tools/claude-audit-module-static-boost.sh Media
 cd laravel && npx claude-audit --static Modules/Media/ --output json --output-dir Modules/Media/.claude-audit --max-files 8000 --quiet
 ```
 
-## Fix applicati (2026-07-09)
+#### Fix applicati (2026-07-09)
 
 | Area | Intervento |
 |------|------------|
-| AwsTest / S3Test | Logica diagnostica estratta in `Actions/Diagnostic/Aws/*` e `Actions/Diagnostic/S3/*`: pagine Filament sotto 500 righe |
+| AwsTest / S3Test | Logica diagnostica estratta in `Actions/Diagnostic/Aws/*` e `Actions/Diagnostic/S3/*` — pagine Filament sotto 500 righe |
 | Deep nesting | `FormatDebugOutputAction` per output debug S3 |
 | Boost | `audit-coverage/tests/*BridgeTest.php` + `.gitignore` `!tests/**` |
 
-## Target
+#### Target
 
 Static mode (free): **80/100** con **0 finding**. Report: `Modules/Media/.claude-audit/audit-report.html`.
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# claude-audit static (Media)
+~~~~~~
+
+</details>
 
 
 <a id="ponytail-audit-d481ec70c6"></a>
 
-## Ponytail audit: Media
+## Ponytail audit — Media
 
-Fonte `wiki/concepts/ponytail-audit.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Ponytail audit: Media"
-module: "Media"
-type: concept
-tags: [ponytail, audit]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "ponytail audit"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Ponytail audit: Media
+Fonte `wiki/concepts/ponytail-audit.md` · stato draft
 
 **Delta modulo only here.** Ranked list, gate e remediation globale negli hub progetto.
 
-- [Hub audit](../../../../../../docs/audit/ponytail-audit.md)
-- [Remediation](../../../../../../docs/project/ponytail-audit-remediation.md)
-- [Findings Media](raccolta-verifiche.md#ponytail-audit-over-engineering-3b0962b141)
+- [Hub audit](../../../../../../docs/qualita/audit/ponytail-audit.md)
+- [Remediation](../../../../../../docs/progetto/project/ponytail-audit-remediation.md)
+- [Findings Media](#ponytail-audit-over-engineering-3b0962b141)
 
 Aggiornare solo finding e stato specifici di questo modulo.
 
 
 <a id="visual-testing-playwright-puppeteer-24621915a1"></a>
 
-## Visual Testing con Playwright e Puppeteer: Modulo Media
+## Visual Testing con Playwright e Puppeteer — Modulo Media
 
-Fonte `wiki/concepts/visual-testing-playwright-puppeteer.md`
+Fonte `wiki/concepts/visual-testing-playwright-puppeteer.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "visual testing playwright puppeteer"
-issues: []
-discussions: []
-title: Visual Testing con Playwright e Puppeteer: Modulo Media
-type: concept
-sources:
-  - https://playwright.dev/docs/test-snapshots
-  - https://playwright-php.dev/
-  - https://www.browserstack.com/guide/playwright-vs-puppeteer
-confidence: high
-created: 2026-05-04
-updated: 2026-05-04
-tags: [visual-testing, playwright, puppeteer, e2e, screenshot, laravel, Media]
-related:
-  - playwright-testing-policy
-status: draft
-~~~
-
-</details>
-
-# Visual Testing con Playwright e Puppeteer: Modulo Media
-
-## Panoramica
+#### Panoramica
 
 Il testing visivo (visual regression testing) permette di rilevare cambiamenti UI non intenzionali confrontando screenshot di riferimento con screenshot attuali.
 
-Per la policy di collocazione dei test: vedi [Playwright Testing Policy](../../../../../../docs/wiki/concepts/playwright-testing-policy.md).
+Per la policy di collocazione dei test: vedi [Playwright Testing Policy](../../../../docs/wiki/concepts/playwright-testing-policy.md).
 
-## Collocazione Test
+#### Collocazione Test
 
 I test Playwright del modulo Media appartengono a:
 
@@ -5343,7 +3438,7 @@ I test Playwright del modulo Media appartengono a:
 laravel/Modules/Media/tests/Playwright/
 ```
 
-## Playwright vs Puppeteer
+#### Playwright vs Puppeteer
 
 | Criterio | Playwright | Puppeteer |
 |----------|-----------|-----------|
@@ -5352,7 +3447,7 @@ laravel/Modules/Media/tests/Playwright/
 | **Laravel** | Pest v4 nativo | Node.js |
 | **Uso consigliato** | Standard progetto | Task Chrome-only |
 
-## Esempio Base
+#### Esempio Base
 
 ```javascript
 // laravel/Modules/Media/tests/Playwright/visual-regression.spec.js
@@ -5368,7 +3463,7 @@ test('Media UI renders correctly', async ({ page }) => {
 });
 ```
 
-## Best Practices
+#### Best Practices
 
 1. **Atomici**: Screenshot di singoli componenti, non pagine intere
 2. **Stabile**: Usa `maxDiffPixelRatio: 0.02` per tolleranza sub-pixel
@@ -5376,18 +3471,18 @@ test('Media UI renders correctly', async ({ page }) => {
 4. **Animazioni**: Disabilita con `animations: 'disabled'`
 5. **CI/CD**: Esegui in ambiente Docker consistente
 
-## Risorse
+#### Risorse
 
 - [Playwright Docs](https://playwright.dev/)
-- [Visual Control Mastery](../../../../../../docs/wiki/concepts/visual-control-mastery.md)
-- [Playwright Testing Policy](../../../../../../docs/wiki/concepts/playwright-testing-policy.md)
+- [Visual Control Mastery](../../../../docs/wiki/concepts/visual-control-mastery.md)
+- [Playwright Testing Policy](../../../../docs/wiki/concepts/playwright-testing-policy.md)
 
 
 <a id="phpstan-fixes-ffmpeg-convertvideo-6a8fdc303d"></a>
 
 ## PHPStan Fixes 2026-05-06
 
-Fonte `wiki/troubleshooting/phpstan-fixes-ffmpeg-convertvideo.md`
+Fonte `wiki/troubleshooting/phpstan-fixes-ffmpeg-convertvideo.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -5406,31 +3501,7 @@ superseded_by: phpstan-fixes.md
 
 </details>
 
-# PHPStan Fixes - 2026-05-06
-
-## Issue: Modules\Media\Actions\Video\ConvertVideoAction
-
-PHPStan reported:
-- `method.nonObject`: `Cannot call method inFormat() on mixed` and `Cannot call method save() on mixed`.
-
-## Root Cause
-Fluent APIs in `laravel-ffmpeg` can return `mixed` or complex generic types that PHPStan cannot resolve without explicit assertions.
-
-## Fix Strategy
-1. Replace `@var` PHPDoc with `Webmozart\Assert\Assert::isInstanceOf()` for runtime and static verification.
-2. Ensure fluent chains are broken and verified at each step if necessary.
-
-## Issue: Modules\Media\Actions\Video\ConvertVideoByConvertDataAction
-
-PHPStan reported:
-- `method.notFound`: `Call to an undefined method ProtoneMedia\LaravelFFMpeg\Drivers\PHPFFMpeg::save()`.
-
-## Root Cause
-Incorrect type inference during fluent chain. `inFormat()` might return a driver instead of the exporter.
-
-## Fix Strategy
-1. BREAK the fluent chain.
-2. Assert type after `inFormat()`.
+Testo uguale o quasi a [PHPStan Fixes 2026-05-06](#phpstan-fixes-0baf1aa2f8). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-verifiche.md`.
 
 
 <a id="phpstan-fixes-0baf1aa2f8"></a>
@@ -5438,22 +3509,6 @@ Incorrect type inference during fluent chain. `inFormat()` might return a driver
 ## PHPStan Fixes 2026-05-06
 
 Fonte `wiki/troubleshooting/phpstan-fixes.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "PHPStan Fixes 2026-05-06"
-type: troubleshooting
-sources: ["phpstan_modules_initial.json"]
-confidence: verified
-created: 2026-05-06
-updated: 2026-05-06
-tags: [phpstan, media, ffmpeg, type-safety]
-status: draft
-qmd: "phpstan fixes - 2026-05-06 media"
-~~~
-
-</details>
 
 # PHPStan Fixes - 2026-05-06
 

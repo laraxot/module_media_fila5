@@ -93,9 +93,9 @@ Per i pattern di integrazione vedi la documentazione locale.
 
 La mappa tecnica e' in [docs/README.md](./docs/README.md); l'indice completo in [docs/index.md](./docs/index.md).
 
-- [Story BMAD del modulo](./docs/stories/)
-- [Architettura](./docs/architecture.md) · [Pattern](./docs/patterns.md) · [Troubleshooting](./docs/troubleshooting.md)
-- [FFmpeg](./docs/ffmpeg-usage.md) · [Performance](./docs/performance-optimization.md) · [Migrazioni](./docs/migrations.md) · [Testing](./docs/testing-guidelines.md)
+- [Story BMAD del modulo](../../../docs/progetto/stories/)
+- [Architettura](docs/wiki/argomenti/architettura.md#architecture-b82bfe7e81) · [Pattern](docs/wiki/argomenti/architettura.md#patterns-25969847e2) · [Troubleshooting](docs/wiki/argomenti/errori-risolti.md#troubleshooting-9f50835d85)
+- [FFmpeg](docs/wiki/argomenti/file-e-conversioni.md#ffmpeg-usage-d396569b4b) · [Performance](docs/wiki/reference/raccolta-interfaccia.md#performance-optimization-8c37e64ed5) · [Migrazioni](docs/wiki/reference/raccolta-architettura-parte-a.md#migrations-e1c370534d) · [Testing](docs/wiki/argomenti/test.md#testing-guidelines-465a24d91f)
 - [Regole del progetto](../../../docs/wiki/)
 - [README del progetto](../../README.md)
 
@@ -124,7 +124,7 @@ Mantenere `declare(strict_types=1);` in PHP, rispettare la configurazione PHPSta
 | File PHP di test | 46 |
 | Aree `app/` rilevate | Actions, Console, Contracts, Conversions, Datas, Enums, Exceptions, Filament, Http, Models, Providers, Rules, Services, Support, View, conversions |
 | Migrazioni PHP | 6 |
-| SSoT locale | [`docs/`](docs/) e [`docs/bmad/`](docs/bmad/) |
+| SSoT locale | [`docs/`](docs/) e [`docs/bmad/`](../../../docs/progetto/bmad/) |
 
 Questa scheda e' un inventario statico, non una dichiarazione di qualita'. Per ogni
 modifica eseguire i gate dal progetto Laravel:
@@ -136,7 +136,7 @@ php -d memory_limit=2G ./vendor/bin/phpstan analyse Modules/Media
 ```
 
 La responsabilita' del modulo, le decisioni architetturali e le opportunita' sono
-documentate negli artefatti BMAD sotto [`docs/bmad/`](docs/bmad/). I numeri vanno
+documentate negli artefatti BMAD sotto [`docs/bmad/`](../../../docs/progetto/bmad/). I numeri vanno
 rigenerati quando il modulo cambia; non copiarli in badge non verificati.
 
 ---

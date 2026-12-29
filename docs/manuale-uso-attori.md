@@ -53,7 +53,7 @@ Filament.
 
 ## Link a codice/docs
 
-- [Architettura](architecture.md)
+- [Manuale utente con screenshot](manuals/manuale-utente.md)
 - [Policy base](../app/Models/Policies/MediaBasePolicy.php)
 - [Policy media](../app/Models/Policies/MediaPolicy.php)
 - [Schema allegati](../app/Actions/GetAttachmentsSchemaAction.php)

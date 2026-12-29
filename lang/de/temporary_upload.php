@@ -4,11 +4,11 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'label' => 'Temporärer Upload',
-        'group' => 'Temporärer Upload',
-        'icon' => 'Temporärer Upload',
+        'label' => 'Temporäre Uploads',
+        'group' => 'Medien',
+        'icon' => 'heroicon-o-arrow-up-tray',
         'sort' => '96',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Temporärer Upload',
+    'plural_label' => 'Temporäre Uploads',
 ];

@@ -24,14 +24,14 @@ metadati.
 ## File canonici
 
 1. **[README.md](./README.md)** — questo file, punto di ingresso.
-2. **[architecture.md](./architecture.md)** — architettura verificata sul
+2. **[architecture.md](../wiki/reference/raccolta-storie-e-requisiti.md#architecture-93fb08bfac)** — architettura verificata sul
    codice: componenti reali, flussi, autorizzazione, dipendenze, schema della
    tabella `media`.
-3. **[purpose.md](./purpose.md)** — scopo e vincoli del modulo.
-4. **[audits/media-audit.md](./audits/media-audit.md)** — audit con i problemi
+3. **[purpose.md](../wiki/reference/raccolta-storie-e-requisiti.md#purpose-700e645eb4)** — scopo e vincoli del modulo.
+4. **[audits/media-audit.md](../wiki/argomenti/file-e-conversioni.md#media-audit-1fd2895c2f)** — audit con i problemi
    aperti (P1-1…P1-6) citati dall'architettura.
-5. **[decision-log.md](./decision-log.md)** — storico delle decisioni (D-1…D-5).
-6. **[00-index.md](./00-index.md)** e **[index.md](./index.md)** — indici della
+5. **[decision-log.md](../wiki/reference/raccolta-storie-e-requisiti.md#decision-log-844831935a)** — storico delle decisioni (D-1…D-5).
+6. **[00-index.md](../wiki/reference/raccolta-storie-e-requisiti.md#00-index-0e6117235f)** e **[index.md](./index.md)** — indici della
    cartella, usati per la discovery.
 
 ## Scopo del modulo
@@ -46,7 +46,7 @@ metadati.
 
 Due voci che le versioni precedenti di questo file elencavano fra gli scopi
 **non hanno riscontro nel codice** e sono state rimosse (verifica 2026-12-03,
-dettagli in [architecture.md](./architecture.md#affermazioni-delle-versioni-precedenti-non-riscontrate-nel-codice)):
+dettagli in [architecture.md](../wiki/reference/raccolta-storie-e-requisiti.md#architecture-93fb08bfac-affermazioni-delle-versioni-precedenti-non-riscontrate-nel-codice)):
 
 - **streaming video**: nessun HLS/DASH nel modulo;
   `Actions/Stream/StreamVideoAction` non ha caller;
@@ -58,8 +58,8 @@ dettagli in [architecture.md](./architecture.md#affermazioni-delle-versioni-prec
   erano dichiarati qui, nessuno dei due è importato dal modulo.
 - **Usato da:** Notify, User, Cms, Xot, Setting, Quaeris, oltre a temi e
   moduli applicativi (conteggi in
-  [architecture.md](./architecture.md#confini-e-dipendenze)).
-- Standard di documentazione: [`docs/rules/`](../../../../../docs/rules/) nella
+  [architecture.md](../wiki/reference/raccolta-storie-e-requisiti.md#architecture-93fb08bfac-confini-e-dipendenze)).
+- Standard di documentazione: [`docs/rules/`](../../../../../docs/agenti-e-operazioni/rules/) nella
   radice del repository.
 
-Per i dettagli architetturali, **[architecture.md](./architecture.md)**.
+Per i dettagli architetturali, **[architecture.md](../wiki/reference/raccolta-storie-e-requisiti.md#architecture-93fb08bfac)**.

@@ -22,6 +22,9 @@ return [
         'codec_audio' => [
             'label' => 'Codec audio',
         ],
+        'percentage' => [
+            'label' => 'Progress',
+        ],
     ],
     'actions' => [
         'create' => [
@@ -40,7 +43,22 @@ return [
             'label' => 'Layout',
         ],
         'convert' => [
-            'label' => 'Convert',
+            'label' => 'Restart conversion',
+        ],
+    ],
+    'table' => [
+        'empty_heading' => 'No media conversions',
+        'empty_description' => 'There is nothing to show: clear the active filters.',
+    ],
+    'filters' => [
+        'format' => [
+            'label' => 'Format',
+        ],
+        'codec_video' => [
+            'label' => 'Video codec',
+        ],
+        'codec_audio' => [
+            'label' => 'Audio codec',
         ],
     ],
 ];

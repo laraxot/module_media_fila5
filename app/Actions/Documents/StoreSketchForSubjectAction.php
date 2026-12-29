@@ -26,7 +26,9 @@ class StoreSketchForSubjectAction
 {
     use QueueableAction;
 
-    public function __construct(private readonly DecodePngDataUrlAction $decodePng) {}
+    public function __construct(private readonly DecodePngDataUrlAction $decodePng)
+    {
+    }
 
     /**
      * @param  array<string, mixed>  $payload  Tratti canvas grezzi.

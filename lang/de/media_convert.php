@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'label' => 'Medienkonvertierung',
-        'group' => 'Medienkonvertierung',
-        'icon' => 'Medienkonvertierung',
+        'label' => 'Medienkonvertierungen',
+        'group' => 'Medien',
+        'icon' => 'heroicon-o-arrows-right-left',
         'sort' => '20',
     ],
     'fields' => [
@@ -21,6 +21,6 @@ return [
             'description' => '',
         ],
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Medienkonvertierung',
+    'plural_label' => 'Medienkonvertierungen',
 ];

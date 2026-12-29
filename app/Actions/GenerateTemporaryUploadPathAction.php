@@ -9,9 +9,9 @@ use Spatie\QueueableAction\QueueableAction;
 use Webmozart\Assert\Assert;
 
 /**
- * @see docs/contracts/generate-temporary-upload-path-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/generate-temporary-upload-path-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 final class GenerateTemporaryUploadPathAction
 {

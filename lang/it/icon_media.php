@@ -50,13 +50,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Icon Media',
+            'label' => 'Crea icon media',
         ],
         'edit' => [
-            'label' => 'Modifica Icon Media',
+            'label' => 'Modifica icon media',
         ],
         'delete' => [
-            'label' => 'Elimina Icon Media',
+            'label' => 'Elimina icon media',
         ],
     ],
 ];

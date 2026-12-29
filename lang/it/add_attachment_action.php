@@ -45,13 +45,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Add Attachment Action',
+            'label' => 'Crea add attachment action',
         ],
         'edit' => [
-            'label' => 'Modifica Add Attachment Action',
+            'label' => 'Modifica add attachment action',
         ],
         'delete' => [
-            'label' => 'Elimina Add Attachment Action',
+            'label' => 'Elimina add attachment action',
         ],
     ],
 ];

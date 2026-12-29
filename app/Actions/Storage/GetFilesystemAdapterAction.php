@@ -14,9 +14,9 @@ use Spatie\QueueableAction\QueueableAction;
  *
  * `Storage::disk()` e' tipizzato sul contratto `Filesystem`, che non dichiara questi metodi.
  *
- * @see docs/contracts/get-filesystem-adapter-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/get-filesystem-adapter-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class GetFilesystemAdapterAction
 {

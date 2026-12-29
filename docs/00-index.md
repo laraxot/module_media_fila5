@@ -18,33 +18,33 @@ related:
 
 ## 🎯 **Lettura Essenziale**
 1. [README.md](README.md) - Panoramica completa, Upload e Processing.
-2. [roadmap.md](./roadmap.md) - Obiettivi di trasformazione e AI 2026.
-3. [philosophy.md](./philosophy.md) - "Il file come entità": la nostra visione del media.
+2. [roadmap.md](wiki/reference/raccolta-storie-e-requisiti.md#roadmap-51abe96bc4) - Obiettivi di trasformazione e AI 2026.
+3. [philosophy.md](wiki/reference/raccolta-conoscenza.md#philosophy-7b0270b522) - "Il file come entità": la nostra visione del media.
 
 ## 🎞️ **Video & Image Processing**
-- 🎥 **[FFmpeg Integration](./ffmpeg-integration.md)** - Guida alla gestione video e codec.
+- 🎥 **[FFmpeg Integration](wiki/reference/raccolta-funzionalita.md#ffmpeg-integration-89b365a883)** - Guida alla gestione video e codec.
 - 🖼️ **[Image Optimization](wiki/reference/raccolta-architettura.md#file-management-architecture-250fc52b31)** - Architettura di trasformazione immagini.
-- 🔄 **[Auto Conversions](./conversione-media.md)** - Logic per preview e watermark.
+- 🔄 **[Auto Conversions](wiki/reference/raccolta-funzionalita.md#conversione-media-7d6aa0b79a)** - Logic per preview e watermark.
 
 ## ☁️ **Cloud & Storage**
-- ☁️ **[S3 Integration](./s3test-corrections.md)** - Guida alla configurazione AWS S3/Minio.
-- 📁 **[File Management](wiki/reference/raccolta-funzionalita-parte-b.md#file-management-0d0dceda50)** - Organizzazione directory e disk strategy.
-- 📄 **[Responsive Images](wiki/reference/raccolta-funzionalita-parte-b.md#webm-fb8ae4fe9f)** - Gestione formati moderni (WebP, AVIF).
+- ☁️ **[S3 Integration](wiki/reference/raccolta-verifiche.md#s3test-corrections-8d42c8c50b)** - Guida alla configurazione AWS S3/Minio.
+- 📁 **[File Management](wiki/reference/raccolta-funzionalita.md#file-management-0d0dceda50)** - Organizzazione directory e disk strategy.
+- 📄 **[Responsive Images](wiki/reference/raccolta-funzionalita.md#webm-fb8ae4fe9f)** - Gestione formati moderni (WebP, AVIF).
 
 ## 🎨 **Filament & UI**
 - 🖼️ **[Media Library](./filament.md)** - La libreria media in Filament.
-- 🛠️ **[Table Actions](./filament-table-actions.md)** - Azioni di massa su file e directory.
+- 🛠️ **[Table Actions](wiki/reference/raccolta-interfaccia.md#filament-table-actions-0caadafd67)** - Azioni di massa su file e directory.
 
 ## 🧪 **Qualità e Sviluppo**
 - ✅ **[PHPStan Level 10](wiki/reference/raccolta-verifiche.md#phpstan-level10-fixes-9ce6efe9a4)** - Report di conformità totale.
-- ✅ **[PHPStan Intervention Image v4](./stories/0059-intervention-image-phpstan.md)** - `class.notFound` su Merge/Strip EXIF.
-- 🔬 **[Testing Guidelines](./testing.md)** - Strategie per testare upload e stream.
-- 🧹 **[PHPMD Analysis](wiki/reference/raccolta-funzionalita-parte-a.md#cyclomatic-complexity-report-021c74e22e)** - Pulizia degli algoritmi di conversione.
+- ✅ **[PHPStan Intervention Image v4](wiki/argomenti/storie-concluse.md#0059-intervention-image-phpstan-55bda08f12)** - `class.notFound` su Merge/Strip EXIF.
+- 🔬 **[Testing Guidelines](wiki/reference/raccolta-verifiche.md#testing-c7f6993de0)** - Strategie per testare upload e stream.
+- 🧹 **[PHPMD Analysis](wiki/reference/raccolta-funzionalita.md#cyclomatic-complexity-report-021c74e22e)** - Pulizia degli algoritmi di conversione.
 
 ## 📦 **Pacchetti Composer**
-- [Riferimento completo](../../../../docs/composer-packages-reference.md) | [Inventario 312 pacchetti](../../../../docs/architecture/composer-packages-full-inventory.md)
+- [Riferimento completo](../../../../docs/composer-packages-reference.md) | [Inventario 312 pacchetti](../../../../docs/architettura/architecture/composer-packages-full-inventory.md)
 - `pbmedia/laravel-ffmpeg` - Elaborazione video
-- `intervention/image` ^4.4 - Elaborazione immagini (API v4 tipizzata; vedi [story](./stories/0059-intervention-image-phpstan.md))
+- `intervention/image` ^4.4 - Elaborazione immagini (API v4 tipizzata; vedi [story](wiki/argomenti/storie-concluse.md#0059-intervention-image-phpstan-55bda08f12))
 
 ## 🔗 **Moduli Correlati**
 - [Xot](../../Xot/docs/README.md) - Base framework e Trait `HasMedia`.
@@ -56,7 +56,7 @@ related:
 
 ## Dependency Intelligence
 
-- [Dependency intelligence](wiki/reference/raccolta-funzionalita-parte-a.md#dependency-intelligence-535a24e29f)
+- [Dependency intelligence](wiki/reference/raccolta-funzionalita.md#dependency-intelligence-535a24e29f)
 
 ---
 

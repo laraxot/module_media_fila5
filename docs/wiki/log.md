@@ -16,7 +16,7 @@ module: "Media"
 
 - Gate Media: 27 errori (soprattutto `class.notFound` su `Intervention\Image\*`) → 0.
 - Causa: mismatch layout vendor v2 vs autoload v4.4.1; azioni Image allineate ad API v4.
-- Story: [0059-intervention-image-phpstan.md](../stories/0059-intervention-image-phpstan.md).
+- Story: [0059-intervention-image-phpstan.md](argomenti/storie-concluse.md#0059-intervention-image-phpstan-55bda08f12).
 
 ## [2026-05-27] lint | phpstan zero
 

@@ -62,7 +62,7 @@ return [
             'tooltip' => '',
         ],
         'xray_image' => [
-            'label' => 'Immagine Radiografica',
+            'label' => 'Immagine radiografica',
             'placeholder' => 'Carica l\'immagine radiografica',
             'helper_text' => 'Immagini diagnostiche e radiografie',
             'description' => 'Immagine radiografica o diagnostica',
@@ -129,13 +129,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Attachments Schema',
+            'label' => 'Crea attachments schema',
         ],
         'edit' => [
-            'label' => 'Modifica Attachments Schema',
+            'label' => 'Modifica attachments schema',
         ],
         'delete' => [
-            'label' => 'Elimina Attachments Schema',
+            'label' => 'Elimina attachments schema',
         ],
     ],
 ];

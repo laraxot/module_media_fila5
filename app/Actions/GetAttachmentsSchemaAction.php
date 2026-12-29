@@ -12,9 +12,9 @@ use Spatie\QueueableAction\QueueableAction;
 use Webmozart\Assert\Assert;
 
 /**
- * @see docs/contracts/get-attachments-schema-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/get-attachments-schema-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class GetAttachmentsSchemaAction
 {

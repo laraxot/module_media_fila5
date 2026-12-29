@@ -12,9 +12,9 @@ use function Safe\json_decode;
 use function Safe\json_encode;
 
 /**
- * @see docs/contracts/check-bucket-policy-action.md
+ * @see docs/contracts/diagnostic.md
  *
- * @contract docs/contracts/check-bucket-policy-action.md
+ * @contract docs/contracts/diagnostic.md
  */
 class CheckBucketPolicyAction
 {

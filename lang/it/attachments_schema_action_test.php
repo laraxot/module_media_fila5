@@ -41,13 +41,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Attachments Schema Action Test',
+            'label' => 'Crea attachments schema action test',
         ],
         'edit' => [
-            'label' => 'Modifica Attachments Schema Action Test',
+            'label' => 'Modifica attachments schema action test',
         ],
         'delete' => [
-            'label' => 'Elimina Attachments Schema Action Test',
+            'label' => 'Elimina attachments schema action test',
         ],
     ],
 ];

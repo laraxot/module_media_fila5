@@ -9,9 +9,9 @@ use Psr\Log\LoggerInterface;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/base-s3-action.md
+ * @see docs/contracts/s3.md
  *
- * @contract docs/contracts/base-s3-action.md
+ * @contract docs/contracts/s3.md
  */
 abstract class BaseS3Action
 {

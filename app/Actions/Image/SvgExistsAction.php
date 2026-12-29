@@ -13,9 +13,9 @@ use Webmozart\Assert\Assert;
  *
  * @method bool execute(string $svgName)
  *
- * @see docs/contracts/svg-exists-action.md
+ * @see docs/contracts/image.md
  *
- * @contract docs/contracts/svg-exists-action.md
+ * @contract docs/contracts/image.md
  */
 class SvgExistsAction
 {

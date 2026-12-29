@@ -9,7 +9,7 @@ return [
         'name' => 'Media',
         'plural' => 'Media',
         'group' => [
-            'name' => 'System',
+            'name' => 'Media',
             'description' => 'Multimedia file management',
         ],
         'label' => 'Media',
@@ -140,10 +140,34 @@ return [
             'tooltip' => '',
             'icon' => 'delete',
         ],
+        'view' => [
+            'label' => 'View',
+        ],
+        'view_attachment' => [
+            'label' => 'Open file',
+        ],
+        'download_attachment' => [
+            'label' => 'Download',
+        ],
+        'convert' => [
+            'label' => 'Convert to WebM',
+        ],
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Media file',
+    'plural_label' => 'Media',
     'model' => [
-        'label' => 'Model',
+        'label' => 'Media file',
+    ],
+    'table' => [
+        'empty_heading' => 'No media',
+        'empty_description' => 'There is no media to show: upload the first file or clear the active filters.',
+    ],
+    'filters' => [
+        'collection_name' => [
+            'label' => 'Collection',
+        ],
+        'mime_type' => [
+            'label' => 'MIME type',
+        ],
     ],
 ];

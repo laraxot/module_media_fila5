@@ -9,9 +9,9 @@ use RuntimeException;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/get-media-exporter-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/get-media-exporter-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 final class GetMediaExporterAction
 {

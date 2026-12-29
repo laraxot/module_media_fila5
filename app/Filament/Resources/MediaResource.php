@@ -15,10 +15,13 @@ use Modules\Media\Filament\Resources\MediaResource\Pages\ViewMedia;
 use Modules\Media\Models\Media;
 use Modules\Xot\Actions\User\ScopeRecordsToViewerAction;
 use Modules\Xot\Filament\Resources\XotBaseResource;
+use Modules\Xot\Filament\Traits\NotCreatableResourceTrait;
 use Override;
 
 class MediaResource extends XotBaseResource
 {
+    use NotCreatableResourceTrait;
+
     protected static ?string $model = Media::class;
 
     /**

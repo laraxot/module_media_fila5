@@ -8,4 +8,11 @@ return [
             'label' => 'Percentage',
         ],
     ],
+    'heading' => 'Convert to WebM',
+    'description' => 'Creates a WebM copy of the video next to the original file.',
+    'actions' => [
+        'begin' => [
+            'label' => 'Start conversion',
+        ],
+    ],
 ];

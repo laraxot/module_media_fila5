@@ -7,9 +7,9 @@ namespace Modules\Media\Actions\Diagnostic\Aws;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/run-full-aws-diagnostic-action.md
+ * @see docs/contracts/diagnostic.md
  *
- * @contract docs/contracts/run-full-aws-diagnostic-action.md
+ * @contract docs/contracts/diagnostic.md
  */
 class RunFullAwsDiagnosticAction
 {

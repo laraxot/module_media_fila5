@@ -4,13 +4,13 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'label' => 'Caricamento temporaneo',
-        'group' => 'Caricamento temporaneo',
-        'icon' => 'Caricamento temporaneo',
+        'label' => 'Caricamenti temporanei',
+        'group' => 'Media',
+        'icon' => 'heroicon-o-arrow-up-tray',
         'sort' => 96,
     ],
-    'label' => 'Temporary Upload',
-    'plural_label' => 'Temporary Upload (Plurale)',
+    'label' => 'Caricamento temporaneo',
+    'plural_label' => 'Caricamenti temporanei',
     'fields' => [
         'id' => [
             'label' => 'Identificativo',
@@ -19,19 +19,19 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'value' => [
-            'label' => 'value',
+            'label' => 'Valore',
         ],
     ],
     'actions' => [
@@ -45,25 +45,25 @@ return [
             'label' => 'Elimina caricamento temporaneo',
         ],
         'createAnother' => [
-            'label' => 'createAnother',
+            'label' => 'Crea e aggiungi un altro',
         ],
         'cancel' => [
-            'label' => 'cancel',
+            'label' => 'Annulla',
         ],
         'applyFilters' => [
-            'label' => 'applyFilters',
+            'label' => 'Applica filtri',
         ],
         'resetFilters' => [
-            'label' => 'resetFilters',
+            'label' => 'Azzera filtri',
         ],
         'applyTableColumnManager' => [
-            'label' => 'applyTableColumnManager',
+            'label' => 'Applica colonne',
         ],
         'openColumnManager' => [
-            'label' => 'openColumnManager',
+            'label' => 'Scegli colonne',
         ],
         'resetColumnManager' => [
-            'label' => 'resetColumnManager',
+            'label' => 'Ripristina colonne',
         ],
     ],
 ];

@@ -20,10 +20,10 @@ return [
             'label' => 'Nome file',
         ],
         'mime_type' => [
-            'label' => 'Tipo MIME',
+            'label' => 'Formato',
         ],
         'file_size' => [
-            'label' => 'Dimensione file',
+            'label' => 'Dimensione',
         ],
         'status' => [
             'label' => 'Stato',
@@ -44,6 +44,28 @@ return [
         ],
         'delete' => [
             'label' => 'Elimina',
+        ],
+    ],
+    'table' => [
+        'empty_heading' => 'Nessun caricamento temporaneo',
+        'empty_description' => 'Non ci sono caricamenti temporanei da mostrare: rimuovi i filtri attivi.',
+    ],
+    'filters' => [
+        'status' => [
+            'label' => 'Stato',
+        ],
+        'mime_type' => [
+            'label' => 'Formato',
+        ],
+    ],
+    'navigation' => [
+        'icon' => 'heroicon-o-arrow-up-tray',
+    ],
+    'options' => [
+        'status' => [
+            'uploading' => 'In caricamento',
+            'completed' => 'Completato',
+            'failed' => 'Fallito',
         ],
     ],
 ];

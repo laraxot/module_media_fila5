@@ -42,10 +42,18 @@ describe('TemporaryUpload Model', function (): void {
         expect($upload->getConnectionName())->toBe('media');
     });
 
-    it('has empty guarded array', function (): void {
-        $upload = new TemporaryUpload;
+    it('assigns in massa solo le colonne dichiarate, mai id o autori', function (): void {
+        $upload = (new TemporaryUpload)->fill([
+            'session_id' => 'sessione-sintetica',
+            'status' => 'uploading',
+            'id' => 'uuid-forzato',
+            'created_by' => 'intruso',
+            'deleted_at' => '2026-12-26 00:00:00',
+        ]);
 
-        expect($upload->getGuarded())->toBe([]);
+        expect($upload->session_id)->toBe('sessione-sintetica')
+            ->and($upload->status)->toBe('uploading')
+            ->and($upload->getAttributes())->not->toHaveKeys(['id', 'created_by', 'deleted_at']);
     });
 
     it('has findByMediaUuid static method', function (): void {

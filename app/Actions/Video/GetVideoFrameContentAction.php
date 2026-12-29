@@ -15,9 +15,9 @@ use ProtoneMedia\LaravelFFMpeg\Support\FFMpeg;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/get-video-frame-content-action.md
+ * @see docs/contracts/video.md
  *
- * @contract docs/contracts/get-video-frame-content-action.md
+ * @contract docs/contracts/video.md
  */
 class GetVideoFrameContentAction
 {

@@ -1,4 +1,5 @@
 ---
+created: 2026-12-16
 document_type: story
 updated: 2026-12-16
 title: "Media: conversione video senza phpstan-ignore, formato via inFormat()"
@@ -6,8 +7,8 @@ status: review
 date: 2026-12-02
 module: Media
 related:
-  - ../contracts/convert-video-by-convert-data-action.md
-  - ../contracts/convert-video-by-media-convert-action.md
+  - ../contracts/video.md
+  - ../contracts/video.md
   - ../../tests/Unit/Actions/ConvertVideoFormatTest.php
 qmd: "media ConvertVideoByConvertDataAction ConvertVideoByMediaConvertAction phpstan-ignore method.notFound addFilter inFormat preset laravel-ffmpeg"
 ---
@@ -30,7 +31,7 @@ Causa (letta nel vendor `pbmedia/laravel-ffmpeg` 8.10.0):
 - `ConvertVideoByMediaConvertAction` chiudeva con `update(['status' => 'completed'])`, ma
   `media_converts` non ha la colonna `status`.
 
-L'ignore nascondeva quindi un bug reale. Contratti (`docs/contracts/convert-video-by-*.md`, accepted)
+L'ignore nascondeva quindi un bug reale. Contratti (`docs/architettura/contracts/convert-video-by-*.md`, accepted)
 e `tests/Unit/Actions/ConvertVideoFormatTest.php` descrivevano gia' il comportamento corretto, mai arrivato nel codice.
 
 ## Decision Drivers

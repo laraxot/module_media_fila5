@@ -8,7 +8,7 @@ updated: 2026-11-24
 status: superseded
 related:
   - ../../app/Actions/Image/StripImageMetadataAction.php
-  - ../contracts/strip-image-metadata-action.md
+  - ../contracts/image.md
   - ../stories/0053-media-mobile-camera-upload.story.md
 superseded_by: ./0005-strip-image-metadata-server-side.md
 ---

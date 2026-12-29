@@ -75,7 +75,7 @@ return [
     'plural_label' => 'Missing Plural label',
     'actions' => [
         'create' => [
-            'label' => 'create',
+            'label' => 'Create',
         ],
         'logout' => [
             'tooltip' => '',

@@ -8,9 +8,9 @@ use Aws\S3\Exception\S3Exception;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/delete-file-action.md
+ * @see docs/contracts/s3.md
  *
- * @contract docs/contracts/delete-file-action.md
+ * @contract docs/contracts/s3.md
  */
 class DeleteFileAction extends BaseS3Action
 {

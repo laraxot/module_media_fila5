@@ -17,5 +17,13 @@
         "tailwindcss": "^4.3.5",
         "tippy.js": "^6.3.7",
         "vite": "^8.4.2"
+    },
+    "dependencies": {
+        "heic2any": "^0.0.4"
+    },
+    "overrides": {
+        "@tailwindcss/typography": {
+            "postcss-selector-parser": "6.1.6"
+        }
     }
 }

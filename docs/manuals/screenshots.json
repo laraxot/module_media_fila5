@@ -1,0 +1,150 @@
+{
+  "module": "Media",
+  "note": "Istanza di prova locale con dati sintetici (nomi e indirizzi example.test); invii reali bloccati. Rigenerare con bin/capture-manuals.cjs Media.",
+  "shots": [
+    {
+      "name": "media-login",
+      "path": "/media/admin/login",
+      "caption": "Pagina di accesso",
+      "auth": false,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:42:44.708Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 32968,
+        "sha256": "aac2f25857b39ce1df07a5dc9210aceb893850852c13ff2c44610ffb2fc34501"
+      }
+    },
+    {
+      "name": "media-dashboard",
+      "path": "/media/admin",
+      "caption": "Pagina iniziale del pannello",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:42:48.898Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 70776,
+        "sha256": "e8eac473431eef13372c1b731d15837b5a9bafab4ed6ea59acf40b1d0c8a32df"
+      }
+    },
+    {
+      "name": "media-elenco",
+      "path": "/media/admin/media",
+      "caption": "Elenco dei file",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:42:51.185Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 89324,
+        "sha256": "049b51b127de9b656e6a755572e9d456964ad4535ea1b10aad27ec17de01bb48"
+      }
+    },
+    {
+      "name": "media-dettaglio",
+      "path": "/media/admin/media/{first}",
+      "caption": "Dettaglio di un file video",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:42:54.651Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 98062,
+        "sha256": "2e2d4967fa374fe62f384d779909b0a2b48ba6db1297f2d1bf3459e34b2aa0ec"
+      }
+    },
+    {
+      "name": "media-modifica",
+      "path": "/media/admin/media/{first}/edit",
+      "caption": "Modifica dei dati di un file",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:42:57.805Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 70324,
+        "sha256": "8d31f2f20aa04eaca0b156764db8dde4d16930d71e998ac251048ef325cbbe99"
+      }
+    },
+    {
+      "name": "media-conversioni",
+      "path": "/media/admin/media-converts",
+      "caption": "Elenco delle conversioni",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:42:59.990Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 70580,
+        "sha256": "84c731a620ea73c687ee6071bd914365d441c792dd187cab99670957572ccc75"
+      }
+    },
+    {
+      "name": "media-conversione-crea",
+      "path": "/media/admin/media-converts/create",
+      "caption": "Creazione di una conversione",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:43:02.155Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 82728,
+        "sha256": "622a4d818b8a55cfede9892ac699c259fdbd86b6e68cb94f799fbf5c23b76e47"
+      }
+    },
+    {
+      "name": "media-caricamenti-temporanei",
+      "path": "/media/admin/temporary-uploads",
+      "caption": "Elenco dei caricamenti temporanei",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:43:04.458Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 71118,
+        "sha256": "0dbb0cae59a6f309bbe725ca394dd8445b29f0fdcb6a6d01ffb6662e19826cd4"
+      }
+    },
+    {
+      "name": "media-impostazioni",
+      "path": "/media/admin/setting",
+      "caption": "Impostazioni degli allegati",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:43:06.666Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 77614,
+        "sha256": "231bfeb3c056eb1668a32c2c612b4e58858a458a8694350668463fcce6212853"
+      }
+    }
+  ]
+}

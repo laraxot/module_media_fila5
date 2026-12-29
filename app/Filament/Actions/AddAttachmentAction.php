@@ -48,7 +48,8 @@ class AddAttachmentAction extends XotBaseAction
     public static function getFormSchema(bool $asset = true): array
     {
         // Kilobytes: Filament maxSize() wants KB, while media-library.max_file_size is in bytes.
-        $max_size = MediaConfigData::make()->attachment_max_size_kb;
+        $config = MediaConfigData::make();
+        $max_size = $config->attachment_max_size_kb;
 
         return [
             FileUpload::make('file')
@@ -56,6 +57,9 @@ class AddAttachmentAction extends XotBaseAction
                 ->storeFileNamesIn('original_file_name')
                 ->visibility('private')
                 ->maxSize($max_size)
+                // Stessi tipi della config tenant usati da GetAttachmentsSchemaAction:
+                // senza, questa azione accettava qualunque file (audit BO 2026-12-26).
+                ->acceptedFileTypes($config->attachment_mime_types)
                 ->required()
                 ->columnSpanFull(),
             TextInput::make('name')

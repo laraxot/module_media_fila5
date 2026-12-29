@@ -155,4 +155,10 @@ class Media extends SpatieMedia
             'responsive_images' => 'array',
         ];
     }
+
+    /** Il file e' un video: solo questi si possono convertire in WebM. */
+    public function isVideo(): bool
+    {
+        return str_starts_with((string) $this->mime_type, 'video/');
+    }
 }

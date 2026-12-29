@@ -33,11 +33,11 @@ return [
             'tooltip' => 'Mostra la configurazione AWS corrente',
         ],
         'clearResults' => [
-            'label' => 'Cancella Risultati',
+            'label' => 'Cancella risultati',
             'tooltip' => 'Cancella tutti i risultati dei test',
         ],
         'sendEmail' => [
-            'label' => 'Invia Email Test',
+            'label' => 'Invia email test',
             'tooltip' => 'Invia email con allegato per test',
         ],
     ],

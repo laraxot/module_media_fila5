@@ -44,7 +44,7 @@ return [
             'description' => '',
         ],
         'filename' => [
-            'label' => 'Nome File',
+            'label' => 'Nome file',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -86,7 +86,7 @@ return [
             'description' => '',
         ],
         'select_all' => [
-            'name' => 'Seleziona Tutti',
+            'name' => 'Seleziona tutti',
             'message' => '',
             'label' => '',
             'tooltip' => '',

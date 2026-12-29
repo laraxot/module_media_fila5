@@ -16,6 +16,15 @@ return [
         'status' => [
             'label' => 'Status',
         ],
+        'file_name' => [
+            'label' => 'File name',
+        ],
+        'mime_type' => [
+            'label' => 'Type',
+        ],
+        'file_size' => [
+            'label' => 'Size',
+        ],
     ],
     'actions' => [
         'create' => [
@@ -32,6 +41,28 @@ return [
         ],
         'layout' => [
             'label' => 'Layout',
+        ],
+    ],
+    'table' => [
+        'empty_heading' => 'No temporary uploads',
+        'empty_description' => 'There are no temporary uploads to show: clear the active filters.',
+    ],
+    'filters' => [
+        'status' => [
+            'label' => 'Status',
+        ],
+        'mime_type' => [
+            'label' => 'MIME type',
+        ],
+    ],
+    'navigation' => [
+        'icon' => 'heroicon-o-arrow-up-tray',
+    ],
+    'options' => [
+        'status' => [
+            'uploading' => 'Uploading',
+            'completed' => 'Completed',
+            'failed' => 'Failed',
         ],
     ],
 ];

@@ -105,14 +105,14 @@ class S3Test extends XotBasePage
     protected function getFormActions(): array
     {
         return [
-            Action::make('testCredentials')->color('secondary')->action('test_credentials'),
-            Action::make('testS3Connection')->color('info')->action('test_s3_connection'),
-            Action::make('testPermissions')->color('warning')->action('test_permissions'),
-            Action::make('testBucketPolicy')->color('danger')->action('test_bucket_policy'),
-            Action::make('testCloudFront')->color('success')->action('test_cloud_front'),
-            Action::make('testFileOperations')->color('primary')->action('test_file_operations'),
+            Action::make('testCredentials')->color('gray')->action('test_credentials'),
+            Action::make('testS3Connection')->color('gray')->action('test_s3_connection'),
+            Action::make('testPermissions')->color('gray')->action('test_permissions'),
+            Action::make('testBucketPolicy')->color('gray')->action('test_bucket_policy'),
+            Action::make('testCloudFront')->color('gray')->action('test_cloud_front'),
+            Action::make('testFileOperations')->color('gray')->action('test_file_operations'),
             Action::make('debugConfig')->color('gray')->action('debugConfig'),
-            Action::make('clearResults')->color('warning')->action('clearResults'),
+            Action::make('clearResults')->color('gray')->action('clearResults'),
             Action::make('test01')->submit('test01'),
         ];
     }
@@ -134,6 +134,7 @@ class S3Test extends XotBasePage
         return [
             Grid::make(2)->schema([
                 FileUpload::make('attachment')
+                    ->maxSize(10240)
                     ->disk('s3')
                     ->directory($attachmentDir)
                     ->visibility('private')

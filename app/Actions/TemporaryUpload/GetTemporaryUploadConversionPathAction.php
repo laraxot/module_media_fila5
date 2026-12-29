@@ -11,9 +11,9 @@ use Webmozart\Assert\Assert;
 /**
  * Genera il path per le conversioni di un upload temporaneo.
  *
- * @see docs/contracts/get-temporary-upload-conversion-path-action.md
+ * @see docs/contracts/temporary-upload.md
  *
- * @contract docs/contracts/get-temporary-upload-conversion-path-action.md
+ * @contract docs/contracts/temporary-upload.md
  */
 final class GetTemporaryUploadConversionPathAction
 {

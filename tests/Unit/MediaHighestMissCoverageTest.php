@@ -43,7 +43,7 @@ describe('Media highest-miss coverage', function (): void {
 
         Assert::assertSame(MediaConvert::class, MediaConvertResource::getModel());
         Assert::assertArrayHasKey('index', MediaConvertResource::getPages());
-        Assert::assertArrayHasKey('format', (new MediaConvertForm)->getFormSchema());
+        Assert::assertArrayHasKey('format', TestCase::flattenSections((new MediaConvertForm)->getFormSchema()));
 
         Assert::assertSame(TemporaryUpload::class, TemporaryUploadResource::getModel());
         Assert::assertNotEmpty(TemporaryUploadResource::getPages());

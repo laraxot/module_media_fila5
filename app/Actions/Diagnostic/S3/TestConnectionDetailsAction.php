@@ -10,9 +10,9 @@ use Modules\Media\Actions\Diagnostic\Aws\GetAwsS3ErrorSolutionAction;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/test-connection-details-action.md
+ * @see docs/contracts/diagnostic.md
  *
- * @contract docs/contracts/test-connection-details-action.md
+ * @contract docs/contracts/diagnostic.md
  */
 class TestConnectionDetailsAction
 {

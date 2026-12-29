@@ -5,7 +5,8 @@ declare(strict_types=1);
 return [
     'name' => 'Media',
     'description' => 'Modulo per la gestione dei file multimediali e documenti',
-    'icon' => 'heroicon-o-photo',
+    'icon' => 'heroicon-o-photo', // registro PanelModuleAdapter (#1315)
+    'navigation_sort' => 70,
     'navigation' => [
         'enabled' => true,
         'sort' => 60,

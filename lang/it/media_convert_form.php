@@ -32,4 +32,14 @@ return [
             'label' => 'Velocità',
         ],
     ],
+    'sections' => [
+        'encoding' => [
+            'heading' => 'Codifica',
+            'description' => 'Formato e codec del video prodotto.',
+        ],
+        'quality' => [
+            'heading' => 'Qualità e dimensioni',
+            'description' => 'Bitrate, dimensioni e risorse usate dalla conversione.',
+        ],
+    ],
 ];

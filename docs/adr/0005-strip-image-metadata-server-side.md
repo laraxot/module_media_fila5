@@ -9,7 +9,7 @@ status: accepted
 decision-makers: [Media]
 related:
   - ../../app/Actions/Image/StripImageMetadataAction.php
-  - ../contracts/strip-image-metadata-action.md
+  - ../contracts/image.md
 qmd: "strip image metadata server side metadati"
 ---
 
@@ -62,7 +62,7 @@ Domanda: dove e con quale libreria garantire che nessun metadato resti nel file 
 ## Conferma
 
 - `tests/Unit/Actions/Image/StripImageMetadataActionTest.php`, invarianti `MEDIA-STRIP-INV-1`..`5` del contratto
-  [StripImageMetadataAction](../contracts/strip-image-metadata-action.md): fixture con GPS e Orientation=6 costruite byte per
+  [StripImageMetadataAction](../contracts/image.md#strip-image-metadata-action-4f53c820ec): fixture con GPS e Orientation=6 costruite byte per
   byte, controllo che il GPS ci fosse prima, PNG con `tEXt`/`iTXt`, PDF intatto, caso di controllo sul mime. Da `laravel/`:
   `vendor/bin/pest Modules/Media/tests --group=MEDIA-STRIP-INV-1` (runner con DB isolato: `bashscripts/tools/pest-scratch-db.sh`).
 - La registrazione del listener in FixCity non ha una conferma automatica citata qui: voce di review su ogni nuovo percorso

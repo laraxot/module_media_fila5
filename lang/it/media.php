@@ -9,7 +9,7 @@ return [
         'name' => 'Media',
         'plural' => 'Media',
         'group' => [
-            'name' => 'Sistema',
+            'name' => 'Media',
             'description' => 'Gestione dei file multimediali',
         ],
         'label' => 'Media',
@@ -36,13 +36,13 @@ return [
             'description' => '',
         ],
         'filename' => [
-            'label' => 'Nome File',
+            'label' => 'Nome file',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'mime_type' => [
-            'label' => 'Tipo',
+            'label' => 'Formato',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -78,7 +78,7 @@ return [
             'description' => '',
         ],
         'select_all' => [
-            'name' => 'Seleziona Tutti',
+            'name' => 'Seleziona tutti',
             'message' => '',
             'label' => 'Seleziona tutto',
             'tooltip' => '',
@@ -114,10 +114,10 @@ return [
             'label' => 'Ordine',
         ],
         'model_type' => [
-            'label' => 'Tipo di oggetto',
+            'label' => 'Collegato a',
         ],
         'model_id' => [
-            'label' => 'Oggetto',
+            'label' => 'Identificativo del collegamento',
         ],
         'created_at' => [
             'label' => 'Creato il',
@@ -139,25 +139,25 @@ return [
         'delete' => [
             'tooltip' => '',
             'icon' => 'delete',
-            'label' => 'delete',
+            'label' => 'Elimina',
         ],
         'convert' => [
-            'label' => 'Converti',
+            'label' => 'Converti in WebM',
         ],
         'create' => [
-            'label' => 'create',
+            'label' => 'Crea file multimediale',
         ],
         'createAnother' => [
-            'label' => 'createAnother',
+            'label' => 'Crea e aggiungi un altro',
         ],
         'cancel' => [
-            'label' => 'cancel',
+            'label' => 'Annulla',
         ],
         'layout' => [
-            'label' => 'layout',
+            'label' => 'Layout',
         ],
         'view' => [
-            'label' => 'view',
+            'label' => 'Visualizza',
         ],
         'view_attachment' => [
             'label' => 'Apri il file',
@@ -167,8 +167,20 @@ return [
         ],
     ],
     'model' => [
-        'label' => 'media.model',
+        'label' => 'File multimediale',
     ],
-    'label' => 'Media',
+    'label' => 'File multimediale',
     'plural_label' => 'Media',
+    'table' => [
+        'empty_heading' => 'Nessun media',
+        'empty_description' => 'Non ci sono media da mostrare: carica il primo file o rimuovi i filtri attivi.',
+    ],
+    'filters' => [
+        'collection_name' => [
+            'label' => 'Collezione',
+        ],
+        'mime_type' => [
+            'label' => 'Formato',
+        ],
+    ],
 ];

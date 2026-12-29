@@ -17,9 +17,9 @@ use Symfony\Component\HttpFoundation\File\UploadedFile;
  *
  * Nginx `client_max_body_size` is not visible from PHP; the browser still needs to send small files (see the camera upload ADR).
  *
- * @see docs/contracts/get-effective-upload-limit-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/get-effective-upload-limit-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 final class GetEffectiveUploadLimitAction
 {

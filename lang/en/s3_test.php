@@ -52,7 +52,7 @@ return [
             'label' => 'CloudFront test',
         ],
         'test01' => [
-            'label' => 'Test 01',
+            'label' => 'Test attachment',
         ],
         'profile' => [
             'label' => 'Profile',
@@ -64,4 +64,10 @@ return [
     'label' => 'S3 test',
     'plural_label' => 'S3 tests',
     'title' => 'S3 test',
+    'sections' => [
+        'page' => [
+            'title' => 'S3 disk',
+            'description' => 'Each button runs one check on the configured S3 disk; the outcome appears in the box.',
+        ],
+    ],
 ];

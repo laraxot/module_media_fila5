@@ -10,9 +10,9 @@ use Modules\Media\Actions\CloudFront\GetCloudFrontSignedUrlAction;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/run-s3-save-test-action.md
+ * @see docs/contracts/diagnostic.md
  *
- * @contract docs/contracts/run-s3-save-test-action.md
+ * @contract docs/contracts/diagnostic.md
  */
 class RunS3SaveTestAction
 {

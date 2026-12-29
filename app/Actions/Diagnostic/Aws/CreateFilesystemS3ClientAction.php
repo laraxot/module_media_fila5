@@ -8,9 +8,9 @@ use Aws\S3\S3Client;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/create-filesystem-s3-client-action.md
+ * @see docs/contracts/diagnostic.md
  *
- * @contract docs/contracts/create-filesystem-s3-client-action.md
+ * @contract docs/contracts/diagnostic.md
  */
 class CreateFilesystemS3ClientAction
 {

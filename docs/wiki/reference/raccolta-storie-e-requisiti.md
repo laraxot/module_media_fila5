@@ -3,7 +3,8 @@ title: "Media · Storie e requisiti"
 type: reference
 qmd: "Media Storie e requisiti indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Media · Storie e requisiti
@@ -14,7 +15,7 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [Media Module - Sprint Planning](#sprint-planning-cdbcc9006c) · `SPRINT_PLANNING.md`
 - [stream](#stream-3e0d3dc931) · `bmad/--stream.md`
 - [competitors](#competitors-dfa7186d86) · `bmad/-competitors.md`
-- [📚 **Indice Documentazione Modulo Media**](#00-index-0e6117235f) · `bmad/00-index.md`
+- [Indice BMAD — Media](#00-index-0e6117235f) · `bmad/00-index.md` · stato active
 - [Architecture: Media Module](#architecture-fba7fac347) · `bmad/ARCHITECTURE.md`
 - [Bad Practices – Media Module](#bad-practices-270c4a998a) · `bmad/BAD_PRACTICES.md`
 - [Boost Skill Fix Summary - Media Module](#boost-skill-fix-summary-2ebd0faec3) · `bmad/BOOST_SKILL_FIX_SUMMARY.md`
@@ -26,56 +27,163 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [AI Methodologies Handbook](#ai-methodologies-106f54876d) · `bmad/ai-methodologies.md`
 - [Media Module Analysis](#analysis-bb89e1b013) · `bmad/analysis.md`
 - [API Integration](#api-integration-f47d602b0d) · `bmad/api-integration.md`
-- [Media: architettura BMAD](#module-boundary-b02a929320) · `bmad/architecture/module-boundary.md`
-- [architecture rules: puntatore](#architecture-rules-1e5177acb6) · `bmad/architecture-rules.md`
-- [Architettura - Modulo Media](#architecture-93fb08bfac) · `bmad/architecture.md`
+- [Media — architettura](#module-boundary-b02a929320) · `bmad/architecture/module-boundary.md` · stato active
+- [Architecture rules (puntatore)](#architecture-rules-1e5177acb6) · `bmad/architecture-rules.md` · stato superseded
+- [Architettura — Media](#architecture-93fb08bfac) · `bmad/architecture.md` · stato review
 - [Aws](#aws-79ab8ce004) · `bmad/aws.md`
-- [bad practices](#bad-practices-cccda5db8e) · `bmad/bad-practices.md`
-- [Bad Practices – Media Module](#bad-practices-fe448e5217) · `bmad/bad_practices.md`
-- [Best Practices](#best-practices-94fb702775) · `bmad/best-practices.md`
+- [Bad Practices — modulo Media](#bad-practices-cccda5db8e) · `bmad/bad-practices.md` · stato active
+- [Bad Practices – Media Module](#bad-practices-fe448e5217) · `bmad/bad_practices.md` · stato superseded
+- [Best Practices](#best-practices-94fb702775) · `bmad/best-practices.md` · stato superseded
 - [Asset binari](#binary-assets-794e2fab21) · `bmad/binary-assets.md`
-- [Media: BMAD dossier](#bmad-dossier-155dd63c2b) · `bmad/bmad-dossier.md`
+- [Media — BMAD dossier](#bmad-dossier-155dd63c2b) · `bmad/bmad-dossier.md` · stato draft
 - [BMAD Planning: Media](#bmad-planning-355dbd317e) · `bmad/bmad-planning.md`
-- [Boost Skill Fix Summary - Media Module](#boost-skill-fix-summary-0e57a3f123) · `bmad/boost-skill-fix-summary.md`
-- [Boost Skill Fix Summary - Media Module](#boost-skill-fix-summary-042bb5716a) · `bmad/boost_skill_fix_summary.md`
+- [Boost Skill Fix Summary — modulo Media](#boost-skill-fix-summary-0e57a3f123) · `bmad/boost-skill-fix-summary.md` · stato active
+- [Boost Skill Fix Summary - Media Module](#boost-skill-fix-summary-042bb5716a) · `bmad/boost_skill_fix_summary.md` · stato superseded
 - [Analisi Dettagliata dei Colli di Bottiglia - Modulo Media](#bottlenecks-detailed-analisi-dettagliata-colli-bottiglia-9be7a5c0c3) · `bmad/bottlenecks-detailed-analisi-dettagliata-colli-bottiglia.md`
-- [Analisi Dettagliata dei Colli di Bottiglia - Modulo Media](#bottlenecks-detailed-3b7aed0ab1) · `bmad/bottlenecks-detailed.md`
-- [Colli di Bottiglia e Soluzioni - Modulo Media](#bottlenecks-a646fb5cfa) · `bmad/bottlenecks.md`
-- [Media: brainstorming BMAD](#module-opportunities-7f8b1a9f86) · `bmad/brainstorming/module-opportunities.md`
-- [Media - brainstorming](#brainstorming-7630b6d385) · `bmad/brainstorming.md`
+- [Analisi Dettagliata dei Colli di Bottiglia - Modulo Media](#bottlenecks-detailed-3b7aed0ab1) · `bmad/bottlenecks-detailed.md` · stato draft
+- [Colli di Bottiglia e Soluzioni - Modulo Media](#bottlenecks-a646fb5cfa) · `bmad/bottlenecks.md` · stato superseded
+- [Media — brainstorming](#module-opportunities-7f8b1a9f86) · `bmad/brainstorming/module-opportunities.md` · stato active
+- [Media - brainstorming](#brainstorming-7630b6d385) · `bmad/brainstorming.md` · stato active
 - [Media Module - Business Logic Overview](#business-logic-overview-9afc6cd83e) · `bmad/business-logic-overview.md`
-- [Case Sensitivity Rules - Media Module](#case-sensitivity-rules-f98cec760b) · `bmad/case-sensitivity-rules.md`
-- [Competitors: risorse esterne](#competitors-05e6bc415b) · `bmad/competitors.md`
+- [Case Sensitivity Rules - Media Module](#case-sensitivity-rules-f98cec760b) · `bmad/case-sensitivity-rules.md` · stato superseded
+- [Competitors — risorse esterne](#competitors-05e6bc415b) · `bmad/competitors.md` · stato draft
 - [BMAD completion pack: Media](#completion-dc474e88b9) · `bmad/completion.md`
-- [Media Module Test Coverage](#coverage-7277d07fef) · `bmad/coverage.md`
-- [Decision Log - Modulo Media](#decision-log-844831935a) · `bmad/decision-log.md`
-- [Media: epic 5.250: architettura e contratto API modulo](#architecture-contract-epic-81e4e2b4d1) · `bmad/epics/architecture-contract.epic.md`
-- [Media: epic roadmap BMAD](#module-roadmap-2025dc0a4b) · `bmad/epics/module-roadmap.md`
-- [Epics e User Stories - Modulo Media](#epics-b7fd8ae987) · `bmad/epics.md`
+- [Media Module Test Coverage](#coverage-7277d07fef) · `bmad/coverage.md` · stato superseded
+- [Decision log — Media](#decision-log-844831935a) · `bmad/decision-log.md` · stato active
+- [Epic 5.250 — architettura e contratto API modulo Media](#architecture-contract-epic-81e4e2b4d1) · `bmad/epics/architecture-contract.epic.md` · stato draft
+- [Media — epic roadmap](#module-roadmap-2025dc0a4b) · `bmad/epics/module-roadmap.md` · stato active
+- [Epics — Media](#epics-b7fd8ae987) · `bmad/epics.md` · stato active
 - [Media: indice BMAD](#index-8ccf085743) · `bmad/index.md`
-- [Inventario Http/Livewire → Filament widget: Media](#livewire-inventory-2296922195) · `bmad/livewire-inventory.md`
+- [Inventario: Livewire HTTP → Filament widget, modulo Media](#livewire-inventory-2296922195) · `bmad/livewire-inventory.md` · stato approved
 - [Architecture: Media](#livewire-widget-architecture-e6c9bc4da1) · `bmad/livewire-widget-architecture.md`
-- [Brainstorming: Media](#livewire-widget-brainstorming-c8b308bfea) · `bmad/livewire-widget-brainstorming.md`
-- [Conversione Livewire → widget: Media](#livewire-widget-conversion-0245a07aa2) · `bmad/livewire-widget-conversion.md`
-- [Decision log: Media](#livewire-widget-decision-log-ffde0d1b90) · `bmad/livewire-widget-decision-log.md`
-- [Epics: Media Livewire](#livewire-widget-epics-84ca95e082) · `bmad/livewire-widget-epics.md`
-- [PRD: Media](#livewire-widget-prd-33d155a459) · `bmad/livewire-widget-prd.md`
+- [Brainstorming](#livewire-widget-brainstorming-c8b308bfea) · `bmad/livewire-widget-brainstorming.md` · stato draft
+- [Media — Livewire → widget Filament (documento superato)](#livewire-widget-conversion-0245a07aa2) · `bmad/livewire-widget-conversion.md` · stato draft
+- [Decision log](#livewire-widget-decision-log-ffde0d1b90) · `bmad/livewire-widget-decision-log.md` · stato draft
+- [Epic 12](#livewire-widget-epics-84ca95e082) · `bmad/livewire-widget-epics.md` · stato draft
+- [PRD Media](#livewire-widget-prd-33d155a459) · `bmad/livewire-widget-prd.md` · stato draft
 - [Product brief: Media](#livewire-widget-product-brief-c720f95d37) · `bmad/livewire-widget-product-brief.md`
-- [Project context: Media clip](#livewire-widget-project-context-17f32edc3e) · `bmad/livewire-widget-project-context.md`
+- [Context Media](#livewire-widget-project-context-17f32edc3e) · `bmad/livewire-widget-project-context.md` · stato draft
 - [Tech spec: Media](#livewire-widget-tech-spec-ad798516f2) · `bmad/livewire-widget-tech-spec.md`
 - [UX: Media](#livewire-widget-ux-66994ff207) · `bmad/livewire-widget-ux.md`
 - [BMAD Investigation: mobile camera uploads](#mobile-camera-upload-investigation-10ee93cb7a) · `bmad/mobile-camera-upload-investigation.md`
 - [BMAD Plan: reliable mobile camera uploads](#mobile-camera-upload-plan-4db4cb7cd4) · `bmad/mobile-camera-upload-plan.md`
 - [Piano di completamento — Media](#completion-plan-9f2d1a600b) · `bmad/plans/completion-plan.md`
 - [Project context: Media](#project-context-ea3f0ed968) · `bmad/project-context.md`
-- [Media: scopo del modulo e come raggiungerlo meglio](#purpose-700e645eb4) · `bmad/purpose.md`
-- [Media - quick reference](#quick-reference-82a7904bc7) · `bmad/quick-reference.md`
+- [Media — perche' esiste](#purpose-700e645eb4) · `bmad/purpose.md` · stato superseded
+- [Media - quick reference](#quick-reference-82a7904bc7) · `bmad/quick-reference.md` · stato draft
+- [🖼️ Media — English presentation](#readme-en-c8f47ad8ea) · `bmad/readme-en.md` · stato superseded
+- [Redundancy Audit](#redundancy-audit-6f9a5612c3) · `bmad/redundancy-audit.md`
+- [Media - setup guide](#setup-guide-44acebc671) · `bmad/setup-guide.md` · stato draft
+- [BMAD Status — Media (2026-10-06)](#status-bce3bf3dd4) · `bmad/status.md` · stato active
+- [Fix PHPStan Level 10 Errors in Media Module](#1-3-phpstan-media-fixes-story-6053d3d488) · `bmad/stories/1.3-phpstan-media-fixes.story.md`
+- [Legacy story superseded: fallback HEIC Imagick](#1-3-imagick-heic-fallback-story-c08d6779eb) · `bmad/stories/1.3.imagick-heic-fallback.story.md`
+- [Legacy story superseded: runtime ImageMagick/libheif](#1-4-image-processing-runtime-story-2f5a3577ce) · `bmad/stories/1.4.image-processing-runtime.story.md`
+- [Contratto server Media e valutazione Imagick](#cam-1-3-server-media-contract-imagick-story-d4f93d6a6d) · `bmad/stories/CAM-1.3-server-media-contract-imagick.story.md`
+- [Story: Cleanup Media Module](#cleanup-media-story-c227eae02f) · `bmad/stories/cleanup-media.story.md`
+- [Continuazione BMAD: Domani (Media)](#continuazione-domani-9c31e58bc3) · `bmad/stories/continuazione-domani.md`
+- [Continuazione domani](#continuazione-domani-story-a15f0d5614) · `bmad/stories/continuazione-domani.story.md`
+- [Riorganizzazione docs core Media](#docs-reorg-core-story-1bd6e99e38) · `bmad/stories/docs-reorg-core.story.md`
+- [Contratto Media per upload foto mobile](#fix-mobile-camera-upload-story-4f41870e20) · `bmad/stories/fix-mobile-camera-upload.story.md`
+- [Bonifica marker merge committati: Media](#git-status-fleet-merge-markers-media-story-7256067402) · `bmad/stories/git-status-fleet-merge-markers-media.story.md`
+- [Dedupe test tree e bootstrap Pest nel modulo Media](#media-tests-bootstrap-dedupe-story-2858448623) · `bmad/stories/media-tests-bootstrap-dedupe.story.md`
+- [Media: baseline BMAD e analisi completa](#module-bmad-audit-story-8ee01854da) · `bmad/stories/module-bmad-audit.story.md`
+- [Audit traduzioni .navigation: modulo Media](#navigation-translations-audit-story-0ec0f141ee) · `bmad/stories/navigation-translations-audit.story.md`
+- [PHPStan swarm 2026-09-23: verifica Modules/Media, 0 errori confermati](#quality-gates-phpstan-swarm-story-bf37f04e24) · `bmad/stories/quality-gates-phpstan-swarm.story.md`
+- [Media: marker README + CHANGELOG in HEAD](#readme-changelog-conflict-markers-story-5beb08f422) · `bmad/stories/readme-changelog-conflict-markers.story.md`
+- [Stream](#stream-52b62dfc65) · `bmad/stream.md`
+- [BMAD Brainstorming: Media](#bmad-brainstorming-e796c49dcf) · `bmad-brainstorming.md`
+- [Media Module — BMAD Stories & Remaining Work](#bmad-remaining-work-1595bb0913) · `bmad-remaining-work.md`
+- [Media — completion backlog](#completion-backlog-ccc3d56ca6) · `completion-backlog.md`
+- [Roadmap Root Symlink](#roadmap-root-symlink-a2c8199b2c) · `development/roadmap-root-symlink.md`
+- [Media Module Roadmap](#roadmap-9733d1b51b) · `development/roadmap.md` · stato draft
+- [Story aperte condensate](#stories-aperte-9e9f97c4f0) · `digests/stories-aperte.md`
+- [Story condensate](#stories-log-3b3f08630c) · `digests/stories-log.md`
+- [Media Epics and User Stories](#media-epics-and-stories-6fec275bab) · `epics/media-epics-and-stories.md`
+- [Media - Product Roadmap](#product-roadmap-9f2205f37a) · `product-roadmap.md` · stato draft
+- [Media Module - Product Roadmap](#product-roadmap-87926597fc) · `product_roadmap.md` · stato draft
+- [Media Module - Roadmap](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-e.md#00-index-a264386d1e) · `roadmap/00-index.md` · stato draft
+- [Roadmap overview (Module Media)](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-e.md#00-overview-dcc3613ee3) · `roadmap/00-overview.md`
+- [Current State - Media](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-e.md#01-current-state-811aadb00c) · `roadmap/01-current-state.md`
+- [Now (Module Media)](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-e.md#01-now-dee90f209c) · `roadmap/01-now.md`
+- [Goals - Media](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-e.md#02-goals-7e5101f2fd) · `roadmap/02-goals.md`
+- [Next (Module Media)](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-e.md#02-next-634f0127ec) · `roadmap/02-next.md`
+- [Later (Module Media)](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-e.md#03-later-7b00a20828) · `roadmap/03-later.md`
+- [Workstreams - Media](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-e.md#03-workstreams-054ff2df00) · `roadmap/03-workstreams.md`
+- [Milestones - Media](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-e.md#04-milestones-43de9a6aa3) · `roadmap/04-milestones.md`
+- [Risks and dependencies (Module Media)](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-e.md#04-risks-c98ea1e40c) · `roadmap/04-risks.md`
+- [Risks - Media](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-e.md#05-risks-a3c00940d0) · `roadmap/05-risks.md`
+- [Media Module Roadmap](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-e.md#readme-c274e4859c) · `roadmap/README.md` · stato draft
+- [Media Chaos Readiness - 2026-03-02](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-e.md#chaos-readiness-efc7219eab) · `roadmap/chaos-readiness.md` · stato draft
+- [Current State - Media](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-e.md#current-state-05986e5471) · `roadmap/current-state.md`
+- [Goals - Media](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-e.md#goals-448c91a16c) · `roadmap/goals.md`
+- [Media Module - Roadmap](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-e.md#index-acff0ed550) · `roadmap/index.md` · stato draft
+- [Later (Module Media)](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-e.md#later-7509cd9c6b) · `roadmap/later.md`
+- [Media Module Roadmap](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-e.md#legacy-roadmap-9e5b0f5a5c) · `roadmap/legacy-roadmap.md`
+- [Milestones - Media](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#milestones-81deae39bb) · `roadmap/milestones.md`
+- [Next (Module Media)](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#next-b9402d6bc3) · `roadmap/next.md`
+- [Now (Module Media)](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#now-79c6bbbbd7) · `roadmap/now.md`
+- [Roadmap overview (Module Media)](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#overview-6399658410) · `roadmap/overview.md`
+- [Fasi di sviluppo - Media Module](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#phases-81f59e1e87) · `roadmap/phases.md`
+- [Checklist qualità - Media Module](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#quality-15f87b2da9) · `roadmap/quality.md` · stato draft
+- [Risks and dependencies (Module Media)](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#risks-921f5bb793) · `roadmap/risks.md`
+- [Visione - Media Module](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#vision-319851775c) · `roadmap/vision.md`
+- [Workstreams - Media](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#workstreams-339f4d7238) · `roadmap/workstreams.md`
+- [Roadmap — Media, il modulo con un dump-and-die ancora vivo dentro un generatore video](#roadmap-miglioramenti-0dec695414) · `roadmap-miglioramenti.md` · stato draft
+- [roadmap root symlink 1](#roadmap-root-symlink-1-b32f1de7d3) · `roadmap-root-symlink-1.md`
+- [roadmap root symlink](#roadmap-root-symlink-f36ca452be) · `roadmap-root-symlink.md`
+- [Product Roadmap - Media Module](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#roadmap-51abe96bc4) · `roadmap.md` · stato draft
+- [Media - Sprint Planning Meeting](#sprint-planning-meeting-44941cb7d2) · `sprint-planning-meeting.md` · stato draft
+- [Sprint Planning: Media Module](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#sprint-planning-cea677b2e9) · `sprint-planning.md` · stato draft
+- [Media Module - Sprint Planning](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#sprint-planning-785295358b) · `sprint_planning.md` · stato draft
+- [STORY —  !-- problema + soluzione in una riga --](#0000-template-story-db2282d44a) · `stories/0000-template.story.md`
+- [Media: marcatori di conflitto committati dal sync nelle Action](#0009-media-sync-marker-repair-story-0150c2ddc0) · `stories/0009-media-sync-marker-repair.story.md`
+- [STORY-162 — Guard sulle directory case-variant e bonifica Media/tests](#0029-2-case-variant-dirs-guard-c1337b597a) · `stories/0029-2-case-variant-dirs-guard.md`
+- [STORY-164 — Consolidamento delle coppie case-variant nel modulo Media](#0030-4-media-case-variant-consolidation-ecaf0e7fb3) · `stories/0030-4-media-case-variant-consolidation.md`
+- [Install and integrate spatie/laravel-medialibrary](#0031-spatie-medialibrary-story-51cc3b4d4d) · `stories/0031-spatie-medialibrary.story.md`
+- [Git LFS: backfill 11 missing image objects](#0032-git-lfs-backfill-story-8b15f30c34) · `stories/0032-git-lfs-backfill.story.md`
+- [LFS validation in CI](#0033-lfs-ci-validation-story-81c03c4cb4) · `stories/0033-lfs-ci-validation.story.md`
+- [7.1.deprecated gettableactions migration.story](#0034-deprecated-gettableactions-migration-story-332f03bff8) · `stories/0034-deprecated-gettableactions-migration.story.md`
+- [Media Module — Table Audit and $model Property](#0035-continuation-story-c856d45c4f) · `stories/0035-continuation.story.md`
+- [media docs conflict marker cleanup 2026 09 22.story](#0039-media-docs-conflict-marker-cleanup-story-acb68c8c73) · `stories/0039-media-docs-conflict-marker-cleanup.story.md`
+- [media docs conflict marker cleanup 2026 09 22.story](#0040-media-docs-conflict-marker-cleanup-22-story-3934c8bfce) · `stories/0040-media-docs-conflict-marker-cleanup-22.story.md`
+- [Media Module BMAD Setup](#0054-media-module-bmad-setup-story-a3ff7773c8) · `stories/0054-media-module-bmad-setup.story.md`
+- [Continuazione BMAD — Domani (Media)](#0060-continuazione-domani-5b04cd39ea) · `stories/0060-continuazione-domani.md`
+- [Fix PHPStan Level 10 Errors in Media Module](#0063-phpstan-media-fixes-story-a42b52db2e) · `stories/0063-phpstan-media-fixes.story.md`
+- [Continuazione domani](#0064-continuazione-domani-story-af4255bee1) · `stories/0064-continuazione-domani.story.md`
+- [Riorganizzazione docs core Media](#0065-docs-reorg-core-story-9f92bfc8ce) · `stories/0065-docs-reorg-core.story.md`
+- [Story: Cleanup Media Module](#0066-cleanup-media-22-story-a7204b7086) · `stories/0066-cleanup-media-22.story.md`
+- [Story: Cleanup Media Module](#0067-cleanup-media-story-fabc7597e1) · `stories/0067-cleanup-media.story.md`
+- [Continuazione BMAD — Domani (Media)](#0070-continuazione-domani-a1d639cdf3) · `stories/0070-continuazione-domani.md`
+- [STORY-162 — Guard sulle directory case-variant e bonifica Media/tests](#0077-2-case-variant-dirs-guard-9cdd58ec2f) · `stories/0077-2-case-variant-dirs-guard.md`
+- [STORY-164 — Consolidamento delle coppie case-variant nel modulo Media](#0078-4-media-case-variant-consolidation-d2a2fdb4cb) · `stories/0078-4-media-case-variant-consolidation.md`
+- [Continuazione BMAD — Domani (Media)](#0084-continuazione-domani-cba0f6c4ba) · `stories/0084-continuazione-domani.md`
+- [Media PHPStan zero: method.staticCall su Schemas/{Model}Form e {Model}Infolist](#01-media-phpstan-fix-story-57be62599d) · `stories/01.Media-phpstan-fix.story.md`
+- [Media: risoluzione dei marker di merge committati in e7e667b11](#02-media-merge-conflict-resolution-story-20e5ac98b2) · `stories/02.Media-merge-conflict-resolution.story.md`
+- [Clip video non è un widget dashboard](#12-1-media-clip-not-widget-story-2888cf21e0) · `stories/12.1.media-clip-not-widget.story.md`
+- [STORY-162: Guard sulle directory case-variant e bonifica Media/tests](#16-2-case-variant-dirs-guard-1377bbb05b) · `stories/16-2-case-variant-dirs-guard.md`
+- [STORY-164: Consolidamento delle coppie case-variant nel modulo Media](#16-4-media-case-variant-consolidation-0a66e30fc8) · `stories/16-4-media-case-variant-consolidation.md`
+- [Install and integrate spatie/laravel-medialibrary](#16-5-spatie-medialibrary-story-ee4f02c509) · `stories/16.5.spatie-medialibrary.story.md`
+- [Git LFS: backfill 11 missing image objects](#5-3-git-lfs-backfill-story-0ba356ec35) · `stories/5.3.git-lfs-backfill.story.md`
+- [LFS validation in CI](#5-4-lfs-ci-validation-story-12e1f4a9b5) · `stories/5.4.lfs-ci-validation.story.md`
+- [7.1.deprecated gettableactions migration.story](#7-1-deprecated-gettableactions-migration-story-d3fa28efed) · `stories/7.1.deprecated-gettableactions-migration.story.md`
+- [Niente testi fissi nelle Blade del modulo Media (multilingua it/en/de/es)](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#blade-i18n-no-hardcoded-text-story-b5a327b667) · `stories/blade-i18n-no-hardcoded-text.story.md`
+- [Componente Media per foto da fotocamera: resize nel browser per tutti i campi foto](#camera-photo-upload-component-story-72608dc717) · `stories/camera-photo-upload-component.story.md`
+- [Media Module: Table Audit and $model Property](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#continuation-story-40fba35a1b) · `stories/continuation.story.md`
+- [DCP-428: upload temporaneo, proprieta, MIME, pulizia e rollback](#dcp-428-upload-temporaneo-proprieta-mime-pulizia-e-rollback--659ca1ace3) · `stories/dcp-428-upload-temporaneo-proprieta-mime-pulizia-e-rollback.story.md`
+- [DCP-429: conversione HEIC lato server, decisione su Imagick](#dcp-429-conversione-heic-lato-server-decisione-su-imagick-st-2703a89939) · `stories/dcp-429-conversione-heic-lato-server-decisione-su-imagick.story.md`
+- [STORY  Rimozione delle chiamate di debug dal codice di produzione (Media)](#debug-calls-removal-media-story-335851bf21) · `stories/debug-calls-removal-media.story.md`
+- [Audit indice documentazione Modules/Media/docs](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#docs-index-audit-story-c3fe3fa749) · `stories/docs-index-audit.story.md`
+- [Diritti e accessibilità dei media editoriali](#inbound-media-rights-story-1d1c7c084a) · `stories/inbound-media-rights.story.md`
+- [ConvertWidget - commento phpstan-ignore che non copre piu' nessun errore](#media-convertwidget-unmatched-ignore-story-5fe0eeed6f) · `stories/media-convertwidget-unmatched-ignore.story.md`
+- [media docs conflict marker cleanup 2026 09 22.story](#media-docs-conflict-marker-cleanup-story-35b6c6b1b3) · `stories/media-docs-conflict-marker-cleanup.story.md`
+- [Media Module BMAD Setup](#media-module-bmad-setup-story-f9ba4050a4) · `stories/media-module-bmad-setup.story.md`
+- [Fix swarm PHPStan 2026-09-15: falsi positivi uses()/describe()- group() nei test Pest](#media-phpstan-swarm-pest-uses-group-fix-falsi-positivi-descr-2b5e92b8b2) · `stories/media-phpstan-swarm-pest-uses-group-fix-falsi-positivi-describe.story.md`
 
 <a id="product-roadmap-fbc086303a"></a>
 
 ## Media Module - Product Roadmap
 
-Fonte `PRODUCT_ROADMAP.md`
+Fonte `PRODUCT_ROADMAP.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -97,116 +205,14 @@ superseded_by: product_roadmap.md
 
 </details>
 
-# Media Module - Product Roadmap
-
-**Module:** Media
-**Version:** 1.0.0
-**Last Updated:** March 12, 2026
-**Owner:** Product Team
-**Status:** In Development
-
----
-
-## Vision Statement
-
-To provide a **comprehensive media management system** that handles all image, video, and document assets with optimal performance, security, and user experience.
-
-### Vision Pillars
-
-1. **Performance:** Fast media delivery worldwide
-2. **Quality:** Optimal compression and formats
-3. **Security:** Protected media access
-4. **Management:** Easy upload and organization
-5. **Integration:** Seamless platform integration
-
----
-
-## Quarterly Timeline (2026)
-
-### Q1 2026 - Core Media
-- Upload system
-- Storage integration
-- Basic transformations
-
-### Q2 2026 - Optimization
-- Image optimization
-- CDN integration
-- Responsive images
-
-### Q3 2026 - Advanced Features
-- Video processing
-- Document handling
-- Media library
-
-### Q4 2026 - Intelligence
-- AI tagging
-- Duplicate detection
-- Analytics
-
----
-
-## Now / Next / Later
-
-### NOW
-- [ ] File upload functionality
-- [ ] S3/cloud storage integration
-- [ ] Basic image transformations
-- [ ] Media library UI
-
-### NEXT
-- [ ] Image optimization pipeline
-- [ ] CDN integration
-- [ ] Responsive image generation
-- [ ] Video upload support
-
-### LATER
-- [ ] Video transcoding
-- [ ] AI auto-tagging
-- [ ] Duplicate detection
-- [ ] Advanced analytics
-
----
-
-## Milestones
-
-| Milestone | Target | Success Criteria |
-|-----------|--------|------------------|
-| **M1: Upload Live** | March 31, 2026 | Users can upload media |
-| **M2: Optimization** | June 30, 2026 | Auto-optimization working |
-| **M3: Video Support** | September 30, 2026 | Video upload/playback |
-| **M4: AI Features** | December 31, 2026 | Auto-tagging deployed |
-
----
-
-## Dependencies
-
-| Module | Type |
-|--------|------|
-| **User** | Required |
-| **Tenant** | Required |
-| **AI** | Optional |
-
----
-
-## Success Metrics
-
-| Metric | Q1 | Q2 | Q3 | Q4 |
-|--------|-----|-----|-----|-----|
-| **Uploads/Day** | 1K | 5K | 20K | 50K |
-| **Load Time** | 2s | 1s | 500ms | 300ms |
-| **Storage Efficiency** | Baseline | -30% | -40% | -50% |
-| **CDN Hit Rate** | 0% | 80% | 90% | 95% |
-
----
-
-*Last Updated: March 12, 2026*
+Testo uguale o quasi a [Media - Product Roadmap](#product-roadmap-9f2205f37a). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
 
 
 <a id="sprint-planning-cdbcc9006c"></a>
 
 ## Media Module - Sprint Planning
 
-Fonte `SPRINT_PLANNING.md`
+Fonte `SPRINT_PLANNING.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -228,74 +234,7 @@ superseded_by: sprint_planning.md
 
 </details>
 
-# Media Module - Sprint Planning
-
-**Module:** Media
-**Sprint:** Sprint 1 (March 12-25, 2026)
-**Version:** 1.0.0
-
----
-
-## Sprint Goal
-
-Implement core media upload and storage system with basic transformations.
-
-**Success Criteria:**
-- ✅ File upload working
-- ✅ Cloud storage integration
-- ✅ Basic image transformations
-- ✅ Media library UI
-- ✅ Test coverage >80%
-
----
-
-## Sprint Backlog
-
-### User Stories
-
-| ID | Story | Points |
-|----|-------|--------|
-| MEDIA-101 | Upload system | 8 |
-| MEDIA-102 | Storage integration | 5 |
-| MEDIA-103 | Image transformations | 5 |
-| MEDIA-104 | Media library UI | 5 |
-| MEDIA-105 | File validation | 3 |
-| MEDIA-106 | Media tests | 5 |
-
----
-
-## Capacity Planning
-
-| Role | Availability |
-|------|--------------|
-| Backend | 100% |
-| Frontend | 50% |
-| DevOps | 25% |
-| QA | 50% |
-
-**Capacity:** 28 story points
-
----
-
-## Definition of Done
-
-- Acceptance criteria met
-- Code reviewed
-- Tests passing
-- Documentation updated
-
----
-
-## Risks
-
-| Risk | Mitigation |
-|------|------------|
-| **Upload failures** | Retry logic, validation |
-| **Storage costs** | Size limits, optimization |
-
----
-
-*Last Updated: March 12, 2026*
+Testo uguale o quasi a [Sprint Planning: Media Module](#sprint-planning-cea677b2e9). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
 
 
 <a id="stream-3e0d3dc931"></a>
@@ -350,107 +289,44 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep-Mod
 
 <a id="00-index-0e6117235f"></a>
 
-## 📚 **Indice Documentazione Modulo Media**
+## Indice BMAD — Media
 
-Fonte `bmad/00-index.md`
+Fonte `bmad/00-index.md` · stato active
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-title: "📚 **Indice Documentazione Modulo Media**"
-module: "Media"
-type: concept
-tags: [00, index]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "00 index"
-related:
-  - "./webm.md"
-status: draft
+title: "Indice BMAD — Media"
+type: index
+status: active
+updated: 2026-11-16
+module: Media
+qmd: "indice BMAD Media audit purpose piano stories"
 ~~~
 
 </details>
 
-# 📚 **Indice Documentazione Modulo Media**
+- [Purpose](#purpose-700e645eb4)
+- [Audit](../argomenti/documentazione-e-agenti.md#audit-47e20ca7c9)
+- [Audit dettagliato](../argomenti/file-e-conversioni.md#media-audit-1fd2895c2f)
+- [Architettura](#architecture-93fb08bfac)
+- [Decision log](#decision-log-844831935a)
+- [Epics](#epics-b7fd8ae987)
+- [Brainstorming](#brainstorming-7630b6d385)
+- [Piano di miglioramento](../argomenti/prodotto-e-roadmap.md#piano-miglioramento-de30e1ee26)
+- [ECC audit](../argomenti/file-e-conversioni.md#media-ecc-audit-cbe9c17030)
+- [Story audit modulo](../argomenti/storie-aperte.md#0069-module-bmad-audit-c3c450aad1)
+- [ECC](raccolta-funzionalita.md#00-index-747cd20276)
+- [Purpose root](../argomenti/architettura.md#purpose-bba1d8888c)
 
-**Status**: ✅ PHPStan Level 10 Compliant
-**Module Version**: 2.3.0
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
 
-## 🎯 **Lettura Essenziale**
-1. [README.md](raccolta-storie-e-requisiti.md#readme-5ed3023f34) - Panoramica completa, Upload e Processing.
-2. [roadmap.md](./roadmap.md) - Obiettivi di trasformazione e AI 2026.
-3. [philosophy.md](./philosophy.md) - "Il file come entità": la nostra visione del media.
-
-## 🎞️ **Video & Image Processing**
-- 🎥 **[FFmpeg Integration](./ffmpeg-integration.md)** - Guida alla gestione video e codec.
-- 🖼️ **[Image Optimization](raccolta-architettura.md#file-management-architecture-250fc52b31)** - Architettura di trasformazione immagini.
-- 🔄 **[Auto Conversions](raccolta-funzionalita.md#conversione-media-7d6aa0b79a)** - Logic per preview e watermark.
-
-## ☁️ **Cloud & Storage**
-- ☁️ **[S3 Integration](raccolta-verifiche.md#s3test-corrections-8d42c8c50b)** - Guida alla configurazione AWS S3/Minio.
-- 📁 **[File Management](raccolta-funzionalita-parte-b.md#file-management-0d0dceda50)** - Organizzazione directory e disk strategy.
-- 📄 **[Responsive Images](./webm.md)** - Gestione formati moderni (WebP, AVIF).
-
-## 🎨 **Filament & UI**
-- 🖼️ **[Media Library](./filament.md)** - La libreria media in Filament.
-- 🛠️ **[Table Actions](raccolta-interfaccia.md#filament-table-actions-0caadafd67)** - Azioni di massa su file e directory.
-
-## 🧪 **Qualità e Sviluppo**
-- ✅ **[PHPStan Level 10](raccolta-verifiche.md#phpstan-level10-fixes-9ce6efe9a4)** - Report di conformità totale.
-- 🔬 **[Testing Guidelines](./testing.md)** - Strategie per testare upload e stream.
-- 🧹 **[PHPMD Analysis](raccolta-funzionalita-parte-a.md#cyclomatic-complexity-report-021c74e22e)** - Pulizia degli algoritmi di conversione.
-
-## 📦 **Pacchetti Composer**
+~~~~~~text
 - [Riferimento completo](../../../../docs/composer-packages-reference.md) | [Inventario 312 pacchetti](../../../../docs/architecture/composer-packages-full-inventory.md)
-- `pbmedia/laravel-ffmpeg` - Elaborazione video
-- `intervention/image` - Elaborazione immagini
-
-## 🔗 **Moduli Correlati**
-- [Xot](../../../../Xot/docs/README.md) - Base framework e Trait `HasMedia`.
 - [CloudStorage](../../cloudstorage/docs/readme.md) - Astrazione per provider cloud.
-- [Cms](../../../../Cms/docs/README.md) - Integrazione media nei blocchi di contenuto.
+~~~~~~
 
----
-*Documentazione conforme agli standard Laraxot - DRY + KISS + SOLID*
-
-## Dependency Intelligence
-
-- [Dependency intelligence](raccolta-funzionalita-parte-a.md#dependency-intelligence-535a24e29f)
-
----
-
-<!-- Merged from 00-INDEX.md, which collided with this file on case-insensitive filesystems. -->
-
-# 📚 MEDIA Module - Documentation Index
-
-**Path**: `laravel/Modules/Media/docs/`
-**Modulo**: @Modules/Media
-
-## 📄 Documenti
-
-### Product
-| File | Scopo |
-|------|-------|
-| PRD.md | Product Requirements |
-| PRODUCT_ROADMAP.md | Roadmap |
-| PRODUCT_STRATEGY.md | Strategy |
-| PRODUCT_LAUNCH_PLAN.md | Launch Plan |
-
-### Development
-| File | Scopo |
-|------|-------|
-| GSD_WORKFLOW.md | GSD Workflow |
-| SPRINT_PLANNING.md | Sprint Planning |
-| USER_RESEARCH.md | User Research |
-
-## 🔗 Riferimenti
-
-- [Xot Module](../../../Xot/docs/00-INDEX.md) - Base classes
-- [AGENTS.md](../../../../../AGENTS.md) - Project guidelines
-
----
-
-**Ultimo Aggiornamento**: 2026-03-24
+</details>
 
 
 <a id="architecture-fba7fac347"></a>
@@ -459,58 +335,7 @@ status: draft
 
 Fonte `bmad/ARCHITECTURE.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Architecture: Media Module"
-type: architecture
-tags: [module, architecture, media, storage]
-created: 2026-08-04
-updated: 2026-08-04
-status: draft
-qmd: "media module   architecture media"
-~~~
-
-</details>
-
-# Media Module: Architecture
-
-## Purpose
-Media module provides file handling, storage, and processing infrastructure for the Laraxot ecosystem. Manages uploads, transformations, and media metadata.
-
-## Core Components
-
-**Models:**
-- `Media`: Primary media model (spatie/laravel-medialibrary)
-- `MediaCollections`: Collection definitions
-- `MediaItem`: Extended media metadata
-
-**Actions:**
-- `UploadMediaAction`: Primary entrypoint for file uploads
-- `ProcessMediaAction`: Image/video processing pipeline
-- `DeleteMediaAction`: Cleanup associated files
-
-**Filament Resources:**
-- `MediaResource`: Browse and manage media library
-- `CollectionResource`: Manage media collections
-
-## Database Schema
-- `media` table: id, model_type, model_id, collection_name, name, file_name, mime_type, size, url, custom_properties
-
-## Design Decisions
-| Decision | Rationale |
-|----------|-----------|
-| Spatie MediaLibrary | Battle-tested, handles transformations |
-| Custom collections | Separate by media type/use case |
-| Lazy loading | Optimize performance for large libraries |
-
-## Integration Points
-**Depends On:** Xot module (BaseModel), Laravel Storage
-**Depended On By:** Activity, Lang, PDF generation
-
-## Quality Gates
-- **PHPStan L10**: Pending verification
-- **Storage**: Tested with local/S3 drivers
+Testo uguale o quasi a [Architettura Modulo Media](../argomenti/architettura.md#architecture-b82bfe7e81). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
 
 
 <a id="bad-practices-270c4a998a"></a>
@@ -559,7 +384,7 @@ superseded_by: ../bad_practices.md
 
 ## Boost Skill Fix Summary - Media Module
 
-Fonte `bmad/BOOST_SKILL_FIX_SUMMARY.md`
+Fonte `bmad/BOOST_SKILL_FIX_SUMMARY.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -579,93 +404,16 @@ superseded_by: ../wiki/boost-skill-fix-summary.md
 
 </details>
 
-# Boost Skill Fix Summary - Media Module
-
-**Date**: 2026-03-02
-**Module**: Media (Media File Management)
-
-## Issue Overview
-
-The Media module was unable to function due to missing Laravel framework dependencies.
-
-## Root Cause
-
-Missing Laravel framework dependencies prevented media file operations.
-
-## Impact on Media Module
-
-The Media module couldn't:
-- Upload files
-- Generate thumbnails
-- Serve media
-- Manage media collections
-- Integrate with other modules
-
-## Solution Applied
-
-See `/docs/BOOST_SKILL_SOLUTION_PLAN.md` for complete solution details.
-
-## Dependencies Restored
-
-Critical dependencies for Media module:
-- `laravel/framework: ^12.0` - Core Laravel
-- Filesystem services
-- Storage services
-
-## Media Module Status
-
-✅ **Restored functionality**:
-- File uploads
-- Thumbnail generation
-- Media serving
-- Collection management
-- Module integration
-
-## Related Documentation
-
-- `/docs/BOOST_SKILL_INSTALLATION_ERROR.md` - Issue analysis
-- `/docs/BOOST_SKILL_SOLUTION_PLAN.md` - Solution plan
-
-## Lessons Learned
-
-1. **Media operations require Laravel services**
-   - Filesystem needs framework
-   - Storage needs config
-   - Cannot operate in isolation
+Testo uguale o quasi a [Boost Skill Fix Summary - Media Module](../argomenti/prodotto-e-roadmap.md#boost-skill-fix-summary-variante-del-modulo-d7a04c4f62). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
 
 
 <a id="livewire-widget-conversion-acd15b84cf"></a>
 
 ## Puntatore: Media Livewire → Filament widget
 
-Fonte `bmad/LIVEWIRE-WIDGET-CONVERSION.md`
+Fonte `bmad/LIVEWIRE-WIDGET-CONVERSION.md` · stato stub
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Puntatore: Media Livewire → Filament widget"
-canonical: ./livewire-inventory.md
-superseded: true
-related:
-  - ./livewire-inventory.md
-type: note
-status: stub
-updated: 2026-10-07
-tags: [docs, media, bmad]
-qmd: "media module   livewire → filament widget (superato) media"
-~~~
-
-</details>
-
-# Media module: Livewire → Filament widget (superato)
-
-**Canone:** [livewire-inventory.md](raccolta-storie-e-requisiti.md#livewire-inventory-2296922195).
-
-Questo documento (2026-08-25) proponeva di convertire `Clip` (`Modules/Media/app/Http/Livewire/Card/Video/Clip.php`) in un `MediaVideoWidget` sotto `Media/Filament/Widgets/Videos/`, sulla base dell'unica considerazione "il componente gestisce la riproduzione di video nel modulo Media", senza verificare se e dove Clip fosse effettivamente montato.
-
-Verifica successiva (21/09/2026, vedi [livewire-inventory.md](raccolta-storie-e-requisiti.md#livewire-inventory-2296922195)): zero hook nel panel provider Filament del modulo (`Modules/Media/app/Providers/Filament/AdminPanelProvider.php`, 20 righe, nessun `renderHook`), zero `@livewire('card.video.clip')` o `<livewire:...>` in tutto il repository, zero rotta dedicata, zero vista di supporto per il `render()` del componente (che cercherebbe una vista `.../card.video.clip.edit` inesistente). `Clip` è codice orfano, non un componente da convertire in widget: costruire un widget nuovo per codice senza consumatori avrebbe aggiunto superficie invece di ridurla.
-
-Non è stato scritto nessun `MediaVideoWidget`. Non seguire più i checkbox di questo file (`project-context.md`, `tech-spec-media-widgets.md`, `epics.md`, `10.1.media-video-widget.story.md`): sono stati sostituiti dalla story [`12.1.media-clip-not-widget.story.md`](raccolta-storie-e-requisiti-parte-b.md#12-1-media-clip-not-widget-story-2888cf21e0), che chiude la questione con verdetto negativo.
+Testo uguale o quasi a [Media module — Livewire → Filament widget (superato)](../argomenti/file-e-conversioni.md#livewire-widget-conversion-variante-del-modulo-14c455b8e5), [Topic livewire-widget](../argomenti/livewire-volt-folio.md#livewire-widget-d34b6c7852). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
 
 
 <a id="readme-5ed3023f34"></a>
@@ -708,7 +456,7 @@ metadati.
    codice: componenti reali, flussi, autorizzazione, dipendenze, schema della
    tabella `media`.
 3. **purpose.md** — scopo e vincoli del modulo.
-4. **[audits/media-audit.md](raccolta-funzionalita-parte-a.md#documenti-condensati-a67bf47cb7)** — audit con i problemi
+4. **[audits/media-audit.md](raccolta-funzionalita.md#documenti-condensati-a67bf47cb7)** — audit con i problemi
    aperti (P1-1…P1-6) citati dall'architettura.
 5. **decision-log.md** — storico delle decisioni (D-1…D-5).
 6. **00-index.md** e **index.md** — indici della
@@ -739,7 +487,7 @@ dettagli in architecture.md):
 - **Usato da:** Notify, User, Cms, Xot, Setting, Quaeris, oltre a temi e
   moduli applicativi (conteggi in
   architecture.md).
-- Standard di documentazione: [`docs/rules/`](../../../../../../docs/rules) nella
+- Standard di documentazione: [`docs/rules/`](../../../../../../docs/agenti-e-operazioni/rules) nella
   radice del repository.
 
 Per i dettagli architetturali, **architecture.md**.
@@ -763,8 +511,7 @@ related:
   - "../../Xot/docs/wiki/concepts/agent-confidence-discipline.md"
 issue: "https://github.com/provtv/base_ptv_fila5_mono/issues/152"
 qmd: "disciplina agenti per massimizzare la confidenza media"
-status: superseded
-superseded_by: ../agent-confidence-discipline.md
+status: approved
 ~~~
 
 </details>
@@ -791,9 +538,8 @@ tags: [agents, confidence, verification]
 created: "2026-05-26"
 updated: "2026-05-26"
 related:
-  - "../../../../../docs/wiki/rules/agent-confidence-protocol.md"
-status: superseded
-superseded_by: ../wiki/agent-confidence-protocol.md
+  - "../../../../docs/wiki/rules/agent-confidence-protocol.md"
+status: approved
 ~~~
 
 </details>
@@ -809,7 +555,7 @@ Checklist locale: issue GitHub, wiki owner, file letti a chunk, gate eseguiti, l
 
 ## agent edit discipline: puntatore
 
-Fonte `bmad/agent-edit-discipline.md`
+Fonte `bmad/agent-edit-discipline.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -823,25 +569,14 @@ superseded_by: ../wiki/agent-edit-discipline.md
 
 </details>
 
-# Disciplina edit e qualità (puntatore)
-
-Stub **DRY**: policy nella wiki di progetto; discussioni GitHub issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124) e [#138](https://github.com/provtv/base_ptv_fila5_mono/issues/138).
-
-## Link operativi
-
-- Regola canonica: [../../../../docs/wiki/rules/validation-post-edit-rule.md](../../../../../docs/wiki/rules/validation-post-edit-rule.md)
-- How-to issue ↔ wiki: [../../../../docs/wiki/how-to/github-issue-agent-discipline.md](../../../../../docs/wiki/how-to/github-issue-agent-discipline.md)
-- Context overflow / Autocompact: [../../../../docs/wiki/how-to/autocompact-thrashing-recovery.md](../../../../../docs/wiki/how-to/autocompact-thrashing-recovery.md)
-- Deduplica docs: [../../../../docs/wiki/how-to/module-docs-deduplication.md](../../../../../docs/wiki/how-to/module-docs-deduplication.md)
-- Prompt LLM: [../../../../bashscripts/tools/prompts/llm-wiki.txt](../../../../bashscripts/tools/prompts/llm-wiki.txt) §2.1
-- Autocompact thrashing (recovery): [../../../../docs/wiki/how-to/autocompact-thrashing-recovery.md](../../../../../docs/wiki/how-to/autocompact-thrashing-recovery.md)
+Testo uguale o quasi a [agent edit discipline: puntatore](raccolta-strumenti.md#agent-edit-discipline-b255247561). Originale: `git cat-file -p 5af8917f9f228c3af6dabc438b249f305e8d4194`.
 
 
 <a id="ai-methodologies-106f54876d"></a>
 
 ## AI Methodologies Handbook
 
-Fonte `bmad/ai-methodologies.md`
+Fonte `bmad/ai-methodologies.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -861,34 +596,14 @@ superseded_by: ../wiki/ai-methodologies.md
 
 </details>
 
-# AI Methodologies Handbook
-
-This file is a DRY local index for AI workflows in this module or theme.
-
-## Canonical Sources
-
-- [OpenViking Integration Guide](../../../../../../docs/openviking-integration.md)
-- [AI Methodologies Integration](../../../../docs/project/ai-methodologies-integration.md)
-- [Root Docs Index](../../../../../../docs/index.md)
-
-## Local Workflow
-
-1. Read the local docs index before changing anything in this module or theme.
-2. Update the relevant local docs file.
-3. Update the local docs index (`README.md`, `index.md`, or `00-index.md`).
-4. Only then index the docs folder with OpenViking.
-5. Use BMAD for requirements, GSD for execution, and Ralph Loop for longer autonomous iterations.
-
-## OpenViking Rule
-
-Do not duplicate installation or runtime setup here. Keep operational details only in the canonical guide and use this file as a local routing document.
+Testo uguale o quasi a [AI Methodologies Handbook](raccolta-funzionalita.md#ai-methodologies-10cbe47840). Originale: `git cat-file -p 1f721ef8bd310b3e56693adc1c5d682f96129bbc`.
 
 
 <a id="analysis-bb89e1b013"></a>
 
 ## Media Module Analysis
 
-Fonte `bmad/analysis.md`
+Fonte `bmad/analysis.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -908,86 +623,7 @@ superseded_by: ../wiki/analysis.md
 
 </details>
 
-# Media Module Analysis
-
-## Overview
-The Media module provides specialized functionality within the Laravel application.
-
-## Directory Structure
-```
-Modules/Media/
-├── app/
-│   ├── Models/
-│   ├── Http/
-│   └── Providers/
-├── config/
-├── database/
-├── resources/
-└── routes/
-```
-
-## Key Components
-
-### Models
-- Must extend BaseModel from the module's namespace
-- Follow Laravel Model Array Properties Rules
-- PHPStan Level 7 compliance required
-
-### Features
-1. Core Media Management
-2. Integration with Related Modules
-3. Data Processing and Validation
-
-## Dependencies
-- Laravel Framework
-- Xot Module: Core functionality
-- User Module: Authentication and authorization
-
-## Integration Points
-- Xot Module: Base functionality and core services
-- User Module: User management and permissions
-- Activity Module: Action logging
-- Media Module: File handling (if applicable)
-
-## Security Considerations
-- Access control via policies
-- Input validation and sanitization
-- CSRF protection
-- XSS prevention
-- SQL injection prevention
-
-## Performance Considerations
-- Database query optimization
-- Eager loading relationships
-- Caching implementation
-- Resource optimization
-
-## Testing Strategy
-- Unit tests for models and services
-- Feature tests for controllers
-- Integration tests with dependent modules
-- Security testing
-- Performance testing
-### Versione HEAD
-
-## Collegamenti tra versioni di analysis.md
-* [analysis.md](../../../../Notify/docs/wiki/reference/raccolta-funzionalita.md#analysis-431b190096)
-* [analysis.md](../../../notify/docs/phpstan/analysis.md)
-* [analysis.md](../../../xot/docs/analysis.md)
-* [analysis.md](../../../xot/docs/phpstan/analysis.md)
-* [analysis.md](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#analysis-431b190096)
-* [analysis.md](../../../user/docs/phpstan/analysis.md)
-* [analysis.md](../../../ui/docs/analysis.md)
-* [analysis.md](../../../ui/docs/phpstan/analysis.md)
-* [analysis.md](../../../../Job/docs/wiki/reference/raccolta-funzionalita.md#analysis-431b190096)
-* [analysis.md](../../../job/docs/phpstan/analysis.md)
-* [analysis.md](raccolta-funzionalita.md#analysis-431b190096)
-* [analysis.md](../../../media/docs/phpstan/analysis.md)
-* [analysis.md](../../../../themes/one/docs/analysis.md)
-
-### Versione Incoming
-
----
+Testo uguale o quasi a [Media Module Analysis](raccolta-conoscenza.md#analysis-60f2254562). Originale: `git cat-file -p 50ed1e73c746ba1fa2090498b41f3a7e42ccf8d9`.
 
 
 <a id="api-integration-f47d602b0d"></a>
@@ -1019,59 +655,56 @@ superseded_by: ../api-integration.md
 
 <a id="module-boundary-b02a929320"></a>
 
-## Media: architettura BMAD
+## Media — architettura
 
-Fonte `bmad/architecture/module-boundary.md`
+Fonte `bmad/architecture/module-boundary.md` · stato active
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-title: "Media: architettura BMAD"
+title: "Media — architettura BMAD"
 type: architecture
 status: active
 module: Media
 created: 2026-09-28
 updated: 2026-09-28
 qmd: "Media architettura confini componenti PHP Laravel Filament"
-tags: [docs, media, bmad]
 ~~~
 
 </details>
 
-# Media: architettura
-
-## Scopo osservato
+#### Scopo osservato
 
 Gestione media e conversioni. Scheda derivata da `module.json`, struttura `app/` e conteggi del repository; non sostituisce decisioni architetturali non ancora approvate.
 
-## Inventario verificato
+#### Inventario verificato
 
 - PHP in `app/`: 126 file.
 - Test PHP in `tests/`: 56 file.
 - Aree applicative: `Enums`, `conversions`, `Http`, `Filament`, `Conversions`, `Support`, `Exceptions`, `Services`, `Contracts`, `Models`, `Console`, `Actions`, `Providers`, `View`, `Rules`, `Datas`.
 - Persistenza: `database/factories`, `database/migrations`, `database/seeders` presenti.
 
-## Confini
+#### Confini
 
 Il modulo espone risorse, azioni e contratti verso i consumatori; la logica di dominio deve restare nelle Action e nei modelli del modulo. Le dipendenze verso Xot, User, Tenant e UI vanno verificate tramite namespace/import reali prima di ogni estensione.
 
-## Decisioni da confermare
+#### Decisioni da confermare
 
 1. API pubblica e invarianti.
 2. Flussi che richiedono transazioni, autorizzazione e audit.
 3. Copertura Pest rappresentativa.
 4. Integrazioni esterne obbligatorie od opzionali.
 
-## Gate
+#### Gate
 
 PHPStan level max con `laravel/phpstan.neon` immutabile, Pint, Pest nello scope e verifica dei marker di merge. Ogni modifica deve avere lock e story BMAD.
 
 
 <a id="architecture-rules-1e5177acb6"></a>
 
-## architecture rules: puntatore
+## Architecture rules (puntatore)
 
-Fonte `bmad/architecture-rules.md`
+Fonte `bmad/architecture-rules.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -1092,206 +725,154 @@ Regole globali: [../../../../docs/wiki/rules/00-TRIGGER_MAP.md](../../../../../.
 
 <a id="architecture-93fb08bfac"></a>
 
-## Architettura - Modulo Media
+## Architettura — Media
 
-Fonte `bmad/architecture.md`
+Fonte `bmad/architecture.md` · stato review
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-title: "Architettura - Modulo Media"
-module: "Media"
+title: "Architettura — Media"
 type: architecture
-tags: [architecture, structure]
+status: review
+tags: [architecture, structure, module, media, storage]
 created: 2026-07-14
-updated: 2026-08-04
-status: draft
-qmd: "architettura modulo media media"
+updated: 2026-12-03
+module: Media
+qmd: "architettura Media spatie medialibrary Media MediaConvert TemporaryUpload Filament Resource Actions S3 CloudFront MediaConvert FFmpeg MediaBasePolicy verificata sul codice"
+issues: []
+discussions: []
+related:
+  - ./purpose.md
+  - ./audits/media-audit.md
+  - ./decision-log.md
+  - ../purpose.md
 ~~~
 
 </details>
 
+Il modulo Media fornisce all'ecosistema Laraxot la gestione dei file:
+memorizzazione, elaborazione e distribuzione di immagini, video, documenti e
+audio, con i relativi metadati; costruito su spatie/laravel-medialibrary.
+
+Verificata sul codice il 2026-11-16 e ricontrollata il 2026-12-03 (129 PHP in
+`app/`, 53 Action, 0 Services, 42 file di test). Scopo:
+[purpose.md](#purpose-700e645eb4).
+
+#### Componenti reali
+
+| Strato | Elementi |
+|---|---|
+| Modelli | `Media` (estende `Spatie\MediaLibrary\MediaCollections\Models\Media`), `MediaConvert`, `TemporaryUpload` (connessione `media`, `MassPrunable` senza `prunable()`), `BaseModel` |
+| Provider | `MediaServiceProvider`, `EventServiceProvider`, `RouteServiceProvider` (route `web`/`api` vuote) |
+| Filament | `MediaResource` (+ `ConvertWidget` in `MediaResource/Widgets/`), `MediaConvertResource`, `TemporaryUploadResource`, `HasMediaResource`; cluster `Test` con `AwsTest`, `S3Test`; `ConvertAction` |
+| Storage / CDN | `Actions/Storage/GetFilesystemAdapterAction`, `Actions/S3/*` (Upload, Delete, CheckFileExists, GetFileInfo), `Actions/CloudFront/GetCloudFrontSignedUrlAction`, `Datas/CloudFrontData` |
+| Video / immagini | `Actions/Video/*` (Convert via FFmpeg o AWS MediaConvert, durata, screenshot), `Actions/Ffmpeg/GetMediaExporterAction`, `Actions/Image/*`, `Conversions/{ImageGenerators,VideoGenerators}`, `Console/Commands/ConvertVideoCommand` |
+| Sottotitoli | `Actions/Subtitle/*` (SRT→VTT, estrazione testo, aggiornamento campo modello) |
+| Upload | `Actions/TemporaryUpload/*`, `Actions/Upload/GetEffectiveUploadLimitAction`, `GenerateTemporaryUploadPathAction`, `AttachMediaAction`, `SaveAttachmentsAction`, `GetAttachmentsSchemaAction`, `Rules/FileExtensionRule`, `Enums/AttachmentTypeEnum` |
+| Diagnostica | `Actions/Diagnostic/{Aws,S3}/*` (usate dalle pagine del cluster `Test`) |
+| Senza caller | `Actions/Stream/StreamVideoAction`, `Http/Controllers/ConvertController`, `Http/Requests/CreateTemporaryUploadFromDirectS3UploadRequest` ([P1-5](../argomenti/file-e-conversioni.md#media-audit-1fd2895c2f-p1-5--codice-senza-caller-che-se-cablato-è-insicuro)) |
+
+#### Flussi
+
+1. **Allegato.** `GetAttachmentsSchemaAction` (chiamata da `XotBaseResource` e `Datas/MediaConfigData`) costruisce il campo; `SaveAttachmentsAction` (via `Datas/SaveAttachmentsData`) salva su libreria media-library → disco (S3 o locale). Il file nasce in `TemporaryUpload` prima dell'entità proprietaria; la pulizia dei non confermati **non funziona** (P1-2). `AttachMediaAction` non ha caller in produzione.
+2. **Conversione video.** Oggi l'unico percorso raggiunto è `ConvertAction` (azione di tabella) e `MediaConvertsTable` → `ConvertVideoByMediaConvertAction` (AWS MediaConvert); stato in `MediaConvert`. `ConvertVideoAction` e `ConvertVideoByConvertDataAction` (FFmpeg) non hanno caller fuori dai test; `ConvertVideoCommand` non è referenziato. Esecuzione asincrona: perimetro del modulo Job.
+3. **URL privati.** `GetCloudFrontSignedUrlAction` genera URL firmati CloudFront.
+4. **Diagnostica.** Pagine `AwsTest`/`S3Test` → Action `Diagnostic/*` e chiamate dirette al client S3 (`putObject`/`deleteObject`, `AwsTest.php:345,360`).
+
+#### Schema della tabella `media`
+
+Da `database/migrations/2026_07_23_150000_create_medias_table.php`: `id`,
+`model_type` + `model_id` (da `uuidMorphs('model')`), `uuid`,
+`collection_name`, `name`, `file_name`, `mime_type`, `disk`,
+`conversions_disk`, `size`, `manipulations`, `custom_properties`,
+`generated_conversions`, `responsive_images`, `order_column`, timestamp.
+**Non c'è una colonna `url`**: l'URL si ricava dal disco e dalle conversioni,
+non è persistito (la vecchia `ARCHITECTURE.md` lo elencava fra le colonne).
+
+Le collezioni non sono dichiarate dal modulo: le registrano i modelli che
+usano la libreria, con `registerMediaCollections()`/`addMediaCollection()`
+(es. `Modules/Cms/app/Models/Attachment.php:129-131`,
+`Modules/Notify/app/Models/NotificationTemplate.php:98-100`). È il modo in cui
+si separano i file per tipo e per caso d'uso.
+
+#### Autorizzazione
+
+`MediaBasePolicy::before()` → `true` per `super-admin` e `media::admin`
+(bypass voluto, ADR Xot module-admin-role-policy-bypass); `MediaPolicy`,
+`MediaConvertPolicy`, `TemporaryUploadPolicy` decidono per permesso
+(`media.viewAny`, `media.delete`, `media.forceDelete`, …). **Nessun guard**
+sulle pagine del cluster `Test` (P1-1).
+
+<a id="architecture-93fb08bfac-confini-e-dipendenze"></a>
+
+#### Confini e dipendenze
+
+- Dipende da Xot (64 `use` nel modulo, probe) e UI (7).
+- **Usato da** (file con `use Modules\Media\`, esclusi i test; conteggio
+  2026-12-03): Notify 8, User 4, Cms 2, Xot 1, Setting 1, Quaeris 1. **Non da
+  Activity né Lang**, nonostante quanto dichiaravano le versioni precedenti.
+- Vincolo trasversale: `public_path()` = `public_html/` ([purpose](#purpose-700e645eb4)).
+
+#### Pattern e convenzioni
+
+- Logica in Spatie Queueable Action, nessun Service, estensione di
+  `XotBaseResource`/`XotBasePage`, `strict_types` ovunque.
+- Modelli al singolare (`Media`, `MediaConvert`, `TemporaryUpload`); Action
+  `{Verb}{Noun}Action` (es. `ConvertVideoAction`).
+- Test in `tests/` (Pest, mai PHPUnit diretto), suddivisi in `Feature/` e
+  `Unit/`; niente `RefreshDatabase`, database dedicato da `.env.testing`.
+- Dipendenze iniettate nel costruttore delle Action; binding nei Service
+  Provider.
+- Scelta di fondo: Spatie MediaLibrary, collaudata e già capace delle
+  trasformazioni, invece di una gestione file propria.
+- Driver di storage verificati: locale e S3 (lo stesso codice
+  `GetFilesystemAdapterAction` serve entrambi; le pagine del cluster `Test`
+  esistono per provarli a mano su un ambiente reale).
+
+<a id="architecture-93fb08bfac-affermazioni-delle-versioni-precedenti-non-riscontrate-nel-codice"></a>
+
+#### Affermazioni delle versioni precedenti non riscontrate nel codice
+
+Questo documento sostituisce `ARCHITECTURE.md` (2026-08-04, fusa qui il
+2026-12-03) e la precedente `architecture.md`. Insieme dichiaravano:
+
+- `UploadMediaAction`, `ProcessMediaAction`, `DeleteMediaAction`,
+  `MediaCollections`, `MediaItem`, `CollectionResource`: **nessuno esiste**
+  ([audit P1-6](../argomenti/file-e-conversioni.md#media-audit-1fd2895c2f-p1-6--documentazione-che-contraddice-il-codice)).
+  Verifica 2026-12-03: compaiono solo in documentazione; `MediaCollections` è
+  un segmento del namespace Spatie (`Spatie\MediaLibrary\MediaCollections\…`),
+  non un modello del modulo.
+- streaming HLS/DASH: nessuna occorrenza nel codice.
+- watermark automatico: `Actions/Image/Merge.php:15` fa una sovrapposizione
+  «watermark-like» su richiesta, non automatica.
+- storage con isolamento per tenant e dipendenza da Tenant e User: 0
+  `use Modules\Tenant` e 0 `use Modules\User` in `app/`.
+- uso da parte di Activity, Lang e generazione PDF: i consumatori reali sono
+  quelli elencati in «Confini e dipendenze».
+- «97 file PHP»: i file PHP in `app/` sono 129.
+- lazy loading come scelta di performance per librerie grandi: nessun
+  riscontro nel codice del modulo. Resta un'intenzione, non una proprietà.
+
+Nessuna di queste va ripristinata senza una verifica sul codice.
+
+#### Quality gate
+
+Suite Pest in `Modules/Media/tests/` (42 file di test). PHPStan e PHPMD si
+eseguono dalla radice `laravel/` come per gli altri moduli; gli esiti stanno
+negli audit ([audits/media-audit.md](../argomenti/file-e-conversioni.md#media-audit-1fd2895c2f)) e non qui.
+
+#### Decisioni collegate
+
+[decision-log.md](#decision-log-844831935a): D-1 (prune), D-2 (cast `id`), D-3 (allegati-prova), D-4 (guard diagnostica), D-5 (codice morto).
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
 # Architettura Modulo Media
+~~~~~~
 
-## Panoramica
-
-Il modulo Media gestisce la memorizzazione, elaborazione e distribuzione di file multimediali (immagini, video, documenti, audio) all'interno dell'applicazione Laravel Laraxot.
-
-## Informazioni Generali
-
-- **Namespace principale**: `Modules\Media`
-- **Pacchetto Composer**: `laraxot/module_media_fila5`
-- **Dipendenze principali**:
-  - `php ^8.2`
-  - `pbmedia/laravel-ffmpeg ^8.5` (conversione video)
-  - `intervention/image *` (manipolazione immagini)
-  - `Modules\Xot` (base framework)
-  - `Modules\Tenant` (multi-tenancy)
-  - `Modules\User` (autenticazione)
-
-## Struttura PSR-4
-
-```json
-{
-  "autoload": {
-    "psr-4": {
-      "Modules\\Media\\": "app/",
-      "Modules\\Media\\Database\\Factories\\": "database/factories/",
-      "Modules\\Media\\Database\\Seeders\\": "database/seeders/"
-    }
-  },
-  "autoload-dev": {
-    "psr-4": {
-      "Modules\\Media\\Tests\\": "tests/"
-    }
-  }
-}
-```
-
-## Architettura Logica
-
-### Directory Principali
-
-- **`app/`** - Codice applicativo
-  - `Actions/` - QueueableActions per operazioni media (immagini, video)
-  - `Models/` - Modelli Eloquent (Media, MediaConvert, TemporaryUpload, etc.)
-  - `Contracts/` - Interfacce e contratti
-  - `Conversions/` - Generatori di conversioni (immagini, video)
-  - `Datas/` - Spatie Laravel Data DTOs
-  - `Enums/` - Enumerazioni (tipi media, stati conversione)
-  - `Filament/` - Componenti Filament (Resources, Pages, Actions)
-  - `Http/` - Controllers, middleware, requests, Livewire components
-  - `Services/` - Servizi (legacy, preferire Actions)
-  - `Providers/` - Service Providers
-
-- **`database/`** - Migrazioni e factories
-  - `migrations/` - Migrazioni database (XotBaseMigration)
-  - `factories/` - Factories per testing
-
-- **`resources/`** - Assets frontend
-  - `views/` - Blade templates
-  - `assets/` - JS/SASS
-
-- **`lang/`** - Traduzioni (es. `lang/it/`)
-
-- **`tests/`** - Test suite (Pest)
-  - `Feature/` - Test funzionali
-  - `Unit/` - Test unitari
-
-- **`config/`** - File di configurazione
-
-- **`docs/`** - Documentazione (canonical bridge)
-
-## Dipendenze dai Moduli Xot
-
-Gerarchicamente il modulo Media dipende da:
-- **Xot** (6+ utilizzi di `XotBaseMigration`, base Filament resources)
-- **Tenant** (multi-tenancy)
-- **User** (autenticazione)
-- **UI** (componenti UI comuni)
-
-## Funzionalità Principali
-
-### Gestione File
-- Upload di file multipli (drag-and-drop)
-- Supporto multi-format (immagini, video, documenti, audio)
-- Memorizzazione con isolamento tenant
-
-### Elaborazione Media
-- Ottimizzazione e compressione immagini
-- Conversione video (FFmpeg)
-- Generazione automatica di versioni (thumbnail, preview)
-- Watermark automatico
-
-### Streaming Video
-- Streaming ottimizzato con supporto HLS/DASH
-- Gestione sottotitoli
-
-### Integrazione CDN
-- Supporto per Content Delivery Network
-- URL pubblico e privato
-
-## Convenzioni
-
-### Naming
-- Modelli: singolare (Media, MediaConvert, TemporaryUpload)
-- Actions: `{Verb}{Noun}Action` (es. `ConvertVideoAction`)
-- Namespaces: Modules\Media\{Domain}\{Component}
-
-### Testing
-- Pest framework (no PHPUnit diretto)
-- No `RefreshDatabase` - usare database dedicated `.env.testing`
-- Coverage target: 80%+
-
-## Dependency Injection
-
-Il modulo utilizza l'inversion of control tramite:
-- Constructor injection nelle Actions
-- Service Provider per binding
-- Interfacce nei Contracts per loose coupling
-
-## Stato Corrente
-
-- **Total file PHP**: 97
-- **Classi/Interfacce**: 64
-- **PHPStan Level**: 10 (strict typing)
-- **Test Coverage**: In progress
-
-## Vedere Anche
-
-- README.md - Documentazione di base
-- index.md - Bridge indice
-- /docs/ root - Standard di documentazione globali
-
----
-
-<!-- Merged from ARCHITECTURE.md, which collided with this file on case-insensitive filesystems. -->
-
----
-title: "Architecture: Media Module"
-type: architecture
-tags: [module, architecture, media, storage]
-created: 2026-08-04
-updated: 2026-08-04
----
-# Media Module: Architecture
-
-## Purpose
-Media module provides file handling, storage, and processing infrastructure for the Laraxot ecosystem. Manages uploads, transformations, and media metadata.
-
-## Core Components
-
-**Models:**
-- `Media`: Primary media model (spatie/laravel-medialibrary)
-- `MediaCollections`: Collection definitions
-- `MediaItem`: Extended media metadata
-
-**Actions:**
-- `UploadMediaAction`: Primary entrypoint for file uploads
-- `ProcessMediaAction`: Image/video processing pipeline
-- `DeleteMediaAction`: Cleanup associated files
-
-**Filament Resources:**
-- `MediaResource`: Browse and manage media library
-- `CollectionResource`: Manage media collections
-
-## Database Schema
-- `media` table: id, model_type, model_id, collection_name, name, file_name, mime_type, size, url, custom_properties
-
-## Design Decisions
-| Decision | Rationale |
-|----------|-----------|
-| Spatie MediaLibrary | Battle-tested, handles transformations |
-| Custom collections | Separate by media type/use case |
-| Lazy loading | Optimize performance for large libraries |
-
-## Integration Points
-**Depends On:** Xot module (BaseModel), Laravel Storage
-**Depended On By:** Activity, Lang, PDF generation
-
-## Quality Gates
-- **PHPStan L10**: Pending verification
-- **Storage**: Tested with local/S3 drivers
+</details>
 
 
 <a id="aws-79ab8ce004"></a>
@@ -1323,38 +904,65 @@ https://github.com/kefabean/lambda-transcoder/blob/master/transcoder/transcode.j
 
 <a id="bad-practices-cccda5db8e"></a>
 
-## bad practices
+## Bad Practices — modulo Media
 
-Fonte `bmad/bad-practices.md`
+Fonte `bmad/bad-practices.md` · stato active
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
+title: "Bad Practices — Modulo Media"
+type: concept
+tags: [media, docs, bad-practices, svg]
+created: 2026-07-14
+updated: 2026-12-03
+module: Media
 bmad_id: MEDIA-bad-practices
 domain: media-module
+status: active
 version: 1.0.0
-tags: [media, docs]
-created: 2026-10-06
-updated: 2026-10-06
-title: "bad practices"
-type: note
-qmd: "bad practices media"
-status: superseded
-superseded_by: ../wiki/bad-practices.md
+qmd: "media bad practices SVG asset location resources/svg DRY sanitizzazione inline"
+issues: []
+discussions: []
+related:
+  - ../wiki/reference/raccolta-funzionalita-parte-b.md#webm-fb8ae4fe9f
+  - ../../../Geo/docs/wiki/reference/raccolta-conoscenza.md#svg-asset-location-5ebe7f805d
 ~~~
 
 </details>
 
+Cosa **non** fare quando si gestiscono asset grafici nel modulo Media.
+
+- ❌ Violare la regola sulla collocazione degli SVG (vedi
+  [svg-asset-location.md](../../../../Geo/docs/wiki/reference/raccolta-conoscenza.md#svg-asset-location-5ebe7f805d)) usando
+  percorsi arbitrari.
+- ❌ Usare `img/svg` invece della cartella corretta `resources/svg/` del
+  modulo.
+- ❌ Duplicare gli stessi file SVG fra più moduli (viola DRY).
+- ❌ Omettere gli attributi di dimensione nel markup SVG.
+- ❌ Inserire SVG inline senza sanitizzazione.
+
+#### Violazione critica
+
+```php
+// ❌ SBAGLIATO: SVG in una posizione non standard
+<img src="public/images/markers/default.svg">
+
+// ✅ CORRETTO: SVG nella posizione standard, risolto dal componente
+@svg('map-marker.svg')
 ```
 
-```
+Il percorso standard esiste in tutti i moduli (`Modules/<Modulo>/resources/svg/`):
+è quello che `@svg()` risolve, ed è il motivo per cui un `<img src="public/...">`
+funziona in locale e si rompe appena il deploy cambia `public_path()` — in
+questo progetto `public_path()` è `public_html/` ([purpose.md](#purpose-700e645eb4)).
 
 
 <a id="bad-practices-fe448e5217"></a>
 
 ## Bad Practices – Media Module
 
-Fonte `bmad/bad_practices.md`
+Fonte `bmad/bad_practices.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -1370,7 +978,7 @@ qmd: "bad_practices alias superseded"
 
 # Bad Practices – Media Module
 
-Documento identico al canonico: [BAD_PRACTICES.md](raccolta-storie-e-requisiti.md#bad-practices-270c4a998a).
+Documento identico al canonico: [BAD_PRACTICES.md](#bad-practices-270c4a998a).
 
 Canonico: `laravel/Modules/Media/docs/bmad/BAD_PRACTICES.md`. Qui non ci sono istruzioni: seguire il file collegato.
 
@@ -1379,7 +987,7 @@ Canonico: `laravel/Modules/Media/docs/bmad/BAD_PRACTICES.md`. Qui non ci sono is
 
 ## Best Practices
 
-Fonte `bmad/best-practices.md`
+Fonte `bmad/best-practices.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -1398,8 +1006,6 @@ superseded_by: ../best-practices.md
 ~~~
 
 </details>
-
-# Best Practices
 
 
 <a id="binary-assets-794e2fab21"></a>
@@ -1420,8 +1026,7 @@ updated: 2026-10-06
 title: "Asset binari"
 type: note
 qmd: "asset binari media"
-status: superseded
-superseded_by: ../binary-assets.md
+status: active
 ~~~
 
 </details>
@@ -1439,14 +1044,14 @@ Regole:
 
 <a id="bmad-dossier-155dd63c2b"></a>
 
-## Media: BMAD dossier
+## Media — BMAD dossier
 
-Fonte `bmad/bmad-dossier.md`
+Fonte `bmad/bmad-dossier.md` · stato draft
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-title: "Media: BMAD dossier"
+title: "Media — BMAD dossier"
 type: bmad-dossier
 module: Media
 updated: 2026-10-07
@@ -1459,14 +1064,13 @@ status: draft
 
 </details>
 
-# Media: BMAD dossier
-## Product brief / PRD
+#### Product brief / PRD
 Store validated evidence and conversions without turning personal media into uncontrolled data.
-## Architecture / UX / security
+#### Architecture / UX / security
 Media owns file lifecycle/storage; domain modules own attachment meaning; public serializers are allowlists.
-## Epics and stories
+#### Epics and stories
 Upload reliability; conversions/storage; privacy/retention.
-## Gaps / release
+#### Gaps / release
 Object-storage recovery, metadata scrubbing, orphan cleanup and retention require candidate evidence.
 
 
@@ -1552,88 +1156,99 @@ Dettaglio contratto: [filament-blueprint.md](./bmad/filament-blueprint.md).
 
 <a id="boost-skill-fix-summary-0e57a3f123"></a>
 
-## Boost Skill Fix Summary - Media Module
+## Boost Skill Fix Summary — modulo Media
 
-Fonte `bmad/boost-skill-fix-summary.md`
+Fonte `bmad/boost-skill-fix-summary.md` · stato active
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-title: "Boost Skill Fix Summary - Media Module"
-module: "Media"
+title: "Boost Skill Fix Summary — Modulo Media"
 type: concept
-tags: [boost, skill, fix, summary]
+tags: [media, docs, boost, skill, fix, summary]
 created: 2026-07-14
-updated: 2026-07-14
-qmd: "boost skill fix summary"
+updated: 2026-12-03
+module: Media
+bmad_id: MEDIA-boost-skill-fix-summary
+domain: media-module
+status: active
+version: 1.0.0
+qmd: "media boost skill fix summary dipendenze laravel framework filesystem storage"
+issues: []
+discussions: []
 related:
-  - "./webm.md"
-status: superseded
-superseded_by: ../wiki/boost-skill-fix-summary.md
+  - ../wiki/reference/raccolta-funzionalita-parte-b.md#webm-fb8ae4fe9f
 ~~~
 
 </details>
 
-# Boost Skill Fix Summary - Media Module
+**Data dell'intervento**: 2026-03-02
+**Modulo**: Media (gestione file multimediali)
 
-**Date**: 2026-03-02
-**Module**: Media (Media File Management)
+#### Il problema
 
-## Issue Overview
+Il modulo Media non era in grado di funzionare: mancavano le dipendenze del
+framework Laravel, e senza di esse nessuna operazione sui file poteva partire.
 
-The Media module was unable to function due to missing Laravel framework dependencies.
+#### Causa
 
-## Root Cause
+Dipendenze del framework Laravel assenti.
 
-Missing Laravel framework dependencies prevented media file operations.
+#### Impatto sul modulo Media
 
-## Impact on Media Module
+Con le dipendenze mancanti il modulo non poteva:
 
-The Media module couldn't:
-- Upload files
-- Generate thumbnails
-- Serve media
-- Manage media collections
-- Integrate with other modules
+- caricare file;
+- generare thumbnail;
+- servire i media;
+- gestire le collezioni;
+- integrarsi con gli altri moduli.
 
-## Solution Applied
+#### Soluzione applicata
 
-See `/docs/BOOST_SKILL_SOLUTION_PLAN.md` for complete solution details.
+Ripristino delle dipendenze critiche per il modulo:
 
-## Dependencies Restored
+- `laravel/framework: ^12.0` — core Laravel;
+- servizi Filesystem;
+- servizi Storage.
 
-Critical dependencies for Media module:
-- `laravel/framework: ^12.0` - Core Laravel
-- Filesystem services
-- Storage services
+> Il vincolo `^12.0` è lo stato al 2026-03-02. Oggi il progetto richiede
+> `"laravel/framework": "^13.0"` (`Modules/Xot/composer.json:31`): il numero
+> qui sopra è il valore storico dell'intervento, non il vincolo corrente.
 
-## Media Module Status
+#### Stato dopo l'intervento
 
-✅ **Restored functionality**:
-- File uploads
-- Thumbnail generation
-- Media serving
-- Collection management
-- Module integration
+✅ Funzionalità ripristinate:
 
-## Related Documentation
+- caricamento file;
+- generazione thumbnail;
+- distribuzione dei media;
+- gestione delle collezioni;
+- integrazione con gli altri moduli.
 
-- `/docs/BOOST_SKILL_INSTALLATION_ERROR.md` - Issue analysis
-- `/docs/BOOST_SKILL_SOLUTION_PLAN.md` - Solution plan
+#### Cosa si è imparato
 
-## Lessons Learned
+**Le operazioni sui media richiedono i servizi Laravel.** Il Filesystem ha
+bisogno del framework, lo Storage ha bisogno della configurazione: il modulo
+non può funzionare in isolamento. È il motivo per cui un errore di dipendenze
+si presenta come «il modulo Media è rotto» anche quando nel modulo non è
+cambiata una riga.
 
-1. **Media operations require Laravel services**
-   - Filesystem needs framework
-   - Storage needs config
-   - Cannot operate in isolation
+#### Documentazione collegata
+
+Le due versioni di questo documento rimandavano a
+`/docs/BOOST_SKILL_INSTALLATION_ERROR.md` (analisi del problema) e
+`/docs/BOOST_SKILL_SOLUTION_PLAN.md` (piano di soluzione): **nessuno dei due
+esiste più a quel percorso** (verifica 2026-12-03). Copie del piano
+sopravvivono, non canoniche, sotto
+`Modules/Notify/docs/wiki/integrations/_da-riconciliare/boost-skill-solution-plan-*.md`.
 
 
 <a id="boost-skill-fix-summary-042bb5716a"></a>
 
 ## Boost Skill Fix Summary - Media Module
 
-Fonte `bmad/boost_skill_fix_summary.md`
+Fonte `bmad/boost_skill_fix_summary.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -1649,7 +1264,7 @@ qmd: "boost_skill_fix_summary alias superseded"
 
 # Boost Skill Fix Summary - Media Module
 
-Documento identico al canonico: [boost-skill-fix-summary.md](raccolta-storie-e-requisiti.md#boost-skill-fix-summary-0e57a3f123).
+Documento identico al canonico: [boost-skill-fix-summary.md](#boost-skill-fix-summary-0e57a3f123).
 
 Canonico: `laravel/Modules/Media/docs/bmad/boost-skill-fix-summary.md`. Qui non ci sono istruzioni: seguire il file collegato.
 
@@ -1660,783 +1275,23 @@ Canonico: `laravel/Modules/Media/docs/bmad/boost-skill-fix-summary.md`. Qui non 
 
 Fonte `bmad/bottlenecks-detailed-analisi-dettagliata-colli-bottiglia.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Analisi Dettagliata dei Colli di Bottiglia - Modulo Media"
-module: "Media"
-type: concept
-tags: [bottlenecks, detailed, 1]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "bottlenecks detailed 1"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Analisi Dettagliata dei Colli di Bottiglia - Modulo Media
-
-## Panoramica
-Il modulo Media gestisce l'elaborazione e la manipolazione dei file multimediali nell'applicazione. L'analisi ha identificato diverse aree critiche che impattano le performance.
-
-## 1. Elaborazione Immagini
-**Problema**: Processamento inefficiente delle immagini
-- Impatto: Latenza durante il caricamento e la manipolazione
-- Causa: Elaborazione sincrona e mancanza di ottimizzazione
-
-**Soluzione Proposta**:
-```php
-declare(strict_types=1);
-
-namespace Modules\Media\Services;
-
-use Illuminate\Support\Facades\Storage;
-use Intervention\Image\Facades\Image;
-use Spatie\QueueableAction\QueueableAction;
-
-final class ImageProcessingService
-{
-    use QueueableAction;
-
-    public function processImage(string $path, array $operations): string
-    {
-        // Processamento asincrono per operazioni pesanti
-        if ($this->isHeavyOperation($operations)) {
-            return $this->processAsync($path, $operations);
-        }
-
-        return $this->processSync($path, $operations);
-    }
-
-    private function processSync(string $path, array $operations): string
-    {
-        $image = Image::make(Storage::path($path));
-
-        foreach ($operations as $operation => $params) {
-            match ($operation) {
-                'resize' => $this->applyResize($image, $params),
-                'optimize' => $this->applyOptimization($image, $params),
-                'watermark' => $this->applyWatermark($image, $params)
-            };
-        }
-
-        return $this->saveProcessedImage($image);
-    }
-
-    private function isHeavyOperation(array $operations): bool
-    {
-        return isset($operations['resize']) &&
-            ($operations['resize']['width'] > 2000 ||
-             $operations['resize']['height'] > 2000);
-    }
-
-    private function applyOptimization($image, array $params): void
-    {
-        $image->encode(null, $params['quality'] ?? 85)
-              ->interlace()
-              ->sharpen($params['sharpen'] ?? 10);
-    }
-}
-```
-
-## 2. Gestione Cache Media
-**Problema**: Caching non ottimizzato delle risorse media
-- Impatto: Overhead nelle richieste ripetute
-- Causa: Strategia di caching inefficiente
-
-**Soluzione Proposta**:
-```php
-declare(strict_types=1);
-
-namespace Modules\Media\Services;
-
-use Illuminate\Support\Facades\Cache;
-use Spatie\QueueableAction\QueueableAction;
-
-final class MediaCacheService
-{
-    use QueueableAction;
-
-    private const CACHE_TTL = 604800; // 1 settimana
-
-    public function getCachedMedia(string $path, array $transformations = []): ?string
-    {
-        $cacheKey = $this->generateCacheKey($path, $transformations);
-
-        return Cache::tags(['media', $this->getPathTag($path)])
-            ->remember($cacheKey, self::CACHE_TTL, function() use ($path, $transformations) {
-                return $this->processAndCache($path, $transformations);
-            });
-    }
-
-    private function generateCacheKey(string $path, array $transformations): string
-    {
-        return sprintf(
-            'media_%s_%s',
-            md5($path),
-            empty($transformations) ? 'original' : md5(serialize($transformations))
-        );
-    }
-
-    private function processAndCache(string $path, array $transformations): ?string
-    {
-        try {
-            if (empty($transformations)) {
-                return Storage::get($path);
-            }
-
-            return app(ImageProcessingService::class)
-                ->processImage($path, $transformations);
-        } catch (\Exception $e) {
-            Log::error('Media processing failed', [
-                'path' => $path,
-                'transformations' => $transformations,
-                'error' => $e->getMessage()
-            ]);
-            return null;
-        }
-    }
-}
-```
-
-## 3. Ottimizzazione Storage
-**Problema**: Gestione inefficiente dello storage media
-- Impatto: Spazio disco non ottimizzato
-- Causa: Mancanza di politiche di gestione storage
-
-**Soluzione Proposta**:
-```php
-declare(strict_types=1);
-
-namespace Modules\Media\Services;
-
-use Illuminate\Support\Facades\Storage;
-use Spatie\QueueableAction\QueueableAction;
-
-final class MediaStorageService
-{
-    use QueueableAction;
-
-    public function optimizeStorage(): void
-    {
-        // Pulizia file temporanei
-        $this->cleanupTempFiles();
-
-        // Ottimizzazione storage
-        $this->optimizeMediaFiles();
-
-        // Deduplicazione
-        $this->deduplicateFiles();
-    }
-
-    private function cleanupTempFiles(): void
-    {
-        $tempFiles = Storage::files('temp');
-
-        collect($tempFiles)
-            ->filter(fn($file) =>
-                Storage::lastModified($file) < now()->subDay()->timestamp
-            )
-            ->each(fn($file) => Storage::delete($file));
-    }
-
-    private function optimizeMediaFiles(): void
-    {
-        $mediaFiles = Storage::allFiles('media');
-
-        collect($mediaFiles)
-            ->filter(fn($file) => $this->shouldOptimize($file))
-            ->each(fn($file) => $this->optimizeFile($file));
-    }
-
-    private function shouldOptimize(string $file): bool
-    {
-        $size = Storage::size($file);
-        $type = Storage::mimeType($file);
-
-        return $size > 1024 * 1024 && // > 1MB
-               str_starts_with($type, 'image/');
-    }
-}
-```
-
-## Metriche di Performance
-
-### Obiettivi
-- Tempo elaborazione immagine: < 2s
-- Cache hit rate: > 90%
-- Spazio storage ottimizzato: -30%
-- Tempo caricamento media: < 1s
-
-### Monitoraggio
-```php
-// In: Providers/MediaServiceProvider.php
-private function setupPerformanceMonitoring(): void
-{
-    // Monitoring elaborazione
-    Event::listen(MediaProcessing::class, function ($event) {
-        $start = microtime(true);
-
-        return function () use ($start) {
-            $duration = microtime(true) - $start;
-
-            if ($duration > 2.0) { // 2 secondi
-                Log::channel('media_performance')
-                    ->warning('Elaborazione media lenta', [
-                        'path' => $event->path,
-                        'duration' => $duration
-                    ]);
-            }
-
-            Metrics::timing('media.processing', $duration * 1000);
-        };
-    });
-
-    // Monitoring storage
-    Event::listen(MediaStored::class, function ($event) {
-        $size = Storage::size($event->path);
-
-        Metrics::gauge('media.storage', $size, [
-            'type' => Storage::mimeType($event->path)
-        ]);
-    });
-}
-```
-
-## Piano di Implementazione
-
-### Fase 1 (Immediata)
-- Implementare elaborazione asincrona
-- Ottimizzare caching
-- Migliorare gestione storage
-
-### Fase 2 (Medio Termine)
-- Implementare CDN
-- Ottimizzare compressione
-- Migliorare resilienza
-
-### Fase 3 (Lungo Termine)
-- Implementare sharding
-- Ottimizzare distribuzione
-- Migliorare scalabilità
-
-## Note Tecniche Aggiuntive
-
-### 1. Configurazione Media
-```php
-// In: config/media.php
-return [
-    'processing' => [
-        'max_width' => env('MEDIA_MAX_WIDTH', 2000),
-        'max_height' => env('MEDIA_MAX_HEIGHT', 2000),
-        'quality' => env('MEDIA_QUALITY', 85),
-        'formats' => ['jpg', 'png', 'webp']
-    ],
-    'cache' => [
-        'ttl' => env('MEDIA_CACHE_TTL', 604800),
-        'versions' => env('MEDIA_CACHE_VERSIONS', 3)
-    ],
-    'storage' => [
-        'temp_ttl' => env('MEDIA_TEMP_TTL', 86400),
-        'dedup_enabled' => env('MEDIA_DEDUP_ENABLED', true)
-    ]
-];
-```
-
-### 2. Ottimizzazione Immagini
-```php
-// In: Services/ImageOptimizer.php
-declare(strict_types=1);
-
-namespace Modules\Media\Services;
-
-use Spatie\ImageOptimizer\OptimizerChainFactory;
-use Spatie\QueueableAction\QueueableAction;
-
-final class ImageOptimizer
-{
-    use QueueableAction;
-
-    public function optimize(string $path): void
-    {
-        $optimizerChain = OptimizerChainFactory::create();
-
-        $optimizerChain
-            ->setTimeout(60)
-            ->useLogger(Log::channel('media_optimization'))
-            ->optimize($path);
-    }
-
-    public function optimizeMultiple(array $paths): void
-    {
-        collect($paths)
-            ->chunk(10)
-            ->each(fn($chunk) =>
-                dispatch(new OptimizeImagesJob($chunk))
-                    ->onQueue('media-optimization')
-            );
-    }
-}
-```
-
-### 3. Gestione Versioni
-```php
-// In: Models/Media.php
-declare(strict_types=1);
-
-namespace Modules\Media\Models;
-
-use Illuminate\Database\Eloquent\Model;
-
-final class Media extends Model
-{
-    protected $casts = [
-        'metadata' => 'array',
-        'transformations' => 'array'
-    ];
-
-    public function addVersion(array $transformations): self
-    {
-        $this->versions = collect($this->versions ?? [])
-            ->push([
-                'transformations' => $transformations,
-                'path' => $this->generateVersionPath($transformations),
-                'created_at' => now()
-            ])
-            ->sortByDesc('created_at')
-            ->take(config('media.cache.versions'))
-            ->values()
-            ->all();
-
-        $this->save();
-
-        return $this;
-    }
-
-    private function generateVersionPath(array $transformations): string
-    {
-        return sprintf(
-            '%s_%s.%s',
-            pathinfo($this->path, PATHINFO_FILENAME),
-            md5(serialize($transformations)),
-            pathinfo($this->path, PATHINFO_EXTENSION)
-        );
-    }
-}
-### Versione HEAD
-
-```
-## Collegamenti tra versioni di bottlenecks_detailed.md
-* [bottlenecks_detailed.md](../../../xot/docs/bottlenecks_detailed.md)
-* [bottlenecks_detailed.md](../../../job/docs/bottlenecks_detailed.md)
-* [bottlenecks_detailed.md](../../../media/docs/bottlenecks_detailed.md)
-
-### Versione Incoming
-
-```
-
----
-
-```
+Testo uguale o quasi a [Analisi Dettagliata dei Colli di Bottiglia - Modulo Media](raccolta-funzionalita.md#bottlenecks-detailed-analisi-dettagliata-colli-bottiglia-a7fefdb410). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
 
 
 <a id="bottlenecks-detailed-3b7aed0ab1"></a>
 
 ## Analisi Dettagliata dei Colli di Bottiglia - Modulo Media
 
-Fonte `bmad/bottlenecks-detailed.md`
+Fonte `bmad/bottlenecks-detailed.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Analisi Dettagliata dei Colli di Bottiglia - Modulo Media"
-module: "Media"
-type: concept
-tags: [bottlenecks, detailed]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "bottlenecks detailed"
-related:
-  - "./webm.md"
-status: draft
-~~~
-
-</details>
-
-# Analisi Dettagliata dei Colli di Bottiglia - Modulo Media
-
-## Panoramica
-Il modulo Media gestisce l'elaborazione e la manipolazione dei file multimediali nell'applicazione. L'analisi ha identificato diverse aree critiche che impattano le performance.
-
-## 1. Elaborazione Immagini
-**Problema**: Processamento inefficiente delle immagini
-- Impatto: Latenza durante il caricamento e la manipolazione
-- Causa: Elaborazione sincrona e mancanza di ottimizzazione
-
-**Soluzione Proposta**:
-```php
-declare(strict_types=1);
-
-namespace Modules\Media\Services;
-
-use Illuminate\Support\Facades\Storage;
-use Intervention\Image\Facades\Image;
-use Spatie\QueueableAction\QueueableAction;
-
-final class ImageProcessingService
-{
-    use QueueableAction;
-
-    public function processImage(string $path, array $operations): string
-    {
-        // Processamento asincrono per operazioni pesanti
-        if ($this->isHeavyOperation($operations)) {
-            return $this->processAsync($path, $operations);
-        }
-
-        return $this->processSync($path, $operations);
-    }
-
-    private function processSync(string $path, array $operations): string
-    {
-        $image = Image::make(Storage::path($path));
-
-        foreach ($operations as $operation => $params) {
-            match ($operation) {
-                'resize' => $this->applyResize($image, $params),
-                'optimize' => $this->applyOptimization($image, $params),
-                'watermark' => $this->applyWatermark($image, $params)
-            };
-        }
-
-        return $this->saveProcessedImage($image);
-    }
-
-    private function isHeavyOperation(array $operations): bool
-    {
-        return isset($operations['resize']) &&
-            ($operations['resize']['width'] > 2000 ||
-             $operations['resize']['height'] > 2000);
-    }
-
-    private function applyOptimization($image, array $params): void
-    {
-        $image->encode(null, $params['quality'] ?? 85)
-              ->interlace()
-              ->sharpen($params['sharpen'] ?? 10);
-    }
-}
-```
-
-## 2. Gestione Cache Media
-**Problema**: Caching non ottimizzato delle risorse media
-- Impatto: Overhead nelle richieste ripetute
-- Causa: Strategia di caching inefficiente
-
-**Soluzione Proposta**:
-```php
-declare(strict_types=1);
-
-namespace Modules\Media\Services;
-
-use Illuminate\Support\Facades\Cache;
-use Spatie\QueueableAction\QueueableAction;
-
-final class MediaCacheService
-{
-    use QueueableAction;
-
-    private const CACHE_TTL = 604800; // 1 settimana
-
-    public function getCachedMedia(string $path, array $transformations = []): ?string
-    {
-        $cacheKey = $this->generateCacheKey($path, $transformations);
-
-        return Cache::tags(['media', $this->getPathTag($path)])
-            ->remember($cacheKey, self::CACHE_TTL, function() use ($path, $transformations) {
-                return $this->processAndCache($path, $transformations);
-            });
-    }
-
-    private function generateCacheKey(string $path, array $transformations): string
-    {
-        return sprintf(
-            'media_%s_%s',
-            md5($path),
-            empty($transformations) ? 'original' : md5(serialize($transformations))
-        );
-    }
-
-    private function processAndCache(string $path, array $transformations): ?string
-    {
-        try {
-            if (empty($transformations)) {
-                return Storage::get($path);
-            }
-
-            return app(ImageProcessingService::class)
-                ->processImage($path, $transformations);
-        } catch (\Exception $e) {
-            Log::error('Media processing failed', [
-                'path' => $path,
-                'transformations' => $transformations,
-                'error' => $e->getMessage()
-            ]);
-            return null;
-        }
-    }
-}
-```
-
-## 3. Ottimizzazione Storage
-**Problema**: Gestione inefficiente dello storage media
-- Impatto: Spazio disco non ottimizzato
-- Causa: Mancanza di politiche di gestione storage
-
-**Soluzione Proposta**:
-```php
-declare(strict_types=1);
-
-namespace Modules\Media\Services;
-
-use Illuminate\Support\Facades\Storage;
-use Spatie\QueueableAction\QueueableAction;
-
-final class MediaStorageService
-{
-    use QueueableAction;
-
-    public function optimizeStorage(): void
-    {
-        // Pulizia file temporanei
-        $this->cleanupTempFiles();
-
-        // Ottimizzazione storage
-        $this->optimizeMediaFiles();
-
-        // Deduplicazione
-        $this->deduplicateFiles();
-    }
-
-    private function cleanupTempFiles(): void
-    {
-        $tempFiles = Storage::files('temp');
-
-        collect($tempFiles)
-            ->filter(fn($file) =>
-                Storage::lastModified($file) < now()->subDay()->timestamp
-            )
-            ->each(fn($file) => Storage::delete($file));
-    }
-
-    private function optimizeMediaFiles(): void
-    {
-        $mediaFiles = Storage::allFiles('media');
-
-        collect($mediaFiles)
-            ->filter(fn($file) => $this->shouldOptimize($file))
-            ->each(fn($file) => $this->optimizeFile($file));
-    }
-
-    private function shouldOptimize(string $file): bool
-    {
-        $size = Storage::size($file);
-        $type = Storage::mimeType($file);
-
-        return $size > 1024 * 1024 && // > 1MB
-               str_starts_with($type, 'image/');
-    }
-}
-```
-
-## Metriche di Performance
-
-### Obiettivi
-- Tempo elaborazione immagine: < 2s
-- Cache hit rate: > 90%
-- Spazio storage ottimizzato: -30%
-- Tempo caricamento media: < 1s
-
-### Monitoraggio
-```php
-// In: Providers/MediaServiceProvider.php
-private function setupPerformanceMonitoring(): void
-{
-    // Monitoring elaborazione
-    Event::listen(MediaProcessing::class, function ($event) {
-        $start = microtime(true);
-
-        return function () use ($start) {
-            $duration = microtime(true) - $start;
-
-            if ($duration > 2.0) { // 2 secondi
-                Log::channel('media_performance')
-                    ->warning('Elaborazione media lenta', [
-                        'path' => $event->path,
-                        'duration' => $duration
-                    ]);
-            }
-
-            Metrics::timing('media.processing', $duration * 1000);
-        };
-    });
-
-    // Monitoring storage
-    Event::listen(MediaStored::class, function ($event) {
-        $size = Storage::size($event->path);
-
-        Metrics::gauge('media.storage', $size, [
-            'type' => Storage::mimeType($event->path)
-        ]);
-    });
-}
-```
-
-## Piano di Implementazione
-
-### Fase 1 (Immediata)
-- Implementare elaborazione asincrona
-- Ottimizzare caching
-- Migliorare gestione storage
-
-### Fase 2 (Medio Termine)
-- Implementare CDN
-- Ottimizzare compressione
-- Migliorare resilienza
-
-### Fase 3 (Lungo Termine)
-- Implementare sharding
-- Ottimizzare distribuzione
-- Migliorare scalabilità
-
-## Note Tecniche Aggiuntive
-
-### 1. Configurazione Media
-```php
-// In: config/media.php
-return [
-    'processing' => [
-        'max_width' => env('MEDIA_MAX_WIDTH', 2000),
-        'max_height' => env('MEDIA_MAX_HEIGHT', 2000),
-        'quality' => env('MEDIA_QUALITY', 85),
-        'formats' => ['jpg', 'png', 'webp']
-    ],
-    'cache' => [
-        'ttl' => env('MEDIA_CACHE_TTL', 604800),
-        'versions' => env('MEDIA_CACHE_VERSIONS', 3)
-    ],
-    'storage' => [
-        'temp_ttl' => env('MEDIA_TEMP_TTL', 86400),
-        'dedup_enabled' => env('MEDIA_DEDUP_ENABLED', true)
-    ]
-];
-```
-
-### 2. Ottimizzazione Immagini
-```php
-// In: Services/ImageOptimizer.php
-declare(strict_types=1);
-
-namespace Modules\Media\Services;
-
-use Spatie\ImageOptimizer\OptimizerChainFactory;
-use Spatie\QueueableAction\QueueableAction;
-
-final class ImageOptimizer
-{
-    use QueueableAction;
-
-    public function optimize(string $path): void
-    {
-        $optimizerChain = OptimizerChainFactory::create();
-
-        $optimizerChain
-            ->setTimeout(60)
-            ->useLogger(Log::channel('media_optimization'))
-            ->optimize($path);
-    }
-
-    public function optimizeMultiple(array $paths): void
-    {
-        collect($paths)
-            ->chunk(10)
-            ->each(fn($chunk) =>
-                dispatch(new OptimizeImagesJob($chunk))
-                    ->onQueue('media-optimization')
-            );
-    }
-}
-```
-
-### 3. Gestione Versioni
-```php
-// In: Models/Media.php
-declare(strict_types=1);
-
-namespace Modules\Media\Models;
-
-use Illuminate\Database\Eloquent\Model;
-
-final class Media extends Model
-{
-    protected $casts = [
-        'metadata' => 'array',
-        'transformations' => 'array'
-    ];
-
-    public function addVersion(array $transformations): self
-    {
-        $this->versions = collect($this->versions ?? [])
-            ->push([
-                'transformations' => $transformations,
-                'path' => $this->generateVersionPath($transformations),
-                'created_at' => now()
-            ])
-            ->sortByDesc('created_at')
-            ->take(config('media.cache.versions'))
-            ->values()
-            ->all();
-
-        $this->save();
-
-        return $this;
-    }
-
-    private function generateVersionPath(array $transformations): string
-    {
-        return sprintf(
-            '%s_%s.%s',
-            pathinfo($this->path, PATHINFO_FILENAME),
-            md5(serialize($transformations)),
-            pathinfo($this->path, PATHINFO_EXTENSION)
-        );
-    }
-}
-### Versione HEAD
-
-```
-## Collegamenti tra versioni di bottlenecks_detailed.md
-* [bottlenecks_detailed.md](../../../xot/docs/bottlenecks_detailed.md)
-* [bottlenecks_detailed.md](../../../job/docs/bottlenecks_detailed.md)
-* [bottlenecks_detailed.md](../../../media/docs/bottlenecks_detailed.md)
-
-### Versione Incoming
-
-```
-
----
-
-```
+Testo uguale o quasi a [Analisi Dettagliata dei Colli di Bottiglia - Modulo Media](raccolta-funzionalita.md#bottlenecks-detailed-analisi-dettagliata-colli-bottiglia-a7fefdb410). Originale: `git cat-file -p 26307b79b97cb064a3024635613642240706185e`.
 
 
 <a id="bottlenecks-a646fb5cfa"></a>
 
 ## Colli di Bottiglia e Soluzioni - Modulo Media
 
-Fonte `bmad/bottlenecks.md`
+Fonte `bmad/bottlenecks.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -2456,884 +1311,34 @@ superseded_by: ../wiki/bottlenecks.md
 
 </details>
 
-# Colli di Bottiglia e Soluzioni - Modulo Media
-
-## Panoramica
-Questo documento identifica i principali colli di bottiglia nel modulo Media e fornisce soluzioni dettagliate passo per passo per risolverli.
-
-## 1. Elaborazione Sincrona delle Immagini
-
-### Problema
-Il modulo Media elabora le immagini in modo sincrono durante l'upload, causando tempi di attesa lunghi per gli utenti e possibili timeout per immagini di grandi dimensioni.
-
-### Impatto
-- Tempi di attesa elevati durante l'upload di immagini
-- Timeout per immagini di grandi dimensioni
-- Utilizzo eccessivo di CPU durante l'elaborazione
-- Esperienze utente degradate durante upload multipli
-
-### Soluzione Passo-Passo
-
-1. **Implementare Elaborazione Asincrona con Code**
-
-```php
-// In Modules\Media\Jobs\ProcessImage.php
-namespace Modules\Media\Jobs;
-
-use Illuminate\Bus\Queueable;
-use Illuminate\Contracts\Queue\ShouldQueue;
-use Illuminate\Foundation\Bus\Dispatchable;
-use Illuminate\Queue\InteractsWithQueue;
-use Illuminate\Queue\SerializesModels;
-use Modules\Media\Models\Media;
-use Intervention\Image\Facades\Image;
-
-class ProcessImage implements ShouldQueue
-{
-    use Dispatchable, InteractsWithQueue, Queueable, SerializesModels;
-
-    protected $mediaId;
-    protected $formats;
-
-    public function __construct($mediaId, array $formats = [])
-    {
-        $this->mediaId = $mediaId;
-        $this->formats = $formats ?: config('media.formats');
-        $this->queue = 'media';
-    }
-
-    public function handle()
-    {
-        $media = Media::findOrFail($this->mediaId);
-        $originalPath = storage_path('app/public/' . $media->path);
-
-        if (!file_exists($originalPath)) {
-            return;
-        }
-
-        foreach ($this->formats as $format => $dimensions) {
-            $this->processFormat($media, $format, $dimensions, $originalPath);
-        }
-
-        // Aggiorna lo stato del media
-        $media->update(['status' => 'processed']);
-    }
-
-    protected function processFormat($media, $format, $dimensions, $originalPath)
-    {
-        $width = $dimensions['width'] ?? null;
-        $height = $dimensions['height'] ?? null;
-        $quality = $dimensions['quality'] ?? 90;
-
-        $formatPath = $this->getFormatPath($media->path, $format);
-        $fullPath = storage_path('app/public/' . $formatPath);
-
-        // Crea la directory se non esiste
-        $directory = dirname($fullPath);
-        if (!is_dir($directory)) {
-            mkdir($directory, 0755, true);
-        }
-
-        // Elabora l'immagine
-        $image = Image::make($originalPath);
-
-        if ($width && $height) {
-            $image->fit($width, $height);
-        } elseif ($width) {
-            $image->widen($width, function ($constraint) {
-                $constraint->upsize();
-            });
-        } elseif ($height) {
-            $image->heighten($height, function ($constraint) {
-                $constraint->upsize();
-            });
-        }
-
-        $image->save($fullPath, $quality);
-
-        // Salva il percorso del formato nel database
-        $media->formats()->updateOrCreate(
-            ['format' => $format],
-            ['path' => $formatPath]
-        );
-    }
-
-    protected function getFormatPath($originalPath, $format)
-    {
-        $pathInfo = pathinfo($originalPath);
-        return $pathInfo['dirname'] . '/' . $pathInfo['filename'] . '_' . $format . '.' . $pathInfo['extension'];
-    }
-}
-```
-
-2. **Modificare il Controller di Upload**
-
-```php
-// In Modules\Media\Http\Controllers\MediaController.php
-namespace Modules\Media\Http\Controllers;
-
-use Illuminate\Http\Request;
-use Modules\Media\Models\Media;
-use Modules\Media\Jobs\ProcessImage;
-
-class MediaController extends Controller
-{
-    public function upload(Request $request)
-    {
-        $request->validate([
-            'file' => 'required|image|max:10240', // 10MB max
-        ]);
-
-        $file = $request->file('file');
-        $path = $file->store('media', 'public');
-
-        // Salva il record nel database con stato 'pending'
-        $media = Media::create([
-            'name' => $file->getClientOriginalName(),
-            'path' => $path,
-            'mime_type' => $file->getMimeType(),
-            'size' => $file->getSize(),
-            'status' => 'pending',
-        ]);
-
-        // Dispatch del job per l'elaborazione asincrona
-        ProcessImage::dispatch($media->id)->onQueue('media');
-
-        return response()->json([
-            'id' => $media->id,
-            'name' => $media->name,
-            'status' => 'pending',
-            'message' => 'Upload completato. L\'immagine sarà elaborata a breve.',
-        ]);
-    }
-
-    public function status($id)
-    {
-        $media = Media::with('formats')->findOrFail($id);
-
-        return response()->json([
-            'id' => $media->id,
-            'name' => $media->name,
-            'status' => $media->status,
-            'formats' => $media->formats->pluck('path', 'format'),
-        ]);
-    }
-}
-```
-
-3. **Creare un Modello per i Formati**
-
-```php
-// In Modules\Media\Models\MediaFormat.php
-namespace Modules\Media\Models;
-
-use Illuminate\Database\Eloquent\Model;
-
-class MediaFormat extends Model
-{
-    protected $fillable = [
-        'media_id', 'format', 'path',
-    ];
-
-    public function media()
-    {
-        return $this->belongsTo(Media::class);
-    }
-}
-```
-
-4. **Aggiornare il Modello Media**
-
-```php
-// In Modules\Media\Models\Media.php
-namespace Modules\Media\Models;
-
-use Illuminate\Database\Eloquent\Model;
-
-class Media extends Model
-{
-    protected $fillable = [
-        'name', 'path', 'mime_type', 'size', 'status',
-    ];
-
-    public function formats()
-    {
-        return $this->hasMany(MediaFormat::class);
-    }
-
-    public function getUrl($format = null)
-    {
-        if (!$format) {
-            return asset('storage/' . $this->path);
-        }
-
-        $format = $this->formats()->where('format', $format)->first();
-
-        if (!$format) {
-            return asset('storage/' . $this->path);
-        }
-
-        return asset('storage/' . $format->path);
-    }
-}
-```
-
-5. **Configurare le Code**
-
-```php
-// In config/queue.php
-'connections' => [
-    // ...
-    'database' => [
-        'driver' => 'database',
-        'table' => 'jobs',
-        'queue' => 'default',
-        'retry_after' => 90,
-        'after_commit' => false,
-    ],
-],
-```
-
-6. **Creare un Worker Dedicato per le Immagini**
-
-```bash
-
-# Supervisor config (/etc/supervisor/conf.d/laravel-media-worker.conf)
-[program:laravel-media-worker]
-process_name=%(program_name)s_%(process_num)02d
-command=php artisan queue:work database --queue=media --sleep=3 --tries=3 --max-time=3600
-autostart=true
-autorestart=true
-user=www-data
-numprocs=2
-redirect_stderr=true
-stdout_logfile=storage/logs/media-worker.log
-```
-
-7. **Implementare Interfaccia per Monitoraggio Stato**
-
-```javascript
-// In resources/js/components/MediaUploader.vue
-<template>
-  <div>
-    <input type="file" @change="uploadFile" />
-    <div v-if="uploading">Uploading...</div>
-    <div v-if="processing">
-      Processing image...
-      <button @click="checkStatus">Check Status</button>
-    </div>
-    <div v-if="processed">
-      <img :src="thumbnailUrl" alt="Thumbnail" />
-    </div>
-  </div>
-</template>
-
-<script>
-export default {
-  data() {
-    return {
-      uploading: false,
-      processing: false,
-      processed: false,
-      mediaId: null,
-      thumbnailUrl: null,
-    };
-  },
-  methods: {
-    async uploadFile(event) {
-      const file = event.target.files[0];
-      if (!file) return;
-
-      this.uploading = true;
-
-      const formData = new FormData();
-      formData.append('file', file);
-
-      try {
-        const response = await axios.post('/api/media/upload', formData);
-        this.mediaId = response.data.id;
-        this.uploading = false;
-        this.processing = true;
-
-        // Controlla lo stato automaticamente dopo 5 secondi
-        setTimeout(() => {
-          this.checkStatus();
-        }, 5000);
-      } catch (error) {
-        console.error('Upload failed', error);
-        this.uploading = false;
-      }
-    },
-    async checkStatus() {
-      if (!this.mediaId) return;
-
-      try {
-        const response = await axios.get(`/api/media/${this.mediaId}/status`);
-
-        if (response.data.status === 'processed') {
-          this.processing = false;
-          this.processed = true;
-          this.thumbnailUrl = `/storage/${response.data.formats.thumbnail}`;
-        } else {
-          // Ricontrolla dopo 3 secondi
-          setTimeout(() => {
-            this.checkStatus();
-          }, 3000);
-        }
-      } catch (error) {
-        console.error('Status check failed', error);
-      }
-    },
-  },
-};
-</script>
-```
-
-## 2. Storage Inefficiente
-
-### Problema
-Il modulo Media memorizza tutti i file in un'unica directory, causando problemi di performance con l'aumentare del numero di file.
-
-### Impatto
-- Rallentamento delle operazioni di filesystem con molti file
-- Difficoltà nella gestione e backup dei file
-- Problemi di scalabilità con l'aumentare dei media
-
-### Soluzione Passo-Passo
-
-1. **Implementare una Struttura di Directory Gerarchica**
-
-```php
-// In Modules\Media\Services\MediaStorageService.php
-namespace Modules\Media\Services;
-
-use Illuminate\Http\UploadedFile;
-use Illuminate\Support\Str;
-
-class MediaStorageService
-{
-    public function store(UploadedFile $file, $directory = 'media')
-    {
-        // Genera un nome file unico
-        $filename = $this->generateFilename($file);
-
-        // Crea una struttura di directory basata sulla data
-        $datePath = date('Y/m/d');
-        $relativePath = "{$directory}/{$datePath}";
-
-        // Salva il file
-        $path = $file->storeAs($relativePath, $filename, 'public');
-
-        return $path;
-    }
-
-    protected function generateFilename(UploadedFile $file)
-    {
-        $extension = $file->getClientOriginalExtension();
-        $name = Str::slug(pathinfo($file->getClientOriginalName(), PATHINFO_FILENAME));
-        $uniqueId = Str::random(10);
-
-        return "{$name}_{$uniqueId}.{$extension}";
-    }
-}
-```
-
-2. **Modificare il Controller di Upload**
-
-```php
-// In Modules\Media\Http\Controllers\MediaController.php
-use Modules\Media\Services\MediaStorageService;
-
-class MediaController extends Controller
-{
-    protected $mediaStorage;
-
-    public function __construct(MediaStorageService $mediaStorage)
-    {
-        $this->mediaStorage = $mediaStorage;
-    }
-
-    public function upload(Request $request)
-    {
-        $request->validate([
-            'file' => 'required|image|max:10240', // 10MB max
-        ]);
-
-        $file = $request->file('file');
-
-        // Utilizza il servizio di storage
-        $path = $this->mediaStorage->store($file);
-
-        // Salva il record nel database
-        $media = Media::create([
-            'name' => $file->getClientOriginalName(),
-            'path' => $path,
-            'mime_type' => $file->getMimeType(),
-            'size' => $file->getSize(),
-            'status' => 'pending',
-        ]);
-
-        // Dispatch del job per l'elaborazione asincrona
-        ProcessImage::dispatch($media->id)->onQueue('media');
-
-        return response()->json([
-            'id' => $media->id,
-            'name' => $media->name,
-            'status' => 'pending',
-            'message' => 'Upload completato. L\'immagine sarà elaborata a breve.',
-        ]);
-    }
-}
-```
-
-3. **Implementare Migrazione per Supportare la Nuova Struttura**
-
-```php
-// Crea una migrazione per aggiungere campi utili
-php artisan make:migration add_metadata_to_media_table
-
-// Implementazione
-use Illuminate\Database\Migrations\Migration;
-use Illuminate\Database\Schema\Blueprint;
-use Illuminate\Support\Facades\Schema;
-
-class AddMetadataToMediaTable extends Migration
-{
-    public function up()
-    {
-        Schema::table('media', function (Blueprint $table) {
-            $table->json('metadata')->nullable()->after('size');
-            $table->string('disk')->default('public')->after('path');
-            $table->string('directory')->nullable()->after('disk');
-            $table->string('filename')->nullable()->after('directory');
-        });
-    }
-
-    public function down()
-    {
-        Schema::table('media', function (Blueprint $table) {
-            $table->dropColumn(['metadata', 'disk', 'directory', 'filename']);
-        });
-    }
-}
-```
-
-4. **Aggiornare il Modello Media**
-
-```php
-// In Modules\Media\Models\Media.php
-class Media extends Model
-{
-    protected $fillable = [
-        'name', 'path', 'mime_type', 'size', 'metadata', 'disk', 'directory', 'filename', 'status',
-    ];
-
-    protected $casts = [
-        'metadata' => 'array',
-    ];
-
-    // ...
-
-    public function getUrl($format = null)
-    {
-        if (!$format) {
-            return asset('storage/' . $this->path);
-        }
-
-        $format = $this->formats()->where('format', $format)->first();
-
-        if (!$format) {
-            return asset('storage/' . $this->path);
-        }
-
-        return asset('storage/' . $format->path);
-    }
-
-    public function setMetadataAttribute($value)
-    {
-        $this->attributes['metadata'] = json_encode($value);
-    }
-
-    public function getMetadataAttribute($value)
-    {
-        return json_decode($value, true);
-    }
-}
-```
-
-5. **Implementare un Comando per Migrare i File Esistenti**
-
-```php
-// In Modules\Media\Console\Commands\ReorganizeMediaFiles.php
-namespace Modules\Media\Console\Commands;
-
-use Illuminate\Console\Command;
-use Modules\Media\Models\Media;
-use Modules\Media\Services\MediaStorageService;
-use Illuminate\Support\Facades\Storage;
-
-class ReorganizeMediaFiles extends Command
-{
-    protected $signature = 'media:reorganize {--chunk=100}';
-
-    protected $description = 'Reorganize media files into a hierarchical structure';
-
-    protected $mediaStorage;
-
-    public function __construct(MediaStorageService $mediaStorage)
-    {
-        parent::__construct();
-        $this->mediaStorage = $mediaStorage;
-    }
-
-    public function handle()
-    {
-        $chunkSize = $this->option('chunk');
-
-        Media::where('directory', null)
-            ->chunkById($chunkSize, function ($medias) {
-                foreach ($medias as $media) {
-                    $this->reorganizeMedia($media);
-                }
-            });
-
-        $this->info('Media files reorganized successfully.');
-    }
-
-    protected function reorganizeMedia(Media $media)
-    {
-        $oldPath = $media->path;
-
-        if (!Storage::disk('public')->exists($oldPath)) {
-            $this->warn("File not found: {$oldPath}");
-            return;
-        }
-
-        // Crea nuova struttura di directory basata sulla data di creazione
-        $datePath = $media->created_at->format('Y/m/d');
-        $directory = "media/{$datePath}";
-
-        // Genera un nuovo nome file
-        $filename = pathinfo($oldPath, PATHINFO_BASENAME);
-        $newPath = "{$directory}/{$filename}";
-
-        // Crea la directory se non esiste
-        Storage::disk('public')->makeDirectory($directory);
-
-        // Sposta il file
-        if (Storage::disk('public')->move($oldPath, $newPath)) {
-            // Aggiorna il record nel database
-            $media->update([
-                'path' => $newPath,
-                'directory' => $directory,
-                'filename' => $filename,
-            ]);
-
-            $this->info("Moved: {$oldPath} -> {$newPath}");
-        } else {
-            $this->error("Failed to move: {$oldPath}");
-        }
-    }
-}
-```
-
-## 3. Caricamento Inefficiente di Gallerie di Immagini
-
-### Problema
-Il modulo Media carica tutte le immagini di una galleria contemporaneamente, causando tempi di caricamento lunghi per gallerie con molte immagini.
-
-### Impatto
-- Tempi di caricamento pagina elevati per gallerie con molte immagini
-- Utilizzo eccessivo di banda
-- Esperienze utente degradate su dispositivi mobili
-
-### Soluzione Passo-Passo
-
-1. **Implementare Caricamento Lazy per Gallerie**
-
-```php
-// In Modules\Media\Http\Controllers\GalleryController.php
-namespace Modules\Media\Http\Controllers;
-
-use Illuminate\Http\Request;
-use Modules\Media\Models\Gallery;
-
-class GalleryController extends Controller
-{
-    public function show($id)
-    {
-        $gallery = Gallery::with(['media' => function ($query) {
-            $query->select('id', 'name', 'path', 'mime_type')
-                  ->where('status', 'processed')
-                  ->orderBy('position')
-                  ->limit(12); // Carica solo le prime 12 immagini
-        }])->findOrFail($id);
-
-        return view('media::galleries.show', compact('gallery'));
-    }
-
-    public function loadMore(Request $request, $id)
-    {
-        $request->validate([
-            'offset' => 'required|integer|min:0',
-            'limit' => 'required|integer|min:1|max:24',
-        ]);
-
-        $offset = $request->input('offset');
-        $limit = $request->input('limit');
-
-        $gallery = Gallery::findOrFail($id);
-
-        $media = $gallery->media()
-            ->select('id', 'name', 'path', 'mime_type')
-            ->where('status', 'processed')
-            ->orderBy('position')
-            ->offset($offset)
-            ->limit($limit)
-            ->get();
-
-        return response()->json([
-            'media' => $media->map(function ($item) {
-                return [
-                    'id' => $item->id,
-                    'name' => $item->name,
-                    'thumbnail' => $item->getUrl('thumbnail'),
-                    'medium' => $item->getUrl('medium'),
-                    'large' => $item->getUrl('large'),
-                ];
-            }),
-            'has_more' => $gallery->media()->count() > ($offset + $limit),
-        ]);
-    }
-}
-```
-
-2. **Implementare Interfaccia Frontend con Lazy Loading**
-
-```javascript
-// In resources/js/components/Gallery.vue
-<template>
-  <div class="gallery">
-    <div class="gallery-grid">
-      <div v-for="item in items" :key="item.id" class="gallery-item">
-        <img
-          :data-src="item.thumbnail"
-          class="lazyload"
-          :alt="item.name"
-          @click="openLightbox(item)"
-        />
-      </div>
-    </div>
-
-    <div v-if="hasMore" class="load-more">
-      <button @click="loadMore" :disabled="loading">
-        {{ loading ? 'Loading...' : 'Load More' }}
-      </button>
-    </div>
-
-    <div v-if="lightbox.open" class="lightbox">
-      <button class="close" @click="closeLightbox">&times;</button>
-      <img :src="lightbox.current.large" :alt="lightbox.current.name" />
-    </div>
-  </div>
-</template>
-
-<script>
-export default {
-  props: {
-    galleryId: {
-      type: Number,
-      required: true
-    },
-    initialItems: {
-      type: Array,
-      default: () => []
-    }
-  },
-  data() {
-    return {
-      items: this.initialItems,
-      offset: this.initialItems.length,
-      limit: 12,
-      hasMore: true,
-      loading: false,
-      lightbox: {
-        open: false,
-        current: null
-      }
-    };
-  },
-  mounted() {
-    // Inizializza lazysizes
-    if (window.lazySizes) {
-      window.lazySizes.init();
-    }
-  },
-  methods: {
-    async loadMore() {
-      if (this.loading) return;
-
-      this.loading = true;
-
-      try {
-        const response = await axios.get(`/api/galleries/${this.galleryId}/load-more`, {
-          params: {
-            offset: this.offset,
-            limit: this.limit
-          }
-        });
-
-        this.items = [...this.items, ...response.data.media];
-        this.offset += response.data.media.length;
-        this.hasMore = response.data.has_more;
-
-        // Reinizializza lazysizes per le nuove immagini
-        this.$nextTick(() => {
-          if (window.lazySizes) {
-            window.lazySizes.autoSizer.checkElems();
-          }
-        });
-      } catch (error) {
-        console.error('Failed to load more images', error);
-      } finally {
-        this.loading = false;
-      }
-    },
-    openLightbox(item) {
-      this.lightbox.current = item;
-      this.lightbox.open = true;
-
-      // Disabilita lo scroll della pagina
-      document.body.style.overflow = 'hidden';
-    },
-    closeLightbox() {
-      this.lightbox.open = false;
-      this.lightbox.current = null;
-
-      // Riabilita lo scroll della pagina
-      document.body.style.overflow = '';
-    }
-  }
-};
-</script>
-```
-
-3. **Aggiungere Script Lazy Loading**
-
-```html
-<!-- In layouts/app.blade.php -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/lazysizes/5.3.2/lazysizes.min.js" async></script>
-```
-
-4. **Ottimizzare il Modello Gallery**
-
-```php
-// In Modules\Media\Models\Gallery.php
-namespace Modules\Media\Models;
-
-use Illuminate\Database\Eloquent\Model;
-
-class Gallery extends Model
-{
-    protected $fillable = [
-        'name', 'description', 'slug',
-    ];
-
-    public function media()
-    {
-        return $this->belongsToMany(Media::class, 'gallery_media')
-            ->withPivot('position')
-            ->orderBy('position');
-    }
-
-    public function getCoverImage()
-    {
-        return $this->media()
-            ->where('status', 'processed')
-            ->orderBy('pivot_position')
-            ->first();
-    }
-
-    public function getCoverUrl($format = 'medium')
-    {
-        $cover = $this->getCoverImage();
-
-        if (!$cover) {
-            return asset('images/no-image.jpg');
-        }
-
-        return $cover->getUrl($format);
-    }
-}
-```
-
-## Conclusione
-
-Implementando queste soluzioni, il modulo Media potrà superare i principali colli di bottiglia e migliorare significativamente le performance dell'applicazione. È consigliabile implementare le soluzioni in modo incrementale, misurando l'impatto di ciascuna modifica per garantire miglioramenti effettivi.
-
-## Collegamenti
-- [Roadmap Principale](./roadmap.md)
-- [Sintesi Colli di Bottiglia](../../../docs/performance_bottlenecks.md)
-- [Best Practices](../xot/docs/best-practices.md)
-- [Struttura Moduli](../xot/docs/module_structure.md)
-
-## Collegamenti tra versioni di BOTTLENECKS.md
-* [BOTTLENECKS.md](../../../xot/docs/bottlenecks.md)
-* [BOTTLENECKS.md](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#bottlenecks-162feaeb51)
-* [BOTTLENECKS.md](raccolta-funzionalita.md#bottlenecks-162feaeb51)
-* [BOTTLENECKS.md](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-a.md#bottlenecks-162feaeb51)
-
-## Collegamenti tra versioni di bottlenecks.md
-* [bottlenecks.md](../../../../bashscripts/docs/bottlenecks.md)
-* [bottlenecks.md](../../chart/docs/bottlenecks.md)
-* [bottlenecks.md](../../chart/docs/performance/bottlenecks.md)
-* [bottlenecks.md](../../../../Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-a.md#bottlenecks-162feaeb51)
-* [bottlenecks.md](../../../Gdpr/docs/performance/bottlenecks.md)
-* [bottlenecks.md](../../xot/docs/bottlenecks.md)
-* [bottlenecks.md](../../xot/docs/performance/bottlenecks.md)
-* [bottlenecks.md](../../xot/docs/roadmap/bottlenecks.md)
-* [bottlenecks.md](../../dental/docs/bottlenecks.md)
-* [bottlenecks.md](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#bottlenecks-162feaeb51)
-* [bottlenecks.md](../../../../User/docs/wiki/reference/raccolta-storie-e-requisiti.md#bottlenecks-0674073caf)
-* [bottlenecks.md](../../ui/docs/bottlenecks.md)
-* [bottlenecks.md](../../ui/docs/roadmap/bottlenecks.md)
-* [bottlenecks.md](../../../../Lang/docs/wiki/reference/raccolta-funzionalita.md#bottlenecks-162feaeb51)
-* [bottlenecks.md](../../../../Lang/docs/wiki/reference/raccolta-interfaccia.md#bottlenecks-47e430327f)
-* [bottlenecks.md](../../../../Job/docs/wiki/reference/raccolta-interfaccia.md#bottlenecks-47e430327f)
-* [bottlenecks.md](raccolta-interfaccia.md#bottlenecks-47e430327f)
-* [bottlenecks.md](../../../../Activity/docs/wiki/reference/raccolta-funzionalita.md#bottlenecks-162feaeb51)
-* [bottlenecks.md](../../patient/docs/roadmap/bottlenecks.md)
-* [bottlenecks.md](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-a.md#bottlenecks-162feaeb51)
+Testo uguale o quasi a [Colli di Bottiglia e Soluzioni - Modulo Media](raccolta-conoscenza.md#bottlenecks-3f5e27368e). Originale: `git cat-file -p 525579b9e6876ab530986042ff9e7816f2766d20`.
 
 
 <a id="module-opportunities-7f8b1a9f86"></a>
 
-## Media: brainstorming BMAD
+## Media — brainstorming
 
-Fonte `bmad/brainstorming/module-opportunities.md`
+Fonte `bmad/brainstorming/module-opportunities.md` · stato active
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-title: "Media: brainstorming BMAD"
+title: "Media — brainstorming BMAD"
 type: brainstorming
 status: active
 module: Media
 created: 2026-09-28
 updated: 2026-09-28
 qmd: "Media brainstorming rischi opportunità domande aperte"
-tags: [docs, media, bmad]
 ~~~
 
 </details>
 
-# Media: brainstorming
-
-## Punto di partenza
+#### Punto di partenza
 
 Gestione media e conversioni. L'inventario corrente misura 126 file applicativi e 56 file di test.
 
-## Domande ad alto valore
+#### Domande ad alto valore
 
 - Quale problema utente risolve il modulo e quale comportamento è vincolante?
 - Quali dati sono autorevoli e quali sono proiezioni o cache?
@@ -3341,20 +1346,20 @@ Gestione media e conversioni. L'inventario corrente misura 126 file applicativi 
 - Quale errore deve essere osservabile senza esporre dati sensibili?
 - Quale parte è riusabile e quale è specifica del dominio PTVX?
 
-## Ipotesi da validare
+#### Ipotesi da validare
 
 - Le Action sono il punto di orchestrazione del caso d'uso.
 - Le Resource Filament sono adattatori, non il luogo della regola di business.
 - I test esistenti sono evidenza parziale e vanno confrontati con i flussi esposti.
 
-## Rischi
+#### Rischi
 
 - Duplicazione tra moduli o tra Form/Table.
 - Contratti impliciti nei modelli Eloquent.
 - Drift tra documentazione, codice e story status.
 - WIP concorrente e marker di merge che falsano i gate.
 
-## Output atteso
+#### Output atteso
 
 Le risposte devono diventare story BMAD con acceptance criteria misurabili, riferimenti a file reali e gate di verifica.
 
@@ -3363,11 +1368,12 @@ Le risposte devono diventare story BMAD con acceptance criteria misurabili, rife
 
 ## Media - brainstorming
 
-Fonte `bmad/brainstorming.md`
+Fonte `bmad/brainstorming.md` · stato active
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
+status: active
 title: "Media - brainstorming"
 type: brainstorming
 module: "Media"
@@ -3381,73 +1387,94 @@ related:
   - ./brainstorming/module-opportunities.md
   - ./epics/module-roadmap.md
   - ./coverage.md
-status: draft
 ~~~
 
 </details>
-
-# Media - brainstorming
 
 > **SUMMARY**: indice dei contenuti di brainstorming per `Modules\Media`.
 > Le domande ad alto valore, ipotesi, rischi e output attesi sono nei **shard**
 > sottostanti (non sovrascritti). Questo file root funge da indice.
 
-## Shard brainstorming
+#### Shard brainstorming
 
 | Shard | Descrizione |
 |---|---|
-| [brainstorming/module-opportunities.md](raccolta-storie-e-requisiti.md#module-opportunities-7f8b1a9f86) | domande ad alto valore, ipotesi da validare, rischi |
+| [brainstorming/module-opportunities.md](#module-opportunities-7f8b1a9f86) | domande ad alto valore, ipotesi da validare, rischi |
 
-## Decisioni prese
+#### Decisioni prese
 
 | Decisione | Stato | Riferimento |
 |---|---|---|
 | Connessione DB `media` separata, fissata in `BaseModel` | approvata | `app/Models/BaseModel.php` |
 | `Media` estende `SpatieMedia` | approvata | `app/Models/Media.php` |
 | `TemporaryUpload` implementa `HasMedia` | approvata | `app/Models/TemporaryUpload.php` |
-| Conversioni FFmpeg orchestrate da `ResolveMediaExporterAction` | approvata | `app/Actions/Ffmpeg/ResolveMediaExporterAction.php` |
+| Conversioni FFmpeg orchestrate da `GetMediaExporterAction` | approvata | `app/Actions/Ffmpeg/GetMediaExporterAction.php` |
 | Diagnostica AWS in `app/Actions/Diagnostic/` | approvata | `app/Actions/Diagnostic/` |
 
-## Domande aperte
+#### Domande aperte
 
 | Domanda | Fonte | Priorita' |
 |---|---|---|
 | API pubblica e invarianti del modulo | `architecture/module-boundary.md` sezione "Decisioni da confermare" | alta |
 | Flussi con transazioni, autorizzazione e audit | `architecture/module-boundary.md` sezione "Decisioni da confermare" | alta |
-| Copertura Pest rappresentativa (vedi [coverage.md](raccolta-storie-e-requisiti.md#coverage-7277d07fef)) | `tests/` | media |
+| Copertura Pest rappresentativa (vedi [coverage.md](#coverage-7277d07fef)) | `tests/` | media |
 | Integrazioni esterne obbligatorie vs opzionali | `composer.json`, `app/Actions/` | media |
 
-## Rischi
+#### Rischi
 
 | Rischio | Evidenza |
 |---|---|
 | Duplicazione tra Form/Table | `app/Filament/Resources/MediaResource/Tables/MediaTable.php` vs `MediasTable.php` |
 | Contratti impliciti Eloquent | `app/Models/Media.php` relazioni via `@property` |
-| Drift docs / codice / stories | `docs/bmad/stories/` multipli |
-| WIP concorrente e marker merge | `stories/git-status-fleet-merge-markers-media.story.md` |
+| Drift docs / codice / stories | `docs/stories/` multipli |
+| WIP concorrente e marker merge | `stories/0061-git-status-fleet-merge-markers-media.story.md` |
 | Directory duplicate (`app/conversions` vs `app/Conversions`) | `app/conversions/`, `app/Conversions/` |
-| Directory duplicate (`tests/unit` vs `tests/Unit`) | `tests/unit/`, `tests/Unit/` (story [16-4](raccolta-storie-e-requisiti-parte-b.md#16-4-media-case-variant-consolidation-0a66e30fc8)) |
+| Directory duplicate (`tests/unit` vs `tests/Unit`) | `tests/unit/`, `tests/Unit/` (story [16-4](../argomenti/storie-aperte.md#0030-4-media-case-variant-consolidation-54b1dbb9f2)) |
 
-## Elementi non approvati (scartati o fuori scope)
+#### Elementi non approvati (scartati o fuori scope)
 
 | Elemento | Motivo |
 |---|---|
 | Clone annidato `Activity/Activity/` | fuori scope (vedi story 5.249) |
 | Refactor proposto in architettura | da marcare esplicitamente come proposta non applicata |
 
-## Vedi anche
+#### Opzioni sui finding dell'audit 2026-11-16
 
-- [README](raccolta-storie-e-requisiti.md#readme-5ed3023f34)
-- [Architecture](raccolta-storie-e-requisiti.md#architecture-93fb08bfac)
-- [Epic roadmap](raccolta-storie-e-requisiti.md#module-roadmap-2025dc0a4b)
-- [Module opportunities (shard)](raccolta-storie-e-requisiti.md#module-opportunities-7f8b1a9f86)
+Evidenze in [audits/media-audit.md](../argomenti/file-e-conversioni.md#media-audit-1fd2895c2f); decisioni in [decision-log.md](#decision-log-844831935a).
+
+| Opzione | Idea | Pro | Contro |
+|---|---|---|---|
+| O1 | Collection «documentale» protetta (D-3, B) | protegge solo ciò che è prova | serve classificare le collection esistenti |
+| O2 | `SoftDeletes` su `Media` (D-3, A) | cancellazione reversibile ovunque | il file su disco resta |
+| O3 | Cancellare il codice senza caller (D-5) | meno superficie d'attacco | se serve in futuro va riscritto con policy |
+| O4 | Spostare la diagnostica AWS/S3 in un modulo ops con guard (D-4) | confini più chiari | migrazione di 2 pagine e delle relative Action |
+
+Domande aperte per il committente: quali collection contengono allegati-prova? Lo streaming video e la conversione FFmpeg servono ancora?
+
+#### Vedi anche
+
+- [README](../../bmad/README.md)
+- [Architecture](#architecture-93fb08bfac)
+- [Epic roadmap](#module-roadmap-2025dc0a4b)
+- [Module opportunities (shard)](#module-opportunities-7f8b1a9f86)
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Media - brainstorming
+| Conversioni FFmpeg orchestrate da `ResolveMediaExporterAction` | approvata | `app/Actions/Ffmpeg/ResolveMediaExporterAction.php` |
+| Drift docs / codice / stories | `docs/bmad/stories/` multipli |
+| WIP concorrente e marker merge | `stories/git-status-fleet-merge-markers-media.story.md` |
+~~~~~~
+
+</details>
 
 
 <a id="business-logic-overview-9afc6cd83e"></a>
 
 ## Media Module - Business Logic Overview
 
-Fonte `bmad/business-logic-overview.md`
+Fonte `bmad/business-logic-overview.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -3467,205 +1494,14 @@ superseded_by: ../business-logic-overview.md
 
 </details>
 
-# Media Module - Business Logic Overview
-
-## Core Business Logic Components
-
-### 1. Healthcare Media Management Architecture
-The Media module implements comprehensive file and media management for healthcare applications, handling patient documents, medical images, reports, and multimedia content with strict security and compliance requirements.
-
-#### Key Models
-
-- **Media**: Core media file management with metadata and versioning
-- **MediaCollection**: Organized collections of related media files
-- **MediaConversion**: Image and document format conversions
-- **MediaLibrary**: Centralized media library with categorization
-- **PatientDocument**: Patient-specific document management with privacy controls
-
-#### Business Rules
-
-- All patient media requires encryption at rest and in transit
-- Medical images must maintain DICOM compliance where applicable
-- Document retention follows healthcare regulatory requirements
-- Access controls based on user roles and patient relationships
-- Audit trail required for all media access and modifications
-
-### 2. Patient Document Management
-
-#### Core Functionality
-```php
-// Store patient document with privacy controls
-$patientDocument = PatientDocument::create([
-    'patient_id' => $patient->id,
-    'document_type' => 'medical_report',
-    'file_path' => $encryptedPath,
-    'access_level' => 'restricted',
-    'retention_period' => '7_years'
-]);
-
-// Secure document retrieval with access validation
-$document = PatientDocument::getSecureDocument(
-    $documentId,
-    $currentUser,
-    ['verify_patient_relationship' => true]
-);
-```
-
-#### Business Constraints
-
-- Patient documents require explicit consent for access
-- Medical staff can only access documents for their patients
-- Document sharing requires audit trail and patient notification
-- Sensitive documents have automatic expiration dates
-- Emergency access protocols override normal restrictions
-
-### 3. Medical Image Processing
-
-#### Image Workflow
-
-- **Upload Validation**: File type, size, and format verification
-- **Security Scanning**: Malware and content validation
-- **Format Conversion**: Standardization to approved formats
-- **Metadata Extraction**: EXIF data and medical information
-- **Thumbnail Generation**: Preview images for quick access
-- **Compression**: Optimized storage without quality loss
-
-#### Business Benefits
-
-- Reduced storage costs through intelligent compression
-- Faster image loading and preview generation
-- Standardized formats for cross-system compatibility
-- Enhanced security through format validation
-- Automated backup and redundancy management
-
-### 4. Compliance and Security
-
-#### Data Protection
-
-- **Encryption**: AES-256 encryption for all stored media
-- **Access Logging**: Complete audit trail of file access
-- **Secure Transmission**: TLS encryption for all transfers
-- **Data Masking**: Automatic redaction of sensitive information
-- **Backup Security**: Encrypted backups with key rotation
-
-#### Business Rules
-
-- All media access requires authentication and authorization
-- Patient consent required for document sharing
-- Automatic deletion of expired documents
-- Regular security audits and compliance checks
-- Incident response procedures for data breaches
-
-## Testing Strategy
-
-### Business Logic Tests Required
-
-#### Media Management Tests
-
-- File upload and validation processes
-- Security scanning and threat detection
-- Format conversion accuracy and quality
-- Metadata extraction and preservation
-- Access control and permission validation
-
-#### Patient Document Tests
-
-- Document creation with proper encryption
-- Access control based on user roles
-- Patient relationship verification
-- Audit trail generation and accuracy
-- Document retention and expiration
-
-#### Image Processing Tests
-
-- Image format conversion quality
-- Thumbnail generation accuracy
-- Compression without quality loss
-- DICOM compliance for medical images
-- Batch processing performance
-
-#### Integration Tests
-
-- Healthcare system integration
-- Electronic Health Record (EHR) connectivity
-- Third-party imaging system compatibility
-- Backup and recovery procedures
-- Performance under high load
-
-## Configuration Management
-
-### Media Configuration
-
-- Supported file formats and size limits
-- Compression settings and quality parameters
-- Security scanning and validation rules
-- Backup and retention policies
-
-### Healthcare-Specific Settings
-
-- Patient document classification rules
-- Medical image processing parameters
-- Compliance and audit requirements
-- Emergency access procedures
-
-## Dependencies
-
-### External Packages
-
-- `spatie/laravel-medialibrary`: Media management foundation
-- `intervention/image`: Image processing and manipulation
-- `league/flysystem`: File system abstraction
-- `spatie/image-optimizer`: Image optimization
-
-### Internal Dependencies
-
-- User module for access control and authentication
-- Gdpr module for privacy compliance
-- Activity module for audit trails
-- Notify module for access notifications
-
-## Business Value
-
-### Healthcare Quality
-
-- Improved patient care through organized document access
-- Faster diagnosis with optimized medical image viewing
-- Enhanced collaboration through secure document sharing
-- Better treatment continuity with comprehensive media records
-
-### Operational Efficiency
-
-- Automated document processing and organization
-- Reduced manual file management overhead
-- Streamlined compliance reporting
-- Efficient storage utilization
-
-### Risk Management
-
-- Enhanced data security and privacy protection
-- Comprehensive audit trails for compliance
-- Automated backup and disaster recovery
-- Reduced risk of data loss or unauthorized access
-
-### Cost Optimization
-
-- Optimized storage through intelligent compression
-- Reduced infrastructure costs through efficient processing
-- Automated workflows reduce manual labor
-- Compliance automation reduces regulatory risk
-
----
-
-
-**Module Version**: Latest
-**Business Logic Status**: Core functionality implemented
+Testo uguale o quasi a [Media Module - Business Logic Overview](raccolta-interfaccia.md#business-logic-overview-08162978a7). Originale: `git cat-file -p 184b4174ee9bc2de3275c2e4ec7edeac8fb654cc`.
 
 
 <a id="case-sensitivity-rules-f98cec760b"></a>
 
 ## Case Sensitivity Rules - Media Module
 
-Fonte `bmad/case-sensitivity-rules.md`
+Fonte `bmad/case-sensitivity-rules.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -3685,45 +1521,20 @@ superseded_by: ../wiki/case-sensitivity-rules.md
 
 </details>
 
-# Case Sensitivity Rules - Media Module
-
-## Problema / Problem
-
-**NON possono esistere file con lo stesso nome che differiscono solo per maiuscole/minuscole nella stessa directory.**
-
-Riferimento completo: [Xot Module Case Sensitivity Rules](../../xot/docs/case-sensitivity-rules.md)
-
-## File Rimossi da Media Module
-
-I seguenti file sono stati eliminati perché violavano le regole:
-
-```
-✗ Removed: tests/Filament/Resources/mediaconvertresourcetest.php
-✓ Kept:    tests/Filament/Resources/MediaConvertResourceTest.php
-```
-
-## Convenzioni
-
-### Test Files (Filament Resources)
-- **Formato**: PascalCase
-- **Esempio**: `MediaConvertResourceTest.php`
-- ❌ **Errato**: `mediaconvertresourcetest.php`
-
-## Update Log
-
-- **[DATE]**: Removed `mediaconvertresourcetest.php` duplicate
+Testo uguale o quasi a [Case Sensitivity Rules - Media Module](raccolta-conoscenza.md#case-sensitivity-rules-d5df4c6967). Originale: `git cat-file -p 3bfbada4da1d1ceb9e0ecf70f2cbef9af7ad99ca`.
 
 
 <a id="competitors-05e6bc415b"></a>
 
-## Competitors: risorse esterne
+## Competitors — risorse esterne
 
-Fonte `bmad/competitors.md`
+Fonte `bmad/competitors.md` · stato draft
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-title: 'Competitors: risorse esterne'
+qmd: "media bmad competitors md"
+title: 'Competitors — risorse esterne'
 module: Media
 type: reference
 slug: competitors
@@ -3733,17 +1544,14 @@ converted_from: _competitors.txt
 created: 2026-08-24
 updated: 2026-08-24
 status: draft
-qmd: "competitors   risorse esterne media"
 ~~~
 
 </details>
 
-# Competitors: risorse esterne
-
 > Fonti raccolte durante lo studio dell'argomento. Una fonte vale quando la si
 > collega a un punto del codice: leggila, poi trova dove è già applicata.
 
-## Riferimenti
+#### Riferimenti
 
 - <https://github.com/outer-web/filament-image-library>
 
@@ -3805,7 +1613,7 @@ Boundary: uploads, storage privacy and transformations.
 
 ## Media Module Test Coverage
 
-Fonte `bmad/coverage.md`
+Fonte `bmad/coverage.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -3827,119 +1635,83 @@ superseded_by: ../coverage.md
 
 </details>
 
-# Media Module Test Coverage
+Testo uguale o quasi a [Media Module Test Coverage](raccolta-verifiche.md#coverage-24dc28a0db). Originale: `git cat-file -p 5f9d09f46ce0757ed9bc868b4912f893df16554e`.
 
-## Coverage Results
+Righe presenti solo qui:
 
-**Date**: [DATE]
-**Module**: Media
-**Status**: Tests pass but 0.00% per-module code coverage
 
-## Test Execution Summary
-
-- **Tests Passed**: 59
-- **Tests Skipped**: 5
-- **Assertions**: 122
-- **Coverage (Modules/Media/app)**: 0.00% (0/2140 statements)
-
-## Running Tests
-
-```bash
-./vendor/bin/pest Modules/Media/tests
-```
-
-## Running Coverage (Clover)
-
-```bash
-./vendor/bin/pest Modules/Media/tests --coverage-clover /tmp/media-clover.xml
-```
-
-## Compute per-module coverage
-
-Filter the Clover report on `Modules/Media/app` and compute statement coverage:
-
-```bash
-python3 - <<'PY'
-import xml.etree.ElementTree as ET
-from pathlib import Path
-
-root = ET.parse(Path('/tmp/media-clover.xml')).getroot()
-covered = total = 0
-for file_el in root.findall('.//file'):
-    name = file_el.get('name') or ''
-    if '/Modules/Media/app/' not in name:
-        continue
-    for line_el in file_el.findall('line'):
-        if line_el.get('type') != 'stmt':
-            continue
-        total += 1
-        if int(line_el.get('count') or '0') > 0:
-            covered += 1
-
-pct = (covered / total * 100) if total else 0.0
-print(f'coverage_pct={pct:.2f}')
-print(f'statements_covered={covered}')
-print(f'statements_total={total}')
-PY
-```
-
-## Notes
-
-- The Media module test suite is now stable and reflects the actual runtime schema.
-- Coverage is currently 0% because the executed tests do not hit code paths under `Modules/Media/app` that are counted as executable statements by the coverage driver.
+**Media Module Test Coverage**
 
 
 <a id="decision-log-844831935a"></a>
 
-## Decision Log - Modulo Media
+## Decision log — Media
 
-Fonte `bmad/decision-log.md`
+Fonte `bmad/decision-log.md` · stato active
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-bmad_id: MEDIA-decision-log
-domain: media-module
-version: 1.0.0
+title: "Decision log — Media"
+type: decision-log
 status: active
 tags: [media, docs]
 created: 2026-10-06
-updated: 2026-10-06
-title: "Decision Log - Modulo Media"
-type: note
-qmd: "decision log - modulo media media"
+updated: 2026-11-16
+bmad: true
+module: Media
+qmd: "decision log Media AwsTest S3Test guard TemporaryUpload prunable Media id cast cancellazione logica documentale StreamVideoAction codice morto"
+related:
+  - ./audits/media-audit.md
+  - ./architecture.md
+  - ./epics.md
 ~~~
 
 </details>
 
+Le voci di esempio del template precedente sono state rimosse: non descrivevano il modulo.
+Stati ammessi: PROPOSTA, APERTA, APPROVATA, RIFIUTATA, OBSOLETA; ogni voce dichiara il perché e l'evidenza nel codice.
+
+| ID | Data | Stato | Decisione | Perché | Evidenza |
+|---|---|---|---|---|---|
+| D-5 | 2026-11-16 | PROPOSTA | Cancellare o cablare con policy `StreamVideoAction`, `ConvertController`, `CreateTemporaryUploadFromDirectS3UploadRequest` | 0 caller; autorizzazione di `StreamVideoAction` aggirabile (`$media === null` o non autenticato) | `StreamVideoAction.php:71`, `ConvertController.php:17`, `routes/*.php` vuoti |
+| D-4 | 2026-11-16 | PROPOSTA | `AwsTest`/`S3Test` solo `super-admin` (`SuperAdminOnlyTrait`) | Scrivono/cancellano oggetti sul bucket e mostrano config; oggi nessun `canAccess` | `AwsTest.php:345,360` |
+| D-3 | 2026-11-16 | **APERTA** | Media «documentali» con sola cancellazione logica; `delete` fisico solo sui rigenerabili | Lo scopo dichiara l'allegato come prova; oggi `DeleteAction` fisico su tutto | `MediaTable.php:90`, `EditMedia.php:23`, purpose § 1 |
+| D-2 | 2026-11-16 | **APERTA** | `Media::id`: togliere il cast `string` (schema bigint) o aggiornare il test | Cast contraddice `$table->id()`; test `MediaTest.php:369` fallisce | `Media.php:144`, `create_medias_table.php:23` |
+| D-1 | 2026-11-16 | PROPOSTA | Implementare `prunable()` su `TemporaryUpload` con scadenza esplicita e log | `model:prune` → `LogicException`; i temporanei non si ripuliscono | `TemporaryUpload.php:82,241-244` |
+| D-0 | 2026-09 | APPROVATA (storica) | `public_path()` = `public_html/`, mai `laravel/public` | Errore muto: 404 solo in produzione | [purpose § vincolo](#purpose-700e645eb4) |
+
+#### D-3 — opzioni
+
+| Opzione | Pro | Contro |
+|---|---|---|
+| A. `SoftDeletes` su `Media` | cancellazione reversibile ovunque | il file su disco resta; serve politica di pulizia |
+| B. Collection «documentale» protetta | protegge solo ciò che è prova | serve classificare le collection esistenti |
+
+Raccomandazione: B (più piccola, aderente allo scopo). Decide il committente.
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
 # Decision Log - Modulo Media
-
 ## 2026-10-27: Story Media per Imagick e runtime
-
 - **Decisione:** Media possiede due stories separate: fallback HEIC server-side e runtime ImageMagick/libheif/multipart.
 - **Razionale:** Imagick può agire solo dopo il trasporto; capability applicativa e configurazione del server devono avere criteri distinti.
-- **Riferimento:** [1.3](raccolta-storie-e-requisiti-parte-a.md#1-3-imagick-heic-fallback-story-c08d6779eb), [1.4](raccolta-storie-e-requisiti-parte-a.md#1-4-image-processing-runtime-story-2f5a3577ce).
-
+- **Riferimento:** [1.3](#1-3-imagick-heic-fallback-story-c08d6779eb), [1.4](#1-4-image-processing-runtime-story-2f5a3577ce).
 ## 2026-10-27: Coordinamento operativo nelle BMAD stories
-
 - **Decisione:** le story BMAD del modulo sono il luogo per ownership, handoff, decisioni e verifiche; `docs/chat/` resta archivio storico.
 - **Impatto:** il fix camera mobile resta coordinato dalla story owner [FIXCITY-MEDIA-001](../../Fixcity/docs/bmad/stories/mobile-camera-upload.story.md), senza nuovo canale documentale.
-
 ## Formato
-
 - **Data:** YYYY-MM-DD
 - **Decisione:** Breve descrizione della decisione presa
 - **Stato:** PROPOSTA, APPROVATA, RIFIUTATA, OBSOLETA
 - **Impatto:** Alto/Medio/Basso
 - **Alternatives considerate:** Elenco delle alternative valutate
 - **Conseguenze:** Implicazioni della decisione
-
 ## Registro delle decisioni
-
 ### 2026-09-29
 **Decisione:** [Esempio: Utilizzare Filament Widget invece di Livewire per i componenti di UI]
 **Stato:** APPROVATA
-**Impatto:** Alto
 **Alternatives considerate:**
 - Mantenere Livewire
 - Utilizzare componenti Blade tradizionali
@@ -3947,29 +1719,27 @@ qmd: "decision log - modulo media media"
 - Migliore integrazione con Filament
 - Riduzione della complessità del codice
 - Necessità di migrare componenti esistenti
-
 ### 2026-09-30
 **Decisione:** [Esempio: Adottare la convenzione "una chiave per riga" per gli array PHP]
-**Stato:** APPROVATA
-**Impatto:** Medio
-**Alternatives considerate:**
 - Array inline
 - Array multi-linea senza convenzione fissa
-**Conseguenze:**
 - Migliore leggibilità e gestione dei conflitti in git
 - Necessità di refactor esistente
+~~~~~~
+
+</details>
 
 
 <a id="architecture-contract-epic-81e4e2b4d1"></a>
 
-## Media: epic 5.250: architettura e contratto API modulo
+## Epic 5.250 — architettura e contratto API modulo Media
 
-Fonte `bmad/epics/architecture-contract.epic.md`
+Fonte `bmad/epics/architecture-contract.epic.md` · stato draft
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-title: "Media: epic 5.250: architettura e contratto API modulo"
+title: "Media — epic 5.250: architettura e contratto API modulo"
 type: epic
 tags: [media, architecture, contract, module-boundary]
 created: 2026-09-28
@@ -3979,14 +1749,12 @@ related:
   - ../architecture.md
   - ../architecture/module-boundary.md
   - ./module-roadmap.md
-  - ../stories/module-bmad-audit.story.md
+  - ../stories/module-bmad-audit-20260928.story.md
   - ../../../../Xot/docs/bmad-method.md
 status: draft
 ~~~
 
 </details>
-
-# Epic 5.250: architettura e contratto API modulo Media
 
 > **SUMMARY**: epic per stabilire e documentare il contratto API pubblica del
 > modulo `Modules\Media`, i confini di dipendenza e le invarianti architetturali.
@@ -3994,7 +1762,7 @@ status: draft
 > Grounded in `module.json`, `composer.json`, `app/Models/`, `app/Actions/`,
 > `app/Filament/Resources/`, `app/Contracts/`.
 
-## Scope
+#### Scope
 
 Il modulo Media gestisce upload, conversioni (FFmpeg, Intervention), diagnostica
 AWS/S3/CloudFront e integrazione con Spatie MediaLibrary. Questa epic documenta:
@@ -4005,7 +1773,7 @@ AWS/S3/CloudFront e integrazione con Spatie MediaLibrary. Questa epic documenta:
 4. Dipendenze esterne (`composer.json`)
 5. Invarianti e confini (connessione DB `media`, estensione `XotBaseModel`)
 
-## Fonti verificate
+#### Fonti verificate
 
 | Fonte | Path |
 |---|---|
@@ -4024,17 +1792,17 @@ AWS/S3/CloudFront e integrazione con Spatie MediaLibrary. Questa epic documenta:
 | Shard architettura | `docs/bmad/architecture/module-boundary.md` |
 | Shard brainstorming | `docs/bmad/brainstorming/module-opportunities.md` |
 
-## Task
+#### Task
 
-- [x] T1: Inventariare modelli e relazioni in `app/Models/`
-- [x] T2: Mappare resource Filament e schemi in `app/Filament/Resources/`
-- [x] T3: Catalogare action per area (`S3/`, `CloudFront/`, `Ffmpeg/`, `Subtitle/`, `Diagnostic/`)
-- [x] T4: Verificare dipendenze in `composer.json`
-- [x] T5: Redigere `architecture.md` (indice root → shard)
-- [x] T6: Redigere `README.md` (indice verificato)
-- [x] T7: Redigere `quick-reference.md` e `setup-guide.md`
+- [x] T1 — Inventariare modelli e relazioni in `app/Models/`
+- [x] T2 — Mappare resource Filament e schemi in `app/Filament/Resources/`
+- [x] T3 — Catalogare action per area (`S3/`, `CloudFront/`, `Ffmpeg/`, `Subtitle/`, `Diagnostic/`)
+- [x] T4 — Verificare dipendenze in `composer.json`
+- [x] T5 — Redigere `architecture.md` (indice root → shard)
+- [x] T6 — Redigere `README.md` (indice verificato)
+- [x] T7 — Redigere `quick-reference.md` e `setup-guide.md`
 
-## Acceptance Criteria
+#### Acceptance Criteria
 
 - [AC1] `docs/bmad/README.md` esiste e linka tutti i file canonici verificati
 - [AC2] `docs/bmad/architecture.md` è un indice con link a
@@ -4045,59 +1813,64 @@ AWS/S3/CloudFront e integrazione con Spatie MediaLibrary. Questa epic documenta:
 - [AC5] Nessun file PHP modificato (`git status` mostra solo `docs/`)
 - [AC6] Ogni path citato nel corpo esiste: `test -e <path>` verificato
 
-## Dependencies
+#### Dependencies
 
 - Nessuna dipendenza da altre epiche per la fase di documentazione.
 - La fase di refactoring (se futura) dipenderà da story BMAD separate.
 
-## DoD
+#### DoD
 
 - Documentazione architetturale completa e linkata
 - Tutti i path verificati con `test -e`
 - Lock rispettati per ogni scrittura
 - Esito riportato in story correlata
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Epic 5.250: architettura e contratto API modulo Media
+~~~~~~
+
+</details>
+
 
 <a id="module-roadmap-2025dc0a4b"></a>
 
-## Media: epic roadmap BMAD
+## Media — epic roadmap
 
-Fonte `bmad/epics/module-roadmap.md`
+Fonte `bmad/epics/module-roadmap.md` · stato active
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-title: "Media: epic roadmap BMAD"
+title: "Media — epic roadmap BMAD"
 type: epic
 status: active
 module: Media
 created: 2026-09-28
 updated: 2026-09-28
 qmd: "Media epic roadmap qualità architettura test documentazione"
-tags: [docs, media, bmad]
 ~~~
 
 </details>
 
-# Media: epic roadmap
-
-## Epic A: Contratto e architettura
+#### Epic A — Contratto e architettura
 
 Documentare API pubbliche, dipendenze, confini e invarianti del modulo.
 
-## Epic B: Qualità verificabile
+#### Epic B — Qualità verificabile
 
 Ridurre finding PHPStan, mantenere test Pest eseguibili e registrare evidence ripetibile.
 
-## Epic C: UX e integrazione
+#### Epic C — UX e integrazione
 
 Verificare parità Form/Table, traduzioni, autorizzazioni, error handling e integrazioni dichiarate.
 
-## Epic D: Documentazione viva
+#### Epic D — Documentazione viva
 
 Collegare ogni decisione a story BMAD, mantenere il second brain e chiudere i duplicati senza cancellare storia.
 
-## Definition of Done
+#### Definition of Done
 
 - acceptance criteria verificabili;
 - lock rispettati;
@@ -4105,81 +1878,107 @@ Collegare ogni decisione a story BMAD, mantenere il second brain e chiudere i du
 - documentazione del modulo aggiornata;
 - esito reale riportato in `docs/sprint-status.yaml`.
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Media: epic roadmap
+~~~~~~
+
+</details>
+
 
 <a id="epics-b7fd8ae987"></a>
 
-## Epics e User Stories - Modulo Media
+## Epics — Media
 
-Fonte `bmad/epics.md`
+Fonte `bmad/epics.md` · stato active
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-bmad_id: MEDIA-epics
-domain: media-module
-version: 1.0.0
+title: "Epics — Media"
+type: epics
 status: active
 tags: [media, docs]
 created: 2026-10-06
-updated: 2026-10-06
-title: "Epics e User Stories - Modulo Media"
-type: note
-qmd: "epics e user stories - modulo media media"
+updated: 2026-11-16
+bmad: true
+module: Media
+qmd: "epics Media guard AwsTest S3Test prunable TemporaryUpload cast id cancellazione logica codice morto test coverage story acceptance"
+related:
+  - ./audits/media-audit.md
+  - ./decision-log.md
+  - ./piano-miglioramento.md
 ~~~
 
 </details>
 
+#### Epics
+Sostituisce il template. Ogni epic nasce da un finding dell'[audit](../argomenti/file-e-conversioni.md#media-audit-1fd2895c2f); formato: obiettivo, Acceptance (AC), task.
+
+#### E1 — Guard sulle pagine di diagnostica (P1-1, D-4)
+
+- AC1: `AwsTest` e `S3Test` usano `SuperAdminOnlyTrait` (o il cluster).
+- AC2: Pest `actingAs` utente senza ruolo → 403/non accessibile; `super-admin` → accessibile.
+
+#### E2 — Pulizia dei caricamenti temporanei (P1-2, D-1)
+
+- AC1: `TemporaryUpload::prunable()` implementato (scadenza dichiarata, scope `old()` corretto).
+- AC2: `php artisan model:prune --pretend --model='Modules\Media\Models\TemporaryUpload'` non solleva eccezioni; Pest sul prune.
+- AC3: conteggio dei record rimossi registrato (log).
+
+#### E3 — `Media::id` coerente con lo schema (P1-3, D-2)
+
+- AC1: decisione D-2 presa; cast e test allineati.
+- AC2: `Modules/Media/tests/Unit/Models` → 0 fail.
+
+#### E4 — Allegati-prova non cancellabili (P1-4, D-3)
+
+- AC1: D-3 decisa dal committente.
+- AC2: Pest: la cancellazione fisica di un media «documentale» è negata; ammessa su un rigenerabile.
+
+#### E5 — Codice senza caller (P1-5, D-5)
+
+- AC1: `StreamVideoAction`, `ConvertController`, Request S3 cancellati o cablati con policy.
+- AC2: se cablato, Pest: utente non autenticato → 401/403 sullo streaming.
+
+#### E6 — Docs e debito (P1-6, P2)
+
+- AC1: nessuna classe inesistente nelle docs (`rg 'UploadMediaAction|ProcessMediaAction|MediaCollections' docs/bmad` → solo nel decision-log/audit come «inesistenti»).
+- AC2: stringhe letterali di `AwsTest`/`ConvertAction` in `lang/it`; 2 `@phpstan-ignore` risolti.
+- AC3: junk rimosso (`BaseModel.php.backup-…`, `.to_xot`, `Commands/_components.json`); `print_r` tolto.
+- AC4: 5 file «coverage» sostituiti da test di comportamento; 2 `->todo()` chiusi.
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
 # Epics e User Stories - Modulo Media
-
 ## Epic attivo: Mobile camera upload
-
 Il dettaglio cross-module è in [Fixcity mobile-camera-upload epic](../../Fixcity/docs/bmad/epics/mobile-camera-upload.epic.md).
-Media possiede la story [CAM-1.3 fallback Imagick](raccolta-storie-e-requisiti-parte-a.md#cam-1-3-server-media-contract-imagick-story-d4f93d6a6d);
+Media possiede la story [CAM-1.3 fallback Imagick](#cam-1-3-server-media-contract-imagick-story-d4f93d6a6d);
 il trasporto runtime è coordinato da [CAM-1.1](../../Fixcity/docs/bmad/stories/CAM-1.1-runtime-transport-contract.story.md).
-
-## Epics
-
 ### Epic 1: [Nome Epic]
 **Descrizione:** [Descrizione epic]
 **Storia utente associate:**
 - US-1: [Descrizione storia]
 - US-2: [Descrizione storia]
-
 ### Epic 2: [Nome Epic]
-**Descrizione:** [Descrizione epic]
-**Storia utente associate:**
 - US-3: [Descrizione storia]
 - US-4: [Descrizione storia]
-
 ## User Stories dettagliate
-
 ### US-1: [Titolo storia]
 **Come** [tipo di utente]
 **Voglio** [azione da eseguire]
 **Per** [beneficio ottenuto]
-
-**Criteri di accettazione:**
 - [ ] Criterio 1
 - [ ] Criterio 2
 - [ ] Criterio 3
-
-**Task:**
 - [ ] Task 1
 - [ ] Task 2
-
 ### US-2: [Titolo storia]
-**Come** [tipo di utente]
-**Voglio** [azione da eseguire]
-**Per** [beneficio ottenuto]
+~~~~~~
 
-**Criteri di accettazione:**
-- [ ] Criterio 1
-- [ ] Criterio 2
-- [ ] Criterio 3
-
-**Task:**
-- [ ] Task 1
-- [ ] Task 2
+</details>
 
 
 <a id="index-8ccf085743"></a>
@@ -4206,20 +2005,20 @@ updated: 2026-10-21
 ## Canonico
 
 - [README BMAD](raccolta-storie-e-requisiti.md#readme-5ed3023f34)
-- [Architettura](../../bmad/architecture)
-- [Brainstorming](../../bmad/brainstorming)
-- [Epiche](../../bmad/epics)
-- [Stories](../../bmad/stories)
+- [Architettura](raccolta-storie-e-requisiti.md)
+- [Brainstorming](raccolta-storie-e-requisiti.md)
+- [Epiche](raccolta-storie-e-requisiti.md)
+- [Stories](../../stories)
   - [PHPStan cluster A 2026-10-21](./stories/phpstan-clusterA.story.md)
 - [Wiki del modulo](..)
 
 ## Legacy da consultare, non da estendere
 
-- [Integration](../../_integration)
+- [Integration](../../raw/_integration)
 - [Archivio wiki](../_archive)
 - [Superseded wiki](../superseded)
 - [Raw/import](../../raw)
-- [Roadmap](../../roadmap)
+- [Roadmap](raccolta-storie-e-requisiti.md)
 - [Chat](../chat/)
 
 La documentazione nuova va in `docs/bmad/`; i duplicati restano referenziati finché una story dedicata non ne decide la migrazione.
@@ -4227,9 +2026,9 @@ La documentazione nuova va in `docs/bmad/`; i duplicati restano referenziati fin
 
 <a id="livewire-inventory-2296922195"></a>
 
-## Inventario Http/Livewire → Filament widget: Media
+## Inventario: Livewire HTTP → Filament widget, modulo Media
 
-Fonte `bmad/livewire-inventory.md`
+Fonte `bmad/livewire-inventory.md` · stato approved
 
 <details><summary>Metadati della fonte</summary>
 
@@ -4398,6 +2197,18 @@ Confermato "orfano puro" come sopra: non Cluster A (chrome Filament, zero hook),
 
 `../stories/12.1.media-clip-not-widget.story.md` aggiornata con AC 4-6 e Dev Agent Record per questo follow-up; status portato a `done`.
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+Questo file è la fonte canonica per il modulo Media sulla campagna di conversione Livewire → Filament widget. Sostituisce nei contenuti tecnici `livewire-widget-conversion.md` (2026-08-25), la cui proposta di conversione era basata su un'ipotesi non verificata; quel file resta in linea come puntatore superseded, non va cancellato. Esisteva in due varianti di caso (`LIVEWIRE-WIDGET-CONVERSION.md` e `livewire-widget-conversion.md`), fuse nella sola minuscola il 2026-12-03.
+Una sessione concorrente ha scritto in parallelo, lo stesso giorno (21/09/2026), un pacchetto di stub BMAD (`livewire-widget-*.md`) e la story `0028-media-clip-not-widget.story.md`, arrivando allo stesso verdetto di merito (Clip non è candidato a widget). Questo documento ne verifica ogni affermazione contro il codice reale, aggiunge le citazioni file:riga mancanti e corregge un'imprecisione (si veda "Correzione rispetto ai documenti paralleli" più sotto), invece di duplicare l'inventario.
+- `../stories/0028-media-clip-not-widget.story.md` — story di verdetto/lock di scope aperta dalla sessione concorrente il 21/09/2026, arricchita in questa sessione con Acceptance Criteria citate, Dev Notes e Testing (vedi il file per il dettaglio). Nessuna nuova story di conversione è necessaria: zero candidati reali Cluster A/B nel modulo.
+Verifica successiva su `git log`/`git show` (dal path corretto, relativo alla root reale del repo `/var/www/_bases/base_quaeris_fila5`, non a `laravel/`) ha chiarito il meccanismo: **una sessione concorrente separata (Claude Sonnet 5, stesso pattern di co-autoria) aveva già completato e committato la stessa identica cancellazione** — commit `29e8e978400a4a56c51cfd4bde9ea76bc8529491` "fix(media): retire dead Card/Video/Clip Livewire component" (2026-09-21 16:21:10), che nello stesso commit ha ritirato anche `Geo/Http/Livewire/Test.php` e ripulito viste admin `manage_lang_module.blade.php`/`test.blade.php` in Lang. Il messaggio di quel commit cita esplicitamente questa story (`Modules/Media/docs/stories/0028-media-clip-not-widget.story.md`) come riferimento, pur non avendola aggiornata/committata contestualmente. La ricomparsa del file osservata alle 16:15 è quasi certamente un artefatto del flusso di lavoro di quella sessione concorrente (checkout/stash/re-add) nei minuti immediatamente precedenti al suo commit delle 16:21, non una vera race distruttiva: il contenuto finale su disco e in HEAD coincide con quanto già verificato qui come dead code.
+`../stories/0028-media-clip-not-widget.story.md` aggiornata con AC 4-6 e Dev Agent Record per questo follow-up; status portato a `done`.
+~~~~~~
+
+</details>
+
 
 <a id="livewire-widget-architecture-e6c9bc4da1"></a>
 
@@ -4431,9 +2242,9 @@ Dettaglio e citazioni: [livewire-inventory.md](raccolta-storie-e-requisiti.md#li
 
 <a id="livewire-widget-brainstorming-c8b308bfea"></a>
 
-## Brainstorming: Media
+## Brainstorming
 
-Fonte `bmad/livewire-widget-brainstorming.md`
+Fonte `bmad/livewire-widget-brainstorming.md` · stato draft
 
 <details><summary>Metadati della fonte</summary>
 
@@ -4458,36 +2269,93 @@ Scartato: widget dashboard clip. Motivo: `Clip` era **orfano puro**: nessun blad
 
 <a id="livewire-widget-conversion-0245a07aa2"></a>
 
-## Conversione Livewire → widget: Media
+## Media — Livewire → widget Filament (documento superato)
 
-Fonte `bmad/livewire-widget-conversion.md`
+Fonte `bmad/livewire-widget-conversion.md` · stato draft
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-title: "Conversione Livewire → widget: Media"
+title: "Conversione Livewire → Widget — Media (Superata)"
 type: pointer
+tags: [media, livewire, filament, widget, superseded]
+created: 2026-08-25
+updated: 2026-12-03
 module: Media
+canonical: ./livewire-inventory.md
+superseded: true
+qmd: "Media Livewire widget Clip MediaVideoWidget codice orfano dead code verdetto superseded"
+issues: []
+discussions: []
 related:
   - ./livewire-inventory.md
+  - ../stories/0028-media-clip-not-widget.story.md
 status: draft
-updated: 2026-10-07
-tags: [docs, media, bmad]
-qmd: "media   canone media"
 ~~~
 
 </details>
 
-# Media: canone
+**Canone:** [livewire-inventory.md](#livewire-inventory-2296922195). Il verdetto è
+nella story [`0028-media-clip-not-widget.story.md`](../argomenti/storie-concluse.md#0028-media-clip-not-widget-e8883ace17).
 
-SSoT: [livewire-inventory.md](raccolta-storie-e-requisiti.md#livewire-inventory-2296922195). `Card/Video/Clip` era **codice orfano** (zero punti di montaggio verificati repo-wide, vista di render mancante) ed è stato rimosso il 21/09/2026 come dead code. Nessuna conversione, nessun widget.
+#### Cosa proponeva questo documento
+
+La versione del 2026-08-25 proponeva di convertire `Clip`
+(`Modules/Media/app/Http/Livewire/Card/Video/Clip.php`, che esponeva
+`editClip()` e `updateDataFromModal()` per modificare `title`/`subtitle` di un
+media via modale) in un `MediaVideoWidget` sotto
+`Media/Filament/Widgets/Videos/`. L'unica motivazione era «il componente
+gestisce la riproduzione di video nel modulo Media»: nessuna verifica di **se
+e dove** `Clip` fosse effettivamente montato.
+
+#### Perché è stata respinta
+
+Verifica del 21/09/2026 (dettagli in [livewire-inventory.md](#livewire-inventory-2296922195)):
+
+- zero hook nel panel provider Filament del modulo
+  (`Modules/Media/app/Providers/Filament/AdminPanelProvider.php`, 20 righe,
+  nessun `renderHook` — riconfermato il 2026-12-03);
+- zero `@livewire('card.video.clip')` o `<livewire:card.video.clip>` in tutto
+  il repository;
+- zero rotta dedicata;
+- zero vista di supporto per il `render()` del componente, che avrebbe cercato
+  una vista `.../card.video.clip.edit` inesistente.
+
+`Clip` era codice orfano, non un componente da convertire: costruire un widget
+nuovo per codice senza consumatori avrebbe **aggiunto** superficie invece di
+ridurla — l'opposto dell'obiettivo della campagna, che era ridurre gli alias
+Livewire nel chrome Filament.
+
+#### Esito
+
+Nessun `MediaVideoWidget` è stato scritto. `Clip` è stato **rimosso come dead
+code** il 21/09/2026: file cancellato, `app/Http/Livewire/_components.json`
+svuotato a `[]`, cartelle `Card/Video/` e `Card/` rimosse perché vuote (story
+12.1, criteri 4-6). Verifica 2026-12-03: in `Modules/Media/app` non esiste più
+alcuna directory `Http/Livewire`, e `Clip` compare solo in documentazione.
+
+L'unico widget del modulo resta
+`app/Filament/Resources/MediaResource/Widgets/ConvertWidget.php`, legato a
+`MediaResource` per lo stato di conversione, senza alcuna relazione con `Clip`.
+
+#### Non seguire più
+
+I checkbox di conversione in `livewire-widget-project-context.md`,
+`livewire-widget-tech-spec.md` ed `epics.md` appartengono a questa proposta e
+sono superati dalla story 12.1. Le versioni precedenti di questo documento
+citavano anche una story `10.1.media-video-widget.story.md`: non esiste più in
+`docs/stories/` (verifica 2026-12-03).
+
+Se in futuro emergesse un uso reale di un componente video in front-office, la
+story corretta sarebbe valutare **quell'uso concreto**, non anticipare un
+widget dashboard senza consumatori.
 
 
 <a id="livewire-widget-decision-log-ffde0d1b90"></a>
 
-## Decision log: Media
+## Decision log
 
-Fonte `bmad/livewire-widget-decision-log.md`
+Fonte `bmad/livewire-widget-decision-log.md` · stato draft
 
 <details><summary>Metadati della fonte</summary>
 
@@ -4505,26 +2373,14 @@ qmd: "decision log media"
 
 </details>
 
-# Decision log
-
-## [2026-09-21] Clip is FO card
-
-Docs only.
-
-## [2026-09-21] Correzione diagnosi: Clip era orfano, non "FO in uso"
-
-La verifica repo-wide ([livewire-inventory.md](raccolta-storie-e-requisiti.md#livewire-inventory-2296922195)) non trovava alcun montaggio di `card.video.clip`: né hook Filament, né tag/direttiva blade, né rotta; mancava anche la vista che `render()` avrebbe risolto.
-
-## [2026-09-21] Clip rimosso come dead code
-
-`Modules/Media/app/Http/Livewire/Card/Video/Clip.php` cancellato (file mai tracciato in git; task `12.1-retire-media-clip-livewire`). `_components.json` ora `[]`. Il modulo non ha più classi Livewire HTTP. Nessun widget creato: il verdetto "non convertire" resta il riferimento.
+Testo uguale o quasi a [Topic livewire-widget](../argomenti/livewire-volt-folio.md#livewire-widget-d34b6c7852). Originale: `git cat-file -p bec598ae951b5b5f2f0787d28573f3b138a30e1c`.
 
 
 <a id="livewire-widget-epics-84ca95e082"></a>
 
-## Epics: Media Livewire
+## Epic 12
 
-Fonte `bmad/livewire-widget-epics.md`
+Fonte `bmad/livewire-widget-epics.md` · stato draft
 
 <details><summary>Metadati della fonte</summary>
 
@@ -4550,9 +2406,9 @@ Verdetto: non convertire. Story 12.1 è il lock di scope. `Clip` è stato rimoss
 
 <a id="livewire-widget-prd-33d155a459"></a>
 
-## PRD: Media
+## PRD Media
 
-Fonte `bmad/livewire-widget-prd.md`
+Fonte `bmad/livewire-widget-prd.md` · stato draft
 
 <details><summary>Metadati della fonte</summary>
 
@@ -4605,9 +2461,9 @@ Clip era orfano (nessun montaggio repo-wide, vista mancante) ed è stato rimosso
 
 <a id="livewire-widget-project-context-17f32edc3e"></a>
 
-## Project context: Media clip
+## Context Media
 
-Fonte `bmad/livewire-widget-project-context.md`
+Fonte `bmad/livewire-widget-project-context.md` · stato draft
 
 <details><summary>Metadati della fonte</summary>
 
@@ -4636,34 +2492,7 @@ Media serve file e card. Clip era UI di contenuto (edit inline title/subtitle vi
 
 Fonte `bmad/livewire-widget-tech-spec.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Tech spec: Media"
-type: tech-spec
-module: Media
-related:
-  - ./livewire-inventory.md
-  - ./livewire-widget-prd.md
-status: draft
-updated: 2026-10-07
-tags: [docs, media, bmad]
-qmd: "tech spec media media"
-~~~
-
-</details>
-
-# Tech spec Media
-
-Nessun PHP in questa campagna. Verifica eseguita prima della rimozione (citazioni in [livewire-inventory.md](raccolta-storie-e-requisiti.md#livewire-inventory-2296922195)):
-
-```bash
-grep -rn "card\.video\.clip\|Card\\\\Video\\\\Clip" --include="*.php" --include="*.blade.php" .   # 0 hit attivi
-cat Modules/Media/app/Providers/Filament/AdminPanelProvider.php                                 # 20 righe, 0 renderHook
-find Modules/Media/resources/views -path "*card/video/clip*"                                    # vista assente
-```
-
-Esito: `Clip.php` rimosso il 21/09/2026 (file untracked), `_components.json` → `[]`, directory `Card/Video/` eliminata. Modulo senza classi Livewire HTTP.
+Testo uguale o quasi a [Topic livewire-widget](../argomenti/livewire-volt-folio.md#livewire-widget-d34b6c7852). Originale: `git cat-file -p 293ce915b6a40f06cc4055677ab7d7fbe62cec46`.
 
 
 <a id="livewire-widget-ux-66994ff207"></a>
@@ -4945,15 +2774,15 @@ cittadino upload, operatore, moderatore
 ## Artefatti
 
 - [bmad-planning.md](../bmad-planning.md)
-- [bmad-brainstorming.md](raccolta-storie-e-requisiti-parte-a.md#bmad-brainstorming-e796c49dcf)
-- [filament-blueprint.md](../../bmad/filament-blueprint.md)
+- [bmad-brainstorming.md](#bmad-brainstorming-e796c49dcf)
+- [filament-blueprint.md](../argomenti/filament.md#filament-blueprint-82c6c23695)
 
 
 <a id="purpose-700e645eb4"></a>
 
-## Media: scopo del modulo e come raggiungerlo meglio
+## Media — perche' esiste
 
-Fonte `bmad/purpose.md`
+Fonte `bmad/purpose.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -4977,93 +2806,30 @@ superseded_by: ../purpose.md
 
 </details>
 
-# Media: perche' esiste
+Testo uguale o quasi a [Media — perche' esiste](../argomenti/architettura.md#purpose-bba1d8888c). Originale: `git cat-file -p 41513de9df9d41a45b58ce9f3d73716e63e6d970`.
 
-## Lo scopo in una frase
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
 
-**Media custodisce i file che fanno da prova a una decisione, e li rende utilizzabili
-nei formati che servono senza che il dominio sappia nulla di dischi e conversioni.**
+~~~~~~text
+#### Stato del codice rispetto allo scopo (verificato 2026-11-16)
+I numeri sopra («49 Action», «124 file PHP», «zero Widget») sono datati: oggi 51 Action, 127 file PHP e un `ConvertWidget`.
+| Promessa | Stato | Evidenza |
+| Gli allegati-prova non si cancellano | **violata** | `DeleteAction` fisico, nessun `SoftDeletes` ([P1-4](../argomenti/file-e-conversioni.md#media-audit-1fd2895c2f)) |
+| I temporanei si ripuliscono con una regola | **non mantenuta** | `TemporaryUpload.php:241-244`, `model:prune` → `LogicException` ([P1-2](../argomenti/file-e-conversioni.md#media-audit-1fd2895c2f)) |
+| Conversioni accodate, fallimento visibile | **da verificare** | `MediaConvert` esiste; accodamento via Job non verificato |
+| Tipo di file dal contenuto | **non verificato** | solo `Rules/FileExtensionRule` (estensione) |
+| Azioni sul bucket solo a chi è autorizzato | **violata** | pagine `AwsTest`/`S3Test` senza guard ([P1-1](../argomenti/file-e-conversioni.md#media-audit-1fd2895c2f)) |
+Riferimenti: [Audit](../argomenti/documentazione-e-agenti.md#audit-47e20ca7c9) · [Architettura](#architecture-93fb08bfac) · [Decision log](#decision-log-844831935a) · [Epics](#epics-b7fd8ae987)
+~~~~~~
 
-## L'evidenza
-
-- **49 Action** per soli 124 file PHP: e' il modulo con la densita' operativa piu' alta
-  del progetto dopo Xot. Coerente: manipolare file e' fatto di molte operazioni piccole.
-- `Media`, `MediaConvert`, `TemporaryUpload`.
-- Zero Widget: lavora sotto le altre schermate.
-
-`TemporaryUpload` merita attenzione: un file caricato in un form non ancora salvato
-esiste **prima** dell'entita' a cui apparterra'. Gestire quel limbo: e ripulirlo: e'
-un problema reale che il modello rende esplicito.
-
-## Il vincolo che decide tutto: dove finiscono i file
-
-In questo progetto `public_path()` e' **`public_html/`**, fratello di `laravel/`, non
-`laravel/public/`. `App\Application::publicPath()` in `bootstrap/app.php` lo garantisce.
-
-Sbagliarlo e' l'errore muto per eccellenza: i file si scrivono, i test passano, e il
-**404 arriva solo dal browser in produzione**. Vale per `storage:link`, per il manifest
-Vite e per ogni `asset()`. Guardia esistente:
-`laravel/tests/Unit/PublicPathPointsToPublicHtmlTest.php`.
-
-## Come raggiungerlo **meglio**
-
-### 1. Gli allegati che sostengono un provvedimento non si cancellano
-
-Un allegato che motiva un'esclusione o un'indennita' e' **prova**. La cancellazione
-fisica distrugge la motivazione retroattivamente.
-
-**Azione:** distinguere i media "di lavoro" (rigenerabili: anteprime, conversioni) dai
-media "documentali" (unici). Per i secondi, solo cancellazione logica. Vale la regola
-dei dati sacri.
-
-### 2. `TemporaryUpload` va ripulito, con una regola dichiarata
-
-I file caricati e mai confermati si accumulano. Senza una politica, crescono per anni.
-
-**Azione:** scadenza esplicita (es. 24 ore) e un lavoro pianificato che la applichi -
-registrando quanti file ha rimosso. Una pulizia silenziosa e una pulizia non eseguita
-si assomigliano troppo.
-
-### 3. Le conversioni vanno accodate e il fallimento deve essere visibile
-
-`MediaConvert` genera derivati. Se una conversione fallisce, il sintomo tipico e'
-un'anteprima mancante che nessuno collega alla causa.
-
-**Azione:** conversioni via coda (modulo Job), con stato leggibile sul media. Se manca
-l'anteprima si deve poter sapere **perche'**.
-
-### 4. Il tipo di file va verificato dal contenuto, non dall'estensione
-
-Un modulo che accetta caricamenti da utenti e' una superficie d'attacco. L'estensione
-la sceglie chi carica.
-
-**Azione:** validazione MIME reale, dimensione massima, e nessuna esecuzione dal
-percorso di caricamento. Va scritto in `docs/security.md`: e' il tipo di requisito che
-si da' per scontato finche' non viene disatteso.
-
-### 5. 49 Action vogliono un catalogo
-
-Come per Xot: senza un elenco con una riga di scopo, la 50esima Action sara' un
-duplicato della 12esima.
-
-## Confini: cosa **non** appartiene a Media
-
-- Il **significato** del file: dominio. Media sa che e' un PDF di 2 MB, non che e' una
-  certificazione.
-- I **permessi** su chi lo vede: User + Policy del dominio.
-- L'**esecuzione asincrona**: Job.
-
-## Collegamenti
-
-- `docs/wiki/memories/public-path-is-public-html.md`: il vincolo dei percorsi
-- `laravel/Modules/Job/docs/purpose.md`: conversioni accodate
+</details>
 
 
 <a id="quick-reference-82a7904bc7"></a>
 
 ## Media - quick reference
 
-Fonte `bmad/quick-reference.md`
+Fonte `bmad/quick-reference.md` · stato draft
 
 <details><summary>Metadati della fonte</summary>
 
@@ -5089,18 +2855,16 @@ status: draft
 
 </details>
 
-# Media - quick reference
-
 > **SUMMARY**: riferimento rapido per lo sviluppo su `Modules\Media`:
 > namespace, modelli chiave, action orchestrative, comandi console, path
 > delle conversioni, dipendenze e comandi BMAD. Derivato da file reali del modulo.
 
-## Namespace e connessione
+#### Namespace e connessione
 
 - Namespace: `Modules\Media`
 - Connessione DB dei model: `media` (vedi `app/Models/BaseModel.php`)
 
-## Modelli principali
+#### Modelli principali
 
 | Modello | File | Estende / Implementa | Note |
 |---|---|---|---|
@@ -5109,14 +2873,14 @@ status: draft
 | `TemporaryUpload` | `app/Models/TemporaryUpload.php` | `BaseModel`, `HasMedia` | `temporary_uploads` |
 | `BaseModel` | `app/Models/BaseModel.php` | `XotBaseModel` | classe astratta, fissa la connessione |
 
-## Relazioni chiave
+#### Relazioni chiave
 
 - `Media::mediaConverts()` -> `HasMany`
 - `Media::temporaryUpload()` -> `BelongsTo`
 - `Media::creator()` -> `BelongsTo`
 - `MediaConvert::media()` -> `BelongsTo` (inversa)
 
-## Contracts ed enum
+#### Contracts ed enum
 
 | Elemento | Ruolo |
 |---|---|
@@ -5124,14 +2888,14 @@ status: draft
 | `PathGenerator` (`app/Contracts/`) | Implementazione concreta del generatore path |
 | `AttachmentTypeEnum` (`app/Enums/`) | `image`, `video`, `document`, `manual` |
 
-## Actions (`app/Actions/`): un dominio per cartella
+#### Actions (`app/Actions/`): un dominio per cartella
 
 | Dominio | Action principali |
 |---------|-------------------|
 | root | `AttachMediaAction`, `SaveAttachmentsAction`, `GetAttachmentsSchemaAction`, `GenerateTemporaryUploadPathAction` |
 | `Video/` | `ConvertVideoAction`, `ConvertVideoByMediaConvertAction`, `ConvertVideoByConvertDataAction`, `GetVideoDurationAction`, `GetVideoScreenshotAction`, `GetVideoFrameContentAction` |
 | `Image/` | `Merge`, `SvgExistsAction` |
-| `Ffmpeg/` | `ResolveMediaExporterAction` |
+| `Ffmpeg/` | `GetMediaExporterAction` |
 | `Stream/` | `StreamVideoAction`, `SubtitleService` |
 | `Subtitle/` | `ConvertSrtToVttAction`, `ExtractSubtitlePlainTextAction`, `ParseSubtitleXmlAction`, `UpdateModelSubtitleFieldAction` |
 | `CloudFront/` | `GetCloudFrontSignedUrlAction` |
@@ -5140,26 +2904,26 @@ status: draft
 | `TemporaryUpload/` | `GetTemporaryUploadPathAction`, `GetTemporaryUploadConversionPathAction`, `GetTemporaryUploadResponsivePathAction` |
 | `Diagnostic/` | `Aws/` (CloudFront, IAM, S3), `S3/` (connessione, credenziali, permessi), `Support/` (client S3/STS) |
 
-## Console
+#### Console
 
 | Comando | File | Descrizione |
 |---|---|---|
 | `php artisan media:convert-video {disk} {file}` | `app/Console/Commands/ConvertVideoCommand.php` | transcodifica un mp4 in WebM via FFmpeg |
 
-## Conversioni (Spatie)
+#### Conversioni (Spatie)
 
 - Conversioni immagine: `app/Conversions/ImageGenerators/` (esiste anche un residuo `app/conversions/` in minuscolo, case-variant)
 - Conversioni video: `app/Conversions/VideoGenerators/`
-- Conversione FFmpeg: `app/Actions/Ffmpeg/ResolveMediaExporterAction.php`
+- Conversione FFmpeg: `app/Actions/Ffmpeg/GetMediaExporterAction.php`
 
-## Filament
+#### Filament
 
 - **Resources** (`app/Filament/Resources/`): `MediaResource`, `MediaConvertResource`, `TemporaryUploadResource`, `HasMediaResource`
 - **Extra**: `Clusters/`, `RelationManagers/`, `Infolists/`, `Actions/`, `Tables/`
 - Le list page sono sottili: tabelle in `Resources/<R>/Tables/<Plurale>Table`, schemi in `Schemas/`.
 - **Livewire**: nessun controller residuo, i Conversion manager sono il target widget.
 
-## Pattern del modulo
+#### Pattern del modulo
 
 - Un path di storage non e' mai hardcoded: passa da `PathGeneratorContract`
 - `MediaConvert` e' asincrono: la conversione parte e il record si aggiorna via queue
@@ -5167,7 +2931,7 @@ status: draft
 - `TemporaryUpload` precede l'attach: ciclo separato, cleanup a parte
 - Immagini con `intervention/image`, video con `pbmedia/laravel-ffmpeg` `^8.5`
 
-## Comandi rapidi (da laravel/)
+#### Comandi rapidi (da laravel/)
 
 ```bash
 # PHPStan solo su questo modulo
@@ -5180,15 +2944,15 @@ php -d memory_limit=2G ./vendor/bin/phpstan analyse Modules/Media
 ./vendor/bin/pest Modules/Media
 ```
 
-## Comandi BMAD per Media
+#### Comandi BMAD per Media
 
-### Help
+##### Help
 
 ```bash
 bmad-help
 ```
 
-### Workflow
+##### Workflow
 
 ```bash
 # Phase 1
@@ -5210,7 +2974,7 @@ bmad-dev-story            # Implementazione
 bmad-code-review          # Review con focus path, storage, ffmpeg
 ```
 
-### Agenti per Media
+##### Agenti per Media
 
 | Agente | Skill | Scopo |
 |--------|-------|-------|
@@ -5220,16 +2984,5094 @@ bmad-code-review          # Review con focus path, storage, ffmpeg
 | Amelia (dev) | `skill: "bmad-agent-dev"` | implementazione Actions |
 | Quinn (qa) | `skill: "bmad-agent-qa"` | test upload, conversione, signed URL |
 
-### Quick flow
+##### Quick flow
 
 ```bash
 bmad-quick-dev "Aggiungi thumbnail alla tabella media"
 bmad-quick-spec "Specifica retention dei temporary upload"
 ```
 
-## Vedi anche
+#### Vedi anche
 
-- [README](raccolta-storie-e-requisiti.md#readme-5ed3023f34)
-- [Setup guide](raccolta-storie-e-requisiti-parte-a.md#setup-guide-44acebc671)
-- [Architettura: module boundary](raccolta-storie-e-requisiti.md#module-boundary-b02a929320)
-- [Epic roadmap](raccolta-storie-e-requisiti.md#module-roadmap-2025dc0a4b)
+- [README](../../bmad/README.md)
+- [Setup guide](#setup-guide-44acebc671)
+- [Architettura: module boundary](#module-boundary-b02a929320)
+- [Epic roadmap](#module-roadmap-2025dc0a4b)
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Media - quick reference
+| `Ffmpeg/` | `ResolveMediaExporterAction` |
+- Conversione FFmpeg: `app/Actions/Ffmpeg/ResolveMediaExporterAction.php`
+~~~~~~
+
+</details>
+
+
+<a id="readme-en-c8f47ad8ea"></a>
+
+## 🖼️ Media — English presentation
+
+Fonte `bmad/readme-en.md` · stato superseded
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "🖼️ Media: English presentation"
+module: "Media"
+type: concept
+tags: [readme, en]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "readme en"
+related:
+  - "./webm.md"
+status: superseded
+superseded_by: ../wiki/readme-en.md
+~~~
+
+</details>
+
+Testo uguale o quasi a [🖼️ Media — English presentation](raccolta-funzionalita.md#readme-en-38825943c4). Originale: `git cat-file -p be4c5877e855cf33b7b4d554a56b7dc0d9c6948e`.
+
+Righe presenti solo qui:
+
+
+**🖼️ Media: English presentation**
+
+
+<a id="redundancy-audit-6f9a5612c3"></a>
+
+## Redundancy Audit
+
+Fonte `bmad/redundancy-audit.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Redundancy Audit"
+type: concept
+status: deprecated
+module: "Media"
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "deprecated redundancy-audit"
+related:
+  - "./redundancy-audit.md"
+~~~
+
+</details>
+
+# Redundancy Audit
+
+> Deprecated: non aggiungere date nel filename; usare `created/updated` nel front matter.
+
+Vedi il file canonico: [redundancy-audit.md](#redundancy-audit-6f9a5612c3)
+
+
+<a id="setup-guide-44acebc671"></a>
+
+## Media - setup guide
+
+Fonte `bmad/setup-guide.md` · stato draft
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Media - setup guide"
+description: "Setup dell'ambiente di sviluppo e convenzioni BMAD del modulo Media"
+type: note
+module: "Media"
+alias: "media"
+tags: [media, setup, environment, aws, ffmpeg, s3, cloudfront, bmad]
+created: 2026-09-28
+updated: 2026-10-07
+documentation_date: "2026-09-29"
+bmad_version: "6.2.0"
+qmd: "Media setup ambiente ffmpeg s3 cloudfront dipendenze bmad"
+related:
+  - ./README.md
+  - ./quick-reference.md
+  - ./architecture/module-boundary.md
+  - ./epics/module-roadmap.md
+  - ../../composer.json
+  - ../../config/config.php
+status: draft
+~~~
+
+</details>
+
+> **SUMMARY**: guida per configurare l'ambiente di sviluppo del modulo
+> `Modules\Media` e per lavorarci con il metodo BMAD. Copre composer, config,
+> dipendenze esterne (FFmpeg, S3, CloudFront), migrazioni, verifica della
+> connessione e convenzioni di codice. Derivata da `composer.json`,
+> `module.json`, `config/config.php` e `app/Actions/Diagnostic/`.
+
+#### Scopo
+
+Rendere ripetibile e verificabile l'uso del BMAD Method per il modulo Media.
+
+#### Prerequisiti
+
+| Requisito | Versione | Verifica |
+|---|---|---|
+| PHP | ^8.2 | `php -v` |
+| FFmpeg | presente (binario di sistema) | `ffmpeg -version` |
+| AWS CLI | presente | `aws --version` |
+| Connessione S3 | configurata | vedi diagnostica |
+
+#### Installazione dipendenze
+
+Da `laravel/`:
+
+```bash
+composer install
+```
+
+Dipendenze del modulo (`composer.json`):
+
+- `pbmedia/laravel-ffmpeg` ^8.5 (usata da `app/Actions/Ffmpeg/GetMediaExporterAction.php`)
+- `intervention/image` `*` (usata da `app/Actions/Image/`)
+- `spatie/laravel-medialibrary` (non dichiarata nel `composer.json` del modulo, arriva dal root: il model `app/Models/Media.php` estende `Spatie\MediaLibrary\...\Media`)
+
+#### Configurazione
+
+1. `.env` con le variabili S3/CloudFront (lette da
+   `app/Actions/Diagnostic/Aws/GetAwsConfigSnapshotAction.php`).
+2. Binario FFmpeg: `FFMPEG_BINARIES` (config `laravel-ffmpeg`) e `FFMPEG_PATH`
+   (config `media-library`, default `/usr/bin/ffmpeg`).
+3. `config/config.php` del modulo:
+   - icona: `heroicon-o-photo`
+   - navigazione abilitata, ordine 60
+   - route con middleware `['web', 'auth']`
+4. Link simbolico pubblico, se serve: `php artisan storage:link`.
+5. Provider registrati in `module.json` e in `composer.json` (`extra.laravel.providers`):
+   - `Modules\Media\Providers\MediaServiceProvider`
+   - `Modules\Media\Providers\Filament\AdminPanelProvider`
+
+   `Providers/RouteServiceProvider` esiste nel modulo ma non e' elencato in questi due file (da verificare se e' caricato dal `MediaServiceProvider`).
+
+#### Migrazioni
+
+Da `laravel/` (forward-only, mai `migrate:fresh`):
+
+```bash
+php artisan module:migrate Media
+```
+
+Migrazioni in `database/migrations/` (il nome tabella e' derivato dal model, convenzione Xot `tableCreate`; connessione `media`):
+
+| File | Tabella |
+|---|---|
+| `2022_01_01_000000_create_media_converts_table.php` | `media_converts` |
+| `2022_01_01_000011_create_medias_table.php` | tabella del model `Media` |
+| `2023_01_01_000000_create_temporary_uploads_table.php` | `temporary_uploads` |
+| `2026_01_18_152545_create_temporary_uploads_table.php` | `temporary_uploads` (seconda create, da verificare) |
+| `2026_01_18_152545_add_columns_to_temporary_uploads_table.php` | colonne aggiuntive di `temporary_uploads` |
+| `2026_07_23_150000_create_medias_table.php` | tabella del model `Media` (seconda create, da verificare) |
+
+> **Dati sacri**: mai `migrate:fresh`, mai `--force`, mai `RefreshDatabase`.
+> Solo migrate additivi. Su host `10.100.200.15` non si lanciano test Pest.
+
+#### Diagnostica ambiente
+
+Eseguire prima di ogni lavoro:
+
+| Action | File | Verifica |
+|---|---|---|
+| `TestS3ConnectionAction` | `app/Actions/Diagnostic/Aws/TestS3ConnectionAction.php` | connessione S3 |
+| `TestCredentialsAction` | `app/Actions/Diagnostic/S3/TestCredentialsAction.php` | credenziali AWS |
+| `TestCloudFrontConfigAction` | `app/Actions/Diagnostic/Aws/TestCloudFrontConfigAction.php` | CloudFront |
+| `RunFullAwsDiagnosticAction` | `app/Actions/Diagnostic/Aws/RunFullAwsDiagnosticAction.php` | diagnostica completa |
+
+#### Conversione video
+
+```bash
+php artisan media:convert-video {disk} {file}
+```
+
+La conversione e' asincrona e deve poter essere ritentata.
+
+#### Verifica ambiente
+
+```bash
+# PHPStan solo su questo modulo
+php -d memory_limit=2G ./vendor/bin/phpstan analyse Modules/Media
+# Pest
+./vendor/bin/pest Modules/Media
+```
+
+#### Cosa e' "BMAD" qui (Business Logic)
+
+In questo modulo BMAD serve a:
+
+- **Garantire la riproducibilita'**: la conversione video e' asincrona e deve poter essere ritentata
+- **Tracciare ogni decisione**: path, disk, formato di uscita sono scelte documentate
+- **Supportare il code review**: ogni Action tocca un solo dominio (Video, Image, Stream, ...)
+- **Governare la sicurezza**: nessun file pubblico oltre ai link firmati
+
+#### Best practices
+
+- Documentare prima di implementare: PRD prima di codice
+- Estendere XotBase: modelli da `BaseModel`
+- Actions, non Services: un dominio per cartella sotto `Actions/`
+- PHPStan Level max: nessun `ignoreErrors`
+- Traduzioni dai file: mai label hardcoded
+- Array PHP: una chiave per riga
+- Tipizzare su `PathGeneratorContract`, mai sulla classe concreta
+
+#### Bad practices (mai fare)
+
+- Mai estendere Filament direttamente
+- Mai silenziare PHPStan
+- Mai hardcode label
+- Mai creare Services
+- Mai modificare `phpstan.neon`
+- Mai hardcodare un path di storage
+- Mai esporre file su disco pubblico: usare signed URL
+
+#### False friends
+
+| Termine | Sembra significare | In realta' significa |
+|---|---|---|
+| **Media** | File generico | Record con metadati, path e relazione al modello host |
+| **MediaConvert** | Conversione | Coda/processo di conversione con stato, non il risultato |
+| **TemporaryUpload** | Upload definitivo | File orfano in attesa di attach, con cleanup |
+| **PathGenerator** | Generico | Implementazione di `PathGeneratorContract` |
+| **Service** | Servizio generico | **Vietato** in Xot, usare `Actions` |
+
+#### Struttura directory (canonica)
+
+- **`app/Actions/`**: `Image/`, `Video/`, `Ffmpeg/`, `Stream/`, `Subtitle/`, `S3/`,
+  `CloudFront/`, `Storage/`, `TemporaryUpload/`, `Diagnostic/` + Action root
+- **`app/Contracts/`**: `PathGenerator`, `PathGeneratorContract`
+- **`app/Enums/AttachmentTypeEnum.php`**: `image` / `video` / `document` / `manual`
+- **`app/Models/`**: `Media`, `MediaConvert`, `TemporaryUpload`
+- **`app/Filament/`**: Resource + `Clusters/`, `RelationManagers/`, `Infolists/`
+- **`app/Conversions/`**: generatori immagine/video (le directory `conversions/` in minuscolo sono residui)
+- **`app/Support/Ffmpeg/`, `app/Exceptions/`**: supporto runtime
+- **`docs/bmad/`**: questa documentazione
+
+#### Vedi anche
+
+- [README](../../bmad/README.md)
+- [Quick reference](#quick-reference-82a7904bc7)
+- [Architettura: module boundary](#module-boundary-b02a929320)
+- [Epic roadmap](#module-roadmap-2025dc0a4b)
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Media - setup guide
+- `pbmedia/laravel-ffmpeg` ^8.5 (usata da `app/Actions/Ffmpeg/ResolveMediaExporterAction.php`)
+- **`app/Actions/Ffmpeg/`** (`ResolveMediaExporterAction`), **`app/Exceptions/`**: runtime (niente `app/Support/`)
+~~~~~~
+
+</details>
+
+
+<a id="status-bce3bf3dd4"></a>
+
+## BMAD Status — Media (2026-10-06)
+
+Fonte `bmad/status.md` · stato active
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+qmd: "media bmad status md"
+bmad_id: MEDIA-status
+domain: media-module
+version: 1.0.0
+status: active
+tags: [media, docs]
+created: 2026-10-06
+updated: 2026-10-06
+~~~
+
+</details>
+
+#### Inventario docs
+- `docs/`: architecture.md, bmad/, concepts/, contracts/, development/, epics/, filament/, html2pdf/, llm-wiki/, outputs/, performance/, prompts/, raw/, readme.md, roadmap/, stories/, relation_managers/, resources/, competitors.md.
+- Wiki: aggiunto `media-purpose.md` (scopo + nota errore PHPStan).
+
+#### PHPStan
+1 errore: `ConvertController extends unknown class App\Http\Controllers\Controller` (`class.notFound`). Non corretto (solo studio/docs).
+
+#### SCOPO (wiki/media-purpose.md)
+Asset multimediali: upload, conversione, embedding. Provider con `$name = 'Media'`.
+
+#### File toccati
+- `docs/wiki/media-purpose.md` (nuovo)
+- `docs/bmad/status.md` (nuovo)
+
+
+<a id="1-3-phpstan-media-fixes-story-6053d3d488"></a>
+
+## Fix PHPStan Level 10 Errors in Media Module
+
+Fonte `bmad/stories/1.3-phpstan-media-fixes.story.md` · stato in_progress
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+id: 1.3-phpstan-media-fixes
+title: Fix PHPStan Level 10 Errors in Media Module
+module: Media
+type: bugfix
+priority: high
+status: in_progress
+created: 2026-10-01
+updated: 2026-10-01
+owner: kilo
+tags: [phpstan, level-10, type-safety]
+qmd: "story: fix phpstan level 10 errors in media module media"
+~~~
+
+</details>
+
+Testo uguale o quasi a [Story: Fix PHPStan Level 10 Errors in Media Module](../argomenti/storie-aperte.md#0063-phpstan-media-fixes-4f28e923be). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**Story: Fix PHPStan Level 10 Errors in Media Module**
+
+
+<a id="1-3-imagick-heic-fallback-story-c08d6779eb"></a>
+
+## Legacy story superseded: fallback HEIC Imagick
+
+Fonte `bmad/stories/1.3.imagick-heic-fallback.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Legacy story superseded: fallback HEIC Imagick"
+type: story
+status: superseded
+superseded_by: CAM-1.3
+~~~
+
+</details>
+
+# Superseded
+
+Questa bozza è stata assorbita da [CAM-1.3](#cam-1-3-server-media-contract-imagick-story-d4f93d6a6d).
+È conservata come traccia storica e non va usata per nuovo lavoro.
+
+
+<a id="1-4-image-processing-runtime-story-2f5a3577ce"></a>
+
+## Legacy story superseded: runtime ImageMagick/libheif
+
+Fonte `bmad/stories/1.4.image-processing-runtime.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Legacy story superseded: runtime ImageMagick/libheif"
+type: story
+status: superseded
+superseded_by: CAM-1.1
+~~~
+
+</details>
+
+# Superseded
+
+Questa bozza è stata assorbita da [CAM-1.1](../../Fixcity/docs/bmad/stories/CAM-1.1-runtime-transport-contract.story.md)
+e [CAM-1.3](#cam-1-3-server-media-contract-imagick-story-d4f93d6a6d). È conservata come
+traccia storica e non va usata per nuovo lavoro.
+
+
+<a id="cam-1-3-server-media-contract-imagick-story-d4f93d6a6d"></a>
+
+## Contratto server Media e valutazione Imagick
+
+Fonte `bmad/stories/CAM-1.3-server-media-contract-imagick.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+story_id: CAM-1.3
+epic: CAM-1
+title: "Contratto server Media e valutazione Imagick"
+type: story
+status: ready-for-dev
+owner: Media
+priority: P1
+~~~
+
+</details>
+
+# CAM-1.3: Contratto server Media e valutazione Imagick
+
+## Story
+
+Come sistema Media, voglio validare e normalizzare gli allegati al confine di
+fiducia, così il client non può bypassare MIME, dimensione, ownership o cleanup.
+
+## Acceptance Criteria (LOCKED)
+
+1. MIME e contenuto sono verificati server-side per JPEG, PNG, PDF e file
+   contraffatti; l’estensione non è una difesa.
+2. Temporary upload, sessione/utente, trasferimento e cleanup sono testati senza
+   media orfani o ticket parziali.
+3. L’ambiente dichiara se `Imagick` è disponibile e se `HEIC` è supportato da
+   ImageMagick tramite `libheif`.
+4. Imagick viene adottato solo se il probe HEIC passa e il percorso è raggiunto
+   dopo il temporary upload; altrimenti il fallback browser e il rifiuto
+   tradotto restano espliciti.
+
+## Tasks / Subtasks
+
+- [ ] Aggiungere test MIME reale, MIME vuoto, file troncato, oversize e
+  ownership. (AC: #1, #2)
+- [ ] Verificare cleanup di temporanei e rollback di `saveRelationships()`.
+  (AC: #2)
+- [ ] Eseguire probe `extension_loaded('imagick')` e
+  `Imagick::queryFormats('HEIC')` nel runtime target. (AC: #3)
+- [ ] Se il probe passa, documentare e configurare conversione server-side
+  senza sostituire il percorso browser; se fallisce, documentare il motivo.
+  (AC: #4)
+
+## Dev Notes (LOCKED)
+
+- Media Library viene dopo il temporary upload Livewire; una conversione Media
+  non ripara un 413/422 precedente. [Source: ../mobile-camera-upload-investigation.md]
+- Il modello `TemporaryUpload` mantiene il confine di sessione e richiede
+  cleanup esplicito. [Source: ../../../app/Models/TemporaryUpload.php]
+- Composer contiene adapter immagine, ma l’estensione PHP di sistema è una
+  precondizione runtime distinta. [Source: ../../../../../composer.lock]
+- Non ampliare la whitelist a `image/*`; mantenere il contratto Filament del
+  campo. [Source: ../../../../Fixcity/docs/bmad/stories/mobile-camera-upload.story.md]
+
+## Testing
+
+- **Approach:** unit/feature Media + probe runtime ImageMagick + rollback test.
+- **Key scenarios:** JPEG valido, PNG valido, PDF valido, HEIC se supportato,
+  `.jpg` con contenuto non immagine, MIME vuoto, sessione diversa.
+- **Per-AC verification:** AC #1 content sniffing; AC #2 database/storage
+  cleanup; AC #3 runtime probe; AC #4 conversion path decision test.
+- **Fixtures / mocks:** fixture binarie non fidate, temporary upload session,
+  storage fake e ImageMagick reale nel runtime target.
+- **Edge cases:** HEIC senza delegate, policy ImageMagick, file troncato,
+  conversione fallita dopo upload.
+
+## Dependency Maps
+
+- **Blocked by:** CAM-1.1 per il limite trasporto.
+- **Blocks:** CAM-1.5.
+- **External:** `ext-imagick`, ImageMagick, `libheif`, storage.
+
+## Owned File/Module Scope
+
+- `laravel/Modules/Media/app/Models/TemporaryUpload.php`
+- `laravel/Modules/Media/app/Actions/Image/`
+- `laravel/Modules/Media/tests/Feature/`
+- `laravel/Modules/Media/tests/Unit/`
+- `laravel/Modules/Media/docs/bmad/`
+
+## Learnings from Previous Stories
+
+- Imagick non viene eseguito se il trasporto rifiuta prima il file; è una
+  difesa server-side, non la soluzione unica. (from CAM-1.1)
+
+## Dev Agent Record
+
+### 2026-10-27, Claude (sessione a9bceaa6): prove sul confine di fiducia
+
+**AC1, file contraffatto: rifiutato, ma tardi.** Saltando il client con `$wire.upload()` ho inviato `foto.jpg`, 4 KB che iniziano con
+`<?php system(...)` e dichiarati `image/jpeg`, a un server con limiti PHP predefiniti, utente loggato, wizard passo dati.
+
+- Il temporary upload risponde 200 e il file resta in `storage/app/livewire-tmp/` con estensione `.jpg` (3 file dopo 3 prove): Livewire
+  non controlla il MIME perche' `temporary_file_upload.rules` e' `null`.
+- Il rifiuto avviene a «Avanti» con la regola `mimetypes` del campo: «immagini deve essere un file di questo tipo: image/jpeg,
+  image/png, application/pdf.» Il passo non avanza e non nasce nessun media. Prima della correzione in `Xot/lang/it/validation.php`
+  l'utente leggeva la chiave grezza `validation.mimetypes`.
+- Non e' una vulnerabilita' provata: il file sta su disco privato e non viene eseguito. E' il difetto che AC2 deve chiudere: il
+  temporaneo rifiutato resta fino al cleanup di Livewire (`cleanup` e' `true`).
+- Non provati: MIME vuoto, JPEG troncato, ownership e sessione, rollback di `saveRelationships()`.
+
+**AC3, Imagick sul PC di sviluppo.** `php -m` non elenca `imagick`; `libheif.so.1` e' nel sistema; il pacchetto `php8.4-imagick` 3.8.1 e'
+disponibile e non installato; GD 2.3.3 con WebP e AVIF. `Imagick::queryFormats('HEIC')` non si puo' eseguire senza l'estensione, quindi
+AC3 resta aperto e non ho installato nulla: il difetto segnalato (PHP respinge l'upload prima che giri codice) non si risolve lato
+server.
+
+**AC4.** Vale la raccomandazione D2 della story FIXCITY-MEDIA-001: riduzione nel browser (HEIC vero gia' provato), Imagick solo se
+l'owner vuole accettare HEIC sul server, dopo il probe su fixcity.eu.
+
+
+<a id="cleanup-media-story-c227eae02f"></a>
+
+## Story: Cleanup Media Module
+
+Fonte `bmad/stories/cleanup-media.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Story: Cleanup Media Module"
+type: story
+status: draft
+updated: 2026-10-07
+tags: [docs, media, bmad]
+qmd: "story: cleanup media module media"
+~~~
+
+</details>
+
+Testo uguale o quasi a [Story: Cleanup Media Module](../argomenti/storie-aperte.md#0066-cleanup-media-22-c4dc3a0ddb). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**Story: Cleanup Media Module**
+
+
+<a id="continuazione-domani-9c31e58bc3"></a>
+
+## Continuazione BMAD: Domani (Media)
+
+Fonte `bmad/stories/continuazione-domani.md` · stato in-progress
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Continuazione BMAD: Domani (Media)"
+type: module-fix
+scope: Media
+epic: "5"
+bmad_version: v3.30.1
+updated_at: '2026-09-22'
+status: in-progress
+related:
+  - ./readme-changelog-conflict-markers.story.md
+  - ./cleanup-media.story.md
+  - ../../../../Xot/docs/bmad/stories/cleanup-all-modules.story.md
+updated: 2026-10-15
+tags: [docs, media, bmad]
+qmd: "media   continuazione domani media"
+~~~
+
+</details>
+
+Testo uguale o quasi a [Media — Continuazione Domani](../argomenti/storie-aperte.md#0060-continuazione-domani-a2a2e89f6f), [Media — Continuazione Domani](../argomenti/storie-aperte.md#0084-continuazione-domani-06cc2bf655), [Media — Continuazione Domani](../argomenti/storie-aperte.md#0070-continuazione-domani-ba7b021233). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**Stato verificato ora (sessione 2026-09-22)**
+
+- `git status --short`: pulito, solo `docs/bmad/stories/continuazione-domani.md`
+
+**Altri segnali reali in app/ (grep mirato)**
+
+- `docs/bmad/stories/cleanup-media.story.md` è un template
+
+**Continuazione: priorità**
+
+4. **cleanup-media.story.md**: valutare se chiuderla (mai
+
+
+<a id="continuazione-domani-story-a15f0d5614"></a>
+
+## Continuazione domani
+
+Fonte `bmad/stories/continuazione-domani.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+status: backlog
+title: "Continuazione domani"
+type: story
+updated: 2026-10-06
+tags: [docs, media, bmad]
+qmd: "continuazione domani media"
+~~~
+
+</details>
+
+# Continuazione domani
+
+TODO: story description
+
+
+<a id="docs-reorg-core-story-1bd6e99e38"></a>
+
+## Riorganizzazione docs core Media
+
+Fonte `bmad/stories/docs-reorg-core.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Riorganizzazione docs core Media"
+type: story
+tags: [docs, bmad, media, reorganization]
+qmd: "riorganizzazione docs core Media"
+status: draft
+updated: 2026-10-09
+~~~
+
+</details>
+
+Testo uguale o quasi a [Story — riorganizzazione docs core: Media](../argomenti/storie-aperte.md#0065-docs-reorg-core-f5551f498d). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**Story: riorganizzazione docs core: Media**
+
+
+<a id="fix-mobile-camera-upload-story-4f41870e20"></a>
+
+## Contratto Media per upload foto mobile
+
+Fonte `bmad/stories/fix-mobile-camera-upload.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+story_id: MEDIA-SUPPORT-001
+title: "Contratto Media per upload foto mobile"
+type: story
+module: Media
+status: supporting
+owner: Media
+updated: 2026-10-27
+~~~
+
+</details>
+
+# Supporting handoff
+
+La story owner è [FIXCITY-MEDIA-001](../../../../Fixcity/docs/bmad/stories/mobile-camera-upload.story.md).
+Questa story non duplica il coordinamento: definisce soltanto il contratto
+Media per temporary upload, sicurezza, ownership, MIME reale, limiti, cleanup e
+rollback.
+
+## Acceptance checklist
+
+- [ ] Temporary upload legato alla sessione e all’utente quando autenticato.
+- [ ] MIME e contenuto verificati server-side; estensione e MIME client non
+      sono sufficienti.
+- [ ] Limite server coerente con 10 MB senza accettare `image/*` indiscriminato.
+- [ ] Temporanei scaduti, conversioni fallite e oggetti incompleti puliti.
+- [ ] Fallimenti di trasferimento o `saveRelationships()` senza media orfani o
+      ticket parziali.
+- [ ] Test per HEIC normalizzato, MIME vuoto, MIME contraffatto, oversize,
+      ownership e cleanup.
+
+## References
+
+- [Owner story](../../../../Fixcity/docs/bmad/stories/mobile-camera-upload.story.md)
+- [Investigation](raccolta-storie-e-requisiti.md#mobile-camera-upload-investigation-10ee93cb7a)
+- [Plan](raccolta-storie-e-requisiti.md#mobile-camera-upload-plan-4db4cb7cd4)
+
+`docs/chat/` è archivio storico e non è una coda operativa.
+
+
+<a id="git-status-fleet-merge-markers-media-story-7256067402"></a>
+
+## Bonifica marker merge committati: Media
+
+Fonte `bmad/stories/git-status-fleet-merge-markers-media.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Bonifica marker merge committati: Media"
+type: story
+module: Media
+epic: quality
+story_id: "git-status-fleet-merge-markers-media"
+status: done
+track: quality/fleet
+related:
+  - ../../../../Xot/docs/bmad/stories/merge-marker-fleet-residue.story.md
+updated: 2026-10-15
+tags: [docs, media, bmad]
+qmd: "git-status-fleet-merge-markers-media media"
+~~~
+
+</details>
+
+# git-status-fleet-merge-markers-media
+
+## Contesto
+
+Il processo automatico "laraxot" ha committato marker di merge conflict non
+risolti in file docs. Strategia canonica (story Xot
+`merge-marker-fleet-residue`): HEAD pulito → `git checkout HEAD -- file`;
+HEAD sporco → restore blob ultimo commit pulito in history.
+Tool: `bashscripts/tools/resolve-merge-markers.sh`.
+
+## Git status iniziale
+
+- Branch: `dev`, up to date con `laraxot/dev`.
+- Worktree: 1 file untracked preesistente
+  (`docs/bmad/stories/quality-gates-phpstan-swarm.story.md`), non toccato.
+- `.gitattributes`: nessun marker.
+
+## Risultati
+
+| Metrica | Valore |
+|---|---|
+| File candidati | 3 |
+| RESTORE_HEAD | 0 |
+| RESTORE_HIST | 3 |
+| MANUAL / MANUAL_UNTRACKED | 0 |
+| Skipped | 0 |
+| `git status --porcelain` post-apply | 4 (3 restored + untracked preesistente) |
+
+Dettaglio restore:
+- `docs/copilot-redundancy-audit-storico.md` ← `b5c0652d` (commits_reverted=3)
+- `docs/redundancy-audit-storico.md` ← `0f56cdc0` (commits_reverted=3)
+- `docs/wiki/troubleshooting/git-merge-conflict-inventory-2026-04-28.md` ← `0f56cdc0` (commits_reverted=1)
+
+## MANUAL irrisolti
+
+Nessuno.
+
+## Verifica finale
+
+- Zero marker `<<<<<<<`/`=======`/`>>>>>>>`/`|||||||` fuori dai code fence.
+- Nessun commit effettuato.
+
+## Pest
+
+Skip: intervento solo su file documentazione (`.md`).
+
+
+<a id="media-tests-bootstrap-dedupe-story-2858448623"></a>
+
+## Dedupe test tree e bootstrap Pest nel modulo Media
+
+Fonte `bmad/stories/media-tests-bootstrap-dedupe.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+id: media-tests-bootstrap-dedupe
+title: Dedupe test tree e bootstrap Pest nel modulo Media
+type: refactor
+priority: high
+status: in_progress
+module: Media
+created: 2026-11-05
+updated: 2026-11-05
+owner: devin
+tags: [tests, pest, phpstan, cleanup]
+qmd: "story: media module tests pest.php dedupe duplicate lowercase uppercase test tree"
+~~~
+
+</details>
+
+# Story: Dedupe test tree e bootstrap Pest nel modulo Media
+
+## Context
+
+Come in Lang (memoria `module-pest-php-never-loaded`), il `Modules/Media/tests/Pest.php`
+non viene caricato dal bootstrap Pest attivo: gli helper globali erano dead code e le
+copie lowercase dei test (`feature/`, `filament/`, `unit/`) erano varianti stale che
+dipendevano da quegli helper e da vecchie API Filament.
+
+## Lavoro svolto
+
+- Helper ancora usati migrati in metodi statici di `Modules\Media\Tests\TestCase`
+  (stesso pattern applicato in Lang).
+- Call site aggiornati nei test canonici `Feature/`, `Unit/`, `Filament/`.
+- Copie duplicate lowercase rimosse (`git rm`):
+  - `tests/feature/MediaBusinessLogicTest.php`
+  - `tests/filament/resources/{MediaConvertResourceTest,mediaconvertresourcetest}.php`
+  - `tests/unit/actions/{MediaActionsCoverageTest,SaveAttachmentsActionTest}.php`
+  - `tests/unit/models/MediaModelTest.php`
+  - `tests/Filament/Resources/mediaconvertresourcetest.php`
+- `tests/Pest.php` eliminato (ormai senza consumer).
+
+## Debito residuo noto
+
+`MediaBusinessLogicTest` fallisce su `temporary_uploads.id` (`Field 'id' doesn't have
+a default value`, connessione `media`): la tabella base è creata da Livewire con PK
+stringa uuid, mentre `TemporaryUpload extends BaseModel` assume id intero auto-increment.
+Fallimento **preesistente** (i test non giravano comunque per helper mancanti); richiede
+allineamento modello/factory o migrazione dedicata — non correlato al dedupe.
+
+## Acceptance Criteria
+
+- [x] Nessun test referenzia helper definiti solo in `tests/Pest.php`
+- [x] Test canonici con `uses(TestCase::class)` continuano a girare
+- [ ] `phpstan analyse Modules` → 0 errori (verifica globale in corso)
+- [ ] Fix `temporary_uploads.id` (story separata se confermato come bug)
+
+## Gate
+
+- `php -l` sui file toccati: OK
+- Pest `Modules/Media/tests/Feature` + `Unit/Actions/MediaActionsCoverageTest`:
+  parziale — fallimenti `temporary_uploads.id` preesistenti documentati sopra.
+
+
+<a id="module-bmad-audit-story-8ee01854da"></a>
+
+## Media: baseline BMAD e analisi completa
+
+Fonte `bmad/stories/module-bmad-audit.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+id: Media/module-bmad-audit-20260928
+title: "Media: baseline BMAD e analisi completa"
+status: ready-for-dev
+module: Media
+epic: module-governance
+priority: P1
+created: 2026-09-28
+references:
+  - ../architecture/module-boundary.md
+  - ../brainstorming/module-opportunities.md
+  - ../epics/module-roadmap.md
+type: story
+updated: 2026-10-06
+tags: [docs, media, bmad]
+qmd: "story   media: baseline bmad media"
+~~~
+
+</details>
+
+# Story: Media: baseline BMAD
+
+Come manutentore del modulo Media, voglio una baseline BMAD verificabile, così da poter pianificare lavoro senza confondere ipotesi, WIP e comportamento osservato.
+
+## Acceptance criteria
+
+- [ ] Confermare API pubblica e confini con riferimenti a codice reale.
+- [ ] Inventariare i flussi critici e collegarli a test Pest.
+- [ ] Misurare PHPStan/Pest nel contesto stabile del modulo.
+- [ ] Registrare dipendenze, rischi e decisioni nel modulo.
+- [ ] Aggiornare lo stato reale in `docs/sprint-status.yaml`.
+
+## Task
+
+- [ ] Revisione architettura.
+- [ ] Brainstorming con stakeholder.
+- [ ] Decomposizione epic in story più piccole.
+- [ ] Quality gate e second-brain write-back.
+
+
+<a id="navigation-translations-audit-story-0ec0f141ee"></a>
+
+## Audit traduzioni .navigation: modulo Media
+
+Fonte `bmad/stories/navigation-translations-audit.story.md` · stato done
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Audit traduzioni .navigation: modulo Media"
+type: story
+module: Media
+epic: quality
+story_id: "navigation-translations-audit"
+status: done
+track: quality/i18n
+priority: P2
+created: 2026-09-29
+updated: 2026-09-29
+related:
+  - ../../../../../docs/wiki/i18n/navigation-translations-audit.md
+  - ../../../../../docs/wiki/i18n/navigation-translations-inventory-2026-09-29.md
+issues: []
+discussions: []
+tags: [docs, media, bmad]
+qmd: "audit traduzioni `.navigation`   modulo media media"
+~~~
+
+</details>
+
+Testo uguale o quasi a [Audit traduzioni .navigation — modulo Media](../argomenti/storie-concluse.md#0062-navigation-translations-audit-6d4445116c). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**Audit traduzioni `.navigation`: modulo Media**
+
+
+<a id="quality-gates-phpstan-swarm-story-bf37f04e24"></a>
+
+## PHPStan swarm 2026-09-23: verifica Modules/Media, 0 errori confermati
+
+Fonte `bmad/stories/quality-gates-phpstan-swarm.story.md` · stato done
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+id: quality-gates-phpstan-swarm-2026-09-23
+slug: media-phpstan-swarm-2026-09-23-verify-clean
+title: "PHPStan swarm 2026-09-23: verifica Modules/Media, 0 errori confermati"
+document_type: story
+category: bmad
+scope: module:Media
+status: done
+priority: low
+created: 2026-09-23
+updated: 2026-09-23
+tags: [bmad, story, phpstan, quality-gate, media, phpstan-swarm]
+related:
+  - ./cleanup-media.story.md
+  - ../../stories/01.Media-phpstan-fix.story.md
+  - ../../stories/media-phpstan-swarm-pest-uses-group.story.md
+  - ../../stories/media-quality-gate.story.md
+type: story
+qmd: "phpstan swarm 2026-09-23: verifica modules/media media"
+~~~
+
+</details>
+
+Testo uguale o quasi a [PHPStan swarm 2026-09-23: verifica Modules/Media](../argomenti/storie-concluse.md#0021-quality-gates-phpstan-swarm-ad5f10981c), [PHPStan swarm 2026-09-23: verifica Modules/Media](../argomenti/storie-concluse.md#0071-quality-gates-phpstan-swarm-56b84c46bd). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**PHPStan swarm 2026-09-23: verifica Modules/Media**
+
+
+**Cosa e' rimasto aperto**
+
+`media-docs-conflict-marker-cleanup.story.md`): non riguardano
+
+
+<a id="readme-changelog-conflict-markers-story-5beb08f422"></a>
+
+## Media: marker README + CHANGELOG in HEAD
+
+Fonte `bmad/stories/readme-changelog-conflict-markers.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+id: "media-readme-changelog-conflict-markers"
+title: "Media: marker README + CHANGELOG in HEAD"
+status: review
+scope: module:Media
+created: 2026-09-22
+updated: 2026-09-22
+qmd: "media readme changelog committed conflict markers frontmatter"
+related:
+  - ../../README.md
+  - ../../../../Xot/docs/bmad/stories/cleanup-all-modules.story.md
+type: story
+tags: [docs, media, bmad]
+~~~
+
+</details>
+
+# Media: marker in README/CHANGELOG a git status pulito
+
+**Perché.** HEAD README era un unico hunk (frontmatter canonico vs README datato 2026-07-28). CHANGELOG: HEAD aveva `[0.0.3-dev.12]`, theirs vuoto.
+
+## Scelta
+
+README: lato frontmatter `id: module-media-readme`. CHANGELOG: tenere la versione extra HEAD.
+
+`.gitignore` `graphify-out/` è claim di `graphify-out-gitignore-all-modules`: non toccato qui.
+
+## Gate
+
+PHPStan `Modules/Media`: 0. Commit deferred.
+
+
+<a id="stream-52b62dfc65"></a>
+
+## Stream
+
+Fonte `bmad/stream.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: 'Stream'
+module: Media
+type: reference
+slug: stream
+description: 'https://laravel-news.com/temporary-directory'
+tags: [migrato-da-txt, media]
+converted_from: __stream.txt
+created: 2026-08-24
+updated: 2026-08-24
+status: draft
+qmd: "stream media"
+~~~
+
+</details>
+
+https://laravel-news.com/temporary-directory
+
+
+-----------------------------------------------
+
+use Illuminate\Support\Facades\Http;
+use Spatie\TemporaryDirectory\TemporaryDirectory;
+
+// Normalize the video and get the filename
+$videoUrl = str($videoUrl)->replace(' ', '%20');
+$tmpFile = $videoUrl->afterLast('/');
+
+// Create a temporary directory and download a file to that path
+$tmpDir = TemporaryDirectory::make();
+$tmpPath = $tmpDir->path($tmpFile);
+Http::sink($tmpPath)->throw()->get($videoUrl->toString());
+
+// Process the file
+
+// Cleanup the temporary file
+$tmpFile->delete();
+
+----------------------------------------------------------------------------
+
+
+<a id="bmad-brainstorming-e796c49dcf"></a>
+
+## BMAD Brainstorming: Media
+
+Fonte `bmad-brainstorming.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "BMAD Brainstorming: Media"
+type: bmad-brainstorming
+status: synthesized
+module: Media
+track: quick-flow
+created: 2026-10-16
+updated: 2026-10-16
+tags: [bmad, brainstorming, scamper, starbursting, second-brain, media]
+qmd: "bmad brainstorming media perche insight rischi"
+related:
+  - ./bmad/bmad-dossier.md
+  - ../../Fixcity/docs/bmad/ticket-lifecycle-blueprint.md
+  - ./bmad-planning.md
+  - ./bmad/filament-blueprint.md
+~~~
+
+</details>
+
+# Domanda guida
+
+Come far si che ogni upload Ticket diventi un evento auditabile senza duplicare lo storage?
+
+## 5 Whys (sintesi)
+
+1. L'utente sente frizione o opacita sul valore di **Media**.
+2. La frizione nasce da confini poco chiari tra owner e consumer.
+3. I confini si offuscano quando UI, persistenza e policy vivono nello stesso file "comodo".
+4. Senza contratto, ogni fix locale crea una seconda verita.
+5. Serve planning BMAD + blueprint Filament + docs owner come unica memoria operativa.
+
+## Starbursting
+
+- **Chi:** cittadino upload, operatore, moderatore
+- **Cosa:** Conservare evidenze e conversioni validate senza trasformare i media personali in dati incontrollati.
+- **Quando:** a ogni incremento che tocca questo owner; decisioni in decision-log.
+- **Dove:** `laravel/Modules/Media/docs/` (+ `docs/bmad/`).
+- **Perché:** parallelismo sicuro, DRY, auditabilita, nessun `bmad-output/`.
+- **Come:** track `quick-flow` -> planning -> (architecture/UX se serve) -> stories ready-for-dev.
+
+## SCAMPER
+
+| Leva | Idea | Impatto | Fattibilita |
+|---|---|---:|---:|
+| Substitute | Servizi ad-hoc -> Actions + XotBase Filament in Media | H | H |
+| Combine | Planning BMAD + second brain docs owner + blueprint Filament | H | H |
+| Adapt | Pattern Fixcity (policy, ledger, tenant) dove il modulo tocca dati civici | H | M |
+| Modify | Ridurre superficie API pubblica ai contratti consumer | H | M |
+| Eliminate | Duplicazioni di verita (second store, Livewire legacy, Controllers) | H | H |
+| Reverse | Progettare dai failure mode privacy/authz prima delle feature | H | H |
+
+## Reverse brainstorming: come romperlo
+
+- Copiare planning Ticket in questo owner (gia successo: stub da correggere).
+- Mettere business rules nel tema o Controllers.
+- Inventare store paralleli (es. timeline duplicata).
+- Estendere Filament core invece di `XotBase*`.
+- Scrivere docs in `bmad-output/`.
+
+## Insight selezionati
+
+1. Lo scopo di **Media** e: Conservare evidenze e conversioni validate senza trasformare i media personali in dati incontrollati.
+2. Tutto cio che e in **Out** va linkato all'owner vero, non reimplementato.
+3. Filament e chrome/admin o widget FO montato: non e il dominio.
+4. Il second brain vive accanto al codice owner; QMD trova, non possiede.
+
+## Prossimo step BMAD
+
+Vedi [bmad-planning.md](./bmad-planning.md): eseguire la Wave 1 e aggiornare il decision-log owner.
+
+
+<a id="bmad-remaining-work-1595bb0913"></a>
+
+## Media Module — BMAD Stories & Remaining Work
+
+Fonte `bmad-remaining-work.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Media Module — BMAD Stories & Remaining Work"
+type: concept
+sources: ["../../AGENTS.md", "laravel/Modules/Media/docs/"]
+confidence: medium
+created: 2026-10-26
+updated: 2026-10-26
+tags: [bmad, media, module, stories, remaining-work]
+related:
+  - ../../docs/second-brain/project/bmad-architecture.md
+status: draft
+qmd: "media module   bmad stories & remaining work media"
+~~~
+
+</details>
+
+# Media Module — BMAD Stories & Remaining Work
+
+## Module Overview
+The Media module handles file uploads, storage management, FFmpeg integration, and media asset processing.
+
+## Remaining Work (BMAD Brainstorming)
+
+### Critical / High Priority
+1. **PHPStan Zero Verification** — Confirm all media contracts pass level 10
+2. **FFmpeg Integration** — Verify FFmpeg processing works correctly
+3. **PHPStan Fixes** — Address documented errors in `phpstan-level10-fixes.md`
+
+### Medium Priority
+4. **Module Documentation** — Document media models, actions, and storage patterns
+5. **Test Coverage** — Add unit and integration tests for media processing
+6. **Storage Management** — Verify S3 and local storage configurations
+
+### Low Priority / Polish
+7. **Documentation Cleanup** — Archive obsolete media docs
+8. **Performance Optimization** — Review upload and processing performance
+
+## Next Actions
+- Create module-specific story files in `laravel/Modules/Media/docs/stories/`
+- Verify all contracts pass PHPStan level 10
+- Create gate files for completed work
+- Review media architecture doc (`laravel/Modules/Media/docs/ARCHITECTURE.md`)
+
+
+<a id="completion-backlog-ccc3d56ca6"></a>
+
+## Media — completion backlog
+
+Fonte `completion-backlog.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Media — completion backlog"
+type: note
+status: draft
+updated: 2026-10-26
+tags: [docs, media]
+qmd: "media   completion backlog media"
+~~~
+
+</details>
+
+# Media — completion backlog
+
+Status: partial and evidence-driven. This file is the canonical owner-local list for future work.
+
+## Scope
+
+This owner covers upload validation, private/public storage, transformations, cleanup and authorization.
+
+## Remaining work
+
+- [ ] Inventory public, admin, queued and integration entry points; link each to a caller and test.
+- [ ] Verify source purpose and domain invariant before editing any diagnostic or duplication.
+- [ ] Audit authorization, privacy, nullable relations, localization and failure paths.
+- [ ] Run focused syntax/PHPStan/tests from the documented Laravel root; mark bootstrap failures UNVERIFIED.
+- [ ] Review Filament resources against XotBase and shared components against the data-driven reuse rule.
+- [ ] Consolidate contradictory status documents by linking them here; do not delete historical evidence.
+- [ ] Add or update a BMAD story in plans/stories and record durable decisions in this docs directory.
+
+## Quality gates
+
+- PHPStan uses laravel/phpstan.neon and mixed is last resort only at a real trust boundary.
+- New business logic uses Queueable Actions/models/Data/events; no new Service or Controller without an ADR.
+- Tests and fixtures are scoped to an isolated environment and never use destructive production commands.
+- Any front-office change is checked at 375px, 768px and 1440px where applicable.
+- After code changes run graphify update .; after durable findings update Second Brain/Hindsight.
+
+## Evidence ledger
+
+| Area | State | Evidence to add |
+|---|---|---|
+| Runtime behavior | unknown | focused command and output |
+| Tests | partial | test path, bootstrap and result |
+| PHPStan | verified at project gate | current command output |
+| Security/privacy | partial | policy/allow-list and negative test |
+| Localization | partial | locale matrix and missing-key audit |
+| Documentation | partial | this file and linked decision/story |
+
+## Open questions
+
+- Which behavior is contractual for users and which is legacy compatibility?
+- Which connection, filesystem disk or external provider is authoritative?
+- Which failure must be retried, surfaced, redacted or skipped?
+
+## Handoff
+
+Work is ready for implementation only when the relevant story has explicit Acceptance Criteria, Testing strategy and Owned File/Module Scope.
+
+
+<a id="roadmap-root-symlink-a2c8199b2c"></a>
+
+## Roadmap Root Symlink
+
+Fonte `development/roadmap-root-symlink.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Roadmap Root Symlink"
+module: "Media"
+type: concept
+tags: [roadmap, root, symlink]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "roadmap root symlink"
+related:
+  - "./webm.md"
+status: draft
+~~~
+
+</details>
+
+roadmap_media.md
+## Collegamenti tra versioni di roadmap_root_symlink.md
+* [roadmap_root_symlink.md](../../../notify/docs/roadmap_root_symlink.md)
+* [roadmap_root_symlink.md](../../../media/docs/roadmap_root_symlink.md)
+
+
+<a id="roadmap-9733d1b51b"></a>
+
+## Media Module Roadmap
+
+Fonte `development/roadmap.md` · stato draft
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Media Module Roadmap"
+module: "Media"
+type: concept
+tags: [roadmap]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "roadmap"
+related:
+  - "./webm.md"
+status: draft
+~~~
+
+</details>
+
+#### Module Progress Overview
+Overall Module Completion: 60%
+- Core Features: 75% complete
+- High Priority Features: 70% complete
+- Medium Priority Features: 50% complete
+- Low Priority Features: 30% complete
+- Technical Debt: 60% complete
+
+#### Technical Metrics Overview
+
+##### Code Quality
+* Maintainability Index: 85/100
+* Cyclomatic Complexity: Avg 2.5
+* Technical Debt Ratio: 15%
+* PHPStan Level: 5 (target: Level 7)
+* Code Duplication: 5%
+* Clean Code Score: 85/100
+* Type Safety: 80%
+
+##### Performance
+* Average Response Time: 200ms
+* 95th Percentile Response: 400ms
+* Database Query Time: 150ms
+* Cache Hit Rate: 85%
+* Memory Peak Usage: 75MB
+* CPU Utilization: 40%
+
+##### Security
+* OWASP Compliance: 95%
+* Security Scan Issues: 0 Critical, 3 Medium
+* Authentication Coverage: 100%
+* Authorization Coverage: 95%
+* Input Validation: 98%
+* XSS Protection: 100%
+
+##### Testing
+* Overall Test Coverage: 75%
+* Unit Test Pass Rate: 100%
+* Integration Test Pass Rate: 95%
+* E2E Test Pass Rate: 90%
+* Security Test Coverage: 85%
+* Performance Test Coverage: 70%
+
+#### Current Sprint Focus
+1. PHPStan Level 7 Compliance
+   - Fix return type declarations
+   - Add missing parameter types
+   - Complete property annotations
+   - Priority: High
+
+2. Code Quality Improvements
+   - Implement missing tests
+   - Reduce code duplication
+   - Priority: High
+
+3. Documentation
+   - Complete API documentation
+   - Update integration guides
+   - Priority: Medium
+
+#### Technical Debt
+1. Code Quality
+   - Complete PHPStan fixes
+   - Improve test coverage
+   - Priority: High
+
+2. Documentation
+   - API documentation
+   - Integration guides
+   - Priority: Medium
+
+3. Performance
+   - Query optimization
+   - Cache implementation
+   - Priority: High
+##### Versione HEAD
+
+#### Collegamenti tra versioni di roadmap.md
+* [roadmap.md](../../development/bashscripts/docs/roadmap.md)
+* [roadmap.md](../../development/docs/roadmap.md)
+* [roadmap.md](../../../../Gdpr/docs/wiki/reference/raccolta-storie-e-requisiti.md#roadmap-51abe96bc4)
+* [roadmap.md](../../../../Notify/docs/wiki/reference/raccolta-storie-e-requisiti.md#roadmap-51abe96bc4)
+* [roadmap.md](../../../../xot/docs/roadmap.md)
+* [roadmap.md](../../../../dental/docs/roadmap.md)
+* [roadmap.md](../../../../User/docs/wiki/reference/raccolta-storie-e-requisiti.md#roadmap-51abe96bc4)
+* [roadmap.md](../../../../UI/docs/wiki/reference/raccolta-storie-e-requisiti.md#roadmap-51abe96bc4)
+* [roadmap.md](../../../../Lang/docs/wiki/reference/raccolta-storie-e-requisiti.md#roadmap-51abe96bc4)
+* [roadmap.md](../../../../Job/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md#roadmap-51abe96bc4)
+* [roadmap.md](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#roadmap-51abe96bc4)
+* [roadmap.md](../../../../Tenant/docs/roadmap.md)
+* [roadmap.md](../../../../Activity/docs/wiki/reference/raccolta-storie-e-requisiti.md#roadmap-51abe96bc4)
+* [roadmap.md](../../../../patient/docs/roadmap.md)
+* [roadmap.md](../../../../Cms/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md#roadmap-51abe96bc4)
+
+* [roadmap.md](../../../../../themes/one/docs/roadmap.md)
+
+##### Versione Incoming
+
+---
+
+
+<a id="stories-aperte-9e9f97c4f0"></a>
+
+## Story aperte condensate
+
+Fonte `digests/stories-aperte.md` · stato active
+
+Testo uguale o quasi a [Media: marcatori di conflitto committati dal sync nelle Action](../argomenti/storie-aperte.md#0058-media-sync-marker-repair-65e969bbac), [Audit qualita' — modulo Media](../argomenti/storie-aperte.md#0057-audit-qualita-335248fdb4), [Media: foto da fotocamera mobile, scelta galleria e riduzione nel browser](../argomenti/storie-aperte.md#0024-media-mobile-camera-upload-839c1678a1), [Modulo Media: rimozione di @phpstan-ignore dalla causa radice](../argomenti/storie-aperte.md#0055-phpstan-ignore-removal-72420283b3), [Togliere i gemelli Resolve di diagnostica S3 e exporter](../argomenti/storie-aperte.md#0099-gemelli-resolve-azioni-712d31c694), [Story: audit BMAD profondo del modulo Media](../argomenti/storie-aperte.md#0010-module-bmad-audit-f04d350997), [Media: marker README + CHANGELOG in HEAD](#readme-changelog-conflict-markers-story-5beb08f422), [Documenti condensati](raccolta-funzionalita.md#documenti-condensati-a67bf47cb7), [Story: audit BMAD profondo del modulo Media](../argomenti/storie-aperte.md#0069-module-bmad-audit-c3c450aad1). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**Story aperte condensate**
+
+
+**Module BMAD audit — Media**
+
+`stories/0010-module-bmad-audit.story.md` · review · 2026-11-16
+Ancora aperto:
+
+**Media: marker README + CHANGELOG in HEAD**
+
+`stories/0018-readme-changelog-conflict-markers.story.md` · review · 2026-09-22
+
+**Media: marker README + CHANGELOG in HEAD**
+
+`stories/0020-readme-changelog-conflict-markers.story.md` · review · 2026-09-22
+
+**Media: foto da fotocamera mobile, scelta galleria e riduzione nel browser**
+
+`stories/0024-media-mobile-camera-upload.story.md` · review · 2026-10-27
+
+**Media: foto da fotocamera mobile, scelta galleria e riduzione nel browser**
+
+`stories/0053-media-mobile-camera-upload.story.md` · review · 2026-10-27
+
+**Modulo Media: rimozione di @phpstan-ignore dalla causa radice**
+
+`stories/0055-phpstan-ignore-removal.story.md` · review · 2026-10-30
+
+**Audit qualita' modulo Media**
+
+`stories/0057-audit-qualita.story.md` · in-review · 2026-11-19
+Ancora aperto:
+
+**Media: marcatori di conflitto committati dal sync nelle Action**
+
+`stories/0058-media-sync-marker-repair.story.md` · review · 2026-11-24
+
+**Module BMAD audit — Media**
+
+`stories/0069-module-bmad-audit.story.md` · review · 2026-11-16
+Ancora aperto:
+
+**Module BMAD audit — Media**
+
+`stories/0083-module-bmad-audit.story.md` · review · 2026-11-16
+Ancora aperto:
+
+**Module BMAD audit — Media**
+
+`stories/0086-module-bmad-audit.story.md` · review · 2026-11-16
+Ancora aperto:
+
+**Togliere i gemelli Resolve di diagnostica S3 e exporter**
+
+`stories/0099-gemelli-resolve-azioni.story.md` · review · 2026-12-22
+
+
+<a id="stories-log-3b3f08630c"></a>
+
+## Story condensate
+
+Fonte `digests/stories-log.md` · stato active
+
+Testo uguale o quasi a [Media PHPStan zero: method.staticCall](../argomenti/storie-aperte.md#0025-media-phpstan-fix-77ff2887a7), [12.1 Verdetto Clip](../argomenti/storie-concluse.md#0028-media-clip-not-widget-e8883ace17), [DEV PHPStan cleanup — Media](../argomenti/storie-concluse.md#0049-phpstan-cleanup-media.dev-991bb73b27), [Riduzione uso di mixed nel modulo Media](../argomenti/storie-concluse.md#0042-media-mixed-type-reduction-8bb3eca47f), [STORY PHPStan cleanup — Media](../argomenti/storie-concluse.md#0049-phpstan-cleanup-media-d35112cd2d), [XotBaseResourceTable: dichiarare $model esplicito e verificare colonne reali](../argomenti/storie-concluse.md#0027-xotbaseresourcetable-model-audit-media-batch-915bab357e), [Story: Media root .txt hygiene](../argomenti/storie-concluse.md#0026-media-root-txt-hygiene-a41a0f9fe7), [git-status-fleet-merge-markers-media](../argomenti/storie-concluse.md#0061-git-status-fleet-merge-markers-media-a8025ae258), [Conversione app/Services in QueueableAction nel modulo Media](../argomenti/storie-concluse.md#0048-media-services-to-actions-48020c5a42), [PHPStan swarm 2026-09-23: verifica Modules/Media](../argomenti/storie-concluse.md#0021-quality-gates-phpstan-swarm-ad5f10981c), [PHPStan zero — Intervention Image v4](../argomenti/storie-concluse.md#0059-intervention-image-phpstan-55bda08f12), [Chiusura quality-gate modulo Media (phpmd + pest + coverage baseline)](../argomenti/storie-concluse.md#0045-media-quality-gate-d00dcbfcce), [Fix swarm PHPStan 2026-09-15: falsi positivi uses()/describe()->group() nei test Pest](../argomenti/storie-concluse.md#0043-media-phpstan-swarm-15-pest-uses-group-a012fc36d2), [Media: risoluzione dei marker di merge committati in e7e667b11](../argomenti/storie-aperte.md#0050-media-merge-conflict-resolution-92e11e1a74), [Services -> Actions nel modulo Media](../argomenti/storie-concluse.md#0051-services-to-actions-media-6a54e531c3), [Audit indice documentazione Modules/Media/docs](../argomenti/storie-concluse.md#0038-docs-index-audit-812e0095c7), [Via le traduzioni segnaposto dai file di lingua](../argomenti/storie-concluse.md#0056-placeholder-translations-cleanup-933c0ba116), [Audit traduzioni .navigation — modulo Media](../argomenti/storie-concluse.md#0062-navigation-translations-audit-6d4445116c). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**Story condensate**
+
+Voci condensate per il tetto di 100 `.md` (ADR Xot 0045). Testo integrale: `git show 82279eea61cf:docs/<file>` nel repo del pacchetto (serve la storia: `git fetch --unshallow`).
+
+**PHPStan swarm 2026-09-23: verifica Modules/Media, 0 errori confermati**
+
+`stories/0021-quality-gates-phpstan-swarm.story.md` · done · 2026-09-23
+
+**PHPStan swarm 2026-09-23: verifica Modules/Media, 0 errori confermati**
+
+`stories/0022-quality-gates-phpstan-swarm-23.story.md` · done · 2026-09-23
+
+**PHPStan swarm 2026-09-23: verifica Modules/Media, 0 errori confermati**
+
+`stories/0023-quality-gates-phpstan-swarm.story.md` · done · 2026-09-23
+
+**Media PHPStan zero: method.staticCall su Schemas/{Model}Form e {Model}Infolist**
+
+`stories/0025-media-phpstan-fix.story.md` · done · 2026-09-07
+
+**Media root .txt hygiene**
+
+`stories/0026-media-root-txt-hygiene.story.md` · done · 2026-09-07
+
+**XotBaseResourceTable: dichiarare $model esplicito e verificare colonne reali**
+
+`stories/0027-xotbaseresourcetable-model-audit-media-batch.story.md` · done · 2026-09-11
+
+**Clip video non è un widget dashboard**
+
+`stories/0028-media-clip-not-widget.story.md` · done · 2026-09-26
+
+**Audit indice documentazione Modules/Media/docs**
+
+`stories/0038-docs-index-audit.story.md` · done · 2026-09-26
+
+**Riduzione uso di mixed nel modulo Media**
+
+`stories/0042-media-mixed-type-reduction.story.md` · done · 2026-09-26
+
+**Fix swarm PHPStan 2026-09-15: falsi positivi uses()/describe()->group() nei test Pest**
+
+`stories/0043-media-phpstan-swarm-15-pest-uses-group.story.md` · done · 2026-09-26
+
+**Fix swarm PHPStan 2026-09-15: falsi positivi uses()/describe()->group() nei test Pest**
+
+`stories/0044-media-phpstan-swarm-pest-uses-group.story.md` · done · 2026-09-26
+
+**Chiusura quality-gate modulo Media (phpmd + pest + coverage baseline)**
+
+`stories/0045-media-quality-gate.story.md` · done · 2026-09-26
+
+**Chiusura quality-gate modulo Media (phpmd + pest + coverage baseline)**
+
+`stories/0046-media-quality-gate-04.story.md` · done · 2026-09-26
+
+**Chiusura quality-gate modulo Media (phpmd + pest + coverage baseline)**
+
+`stories/0047-media-quality-gate.story.md` · done · 2026-09-26
+
+**Conversione app/Services in QueueableAction nel modulo Media**
+
+`stories/0048-media-services-to-actions.story.md` · done · 2026-09-26
+
+**[DEV] PHPStan cleanup — Media**
+
+`stories/0049-phpstan-cleanup-media.dev.md` · done · 2026-10-06
+
+**[STORY] PHPStan cleanup — Media**
+
+`stories/0049-phpstan-cleanup-media.story.md` · done · 2026-12-01
+
+**Media: risoluzione dei marker di merge committati in e7e667b11**
+
+`stories/0050-media-merge-conflict-resolution.story.md` · done · 2026-10-07
+
+**[STORY] Services -> Actions nel modulo Media (residui VideoStream e SubtitleService)**
+
+`stories/0051-services-to-actions-media.story.md` · done · 2026-10-08
+
+**[STORY] Services -> Actions nel modulo Media (residui VideoStream e SubtitleService)**
+
+`stories/0052-services-to-actions-media.story.md` · done · 2026-10-08
+
+**Via le traduzioni segnaposto dai file di lingua**
+
+`stories/0056-placeholder-translations-cleanup.story.md` · done · 2026-11-10
+
+**PHPStan zero — Intervention Image v4 in Media**
+
+`stories/0059-intervention-image-phpstan.md` · done
+
+**Bonifica marker merge committati — Media**
+
+`stories/0061-git-status-fleet-merge-markers-media.story.md` · done · 2026-12-16
+
+**Audit traduzioni .navigation — modulo Media**
+
+`stories/0062-navigation-translations-audit.story.md` · done · 2026-09-29
+
+**PHPStan swarm 2026-09-23: verifica Modules/Media, 0 errori confermati**
+
+`stories/0071-quality-gates-phpstan-swarm.story.md` · done · 2026-09-23
+
+**PHPStan swarm 2026-09-23: verifica Modules/Media, 0 errori confermati**
+
+`stories/0072-quality-gates-phpstan-swarm-23.story.md` · done · 2026-09-23
+
+**Media PHPStan zero: method.staticCall su Schemas/{Model}Form e {Model}Infolist**
+
+`stories/0073-media-phpstan-fix.story.md` · done · 2026-09-07
+
+**Media: risoluzione dei marker di merge committati in e7e667b11**
+
+`stories/0074-media-merge-conflict-resolution.story.md` · done · 2026-10-07
+
+**[STORY] Services -> Actions nel modulo Media (residui VideoStream e SubtitleService)**
+
+`stories/0075-services-to-actions-media.story.md` · done · 2026-10-08
+
+**Clip video non è un widget dashboard**
+
+`stories/0076-media-clip-not-widget.story.md` · done · 2026-09-26
+
+**PHPStan zero — Intervention Image v4 in Media**
+
+`stories/0079-intervention-image-phpstan.md` · done · 2026-12-16
+
+**Chiusura quality-gate modulo Media (phpmd + pest + coverage baseline)**
+
+`stories/0080-media-quality-gate.story.md` · done · 2026-09-26
+
+**Chiusura quality-gate modulo Media (phpmd + pest + coverage baseline)**
+
+`stories/0081-media-quality-gate-04.story.md` · done · 2026-09-26
+
+**Via le traduzioni segnaposto dai file di lingua**
+
+`stories/0082-placeholder-translations-cleanup.story.md` · done · 2026-11-10
+
+**PHPStan swarm 2026-09-23: verifica Modules/Media, 0 errori confermati**
+
+`stories/0087-quality-gates-phpstan-swarm.story.md` · done · 2026-09-23
+
+**PHPStan swarm 2026-09-23: verifica Modules/Media, 0 errori confermati**
+
+`stories/0088-quality-gates-phpstan-swarm-23.story.md` · done · 2026-09-23
+
+**PHPStan swarm 2026-09-23: verifica Modules/Media, 0 errori confermati**
+
+`stories/0089-quality-gates-phpstan-swarm.story.md` · done · 2026-09-23
+
+**Media PHPStan zero: method.staticCall su Schemas/{Model}Form e {Model}Infolist**
+
+`stories/0090-media-phpstan-fix.story.md` · done · 2026-09-07
+
+**Media: risoluzione dei marker di merge committati in e7e667b11**
+
+`stories/0091-media-merge-conflict-resolution.story.md` · done · 2026-10-07
+
+**[STORY] Services -> Actions nel modulo Media (residui VideoStream e SubtitleService)**
+
+`stories/0092-services-to-actions-media.story.md` · done · 2026-10-08
+
+**Clip video non è un widget dashboard**
+
+`stories/0093-media-clip-not-widget.story.md` · done · 2026-09-26
+
+**PHPStan zero — Intervention Image v4 in Media**
+
+`stories/0094-intervention-image-phpstan.md` · done · 2026-12-16
+
+**Chiusura quality-gate modulo Media (phpmd + pest + coverage baseline)**
+
+`stories/0095-media-quality-gate.story.md` · done · 2026-09-26
+
+**Chiusura quality-gate modulo Media (phpmd + pest + coverage baseline)**
+
+`stories/0096-media-quality-gate-04.story.md` · done · 2026-09-26
+
+**Chiusura quality-gate modulo Media (phpmd + pest + coverage baseline)**
+
+`stories/0097-media-quality-gate.story.md` · done · 2026-09-26
+
+**[STORY] Services -> Actions nel modulo Media (residui VideoStream e SubtitleService)**
+
+`stories/0098-services-to-actions-media.story.md` · done · 2026-10-08
+
+
+<a id="media-epics-and-stories-6fec275bab"></a>
+
+## Media Epics and User Stories
+
+Fonte `epics/media-epics-and-stories.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+qmd: "media epics and stories"
+issues: []
+discussions: []
+title: "Media Epics and User Stories"
+type: user_stories
+tags: [user stories, epics, media]
+created: 2026-08-04
+updated: 2026-08-04
+status: draft
+~~~
+
+</details>
+
+# Media Epics and User Stories
+
+## Epic 1: Core Functionality
+As a User, I want to use Media features so that I can accomplish my tasks.
+
+### Story 1.1: Basic Operations
+**Acceptance Criteria**:
+- [ ] Create Media records
+- [ ] Read Media data
+- [ ] Update Media records
+- [ ] Delete Media records
+
+## Technical Specifications
+- Standard CRUD implementation
+- Validation and error handling
+- Integration with Laraxot patterns
+
+---
+## Story Template
+```
+# Story XXX: Title
+
+## Context
+- Epic: Epic-XXX
+
+## Acceptance Criteria
+- [ ] ...
+```
+
+
+<a id="product-roadmap-9f2205f37a"></a>
+
+## Media - Product Roadmap
+
+Fonte `product-roadmap.md` · stato draft
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Media Module - Product Roadmap"
+module: "Media"
+type: concept
+tags: [PRODUCT, ROADMAP]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "product roadmap"
+related:
+  - "wiki/reference/raccolta-funzionalita-parte-b.md#webm-fb8ae4fe9f"
+status: draft
+~~~
+
+</details>
+
+### Media Module - Product Roadmap
+
+**Module:** Media  
+**Version:** 1.0.0  
+**Last Updated:** March 12, 2026  
+**Owner:** Product Team  
+**Status:** In Development
+
+---
+
+#### Vision Statement
+
+To provide a **comprehensive media management system** that handles all image, video, and document assets with optimal performance, security, and user experience.
+
+##### Vision Pillars
+
+1. **Performance:** Fast media delivery worldwide
+2. **Quality:** Optimal compression and formats
+3. **Security:** Protected media access
+4. **Management:** Easy upload and organization
+5. **Integration:** Seamless platform integration
+
+---
+
+#### Quarterly Timeline (2026)
+
+##### Q1 2026 - Core Media
+- Upload system
+- Storage integration
+- Basic transformations
+
+##### Q2 2026 - Optimization
+- Image optimization
+- CDN integration
+- Responsive images
+
+##### Q3 2026 - Advanced Features
+- Video processing
+- Document handling
+- Media library
+
+##### Q4 2026 - Intelligence
+- AI tagging
+- Duplicate detection
+- Analytics
+
+---
+
+#### Now / Next / Later
+
+##### NOW
+- [ ] File upload functionality
+- [ ] S3/cloud storage integration
+- [ ] Basic image transformations
+- [ ] Media library UI
+
+##### NEXT
+- [ ] Image optimization pipeline
+- [ ] CDN integration
+- [ ] Responsive image generation
+- [ ] Video upload support
+
+##### LATER
+- [ ] Video transcoding
+- [ ] AI auto-tagging
+- [ ] Duplicate detection
+- [ ] Advanced analytics
+
+---
+
+#### Milestones
+
+| Milestone | Target | Success Criteria |
+|-----------|--------|------------------|
+| **M1: Upload Live** | March 31, 2026 | Users can upload media |
+| **M2: Optimization** | June 30, 2026 | Auto-optimization working |
+| **M3: Video Support** | September 30, 2026 | Video upload/playback |
+| **M4: AI Features** | December 31, 2026 | Auto-tagging deployed |
+
+---
+
+#### Dependencies
+
+| Module | Type |
+|--------|------|
+| **User** | Required |
+| **Tenant** | Required |
+| **AI** | Optional |
+
+---
+
+#### Success Metrics
+
+| Metric | Q1 | Q2 | Q3 | Q4 |
+|--------|-----|-----|-----|-----|
+| **Uploads/Day** | 1K | 5K | 20K | 50K |
+| **Load Time** | 2s | 1s | 500ms | 300ms |
+| **Storage Efficiency** | Baseline | -30% | -40% | -50% |
+| **CDN Hit Rate** | 0% | 80% | 90% | 95% |
+
+---
+
+*Last Updated: March 12, 2026*
+### Media - Product Roadmap
+
+> Documento vivente. Modulo.
+> Maturita' stimata: 63% implementato, 37% gap residuo.
+
+#### Visione di avanzamento
+
+Questo roadmap traduce il PRD in sequenza di rilascio per **Media**, che nel progetto copre: gestione asset, file e media associati ai modelli.
+
+#### Orizzonte 0-30 giorni
+
+- chiudere i gap P0 descritti in [PRD](raccolta-funzionalita.md#prd-6e41214146)
+- riallineare codice, test e documentazione
+- rimuovere le ambiguita' tra stato reale e stato percepito
+
+#### Orizzonte 30-90 giorni
+
+- consolidare test, osservabilita' e metriche
+- completare le superfici utente o admin critiche
+- ridurre le dipendenze manuali o i fallback fragili
+
+#### Orizzonte 90-180 giorni
+
+- estendere le capacita' avanzate solo dopo convergenza del core
+- migliorare UX, automazioni e operativita'
+
+#### Milestone
+
+##### M1 - Convergenza Core
+- focus: contratto funzionale minimo affidabile
+- target completamento: 80%
+
+##### M2 - Superfici Vere
+- focus: UI, API e processi allineati al backend reale
+- target completamento: 90%
+
+##### M3 - Eccellenza Operativa
+- focus: qualita', osservabilita', performance e governance
+- target completamento: 95%+
+
+#### Dipendenze
+
+- [PRD](raccolta-funzionalita.md#prd-6e41214146)
+- [Product Strategy](raccolta-funzionalita.md#product-strategy-cf7b020e8f)
+- [Sprint Planning Meeting](#sprint-planning-meeting-44941cb7d2)
+- [Indice centrale](../../../../../../docs/progetto/project/PRODUCT_DOCS_INDEX_2026_03_12.md)
+
+
+<a id="product-roadmap-87926597fc"></a>
+
+## Media Module - Product Roadmap
+
+Fonte `product_roadmap.md` · stato draft
+
+Testo uguale o quasi a [Media - Product Roadmap](#product-roadmap-9f2205f37a). Originale: `git cat-file -p df5fd758d2c21322646cb7edddf994e7cf081a80`.
+
+
+<a id="00-index-a264386d1e"></a>
+
+## Media Module - Roadmap
+
+Fonte `roadmap/00-index.md` · stato draft
+
+Testo uguale o quasi a [Topic 00-index](../argomenti/documentazione-e-agenti.md#00-index-0bef96c0ba), [Media Module - File Management Architecture](raccolta-architettura.md#file-management-architecture-250fc52b31). Originale: `git cat-file -p 0dcf81a2bec30172e070b1b7bf404479eda229ef`.
+
+Righe presenti solo qui:
+
+
+**Collegamenti**
+
+title: "Media Module - Roadmap"
+tags: [00, INDEX]
+qmd: "00 index"
+
+
+<a id="00-overview-dcc3613ee3"></a>
+
+## Roadmap overview (Module Media)
+
+Fonte `roadmap/00-overview.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Roadmap overview (Module Media)"
+module: "Media"
+type: concept
+tags: [00, overview]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "00 overview"
+related:
+  - "./webm.md"
+status: superseded
+superseded_by: overview.md
+~~~
+
+</details>
+
+# Roadmap overview (Module Media)
+
+## Scope
+
+## Goals
+
+## Non-goals
+
+
+<a id="01-current-state-811aadb00c"></a>
+
+## Current State - Media
+
+Fonte `roadmap/01-current-state.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Current State - Media"
+module: "Media"
+type: concept
+tags: [01, current, state]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "01 current state"
+related:
+  - "./webm.md"
+status: superseded
+superseded_by: current-state.md
+~~~
+
+</details>
+
+# Current State - Media
+
+## Baseline
+
+- Stato attuale documentato nei file `docs/` del Modulo.
+- Presenza di roadmap strutturata in sotto-file.
+- Necessita verifica periodica di coerenza tra codice e documentazione.
+
+## Immediate checks
+
+1. Coerenza tra regole architetturali e implementazione runtime.
+2. Coerenza tra naming, namespace e percorsi view/traduzioni.
+3. Copertura test minima per i flussi critici.
+
+
+<a id="01-now-dee90f209c"></a>
+
+## Now (Module Media)
+
+Fonte `roadmap/01-now.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Now (Module Media)"
+module: "Media"
+type: concept
+tags: [01, now]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "01 now"
+related:
+  - "./webm.md"
+status: superseded
+superseded_by: now.md
+~~~
+
+</details>
+
+# Now (Module Media)
+
+## Stabilization
+
+## Bugfixes
+
+## Quality gates
+
+
+<a id="02-goals-7e5101f2fd"></a>
+
+## Goals - Media
+
+Fonte `roadmap/02-goals.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Goals - Media"
+module: "Media"
+type: concept
+tags: [02, goals]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "02 goals"
+related:
+  - "./webm.md"
+status: superseded
+superseded_by: goals.md
+~~~
+
+</details>
+
+# Goals - Media
+
+## Short Term
+
+1. Allineare documentazione e stato reale del codice.
+2. Ridurre i punti di fragilita piu frequenti.
+3. Consolidare checklist operative per incident response.
+
+## Medium Term
+
+1. Aumentare test di regressione sui flussi critici.
+2. Migliorare osservabilita e diagnosi errori.
+3. Ridurre duplicazioni tra documenti e tra componenti.
+
+## Long Term
+
+1. Stabilita sotto fault randomizzati (chaos testing).
+2. Manutenibilita alta con onboarding rapido.
+
+
+<a id="02-next-634f0127ec"></a>
+
+## Next (Module Media)
+
+Fonte `roadmap/02-next.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Next (Module Media)"
+module: "Media"
+type: concept
+tags: [02, next]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "02 next"
+related:
+  - "./webm.md"
+status: superseded
+superseded_by: next.md
+~~~
+
+</details>
+
+# Next (Module Media)
+
+## Features
+
+## Refactors
+
+
+<a id="03-later-7b00a20828"></a>
+
+## Later (Module Media)
+
+Fonte `roadmap/03-later.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Later (Module Media)"
+module: "Media"
+type: concept
+tags: [03, later]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "03 later"
+related:
+  - "./webm.md"
+status: superseded
+superseded_by: later.md
+~~~
+
+</details>
+
+# Later (Module Media)
+
+## Longer-term ideas
+
+
+<a id="03-workstreams-054ff2df00"></a>
+
+## Workstreams - Media
+
+Fonte `roadmap/03-workstreams.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Workstreams - Media"
+module: "Media"
+type: concept
+tags: [03, workstreams]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "03 workstreams"
+related:
+  - "./webm.md"
+status: superseded
+superseded_by: workstreams.md
+~~~
+
+</details>
+
+# Workstreams - Media
+
+## WS1 Architecture
+
+- Verifica confini e responsabilita dei componenti.
+- Aggiornamento pattern e guardrail.
+
+## WS2 Reliability
+
+- Hardening dei flussi principali.
+- Miglioramento fallback e recovery path.
+
+## WS3 Documentation
+
+- Consolidamento documenti canonici.
+- Eliminazione drift documentale.
+
+## WS4 Testing
+
+- Test funzionali mirati sui percorsi ad alto rischio.
+- Checklist di validazione post-fix.
+
+
+<a id="04-milestones-43de9a6aa3"></a>
+
+## Milestones - Media
+
+Fonte `roadmap/04-milestones.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Milestones - Media"
+module: "Media"
+type: concept
+tags: [04, milestones]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "04 milestones"
+related:
+  - "./webm.md"
+status: superseded
+superseded_by: milestones.md
+~~~
+
+</details>
+
+# Milestones - Media
+
+## M1 Documentation Baseline
+
+- `roadmap.md` allineato e `docs/roadmap/` completo.
+- Link relativi verificati.
+
+## M2 Operational Readiness
+
+- Checklist incident response disponibile.
+- Procedure di recovery validate sui casi principali.
+
+## M3 Regression Safety
+
+- Test minimi sui flussi critici in esecuzione regolare.
+- Riduzione regressioni ricorrenti.
+
+
+<a id="04-risks-c98ea1e40c"></a>
+
+## Risks and dependencies (Module Media)
+
+Fonte `roadmap/04-risks.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Risks and dependencies (Module Media)"
+module: "Media"
+type: concept
+tags: [04, risks]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "04 risks"
+related:
+  - "./webm.md"
+status: superseded
+superseded_by: risks.md
+~~~
+
+</details>
+
+# Risks and dependencies (Module Media)
+
+## Risks
+
+## Dependencies
+
+
+<a id="05-risks-a3c00940d0"></a>
+
+## Risks - Media
+
+Fonte `roadmap/05-risks.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Risks - Media"
+module: "Media"
+type: concept
+tags: [05, risks]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "05 risks"
+related:
+  - "./webm.md"
+status: draft
+~~~
+
+</details>
+
+# Risks - Media
+
+## Top Risks
+
+1. Drift tra documentazione e comportamento runtime.
+2. Regressioni introdotte da fix rapidi non verificati.
+3. Dipendenze incrociate non documentate.
+
+## Mitigations
+
+1. Aggiornare docs insieme ai fix di codice.
+2. Usare checklist pre-merge e post-fix.
+3. Mantenere un set di file canonici per diagnosi rapida.
+
+
+<a id="readme-c274e4859c"></a>
+
+## Media Module Roadmap
+
+Fonte `roadmap/README.md` · stato draft
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "README"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "README"
+issues: []
+discussions: []
+status: draft
+~~~
+
+</details>
+
+> "Media and file management system for the Laraxot ecosystem with support for images, videos, and documents."
+
+#### 🎯 Vision
+
+Provide a **comprehensive media management** system that handles:
+
+- ✅ Image upload and processing
+- ✅ Video management and streaming
+- ✅ Document storage and retrieval
+- ✅ Media collections and galleries
+- ✅ Image optimization and compression
+- ✅ CDN integration for global delivery
+
+#### 📊 Current Status
+
+##### Overall Progress: 70% Complete
+
+| Category | Status | Progress |
+|----------|--------|----------|
+| Image Management | ✅ Complete | 100% |
+| Video Management | 🔄 In Progress | 80% |
+| Document Management | ✅ Complete | 100% |
+| Media Collections | ✅ Complete | 100% |
+| Image Processing | 🔄 In Progress | 70% |
+| CDN Integration | ⏳ Planned | 0% |
+
+#### 🏗️ Key Features
+
+##### 1. Image Management
+- Upload and storage
+- Image optimization
+- Image resizing
+- Image cropping
+- Image filtering
+
+##### 2. Video Management
+- Video upload
+- Video transcoding
+- Video streaming
+- Video thumbnails
+- Video analytics
+
+##### 3. Document Management
+- Document upload
+- Document preview
+- Document conversion
+- Document indexing
+- Document security
+
+##### 4. Media Collections
+- Gallery creation
+- Collection management
+- Collection filtering
+- Collection sorting
+- Collection sharing
+
+#### 📅 Upcoming Milestones
+
+##### M2: Video System (Q1 2026)
+- Complete video transcoding
+- Add video streaming
+- Implement video analytics
+- Video thumbnails
+
+##### M3: CDN Integration (Q2 2026)
+- CDN configuration
+- Automatic CDN sync
+- CDN analytics
+- Global delivery optimization
+
+---
+
+title: "README"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "README"
+issues: []
+discussions: []
+
+
+<a id="chaos-readiness-efc7219eab"></a>
+
+## Media Chaos Readiness - 2026-03-02
+
+Fonte `roadmap/chaos-readiness.md` · stato draft
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Media Chaos Readiness - 2026-03-02"
+module: "Media"
+type: concept
+tags: [chaos, readiness]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "chaos readiness"
+related:
+  - "./webm.md"
+status: draft
+~~~
+
+</details>
+
+#### Scope
+- FFMpeg export flow resilience.
+
+#### Completed
+- Reworked video conversion action to guard exporter API availability.
+- Verified `Modules/Media` passes PHPStan.
+
+#### Next Chaos Steps
+- Simulate unsupported exporter methods and assert controlled exception path.
+- Add chaos test for broken media conversion format class.
+
+
+<a id="current-state-05986e5471"></a>
+
+## Current State - Media
+
+Fonte `roadmap/current-state.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Current State - Media"
+module: "Media"
+type: concept
+tags: [01, current, state]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "01 current state"
+related:
+  - "./webm.md"
+status: draft
+~~~
+
+</details>
+
+# Current State - Media
+
+## Baseline
+
+- Stato attuale documentato nei file `docs/` del Modulo.
+- Presenza di roadmap strutturata in sotto-file.
+- Necessita verifica periodica di coerenza tra codice e documentazione.
+
+## Immediate checks
+
+1. Coerenza tra regole architetturali e implementazione runtime.
+2. Coerenza tra naming, namespace e percorsi view/traduzioni.
+3. Copertura test minima per i flussi critici.
+
+
+<a id="goals-448c91a16c"></a>
+
+## Goals - Media
+
+Fonte `roadmap/goals.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Goals - Media"
+module: "Media"
+type: concept
+tags: [02, goals]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "02 goals"
+related:
+  - "./webm.md"
+status: draft
+~~~
+
+</details>
+
+# Goals - Media
+
+## Short Term
+
+1. Allineare documentazione e stato reale del codice.
+2. Ridurre i punti di fragilita piu frequenti.
+3. Consolidare checklist operative per incident response.
+
+## Medium Term
+
+1. Aumentare test di regressione sui flussi critici.
+2. Migliorare osservabilita e diagnosi errori.
+3. Ridurre duplicazioni tra documenti e tra componenti.
+
+## Long Term
+
+1. Stabilita sotto fault randomizzati (chaos testing).
+2. Manutenibilita alta con onboarding rapido.
+
+
+<a id="index-acff0ed550"></a>
+
+## Media Module - Roadmap
+
+Fonte `roadmap/index.md` · stato draft
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Media Module - Roadmap"
+module: "Media"
+type: concept
+tags: [00, index]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "00 index"
+related:
+  - "./webm.md"
+status: draft
+~~~
+
+</details>
+
+> Sistema universale per gestione, trasformazione e ottimizzazione file multimediali.
+
+#### Indice
+
+- [Visione](raccolta-storie-e-requisiti.md#vision-319851775c)
+- [Fasi di sviluppo](raccolta-storie-e-requisiti.md#phases-81f59e1e87)
+- [Checklist qualità](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#quality-15f87b2da9)
+- [Current State](raccolta-storie-e-requisiti.md#current-state-05986e5471)
+- [Goals](raccolta-storie-e-requisiti.md#goals-448c91a16c)
+- [Workstreams](raccolta-storie-e-requisiti.md#workstreams-339f4d7238)
+- [Milestones](raccolta-storie-e-requisiti.md#milestones-81deae39bb)
+- [Risks](raccolta-storie-e-requisiti.md#05-risks-a3c00940d0)
+
+#### Metriche rapide
+
+| Metrica | Valore |
+|---------|--------|
+| PHPStan Level 10 | ✅ |
+| Test coverage | Target > 85% |
+
+#### Collegamenti
+
+- [00-index modulo](../../00-index.md)
+
+
+<a id="later-7509cd9c6b"></a>
+
+## Later (Module Media)
+
+Fonte `roadmap/later.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Later (Module Media)"
+module: "Media"
+type: concept
+tags: [03, later]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "03 later"
+related:
+  - "./webm.md"
+status: draft
+~~~
+
+</details>
+
+# Later (Module Media)
+
+## Longer-term ideas
+
+
+<a id="legacy-roadmap-9e5b0f5a5c"></a>
+
+## Media Module Roadmap
+
+Fonte `roadmap/legacy-roadmap.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Media Module Roadmap"
+module: "Media"
+type: concept
+tags: [legacy, roadmap]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "legacy roadmap"
+related:
+  - "./webm.md"
+status: draft
+~~~
+
+</details>
+
+# Media Module Roadmap
+
+Vedi [roadmap/00-index](roadmap/00-index.md).
+
+
+<a id="milestones-81deae39bb"></a>
+
+## Milestones - Media
+
+Fonte `roadmap/milestones.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Milestones - Media"
+module: "Media"
+type: concept
+tags: [04, milestones]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "04 milestones"
+related:
+  - "./webm.md"
+status: draft
+~~~
+
+</details>
+
+# Milestones - Media
+
+## M1 Documentation Baseline
+
+- `roadmap.md` allineato e `docs/roadmap/` completo.
+- Link relativi verificati.
+
+## M2 Operational Readiness
+
+- Checklist incident response disponibile.
+- Procedure di recovery validate sui casi principali.
+
+## M3 Regression Safety
+
+- Test minimi sui flussi critici in esecuzione regolare.
+- Riduzione regressioni ricorrenti.
+
+
+<a id="next-b9402d6bc3"></a>
+
+## Next (Module Media)
+
+Fonte `roadmap/next.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Next (Module Media)"
+module: "Media"
+type: concept
+tags: [02, next]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "02 next"
+related:
+  - "./webm.md"
+status: draft
+~~~
+
+</details>
+
+# Next (Module Media)
+
+## Features
+
+## Refactors
+
+
+<a id="now-79c6bbbbd7"></a>
+
+## Now (Module Media)
+
+Fonte `roadmap/now.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Now (Module Media)"
+module: "Media"
+type: concept
+tags: [01, now]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "01 now"
+related:
+  - "./webm.md"
+status: draft
+~~~
+
+</details>
+
+# Now (Module Media)
+
+## Stabilization
+
+## Bugfixes
+
+## Quality gates
+
+
+<a id="overview-6399658410"></a>
+
+## Roadmap overview (Module Media)
+
+Fonte `roadmap/overview.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Roadmap overview (Module Media)"
+module: "Media"
+type: concept
+tags: [00, overview]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "00 overview"
+related:
+  - "./webm.md"
+status: draft
+~~~
+
+</details>
+
+# Roadmap overview (Module Media)
+
+## Scope
+
+## Goals
+
+## Non-goals
+
+
+<a id="phases-81f59e1e87"></a>
+
+## Fasi di sviluppo - Media Module
+
+Fonte `roadmap/phases.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Fasi di sviluppo - Media Module"
+module: "Media"
+type: concept
+tags: [phases]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "phases"
+related:
+  - "./webm.md"
+status: draft
+~~~
+
+</details>
+
+# Fasi di sviluppo - Media Module
+
+## Fase 1: Infrastruttura Core (Completata)
+
+- [x] PHPStan Level 10 Compliance
+- [x] Sistema di base per l'upload e la gestione dei file
+- [x] Integrazione con lo storage di Laravel
+
+## Fase 2: Media Library e Organizzazione (In Corso)
+
+- [ ] Implementazione della libreria media avanzata in Filament
+- [ ] Sistema di tagging e categorizzazione dei file
+- [ ] Operazioni massive sui file multimediali (Bulk operations)
+
+## Fase 3: Trasformazione e Ottimizzazione (Pianificato)
+
+- [ ] Sistema di elaborazione immagini (resizing, format conversion, compression)
+- [ ] Supporto per elaborazione video di base (thumbnail generation)
+- [ ] Integrazione trasparente con CDN
+
+## Fase 4: Sicurezza e AI (Futuro)
+
+- [ ] Controllo accessi basato su permessi per ogni singolo asset
+- [ ] AI-Powered Tagging: riconoscimento automatico del contenuto delle immagini
+- [ ] URL firmati e temporanei per la consegna sicura dei media
+
+
+<a id="quality-15f87b2da9"></a>
+
+## Checklist qualità - Media Module
+
+Fonte `roadmap/quality.md` · stato draft
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Checklist qualità - Media Module"
+module: "Media"
+type: concept
+tags: [quality]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "quality"
+related:
+  - "./webm.md"
+status: draft
+~~~
+
+</details>
+
+- [x] PHPStan Level 10
+- [ ] Copertura Test (Pest) > 85%
+- [ ] Performance di caricamento e trasformazione ottimizzate
+- [ ] Traduzioni dei campi media in tutte le lingue supportate
+
+
+<a id="risks-921f5bb793"></a>
+
+## Risks and dependencies (Module Media)
+
+Fonte `roadmap/risks.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Risks and dependencies (Module Media)"
+module: "Media"
+type: concept
+tags: [04, risks]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "04 risks"
+related:
+  - "./webm.md"
+status: draft
+~~~
+
+</details>
+
+# Risks and dependencies (Module Media)
+
+## Risks
+
+## Dependencies
+
+
+<a id="vision-319851775c"></a>
+
+## Visione - Media Module
+
+Fonte `roadmap/vision.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Visione - Media Module"
+module: "Media"
+type: concept
+tags: [vision]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "vision"
+related:
+  - "./webm.md"
+status: draft
+~~~
+
+</details>
+
+# Visione - Media Module
+
+Fornire un sistema universale e performante per:
+
+- Gestione, trasformazione e ottimizzazione dei file multimediali
+- Integrazione con principali provider di storage e CDN
+- Elaborazione immagini e video
+
+
+<a id="workstreams-339f4d7238"></a>
+
+## Workstreams - Media
+
+Fonte `roadmap/workstreams.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Workstreams - Media"
+module: "Media"
+type: concept
+tags: [03, workstreams]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "03 workstreams"
+related:
+  - "./webm.md"
+status: draft
+~~~
+
+</details>
+
+# Workstreams - Media
+
+## WS1 Architecture
+
+- Verifica confini e responsabilita dei componenti.
+- Aggiornamento pattern e guardrail.
+
+## WS2 Reliability
+
+- Hardening dei flussi principali.
+- Miglioramento fallback e recovery path.
+
+## WS3 Documentation
+
+- Consolidamento documenti canonici.
+- Eliminazione drift documentale.
+
+## WS4 Testing
+
+- Test funzionali mirati sui percorsi ad alto rischio.
+- Checklist di validazione post-fix.
+
+
+<a id="roadmap-miglioramenti-0dec695414"></a>
+
+## Roadmap — Media, il modulo con un dump-and-die ancora vivo dentro un generatore video
+
+Fonte `roadmap-miglioramenti.md` · stato draft
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "roadmap miglioramenti"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "roadmap miglioramenti"
+issues: []
+discussions: []
+status: draft
+~~~
+
+</details>
+
+> Numeri misurati: [`docs/cosa-migliorare.md`](raccolta-funzionalita.md#cosa-migliorare-ba0501b14d) (80,
+> 2026-09-01) — PHPStan 0, PHPMD app/ 171, Code 91.8, Arch 100 (massimo dei
+> cinque moduli qui analizzati), 314 casi test, coverage non riportata.
+> L'Arch a 100 stona con quello che segue: un'architettura "perfetta" per lo
+> strumento che la misura convive con un `dddx()` attivo che lo stesso
+> strumento non vede, perché non è un problema architetturale — è un
+> comportamento a runtime.
+
+Vado dritto al punto più urgente perché è l'unico dei cinque moduli
+analizzati oggi con un `dddx()` **non commentato, non rimosso, tuttora
+attivo**: `app/Conversions/VideoGenerators/Webm.php:16`. Non è un residuo
+storico da archeologia — è codice che gira ogni volta che il generatore Webm
+viene invocato, e che oggi dumpa e muore invece di generare il video. È
+gemello dello stesso bug già trovato e corretto poche ore fa in
+`Modules/Performance/app/Models/BaseIndividualeModel.php` — stesso pattern,
+stessa causa probabile (debug lasciato durante uno sviluppo, mai rimosso
+prima del commit), stessa urgenza. Va sistemato prima di qualunque roadmap
+filosofica, non dopo.
+
+#### Il file che si è clonato — di nuovo
+
+`app/Actions/Stream/SubtitleService.php` e `app/Services/SubtitleService.php`
+esistono entrambi, **stessa riga 155, stesso `dddx()` commentato
+identico carattere per carattere**:
+```php
+// dddx([$start,$this->secondsToHms($start),$end,$this->secondsToHms($end)]);
+```
+Questo non è un caso — è la prova che uno dei due file è una copia
+dell'altro fatta durante una migrazione `Services/` → `Actions/` (o
+viceversa) mai completata. E per chiudere il cerchio: esiste anche
+**`app/Services/SubtitleService.php.bak`**, stesso contenuto, estensione
+`.bak`, committato nel repository come se fosse codice sorgente. Un file
+`.bak` in `app/` è un file che qualcuno ha salvato "per sicurezza" e poi si
+è dimenticato di cancellare o di aggiungere a `.gitignore` — tre copie dello
+stesso servizio, e nessuna sa con certezza di essere quella vera finché non
+si guardano i consumer con `grep -rn SubtitleService app`.
+
+#### Due archivi, un solo passato
+
+`docs/archive/` e `docs/archived/` coesistono — due cartelle con lo stesso
+scopo dichiarato e un carattere di differenza nel nome. Stessa dinamica di
+`bad-practices.md`/`best-practices.md` (qui NON duplicati per case, a
+differenza di Rating — un punto a favore di Media), ma la stessa disciplina
+mancata: nessuno ha deciso quale fosse il nome canonico prima di crearne un
+secondo.
+
+#### Un modulo che sa già misurarsi (a metà)
+
+`phpstan.neon.dist` esiste ed è configurato (47 righe) — Media è fra i
+pochi moduli di questo lotto con una configurazione phpstan propria pronta
+per essere usata standalone. Manca solo l'ultimo miglio: `require-dev: []`
+significa che quella configurazione non ha ancora nulla da eseguire in CI.
+`docs/coverage.md` esiste già, segno che il modulo ha un'abitudine alla
+misura — va solo ricollegata a un `require-dev` reale (larastan, pest) per
+smettere di essere un documento aggiornato a mano e diventare un numero
+verificato da una pipeline.
+
+#### Priorità concrete, in ordine di rischio
+
+1. **Subito**: rimuovere il `dddx()` attivo in `Webm.php:16` e ripristinare
+   la generazione video reale — è un bug in produzione, non debito tecnico.
+2. Decidere quale `SubtitleService.php` è quello vero (`Actions/` o
+   `Services/`, verificare gli import reali), cancellare l'altro e il
+   `.bak`.
+3. `require-dev` con larastan/pest, appoggiandosi al `phpstan.neon.dist` già
+   pronto — qui il lavoro di configurazione è già fatto, manca solo di
+   accenderlo.
+4. Fondere `docs/archive/` in `docs/archived/` (o viceversa, dopo aver letto
+   entrambi), un solo nome canonico.
+
+Media è il modulo più vicino, fra i cinque, ad avere già l'infrastruttura di
+qualità pronta (phpstan.neon.dist, coverage.md) — gli manca solo di smettere
+di generare video con un dump di debug al posto della logica.
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Roadmap: Media, il modulo con un dump-and-die ancora vivo dentro un generatore video
+~~~~~~
+
+</details>
+
+
+<a id="roadmap-root-symlink-1-b32f1de7d3"></a>
+
+## roadmap root symlink 1
+
+Fonte `roadmap-root-symlink-1.md`
+
+roadmap_media.md
+## Collegamenti tra versioni di roadmap_root_symlink.md
+* [roadmap_root_symlink.md](../../../Notify/docs/roadmap_root_symlink.md)
+* [roadmap_root_symlink.md](../../../Media/docs/roadmap_root_symlink.md)
+
+
+<a id="roadmap-root-symlink-f36ca452be"></a>
+
+## roadmap root symlink
+
+Fonte `roadmap-root-symlink.md`
+
+roadmap_media.md
+## Collegamenti tra versioni di roadmap_root_symlink.md
+* [roadmap_root_symlink.md](../../../notify/docs/roadmap_root_symlink.md)
+* [roadmap_root_symlink.md](../../../media/docs/roadmap_root_symlink.md)
+
+
+<a id="roadmap-51abe96bc4"></a>
+
+## Product Roadmap - Media Module
+
+Fonte `roadmap.md` · stato draft
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Product Roadmap - Media Module"
+module: "Media"
+type: concept
+tags: [roadmap]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "roadmap"
+related:
+  - "wiki/reference/raccolta-funzionalita-parte-b.md#webm-fb8ae4fe9f"
+status: draft
+~~~
+
+</details>
+
+#### 🎯 Vision & Strategy
+Develop the Media Module as a high-performance, specialized component of the Laraxot ecosystem.
+
+#### 🗓️ Timeline
+##### Q1 2026: Foundation
+- Standardize Media Module Documentation - *Status: Shipped*
+- PHPStan Level 10 Audit - *Status: In Progress*
+
+
+<a id="sprint-planning-meeting-44941cb7d2"></a>
+
+## Media - Sprint Planning Meeting
+
+Fonte `sprint-planning-meeting.md` · stato draft
+
+Testo uguale o quasi a [Topic sprint-planning](../argomenti/prodotto-e-roadmap.md#sprint-planning-5e86f76dfa). Originale: `git cat-file -p a70261523348960ffa1ad23e8bf740c48b44bfc8`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**Definizione di done**
+
+- codice aderente al requisito
+- test pertinenti verdi
+- issue/discussion allineate
+
+**Retro da pianificare**
+
+- cosa ha creato attrito nello sprint precedente
+- quali documenti erano fuori sync
+- quali automatismi conviene aggiungere
+
+**Collegamenti**
+
+- [Product Launch Plan](raccolta-funzionalita.md#product-launch-plan-bcc5aa03ad)
+
+
+<a id="sprint-planning-cea677b2e9"></a>
+
+## Sprint Planning: Media Module
+
+Fonte `sprint-planning.md` · stato draft
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Media Module - Sprint Planning"
+module: "Media"
+type: concept
+tags: [SPRINT, PLANNING]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "sprint planning"
+related:
+  - "wiki/reference/raccolta-funzionalita-parte-b.md#webm-fb8ae4fe9f"
+status: draft
+~~~
+
+</details>
+
+### Media Module - Sprint Planning
+
+**Module:** Media  
+**Sprint:** Sprint 1 (March 12-25, 2026)  
+**Version:** 1.0.0
+
+---
+
+#### Sprint Goal
+
+Implement core media upload and storage system with basic transformations.
+
+**Success Criteria:**
+- ✅ File upload working
+- ✅ Cloud storage integration
+- ✅ Basic image transformations
+- ✅ Media library UI
+- ✅ Test coverage >80%
+
+---
+
+#### Sprint Backlog
+
+##### User Stories
+
+| ID | Story | Points |
+|----|-------|--------|
+| MEDIA-101 | Upload system | 8 |
+| MEDIA-102 | Storage integration | 5 |
+| MEDIA-103 | Image transformations | 5 |
+| MEDIA-104 | Media library UI | 5 |
+| MEDIA-105 | File validation | 3 |
+| MEDIA-106 | Media tests | 5 |
+
+---
+
+#### Capacity Planning
+
+| Role | Availability |
+|------|--------------|
+| Backend | 100% |
+| Frontend | 50% |
+| DevOps | 25% |
+| QA | 50% |
+
+**Capacity:** 28 story points
+
+---
+
+#### Definition of Done
+
+- Acceptance criteria met
+- Code reviewed
+- Tests passing
+- Documentation updated
+
+---
+
+#### Risks
+
+| Risk | Mitigation |
+|------|------------|
+| **Upload failures** | Retry logic, validation |
+| **Storage costs** | Size limits, optimization |
+
+---
+
+*Last Updated: March 12, 2026*
+### Sprint Planning: Media Module
+
+#### 🏁 Sprint Goal
+Finalize documentation and validation for Media.
+
+
+<a id="sprint-planning-785295358b"></a>
+
+## Media Module - Sprint Planning
+
+Fonte `sprint_planning.md` · stato draft
+
+Testo uguale o quasi a [Sprint Planning: Media Module](#sprint-planning-cea677b2e9). Originale: `git cat-file -p f514b6f7ab22f5fbb2d2bf2beb5057e464892ff4`.
+
+
+<a id="0000-template-story-db2282d44a"></a>
+
+## STORY —  !-- problema + soluzione in una riga --
+
+Fonte `stories/0000-template.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+created: 2026-12-03
+updated: 2026-12-16
+title: "STORY — <!-- problema + soluzione in una riga -->"
+type: story
+status: proposed            # proposed | in-progress | review | done | cancelled
+date: YYYY-MM-DD
+module: <!-- NomeModulo -->
+decision-makers:
+qmd: "bmad story MADR template Context Drivers Options Outcome Confirmation"
+related: []
+~~~
+
+</details>
+
+<!-- File: docs/bmad/stories/<slug>.story.md (o docs/stories/).
+     Formato obbligatorio: MADR breve (stesso scheletro del harness ADR).
+     SSoT template: Modules/Xot/docs/stories/0000-template.story.md
+     Gate: Modules/Xot/tests/Unit/Docs/BmadStoriesAreMadrFormatTest.php -->
+
+# <!-- Titolo: il problema risolto e la soluzione scelta -->
+
+## Context and Problem Statement
+
+<!-- 2-3 frasi. Chiudi con la domanda a cui la story risponde. -->
+
+## Decision Drivers
+
+- <!-- forza, vincolo, reclamo utente, invariante di dominio -->
+
+## Considered Options
+
+- <!-- status quo / non fare -->
+- <!-- opzione scelta -->
+
+## Decision Outcome
+
+Scelta: **<!-- opzione -->**, perché <!-- driver -->.
+
+### Consequences
+
+- Buono, perché <!-- … -->
+- Cattivo, perché <!-- … -->
+
+### Confirmation
+
+<!-- Pest (exit code + conteggio), PHPStan, o skip documentato host 10.100.200.15. -->
+
+
+<a id="0009-media-sync-marker-repair-story-0150c2ddc0"></a>
+
+## Media: marcatori di conflitto committati dal sync nelle Action
+
+Fonte `stories/0009-media-sync-marker-repair.story.md` · stato review
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+qmd: "media sync marker repair story"
+issues: []
+discussions: []
+title: "Media: marcatori di conflitto committati dal sync nelle Action"
+type: story
+scope: module:Media
+module: Media
+story_id: "MEDIA-SYNC-MARKERS"
+slug: media-sync-marker-repair
+status: review
+created: 2026-11-24
+updated: 2026-11-24
+tags: [sync, git, conflitti, phpstan]
+related: []
+~~~
+
+</details>
+
+Testo uguale o quasi a [Media: marcatori di conflitto committati dal sync nelle Action](../argomenti/storie-aperte.md#0058-media-sync-marker-repair-65e969bbac), [Story: audit BMAD profondo del modulo Media](../argomenti/storie-aperte.md#0010-module-bmad-audit-f04d350997). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**Media: marcatori di conflitto committati dal sync nelle Action**
+
+
+<a id="0029-2-case-variant-dirs-guard-c1337b597a"></a>
+
+## STORY-162 — Guard sulle directory case-variant e bonifica Media/tests
+
+Fonte `stories/0029-2-case-variant-dirs-guard.md` · stato ready-for-dev
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+type: note
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "16 2 case variant dirs guard"
+issues: []
+discussions: []
+id: story-162-case-variant-dirs-guard
+slug: story-162-case-variant-dirs-guard
+title: "STORY-162 — Guard sulle directory case-variant e bonifica Media/tests"
+description: "Due directory sorelle che differiscono solo per case producono classi omonime nello stesso namespace PSR-4: PHPStan ne analizza una sola e l'altra degrada in silenzio. Aggiungere il guard e consolidare Media/tests/Feature + feature."
+document_type: story
+category: bmad
+scope: module:Media
+status: ready-for-dev
+version: 1.0.0
+language: it-IT
+ecosystem: Laraxot
+priority: medium
+epic: 16
+epic_title: "PHPStan — da stato pulito a gate durevole"
+created_at: '2026-08-06'
+updated_at: '2026-08-06'
+tags: [bmad, story, phpstan, psr4, no-case-variations, media]
+related:
+  - ../../../../../docs/planning-artifacts/architecture/architecture-phpstan-typesafety-gate.md
+  - ../../../../../docs/planning-artifacts/epics/epic-16-phpstan-typesafety-gate.md
+  - ../../../../../docs/wiki/rules/no-case-variations.md
+github:
+  repository: https://github.com/laraxot/module_media_fila5
+  issues: https://github.com/laraxot/module_media_fila5/issues
+  discussions: https://github.com/laraxot/module_media_fila5/discussions
+~~~
+
+</details>
+
+Testo uguale o quasi a [STORY-162 — Guard sulle directory case-variant e bonifica Media/tests](../argomenti/storie-aperte.md#0029-2-case-variant-dirs-guard-e5322bd0ba). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**STORY-162 — Guard sulle directory case-variant e bonifica `Media/tests`**
+
+
+<a id="0030-4-media-case-variant-consolidation-ecaf0e7fb3"></a>
+
+## STORY-164 — Consolidamento delle coppie case-variant nel modulo Media
+
+Fonte `stories/0030-4-media-case-variant-consolidation.md` · stato ready-for-dev
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+type: note
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "16 4 media case variant consolidation"
+issues: []
+discussions: []
+id: story-164-media-case-variant-consolidation
+slug: story-164-media-case-variant-consolidation
+title: "STORY-164 — Consolidamento delle coppie case-variant nel modulo Media"
+description: "Tre coppie di directory case-variant in Media producono due test con lo stesso FQCN di cui uno solo viene eseguito, e due generatori di conversione duplicati. Consolidare confrontando il contenuto, non le date."
+document_type: story
+category: bmad
+scope: module:Media
+status: ready-for-dev
+version: 1.0.0
+language: it-IT
+ecosystem: Laraxot
+priority: high
+epic: 16
+epic_title: "PHPStan — da stato pulito a gate durevole"
+blocks: [16.2]
+created_at: '2026-08-06'
+updated_at: '2026-08-06'
+tags: [bmad, story, psr4, no-case-variations, media, pest]
+related:
+  - ../../../../../docs/planning-artifacts/architecture/architecture-phpstan-typesafety-gate.md
+  - ../../../../../docs/planning-artifacts/epics/epic-16-phpstan-typesafety-gate.md
+  - ../../../../../docs/stories/0029-2-case-variant-dirs-guard.md
+github:
+  repository: https://github.com/laraxot/module_media_fila5
+  issues: https://github.com/laraxot/module_media_fila5/issues
+  discussions: https://github.com/laraxot/module_media_fila5/discussions
+~~~
+
+</details>
+
+Testo uguale o quasi a [STORY-164 — Consolidamento delle coppie case-variant in Media](../argomenti/storie-aperte.md#0030-4-media-case-variant-consolidation-54b1dbb9f2). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**STORY-164 — Consolidamento delle coppie case-variant in Media**
+
+
+<a id="0031-spatie-medialibrary-story-51cc3b4d4d"></a>
+
+## Install and integrate spatie/laravel-medialibrary
+
+Fonte `stories/0031-spatie-medialibrary.story.md` · stato READY_FOR_DEV
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "16.5.spatie medialibrary.story"
+issues: []
+discussions: []
+slug: spatie-medialibrary-install
+epic: 5
+story: 16.5
+title: Install and integrate spatie/laravel-medialibrary
+owner_module: Media
+owner_theme: null
+status: READY_FOR_DEV
+priority: HIGH
+created_at: 2026-09-06T00:00:00Z
+~~~
+
+</details>
+
+Testo uguale o quasi a [Story 16.5: Install and integrate spatie/laravel-medialibrary](../argomenti/storie-aperte.md#0031-spatie-medialibrary-d80fb46c90). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**Story 16.5: Install and integrate spatie/laravel-medialibrary**
+
+
+<a id="0032-git-lfs-backfill-story-8b15f30c34"></a>
+
+## Git LFS: backfill 11 missing image objects
+
+Fonte `stories/0032-git-lfs-backfill.story.md` · stato backlog
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "5.3.git lfs backfill.story"
+issues: []
+discussions: []
+id: '5.3'
+epic: 5
+story: '3'
+title: 'Git LFS: backfill 11 missing image objects'
+slug: git-lfs-backfill
+status: backlog
+scope: module:Media
+epic_title: 5 — Code Quality & Infrastructure
+~~~
+
+</details>
+
+Testo uguale o quasi a [5.3: Git LFS: backfill 11 missing image objects](../argomenti/storie-aperte.md#0032-git-lfs-backfill-2059907f15). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**5.3: Git LFS: backfill 11 missing image objects**
+
+
+<a id="0033-lfs-ci-validation-story-81c03c4cb4"></a>
+
+## LFS validation in CI
+
+Fonte `stories/0033-lfs-ci-validation.story.md` · stato backlog
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "5.4.lfs ci validation.story"
+issues: []
+discussions: []
+id: '5.4'
+epic: 5
+story: '4'
+title: LFS validation in CI
+slug: lfs-ci-validation
+status: backlog
+scope: module:Media
+epic_title: 5 — Code Quality & Infrastructure
+~~~
+
+</details>
+
+Testo uguale o quasi a [5.4: LFS validation in CI](../argomenti/storie-aperte.md#0033-lfs-ci-validation-cfb0dd52e9). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**5.4: LFS validation in CI**
+
+
+<a id="0034-deprecated-gettableactions-migration-story-332f03bff8"></a>
+
+## 7.1.deprecated gettableactions migration.story
+
+Fonte `stories/0034-deprecated-gettableactions-migration.story.md` · stato active
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+status: active
+title: "7.1.deprecated gettableactions migration.story"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "7.1.deprecated gettableactions migration.story"
+issues: []
+discussions: []
+~~~
+
+</details>
+
+Testo uguale o quasi a [Story 7.1: Migrate Deprecated getTableActions() → table() — Media Module](../argomenti/storie-aperte.md#0034-deprecated-gettableactions-migration-baf5174382). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**Story 7.1: Migrate Deprecated getTableActions() → table() — Media Module**
+
+
+<a id="0035-continuation-story-c856d45c4f"></a>
+
+## Media Module — Table Audit and $model Property
+
+Fonte `stories/0035-continuation.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+status: active
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "continuation 2026 09 11.story"
+issues: []
+discussions: []
+id: story-continuation-media-module
+title: "Media Module — Table Audit and $model Property"
+type: continuation
+scope: module:Media
+github: {issues: "https://github.com/laraxot/module_xot_fila5/issues/115", discussions: "https://github.com/laraxot/module_xot_fila5/discussions/117"}
+~~~
+
+</details>
+
+# Media Module — Continuation Task
+
+## Stato
+Modulo con modifiche non ancora sincronizzate nel proprio .git.
+
+## Task
+1. Aggiungere `protected static string $model =` a tutte le table class mancanti
+2. Audit `getTableColumns()` — verificare campi modello
+3. Migliorare UI/UX (badge, toggleable, sortable)
+4. `php -l` su tutti i file toccati
+5. `git commit -m "BMAD: table audit"`
+
+## Modelli attesi (da verificare)
+- Tabella: `Modules\$m\Filament\Resources\*`
+- Modello: `Modules\$m\Models\*`
+
+
+<a id="0039-media-docs-conflict-marker-cleanup-story-acb68c8c73"></a>
+
+## media docs conflict marker cleanup 2026 09 22.story
+
+Fonte `stories/0039-media-docs-conflict-marker-cleanup.story.md` · stato active
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+status: active
+title: "media docs conflict marker cleanup 2026 09 22.story"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "media docs conflict marker cleanup 2026 09 22.story"
+issues: []
+discussions: []
+~~~
+
+</details>
+
+Testo uguale o quasi a [Story: Media — pulizia marker di conflitto residui in docs/](../argomenti/storie-aperte.md#0039-media-docs-conflict-marker-cleanup-5c540badd9). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**Story: Media — pulizia marker di conflitto residui in docs/**
+
+
+<a id="0040-media-docs-conflict-marker-cleanup-22-story-3934c8bfce"></a>
+
+## media docs conflict marker cleanup 2026 09 22.story
+
+Fonte `stories/0040-media-docs-conflict-marker-cleanup-22.story.md` · stato active
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+status: active
+title: "media docs conflict marker cleanup 2026 09 22.story"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "media docs conflict marker cleanup 2026 09 22.story"
+issues: []
+discussions: []
+~~~
+
+</details>
+
+Testo uguale o quasi a [Story: Media — pulizia marker di conflitto residui in docs/](../argomenti/storie-aperte.md#0039-media-docs-conflict-marker-cleanup-5c540badd9), [media docs conflict marker cleanup 2026 09 22.story](#0039-media-docs-conflict-marker-cleanup-story-acb68c8c73). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+
+<a id="0054-media-module-bmad-setup-story-a3ff7773c8"></a>
+
+## Media Module BMAD Setup
+
+Fonte `stories/0054-media-module-bmad-setup.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+updated: 2026-12-16
+type: epic-story
+title: Media Module BMAD Setup
+status: ready-for-dev
+links:
+  github_issue: 0
+  module: Media
+~~~
+
+</details>
+
+# Media Module BMAD Setup
+
+## Overview
+Initial BMAD documentation setup for the Media module.
+
+## Acceptance Criteria
+- [ ] All BMAD docs created in `Modules/Media/docs/`
+- [ ] decision-log.md updated
+- [ ] PHPStan passes on Media module
+- [ ] Pint --dirty passes
+
+## Notes
+Module has 2 Controllers and 4 Service directories that may need refactoring.
+
+
+<a id="0060-continuazione-domani-5b04cd39ea"></a>
+
+## Continuazione BMAD — Domani (Media)
+
+Fonte `stories/0060-continuazione-domani.md` · stato in-progress
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Continuazione BMAD — Domani (Media)"
+type: module-fix
+scope: Media
+epic: "5"
+bmad_version: v3.30.1
+updated_at: '2026-09-22'
+status: in-progress
+related:
+  - ./cleanup-media-2026-09-22.story.md
+  - ../../../Xot/docs/bmad/stories/cleanup-all-modules.story.md
+~~~
+
+</details>
+
+Testo uguale o quasi a [Media — Continuazione Domani](../argomenti/storie-aperte.md#0060-continuazione-domani-a2a2e89f6f). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**Media — Continuazione Domani**
+
+
+<a id="0063-phpstan-media-fixes-story-a42b52db2e"></a>
+
+## Fix PHPStan Level 10 Errors in Media Module
+
+Fonte `stories/0063-phpstan-media-fixes.story.md` · stato in_progress
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+id: 1.3-phpstan-media-fixes
+title: Fix PHPStan Level 10 Errors in Media Module
+module: Media
+type: bugfix
+priority: high
+status: in_progress
+created: 2026-10-01
+updated: 2026-10-01
+owner: kilo
+tags: [phpstan, level-10, type-safety]
+~~~
+
+</details>
+
+Testo uguale o quasi a [Story: Fix PHPStan Level 10 Errors in Media Module](../argomenti/storie-aperte.md#0063-phpstan-media-fixes-4f28e923be), [Fix PHPStan Level 10 Errors in Media Module](#1-3-phpstan-media-fixes-story-6053d3d488). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+
+<a id="0064-continuazione-domani-story-af4255bee1"></a>
+
+## Continuazione domani
+
+Fonte `stories/0064-continuazione-domani.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Continuazione domani"
+document_type: story
+updated: 2026-12-16
+status: backlog
+~~~
+
+</details>
+
+# Continuazione domani
+
+TODO: story description
+
+
+<a id="0065-docs-reorg-core-story-9f92bfc8ce"></a>
+
+## Riorganizzazione docs core Media
+
+Fonte `stories/0065-docs-reorg-core.story.md` · stato active
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+status: active
+updated: 2026-12-16
+title: "Riorganizzazione docs core Media"
+type: story
+tags: [docs, bmad, media, reorganization]
+qmd: "riorganizzazione docs core Media"
+~~~
+
+</details>
+
+Testo uguale o quasi a [Story — riorganizzazione docs core: Media](../argomenti/storie-aperte.md#0065-docs-reorg-core-f5551f498d). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+
+<a id="0066-cleanup-media-22-story-a7204b7086"></a>
+
+## Story: Cleanup Media Module
+
+Fonte `stories/0066-cleanup-media-22.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+
+~~~
+
+</details>
+
+Testo uguale o quasi a [Story: Cleanup Media Module](../argomenti/storie-aperte.md#0066-cleanup-media-22-c4dc3a0ddb). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+
+<a id="0067-cleanup-media-story-fabc7597e1"></a>
+
+## Story: Cleanup Media Module
+
+Fonte `stories/0067-cleanup-media.story.md` · stato active
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+status: active
+updated: 2026-12-16
+title: "Story: Cleanup Media Module"
+qmd: "media bmad stories cleanup media story md"
+type: note
+tags: [documentation]
+~~~
+
+</details>
+
+Testo uguale o quasi a [Story: Cleanup Media Module](../argomenti/storie-aperte.md#0066-cleanup-media-22-c4dc3a0ddb). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+
+<a id="0070-continuazione-domani-a1d639cdf3"></a>
+
+## Continuazione BMAD — Domani (Media)
+
+Fonte `stories/0070-continuazione-domani.md` · stato in-progress
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Continuazione BMAD — Domani (Media)"
+type: module-fix
+scope: Media
+epic: "5"
+bmad_version: v3.30.1
+updated_at: '2026-09-22'
+status: in-progress
+related:
+  - ./cleanup-media-2026-09-22.story.md
+  - ../../../Xot/docs/bmad/stories/cleanup-all-modules.story.md
+~~~
+
+</details>
+
+Testo uguale o quasi a [Media — Continuazione Domani](../argomenti/storie-aperte.md#0060-continuazione-domani-a2a2e89f6f), [Media — Continuazione Domani](../argomenti/storie-aperte.md#0070-continuazione-domani-ba7b021233). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+
+<a id="0077-2-case-variant-dirs-guard-9cdd58ec2f"></a>
+
+## STORY-162 — Guard sulle directory case-variant e bonifica Media/tests
+
+Fonte `stories/0077-2-case-variant-dirs-guard.md` · stato ready-for-dev
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+type: note
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "16 2 case variant dirs guard"
+issues: []
+discussions: []
+id: story-162-case-variant-dirs-guard
+slug: story-162-case-variant-dirs-guard
+title: "STORY-162 — Guard sulle directory case-variant e bonifica Media/tests"
+description: "Due directory sorelle che differiscono solo per case producono classi omonime nello stesso namespace PSR-4: PHPStan ne analizza una sola e l'altra degrada in silenzio. Aggiungere il guard e consolidare Media/tests/Feature + feature."
+document_type: story
+category: bmad
+scope: module:Media
+status: ready-for-dev
+version: 1.0.0
+language: it-IT
+ecosystem: Laraxot
+priority: medium
+epic: 16
+epic_title: "PHPStan — da stato pulito a gate durevole"
+created_at: '2026-08-06'
+updated_at: '2026-08-06'
+tags: [bmad, story, phpstan, psr4, no-case-variations, media]
+related:
+  - ../../../../../docs/planning-artifacts/architecture/architecture-phpstan-typesafety-gate.md
+  - ../../../../../docs/planning-artifacts/epics/epic-16-phpstan-typesafety-gate.md
+  - ../../../../../docs/wiki/rules/no-case-variations.md
+github:
+  repository: https://github.com/laraxot/module_media_fila5
+  issues: https://github.com/laraxot/module_media_fila5/issues
+  discussions: https://github.com/laraxot/module_media_fila5/discussions
+~~~
+
+</details>
+
+Testo uguale o quasi a [STORY-162 — Guard sulle directory case-variant e bonifica Media/tests](../argomenti/storie-aperte.md#0029-2-case-variant-dirs-guard-e5322bd0ba), [STORY-162 — Guard sulle directory case-variant e bonifica Media/tests](../argomenti/storie-aperte.md#0077-2-case-variant-dirs-guard-656c13879c), [STORY-162 — Guard sulle directory case-variant e bonifica Media/tests](#0029-2-case-variant-dirs-guard-c1337b597a). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+
+<a id="0078-4-media-case-variant-consolidation-d2a2fdb4cb"></a>
+
+## STORY-164 — Consolidamento delle coppie case-variant nel modulo Media
+
+Fonte `stories/0078-4-media-case-variant-consolidation.md` · stato ready-for-dev
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+type: note
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "16 4 media case variant consolidation"
+issues: []
+discussions: []
+id: story-164-media-case-variant-consolidation
+slug: story-164-media-case-variant-consolidation
+title: "STORY-164 — Consolidamento delle coppie case-variant nel modulo Media"
+description: "Tre coppie di directory case-variant in Media producono due test con lo stesso FQCN di cui uno solo viene eseguito, e due generatori di conversione duplicati. Consolidare confrontando il contenuto, non le date."
+document_type: story
+category: bmad
+scope: module:Media
+status: ready-for-dev
+version: 1.0.0
+language: it-IT
+ecosystem: Laraxot
+priority: high
+epic: 16
+epic_title: "PHPStan — da stato pulito a gate durevole"
+blocks: [16.2]
+created_at: '2026-08-06'
+updated_at: '2026-08-06'
+tags: [bmad, story, psr4, no-case-variations, media, pest]
+related:
+  - ../../../../../docs/planning-artifacts/architecture/architecture-phpstan-typesafety-gate.md
+  - ../../../../../docs/planning-artifacts/epics/epic-16-phpstan-typesafety-gate.md
+  - ../../../../../docs/stories/16-2-case-variant-dirs-guard.md
+github:
+  repository: https://github.com/laraxot/module_media_fila5
+  issues: https://github.com/laraxot/module_media_fila5/issues
+  discussions: https://github.com/laraxot/module_media_fila5/discussions
+~~~
+
+</details>
+
+Testo uguale o quasi a [STORY-164 — Consolidamento delle coppie case-variant in Media](../argomenti/storie-aperte.md#0030-4-media-case-variant-consolidation-54b1dbb9f2), [STORY-164 — Consolidamento delle coppie case-variant in Media](../argomenti/storie-aperte.md#0078-4-media-case-variant-consolidation-c0d6a394fc), [STORY-164 — Consolidamento delle coppie case-variant nel modulo Media](#0030-4-media-case-variant-consolidation-ecaf0e7fb3). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+
+<a id="0084-continuazione-domani-cba0f6c4ba"></a>
+
+## Continuazione BMAD — Domani (Media)
+
+Fonte `stories/0084-continuazione-domani.md` · stato in-progress
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Continuazione BMAD — Domani (Media)"
+type: module-fix
+scope: Media
+epic: "5"
+bmad_version: v3.30.1
+updated_at: '2026-09-22'
+status: in-progress
+related:
+  - ./readme-changelog-conflict-markers.story.md
+  - ./cleanup-media-2026-09-22.story.md
+  - ../../../Xot/docs/bmad/stories/cleanup-all-modules.story.md
+~~~
+
+</details>
+
+Testo uguale o quasi a [Media — Continuazione Domani](../argomenti/storie-aperte.md#0060-continuazione-domani-a2a2e89f6f), [Media — Continuazione Domani](../argomenti/storie-aperte.md#0084-continuazione-domani-06cc2bf655), [Media — Continuazione Domani](../argomenti/storie-aperte.md#0070-continuazione-domani-ba7b021233). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+
+<a id="01-media-phpstan-fix-story-57be62599d"></a>
+
+## Media PHPStan zero: method.staticCall su Schemas/{Model}Form e {Model}Infolist
+
+Fonte `stories/01.Media-phpstan-fix.story.md` · stato done
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+type: note
+qmd: "01.Media phpstan fix.story"
+issues: []
+discussions: []
+id: 01.Media-phpstan-fix
+slug: media-phpstan-fix
+title: "Media PHPStan zero: method.staticCall su Schemas/{Model}Form e {Model}Infolist"
+description: "Elimina gli 8 errori method.staticCall residui in Modules/Media chiamando come istanza i metodi getFormSchema()/getInfolistSchema() delle classi Schemas/*Form e Schemas/*Infolist, invece che staticamente sulla classe."
+document_type: story
+category: bmad
+scope: module:Media
+status: done
+priority: high
+created: 2026-09-06
+updated: 2026-09-07
+tags: [bmad, story, phpstan, quality-gate, media, method-static-call]
+related:
+  - ./phpstan-media-fix.md
+  - ./media-quality-gate.story.md
+  - ../coverage.md
+  - ../../../../docs/chat/2026-09-07-claim-media-phpstan-swarm.md
+~~~
+
+</details>
+
+Testo uguale o quasi a [Media PHPStan zero: method.staticCall](../argomenti/storie-aperte.md#0025-media-phpstan-fix-77ff2887a7), [Media PHPStan zero: method.staticCall](../argomenti/storie-aperte.md#0073-media-phpstan-fix-0d2f1b0015). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**Media PHPStan zero: method.staticCall**
+
+
+<a id="02-media-merge-conflict-resolution-story-20e5ac98b2"></a>
+
+## Media: risoluzione dei marker di merge committati in e7e667b11
+
+Fonte `stories/02.Media-merge-conflict-resolution.story.md` · stato done
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+type: note
+qmd: "02.Media merge conflict resolution.story"
+issues: []
+discussions: []
+id: 02.Media-merge-conflict-resolution
+slug: media-merge-conflict-resolution
+title: "Media: risoluzione dei marker di merge committati in e7e667b11"
+description: "Il commit e7e667b11 ha portato in Modules/Media il merge HEAD vs laraxot/dev con marker non risolti. 92 file PHP risolti per scopo (86 theirs, 6 merged), 6 file docs risolti in un documento coerente, PHPStan Modules/Media a zero errori."
+document_type: story
+category: bmad
+scope: module:Media
+status: done
+priority: high
+created: 2026-10-07
+updated: 2026-10-07
+tags: [bmad, story, merge-conflict, phpstan, quality-gate, media, docs]
+related:
+  - ./01.Media-phpstan-fix.story.md
+  - ./phpstan-zero-errors-media.story.md
+  - ./phpstan-zero-errors-media.dev.md
+  - ./16-4-media-case-variant-consolidation.md
+  - ./media-services-to-actions.story.md
+  - ./media-docs-conflict-marker-cleanup.story.md
+~~~
+
+</details>
+
+Testo uguale o quasi a [Media: risoluzione dei marker di merge committati in e7e667b11](../argomenti/storie-aperte.md#0050-media-merge-conflict-resolution-92e11e1a74). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**Media: risoluzione dei marker di merge committati in e7e667b11**
+
+
+**Decisioni notevoli**
+
+   Coerente con la story [phpstan-zero-errors-media](./phpstan-zero-errors-media.story.md).
+
+**Bassa**
+
+   [phpstan-zero-errors-media](./phpstan-zero-errors-media.story.md)).
+
+**Ricorrenza 2026-10-28**
+
+Il daemon ha rifatto il merge con `laraxot/dev` (`af9cc1b0`, `b6d05570`): stavolta senza marker ma con `use`, 2 classi `Datas`, 3 fixture e i lang cancellati.
+Esito e decisioni aperte: [phpstan-zero-errors-media.story.md](./phpstan-zero-errors-media.story.md).
+
+
+<a id="12-1-media-clip-not-widget-story-2888cf21e0"></a>
+
+## Clip video non è un widget dashboard
+
+Fonte `stories/12.1.media-clip-not-widget.story.md` · stato done
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "12.1.media clip not widget.story"
+issues: []
+discussions: []
+id: "12.1"
+epic: 12
+story: "12.1"
+title: "Clip video non è un widget dashboard"
+slug: media-clip-not-widget
+status: done
+scope: module:Media
+github:
+  repository: https://github.com/laraxot/module_media_fila5
+  issues: https://github.com/laraxot/module_media_fila5/issues/59
+  discussions: https://github.com/laraxot/module_media_fila5/discussions/60
+  issue_status: "aperta"
+related:
+  - ../bmad/livewire-inventory.md
+  - ../bmad/livewire-widget-conversion.md
+~~~
+
+</details>
+
+Testo uguale o quasi a [12.1 Verdetto Clip](../argomenti/storie-concluse.md#0028-media-clip-not-widget-e8883ace17). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**12.1 Verdetto Clip**
+
+
+**GitHub (tracciamento)**
+
+```text
+gh -R laraxot/module_media_fila5 issue create --title "12.1 Clip non convertire a widget dashboard" --body "Canon: laravel/Modules/Media/docs/stories/12.1.media-clip-not-widget.story.md"
+```
+
+**File List**
+
+- `laravel/Modules/Media/docs/stories/12.1.media-clip-not-widget.story.md` (questo file, updated)
+
+
+<a id="16-2-case-variant-dirs-guard-1377bbb05b"></a>
+
+## STORY-162: Guard sulle directory case-variant e bonifica Media/tests
+
+Fonte `stories/16-2-case-variant-dirs-guard.md` · stato ready-for-dev
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+type: note
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "16 2 case variant dirs guard"
+issues: []
+discussions: []
+id: story-162-case-variant-dirs-guard
+slug: story-162-case-variant-dirs-guard
+title: "STORY-162: Guard sulle directory case-variant e bonifica Media/tests"
+description: "Due directory sorelle che differiscono solo per case producono classi omonime nello stesso namespace PSR-4: PHPStan ne analizza una sola e l'altra degrada in silenzio. Aggiungere il guard e consolidare Media/tests/Feature + feature."
+document_type: story
+category: bmad
+scope: module:Media
+status: ready-for-dev
+version: 1.0.0
+language: it-IT
+ecosystem: Laraxot
+priority: medium
+epic: 16
+epic_title: "PHPStan: da stato pulito a gate durevole"
+created_at: '2026-08-06'
+updated_at: '2026-08-06'
+tags: [bmad, story, phpstan, psr4, no-case-variations, media]
+related:
+  - ../../../../../docs/planning-artifacts/architecture/architecture-phpstan-typesafety-gate.md
+  - ../../../../../docs/planning-artifacts/epics/epic-16-phpstan-typesafety-gate.md
+  - ../../../../../docs/wiki/rules/no-case-variations.md
+github:
+  repository: https://github.com/laraxot/module_media_fila5
+  issues: https://github.com/laraxot/module_media_fila5/issues
+  discussions: https://github.com/laraxot/module_media_fila5/discussions
+~~~
+
+</details>
+
+Testo uguale o quasi a [STORY-162 — Guard sulle directory case-variant e bonifica Media/tests](../argomenti/storie-aperte.md#0029-2-case-variant-dirs-guard-e5322bd0ba), [STORY-162 — Guard sulle directory case-variant e bonifica Media/tests](../argomenti/storie-aperte.md#0077-2-case-variant-dirs-guard-656c13879c), [STORY-162 — Guard sulle directory case-variant e bonifica Media/tests](#0029-2-case-variant-dirs-guard-c1337b597a). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+
+<a id="16-4-media-case-variant-consolidation-0a66e30fc8"></a>
+
+## STORY-164: Consolidamento delle coppie case-variant nel modulo Media
+
+Fonte `stories/16-4-media-case-variant-consolidation.md` · stato ready-for-dev
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+type: note
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "16 4 media case variant consolidation"
+issues: []
+discussions: []
+id: story-164-media-case-variant-consolidation
+slug: story-164-media-case-variant-consolidation
+title: "STORY-164: Consolidamento delle coppie case-variant nel modulo Media"
+description: "Tre coppie di directory case-variant in Media producono due test con lo stesso FQCN di cui uno solo viene eseguito, e due generatori di conversione duplicati. Consolidare confrontando il contenuto, non le date."
+document_type: story
+category: bmad
+scope: module:Media
+status: ready-for-dev
+version: 1.0.0
+language: it-IT
+ecosystem: Laraxot
+priority: high
+epic: 16
+epic_title: "PHPStan: da stato pulito a gate durevole"
+blocks: [16.2]
+created_at: '2026-08-06'
+updated_at: '2026-08-06'
+tags: [bmad, story, psr4, no-case-variations, media, pest]
+related:
+  - ../../../../../docs/planning-artifacts/architecture/architecture-phpstan-typesafety-gate.md
+  - ../../../../../docs/planning-artifacts/epics/epic-16-phpstan-typesafety-gate.md
+  - ../../../../../docs/stories/16-2-case-variant-dirs-guard.md
+github:
+  repository: https://github.com/laraxot/module_media_fila5
+  issues: https://github.com/laraxot/module_media_fila5/issues
+  discussions: https://github.com/laraxot/module_media_fila5/discussions
+~~~
+
+</details>
+
+Testo uguale o quasi a [STORY-164 — Consolidamento delle coppie case-variant in Media](../argomenti/storie-aperte.md#0030-4-media-case-variant-consolidation-54b1dbb9f2), [STORY-164 — Consolidamento delle coppie case-variant in Media](../argomenti/storie-aperte.md#0078-4-media-case-variant-consolidation-c0d6a394fc), [STORY-164 — Consolidamento delle coppie case-variant nel modulo Media](#0030-4-media-case-variant-consolidation-ecaf0e7fb3). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+
+<a id="16-5-spatie-medialibrary-story-ee4f02c509"></a>
+
+## Install and integrate spatie/laravel-medialibrary
+
+Fonte `stories/16.5.spatie-medialibrary.story.md` · stato READY_FOR_DEV
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "16.5.spatie medialibrary.story"
+issues: []
+discussions: []
+slug: spatie-medialibrary-install
+epic: 5
+story: 16.5
+title: Install and integrate spatie/laravel-medialibrary
+owner_module: Media
+owner_theme: null
+status: READY_FOR_DEV
+priority: HIGH
+created_at: 2026-09-06T00:00:00Z
+~~~
+
+</details>
+
+Testo uguale o quasi a [Story 16.5: Install and integrate spatie/laravel-medialibrary](../argomenti/storie-aperte.md#0031-spatie-medialibrary-d80fb46c90), [Install and integrate spatie/laravel-medialibrary](#0031-spatie-medialibrary-story-51cc3b4d4d). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+
+<a id="5-3-git-lfs-backfill-story-0ba356ec35"></a>
+
+## Git LFS: backfill 11 missing image objects
+
+Fonte `stories/5.3.git-lfs-backfill.story.md` · stato backlog
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "5.3.git lfs backfill.story"
+issues: []
+discussions: []
+id: '5.3'
+epic: 5
+story: '3'
+title: 'Git LFS: backfill 11 missing image objects'
+slug: git-lfs-backfill
+status: backlog
+scope: module:Media
+epic_title: 5: Code Quality & Infrastructure
+~~~
+
+</details>
+
+Testo uguale o quasi a [5.3: Git LFS: backfill 11 missing image objects](../argomenti/storie-aperte.md#0032-git-lfs-backfill-2059907f15). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+
+<a id="5-4-lfs-ci-validation-story-12e1f4a9b5"></a>
+
+## LFS validation in CI
+
+Fonte `stories/5.4.lfs-ci-validation.story.md` · stato backlog
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "5.4.lfs ci validation.story"
+issues: []
+discussions: []
+id: '5.4'
+epic: 5
+story: '4'
+title: LFS validation in CI
+slug: lfs-ci-validation
+status: backlog
+scope: module:Media
+epic_title: 5: Code Quality & Infrastructure
+~~~
+
+</details>
+
+Testo uguale o quasi a [5.4: LFS validation in CI](../argomenti/storie-aperte.md#0033-lfs-ci-validation-cfb0dd52e9). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+
+<a id="7-1-deprecated-gettableactions-migration-story-d3fa28efed"></a>
+
+## 7.1.deprecated gettableactions migration.story
+
+Fonte `stories/7.1.deprecated-gettableactions-migration.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "7.1.deprecated gettableactions migration.story"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "7.1.deprecated gettableactions migration.story"
+issues: []
+discussions: []
+~~~
+
+</details>
+
+Testo uguale o quasi a [Story 7.1: Migrate Deprecated getTableActions() → table() — Media Module](../argomenti/storie-aperte.md#0034-deprecated-gettableactions-migration-baf5174382), [7.1.deprecated gettableactions migration.story](#0034-deprecated-gettableactions-migration-story-332f03bff8). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+
+<a id="blade-i18n-no-hardcoded-text-story-b5a327b667"></a>
+
+## Niente testi fissi nelle Blade del modulo Media (multilingua it/en/de/es)
+
+Fonte `stories/blade-i18n-no-hardcoded-text.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Niente testi fissi nelle Blade del modulo Media (multilingua it/en/de/es)"
+type: story
+status: implemented
+module: Media
+updated: 2026-10-30
+tags: [i18n, blade, multilingua]
+~~~
+
+</details>
+
+# Niente testi fissi nelle Blade del modulo Media
+
+## Scopo
+
+Il sito risponde in italiano, inglese, tedesco e spagnolo: un testo scritto dentro una Blade esce uguale in ogni lingua. Il `fallback_locale` e' `it`, quindi una chiave mancante in `en`/`de`/`es` non da' errore e mostra l'italiano.
+
+## Regola operativa
+
+- Ogni testo visibile passa da `{{ __('media::contesto.collezione.chiave.tipo') }}`: cinque elementi, dove `contesto` e' il nome del file lingua e `tipo` il genere di testo (`label`, `title`, `description`, `placeholder`, `tooltip`, `helper_text`, `message`, `aria_label`, `alt`; [regola 008](../../../../../docs/wiki/rules/008-translation-5-level-protocol.md)). Mai la frase come chiave: nessun file la traduce, e il traduttore ignora `['default' => ...]`.
+- La stringa va in `Modules/Media/lang/{it,en,de,es}/<contesto>.php`, con le stesse chiavi e gli stessi `:parametri` nelle quattro lingue. `it` e' l'originale; `en`, `de`, `es` sono traduzioni vere.
+- Vale anche per `aria-label`, `placeholder`, `title`, `alt` e, in PHP, per `->label()`, `->placeholder()`, `->tooltip()`, `->helperText()`.
+- Frasi con variabili: segnaposto `:param` e `trans_choice` per i plurali; il markup resta nella Blade e la frase si spezza solo dove serve.
+- Link a pagine CMS: niente `href="/it/..."`, niente `url('/...')`, niente nomi di rotta inventati per pagina. Si usa la rotta generica della shell Folio, `route('container0.view', ['container0' => 'area-personale', 'slug0' => 'notifiche'])`: il prefisso lingua lo aggiunge Folio. L'indice ha un nome diverso per tema (`container0` in Two e Meetup, `container0.index` in Sixteen e TwentyOne): una vista di modulo condivisa tra temi usa `view` oppure riceve l'URL dal chiamante. I nomi Folio veri (`home`, `login`, `logout`) restano validi.
+- Non sono errori: marchi e nomi propri, sigle, numeri, valori che arrivano dal modello.
+
+## Cosa e' stato fatto
+
+- Rilevatore `bashscripts/tools/i18n/find-hardcoded-blade-text.py` sul modulo: da 10 occorrenze in 5 file a 3 in 2 file (stesso strumento, commit di partenza contro stato attuale).
+- 3 Blade convertite: widget di conversione, voce infolist del video, pagina di conversione.
+- Creati 4 file lingua per ognuna delle quattro lingue, 7 chiavi per lingua: `common` (2), `convert_widget` (1), `video_entry` (1), `convert_page` (3).
+
+## Residui dichiarati (3 occorrenze)
+
+| Categoria | N |
+|---|---:|
+| Scaffold nWidart non instradato (indice e layout master) | 3 |
+
+Testi in PHP non toccati: circa 6 chiamate `->label()`, `->placeholder()`, `->tooltip()` con testo fisso (conteggio euristico).
+
+## Limiti
+
+- Nessuna verifica a video: chiavi e compilazione sono controllate in modo statico.
+- Verifica del 2026-10-30: PHPStan sui moduli senza errori, compilazione Blade dei file convertiti senza errori, nessuna chiave usata dalla campagna manca in `it`, `en`, `de`, `es`.
+
+## Riferimenti
+
+Metodo e regola completa: [story del tema Two](../../../../Themes/Two/docs/stories/blade-i18n-no-hardcoded-text.story.md); protocollo a cinque elementi: [regola 008](../../../../../docs/wiki/rules/008-translation-5-level-protocol.md). Il dettaglio per file e' nel repo privato di audit.
+
+## Seguito: forma delle chiavi
+
+Le chiavi a 2-3 segmenti create da questa campagna sono state in parte portate a `ns::file.collezione.chiave.tipo`: **3 chiavi spostate** in questo proprietario (stesso testo, tutte le lingue, usi riscritti, nessun uso della vecchia chiave rimasto). La frase sui «tre o quattro elementi» qui sopra descrive lo stato precedente: le chiavi rimaste a 3-4 elementi non sono state verificate una per una; la misura assoluta, lo strumento e i residui sono in [la story di Lang](../../../../Lang/docs/bmad/stories/translation-key-shape-rekey.story.md).
+
+### Passata 2026-10-30 (sessione 97f16a39, i18n-small-modules: Media)
+
+Scanner `Modules/Media`: prima 3 occorrenze in 2 file (3 text), dopo 3 in 2 file (invariato: stub).
+
+- Nessuna modifica. `check-blade-keys` su `Modules/Media`: 11 usi, 0 mancanti; compilazione 9 file OK.
+- Residui (3): stub `index` e `layouts/master` («Media Module -» nel `<title>`). `convert.blade.php` estende `media::layouts.master` ma `ConvertController` non ha rotte (`routes/web.php` vuoto).
+- Non verificato: nessuna pagina guardata.
+
+
+<a id="camera-photo-upload-component-story-72608dc717"></a>
+
+## Componente Media per foto da fotocamera: resize nel browser per tutti i campi foto
+
+Fonte `stories/camera-photo-upload-component.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Componente Media per foto da fotocamera: resize nel browser per tutti i campi foto"
+type: story
+status: review
+module: Media
+created: 2026-10-27
+updated: 2026-10-27
+qmd: "camera photo upload component media filament resize contain 1920 spatie media library fileupload mobile 413"
+claim:
+  - laravel/Modules/Media/app/Filament/Forms/Components/CameraPhotoUpload.php
+  - laravel/Modules/Media/config/config.php
+  - laravel/Modules/Media/tests/
+  - laravel/Modules/Fixcity/app/Filament/Resources/TicketResource/Schemas/TicketForm.php
+  - laravel/Modules/Fixcity/resources/views/filament/forms/components/dc-file-upload.blade.php
+related:
+  - ../camera-photo-upload-research.md
+  - ../../../Fixcity/docs/stories/dcp-378-foto-da-fotocamera-oltre-il-limite-di-upload.story.md
+~~~
+
+</details>
+
+# Componente Media per foto da fotocamera
+
+## Richiesta
+
+«cerca di capire come hanno risolto il problema dell'upload da mobile camera, e risolvilo anche te, di sicuro dovrai lavorare
+nel modulo Media, crea tutti i documenti di bmad prima di implementare, poi discuti con gli altri agenti ai, poi implementa poi controlla»
+
+## Contesto
+
+- DCP-378 ha corretto il solo wizard cittadino: il resize vive nella vista `dc-file-upload` di Fixcity, con 2048 px scritto nel JS.
+- I campi Filament standard (pannello admin, compreso `TicketForm` senza Design Comuni) mandano ancora la foto intera: 413.
+- Ricerca e misure: [camera-photo-upload-research.md](../../camera-photo-upload-research.md).
+
+## Architettura proposta
+
+1. **Media** possiede la regola "una foto da fotocamera si riduce prima di partire":
+   `Modules\Media\Filament\Forms\Components\CameraPhotoUpload` (un `SpatieMediaLibraryFileUpload`).
+   In `setUp()` attiva il resize nativo di Filament: lato lungo `CameraPhotoUpload::MAX_SIDE` (1920) in larghezza e altezza,
+   modo `contain`, niente ingrandimento. Nessun JS nuovo: FilePond lo fa gia'. Estende il nuovo
+   `Modules\Xot\Filament\Forms\Components\XotBaseSpatieMediaLibraryFileUpload` (regola XotBase).
+2. **Un solo numero**: la vista `dc-file-upload` di Fixcity legge `$getAutomaticallyResizeImagesWidth()` dal campo invece del 2048 fisso.
+   Admin (FilePond) e cittadino (Alpine) riducono allo stesso lato.
+3. **Fixcity** `TicketForm` usa `CameraPhotoUpload::make('images')`. Collezione, mime e limiti del campo restano dove sono.
+4. **Opt-in, mai globale**: niente `configureUsing` su `FileUpload` (SVG riscritti, GIF animate appiattite, PNG piccoli ingrassati).
+
+Scartati: Take Picture Field (base64 da video), Uppy (controller non sicuro), modifica di php.ini/nginx (serve root, resta azione Ploi).
+
+## Criteri di accettazione
+
+- [x] `CameraPhotoUpload` configura resize 1920x1920 `contain` senza upscale; una chiamata del campo lo sovrascrive (verificato con tinker; test scritto).
+- [x] `TicketForm` usa il componente (le 4 chiamate inline tolte dalla story parallela); i test esistenti del campo (`SEC-04`: mime, 5 file, 10 MB) restano verdi.
+- [x] La vista `dc-file-upload` usa il lato del campo (render: `maxSide: 1920`; test aggiornati).
+- [x] Prova reale: JS di Filament con la stessa config (1920, `contain`, no upscale), foto 9,9 MB: inviato 1,51 MB, 1440x1920, Orientation=1.
+- [x] Prova reale: vista cittadino renderizzata, foto 11,61 MB inviata a 1,06 MB 1920x1440 (dettagli in [media-mobile-camera-upload](raccolta-storie-e-requisiti-parte-a.md#media-mobile-camera-upload-story-e0937c8aca)).
+- [x] PHPStan 0 errori su componente, base Xot e test; Pint passed.
+
+## Discussione tra agenti
+
+Partecipanti: agente di ricerca (10 fonti), architetto Laravel/Laraxot, scettico mobile e sicurezza, agente implementatore (questa sessione).
+
+| # | Chi | Posizione o obiezione | Verifica | Decisione |
+|---|---|---|---|---|
+| 1 | Ricerca | Campi standard: resize nativo Filament 1920 `contain`, niente upscale. Scartare Take Picture (base64) e Uppy (controller insicuro) | Misurato col JS vero: 9,9 MB diventano 1,51 MB | Accolta |
+| 2 | Implementatore | Resize globale con `FileUpload::configureUsing` | Misurato: SVG riscritto, GIF animata diventa PNG, PNG piccoli ingrassano | Respinta, componente opt-in |
+| 3 | Architetto | Subclass o factory statica come `UI\SpatieDocumentUpload`? Media e' l'owner giusto? | Media ospita gia' componenti Filament (`VideoEntry extends XotBaseEntry`); Fixcity dipende gia' da Media (`StripTicketPhotoMetadataListener`); i test usano `instanceof`; `setUp()` gira dentro `make()` prima delle chiamate del campo | Subclass in Media su una base `XotBase*` (regola `xotbase-migration-religion`): resta un `SpatieMediaLibraryFileUpload` per test e tipi |
+| 4 | Architetto | Config e' YAGNI con un solo chiamante: costante di classe | Nessun secondo valore richiesto | Accolta: `MAX_SIDE = 1920`, sovrascrivibile per campo |
+| 5 | Architetto | Il Blade che legge il getter: fallback se `null` | `getAutomaticallyResizeImagesWidth(): ?string` esiste in 5.10.2 | Accolta: fallback a `CameraPhotoUpload::MAX_SIDE` |
+| 6 | Scettico | `capture="environment"` impedisce la galleria (Android sicuro, iOS quasi) e Android puo' uccidere la scheda mentre la fotocamera e' aperta | Comportamento noto dei browser | Accolta: tolto `capture`; senza, iOS e Android offrono fotocamera **e** galleria |
+| 7 | Scettico | `image/heic` in `accept` spegne la conversione automatica di iOS in JPEG e forza `heic2any` | Ricerca, rischi trasversali | Accolta: `accept` = whitelist del server; il convertitore resta come ripiego per `.heic` da altri sistemi |
+| 8 | Scettico | Limitare `maxSize` di FilePond al limite reale del server | **Misurato**: con `maxSize` 2 MB FilePond scarta la foto da 9,9 MB *prima* del resize, nessun upload | **Respinta**: romperebbe il caso principale. PNG grandi e PDF oltre 2 MB nel pannello admin restano legati all'aumento del limite in Ploi |
+| 9 | Scettico | Stato "Preparazione foto" e messaggio specifico se la foto non si elabora | Oggi la lista resta vuota durante il resize | Accolta: voce in lista subito, testo `preparing` ed `error_prepare` in it, en, de, es |
+| 10 | Scettico | La rimozione EXIF vale solo per Ticket; metadati PDF non tolti | `StripTicketPhotoMetadataListener` e' di Fixcity | Annotata: fuori scope, il componente non promette privacy |
+| 11 | Architetto | Review fatta senza poter leggere i file (guasto degli strumenti) | Punti 3-5 verificati dall'implementatore con grep e lettura del vendor | Nessun blocco residuo |
+
+## Aggiornamento (2026-10-27 17:40, sessione implementatore)
+
+**Collisione con la story [media-mobile-camera-upload](raccolta-storie-e-requisiti-parte-a.md#media-mobile-camera-upload-story-e0937c8aca)**, aperta in parallelo da un'altra sessione con la
+stessa richiesta e gia' a meta' implementazione sugli stessi file (`dc-file-upload`, `TicketForm`, traduzioni, test Fixcity).
+Applicata la regola nuova (coordinamento nelle story, [agent-chat-directory](../../../../../docs/wiki/rules/agent-chat-directory.md)):
+
+| Parte | Chi | Stato |
+|---|---|---|
+| Vista cittadino `dc-file-upload` (due pulsanti, `MediaCameraImage`, `accept` senza HEIC) | media-mobile-camera-upload | Suo; approccio migliore del mio "togliere `capture`". Non toccato |
+| `Modules/Media/resources/js/camera-image.js` | media-mobile-camera-upload | Suo. Proposto 1920 al posto di 2048 (misure nella sua story) |
+| `CameraPhotoUpload` + `XotBaseSpatieMediaLibraryFileUpload` + test + ricerca | questa story | Committato |
+| `TicketForm` campo `images` | entrambe | Nel working tree c'e' `CameraPhotoUpload::make` (mio) **piu'** le sue 4 chiamate `imageResize*` 2048 (deprecate, 4 errori PHPStan). Proposta di merge scritta nella sua story; non committato da qui |
+
+Criteri ancora aperti: uso di `CameraPhotoUpload` in `TicketForm` e lettura del lato nella vista cittadino dipendono dalla decisione nell'altra story.
+
+## Aggiornamento (2026-10-27 18:00, sessione media-mobile-camera-upload)
+
+Proposta di fusione accolta e applicata; punto 9 (stato `preparing`, `error_prepare`) implementato nella vista. Dettagli e prove nella story [media-mobile-camera-upload](raccolta-storie-e-requisiti-parte-a.md#media-mobile-camera-upload-story-e0937c8aca).
+
+## Verifica
+
+- `tinker`: `CameraPhotoUpload::make('images')` = `SpatieMediaLibraryFileUpload`, `1920`, `1920`, `contain`, upscale `false`; con `->automaticallyResizeImagesToWidth('1280')` diventa `1280`.
+- Banco di prova FilePond (vendor `file-upload.js`, Chrome headless 155, iPhone 13): numeri nella [ricerca](../../camera-photo-upload-research.md).
+- Pest: `CameraPhotoUploadTest` non eseguibile qui (`TestCase` di Media apre il DB: `Access denied for user 'marco'`).
+- PHPStan sui tre file PHP nuovi: 0 errori.
+
+## Note operative per altre sessioni
+
+- Imagick (domanda dell'utente): non risolve il 413, nginx rifiuta il corpo prima di PHP e l'installazione richiede root.
+  Utile in futuro per leggere HEIC lato server (GD non lo legge), insieme all'aumento del limite da Ploi.
+
+## Nota 2026-10-28
+`Modules\Xot\Filament\Forms\Components\XotBaseSpatieMediaLibraryFileUpload` non esiste piu' nel working tree di Xot (ne' nella sua storia git).
+Per tenere PHPStan a zero `CameraPhotoUpload` estende direttamente `Filament\Forms\Components\SpatieMediaLibraryFileUpload`;
+se Xot ripristina la base, e' una riga da cambiare.
+
+
+<a id="continuation-story-40fba35a1b"></a>
+
+## Media Module: Table Audit and $model Property
+
+Fonte `stories/continuation.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "continuation 2026 09 11.story"
+issues: []
+discussions: []
+id: story-continuation-media-module
+title: "Media Module: Table Audit and $model Property"
+type: continuation
+scope: module:Media
+github: {issues: "https://github.com/laraxot/module_xot_fila5/issues/115", discussions: "https://github.com/laraxot/module_xot_fila5/discussions/117"}
+~~~
+
+</details>
+
+# Media Module: Continuation Task
+
+## Stato
+Modulo con modifiche non ancora sincronizzate nel proprio .git.
+
+## Task
+1. Aggiungere `protected static string $model =` a tutte le table class mancanti
+2. Audit `getTableColumns()`: verificare campi modello
+3. Migliorare UI/UX (badge, toggleable, sortable)
+4. `php -l` su tutti i file toccati
+5. `git commit -m "BMAD: table audit"`
+
+## Modelli attesi (da verificare)
+- Tabella: `Modules\$m\Filament\Resources\*`
+- Modello: `Modules\$m\Models\*`
+
+
+<a id="dcp-428-upload-temporaneo-proprieta-mime-pulizia-e-rollback--659ca1ace3"></a>
+
+## DCP-428: upload temporaneo, proprieta, MIME, pulizia e rollback
+
+Fonte `stories/dcp-428-upload-temporaneo-proprieta-mime-pulizia-e-rollback.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "DCP-428: upload temporaneo, proprieta, MIME, pulizia e rollback"
+type: story
+status: ready-for-dev
+module: Media
+created: 2026-10-27
+updated: 2026-10-27
+tags: [bmad, story, media, upload, sicurezza, test, medialibrary, livewire]
+qmd: "media upload temporaneo ownership MIME reale finfo cleanup rollback saveRelationships orfani test contratto"
+related:
+  - ../bmad/stories/fix-mobile-camera-upload.story.md
+  - ../../../Fixcity/docs/bmad/stories/mobile-camera-upload.story.md
+issues: []
+discussions: []
+~~~
+
+</details>
+
+# DCP-428: lato server dell'upload da fotocamera
+
+## Origine
+
+La story di supporto [fix-mobile-camera-upload](#fix-mobile-camera-upload-story-4f41870e20) elenca criteri lato server tutti non spuntati, e la story madre di Fixcity dichiara che «AC server (MIME reale, cleanup, rollback, ownership) non sono stati provati». La sessione che ha fatto il lato client ha provato 200 con foto ridotte, ma non cosa succede al file dopo l'upload.
+
+## Acceptance criteria
+
+1. **Proprieta'**: un file temporaneo e' legato alla sessione e all'utente autenticato; un altro utente non puo' collegarlo a una propria segnalazione. Prova: due account, il secondo usa il nome temporaneo del primo, e viene rifiutato.
+2. **MIME reale**: il contenuto e' verificato lato server (`finfo`, estensione `fileinfo` presente), non solo il MIME dichiarato dal client. Casi: MIME vuoto, MIME contraffatto (un file di testo con `.jpg`), estensione sbagliata, HEIC normalizzato in JPEG.
+3. **Whitelist invariata**: restano `image/jpeg`, `image/png`, `application/pdf`; nessun `image/*` indiscriminato.
+4. **Pulizia**: i temporanei scaduti e le conversioni fallite non restano; si descrive come e quando vengono rimossi (Livewire e Media), dopo averlo verificato, non assunto.
+5. **Rollback**: se il trasferimento o `saveRelationships()` fallisce, non restano media orfani ne' una segnalazione a meta'.
+6. **Oversize**: un file oltre il limite produce un errore leggibile nella lingua della pagina (chiave `validation.uploaded` o equivalente), mai la frase inglese del framework.
+7. Test automatici per i criteri 1, 2, 5 e 6 nel modulo Media o Fixcity (dove sta il punto di integrazione), con nomi che descrivono il comportamento.
+
+## Tasks
+
+- [ ] Individuare in Media e Fixcity il punto in cui il temporaneo diventa un `Media` (Livewire `TemporaryUploadedFile` e `SpatieMediaLibraryFileUpload` di `TicketForm`).
+- [ ] Scrivere i test del criterio 7; far girare con `bashscripts/tools/pest-scratch-db.sh` (mai `DB_DATABASE=:memory:`: ha creato uno schema vero nel MariaDB di sviluppo il 2026-10-27).
+- [ ] Correggere cio' che i test mostrano fallire, con il minimo cambiamento.
+- [ ] PHPStan sui file toccati.
+- [ ] Aggiornare la checklist della story di supporto con l'esito.
+
+## Verifica richiesta
+
+Output reale dei test su database isolato, per un caso fallito prima e passato dopo. Il criterio 4 richiede la lettura del codice o una prova su disco, con la data dei file.
+
+## Owned file scope
+
+`laravel/Modules/Media/` (azioni, regole), `laravel/Modules/Fixcity/app/Filament/Resources/TicketResource/Schemas/TicketForm.php` solo per il collegamento, test dei due moduli.
+
+## Coordinamento
+
+| Data | Agente | Scope | Nota |
+|------|--------|-------|------|
+| 2026-10-27 | Claude | stesura | nessun lavoro avviato |
+
+
+<a id="dcp-429-conversione-heic-lato-server-decisione-su-imagick-st-2703a89939"></a>
+
+## DCP-429: conversione HEIC lato server, decisione su Imagick
+
+Fonte `stories/dcp-429-conversione-heic-lato-server-decisione-su-imagick.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "DCP-429: conversione HEIC lato server, decisione su Imagick"
+type: story
+status: needs-decision
+module: Media
+created: 2026-10-27
+updated: 2026-10-27
+tags: [bmad, story, media, imagick, heic, gd, decisione]
+qmd: "imagick heic libheif gd image_driver conversione lato server fixcity.eu exif privacy decisione"
+related:
+  - ../bmad/stories/fix-mobile-camera-upload.story.md
+  - ../../../Fixcity/docs/bmad/stories/mobile-camera-upload.story.md
+issues: []
+discussions: []
+~~~
+
+</details>
+
+# DCP-429: Imagick lato server?
+
+In attesa dell'utente. L'utente ha chiesto (2026-10-27) se installare Imagick sarebbe stato piu' semplice. Per l'errore segnalato non lo sarebbe: il rifiuto (422 o 413) avviene prima di qualunque codice PHP, quindi un ridimensionamento lato server non vede mai il file. Imagick servirebbe solo dopo l'upload.
+
+## Fatti misurati
+
+- Su questa macchina `php -m` mostra `gd`, `exif`, `fileinfo`; Imagick non e' caricato. GD ha WebP e AVIF.
+- `config/media-library.php:207`: `'image_driver' => env('IMAGE_DRIVER', 'gd')`.
+- `TicketForm` accetta `image/jpeg`, `image/png`, `application/pdf`. Il browser converte HEIC in JPEG con `heic2any` (caricato su richiesta) e riduce le foto prima dell'upload.
+- La produzione (fixcity.eu, altro server) non e' stata ispezionata: non si sa se ha Imagick ne' se la build include il delegato HEIC (libheif).
+
+## Domande da chiudere
+
+1. Cosa fa il client con una foto gia' sotto la soglia di peso: la ricodifica (e quindi perde i metadati EXIF, compresa la posizione GPS) o la invia intatta? Le foto delle segnalazioni sono pubbliche: se partono con EXIF, la posizione puo' finire online. Da verificare nel codice di `camera-upload.js` e con un file con GPS.
+2. Serve una rete di sicurezza lato server per HEIC quando il decoder del browser non e' disponibile?
+3. Il server ripulisce i metadati delle immagini caricate, con GD (che ricodifica e non conserva EXIF) o con altro?
+
+## Acceptance criteria
+
+1. Domanda 1 chiusa con una prova: un JPEG con GPS passa dal flusso reale e il file salvato si ispeziona (`exiftool` o `exif_read_data`); l'esito e' scritto qui.
+2. L'utente decide: (a) niente Imagick, solo browser e GD; (b) Imagick come fallback HEIC lato server, con requisiti (estensione, libheif, `policy.xml` di ImageMagick, memoria e tempo limite); (c) altro.
+3. Se (b): la richiesta di installare un pacchetto di sistema e' fatta all'utente, che la esegue o la autorizza; niente `apt` dal repo. Il passaggio da `gd` a `imagick` dell'`image_driver` e' valutato sulle conversioni esistenti di medialibrary.
+4. Se (a): nota nella story madre che la scelta e' consapevole.
+5. Se la domanda 1 mostra EXIF in uscita, si apre una story di sicurezza a parte con priorita' alta.
+
+## Tasks
+
+- [ ] Rispondere alla domanda 1 con una prova.
+- [ ] Presentare le opzioni all'utente con la raccomandazione ponytail: (a) finche' non c'e' un bisogno misurato.
+- [ ] Registrare la decisione e chiudere o riscrivere in `ready-for-dev`.
+
+## Owned file scope
+
+`laravel/Modules/Media/` e `laravel/config/media-library.php` solo se la decisione e' (b).
+
+## Coordinamento
+
+| Data | Agente | Scope | Nota |
+|------|--------|-------|------|
+| 2026-10-27 | Claude | stesura | nessuna installazione eseguita |
+
+
+<a id="debug-calls-removal-media-story-335851bf21"></a>
+
+## STORY  Rimozione delle chiamate di debug dal codice di produzione (Media)
+
+Fonte `stories/debug-calls-removal-media.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "[STORY] Rimozione delle chiamate di debug dal codice di produzione (Media)"
+type: story
+status: done
+priority: high
+created: 2026-10-20
+updated: 2026-10-20
+module: Media
+tags: [bmad, debug, dddx, media-library, video, generator, quality]
+qmd: "media dddx Webm VideoGenerators ImageGenerator convert LogicException media-library image_generators"
+related:
+  - ../../../User/docs/stories/debug-calls-removal-user.story.md
+  - ./16-4-media-case-variant-consolidation.md
+~~~
+
+</details>
+
+# Rimozione delle chiamate di debug dal codice di produzione (Media)
+
+## Fase BMAD
+
+Fase di implementazione e verifica (quality gate), parte della wave sulle chiamate che fermano la richiesta (`dddx()` termina
+con `dd()`).
+
+## Sito: `Conversions/VideoGenerators/Webm.php`
+
+**Scopo capito.** Un `ImageGenerator` di Spatie media-library che avrebbe dovuto produrre un'anteprima da video (`mp4`). E' nato come
+copia di un generatore webp-to-png (il corpo commentato usava `imagecreatefromwebp` e `imagepng`) e non e' mai stato completato: il
+percorso di uscita termina in `.webmXXX`, segnaposto. In piu' c'era un bug: `${$pathToImageFile}` e' una variabile variabile su
+una stringa percorso, quindi anche senza il `dd()` quella riga avrebbe sollevato "Undefined variable".
+
+La classe non e' registrata: `config/media-library.php` (`image_generators`) elenca solo i generatori di Spatie, tra cui
+`Video::class`, che e' proprio l'anteprima video via ffmpeg. Il ramo e' quindi gia' coperto. Riferimenti alla classe: solo il test
+`GeneratorsAndAttachmentDataTest` (verificato con `rg -P` e `git grep -w`). Nessun chiamante di `convert()`.
+
+**Cosa ho fatto.** `convert()` ora fa `throw new \LogicException('Webm::convert() non implementato')`. Non ho tolto solo il
+`dddx`: avrei riattivato `return $pathToImageFile`, cioe' la restituzione di un percorso di file inesistente, che media-library
+avrebbe usato come anteprima. Tolto anche il commento morto del generatore webp. La classe non e' cancellata (nessun chiamante: si
+segnala).
+
+**Codice riattivato.** Nessuno, ed e' il motivo per cui ho sostituito invece di cancellare la riga.
+
+**Rischio.** Nullo oggi (classe non registrata). Se la si registra, l'errore e' esplicito.
+
+**Test.** In `tests/Unit/Conversions/GeneratorsAndAttachmentDataTest.php` ho aggiunto "the webm generator refuses to convert instead of
+returning a bogus path" e aggiornato il commento di testa, che dichiarava `convert()` "non invocabile". Pest (gruppo `no-media-db`,
+solo memoria): 6 test, 27 asserzioni, verdi.
+
+## Non toccato
+
+- `Console/Commands/ConvertVideoCommand.php:26-27`: `print_r($x, true)` restituisce una stringa, legittimo.
+- La copia `app/conversions/videogenerators/Webm.php` (minuscolo) e' nell'indice git ma sul disco c'e' solo la cartella vuota:
+  e' la variante di maiuscole della story [16-4](#16-4-media-case-variant-consolidation-0a66e30fc8), fuori da questo perimetro.
+
+## Decisioni aperte
+
+1. **Cancellare `Webm` e il suo test di capability** (la classe e' ridondante con `Spatie\...\Video`) oppure completarla: oggi
+   dichiara `mp4` ma non converte nulla.
+2. Il commento di `Webm::requirementsAreInstalled()` e' il blocco GD copiato dal generatore webp e restituisce sempre `true`: se la
+   classe resta, deve controllare `ffmpeg`.
+
+## Verifica
+
+- Tokenizer su `Modules/Media/app`: restano solo i due `print_r(..., true)` legittimi.
+- `php -l` sui file toccati: nessun errore.
+- PHPStan gated su `Modules/Media` intero: exit 0, nessun errore.
+
+
+<a id="docs-index-audit-story-c3fe3fa749"></a>
+
+## Audit indice documentazione Modules/Media/docs
+
+Fonte `stories/docs-index-audit.story.md` · stato done
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+type: note
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "docs index audit.story"
+issues: []
+discussions: []
+id: story-docs-index-audit
+slug: docs-index-audit
+title: "Audit indice documentazione Modules/Media/docs"
+description: "Audit e riscrittura di docs/index.md per coprire i 479 file .md del modulo, raggruppati per argomento, senza rinominare o cancellare nulla; duplicati e cartelle storiche raccolti in 'Storico / da consolidare'."
+document_type: story
+category: bmad
+scope: module:Media
+status: done
+priority: low
+created_at: '2026-09-03'
+updated_at: '2026-09-03'
+tags: [bmad, story, docs, index, media]
+~~~
+
+</details>
+
+Testo uguale o quasi a [Audit indice documentazione Modules/Media/docs](../argomenti/storie-concluse.md#0038-docs-index-audit-812e0095c7). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+Righe presenti solo qui:
+
+
+**Audit indice documentazione Modules/Media/docs**
+
+
+<a id="inbound-media-rights-story-1d1c7c084a"></a>
+
+## Diritti e accessibilità dei media editoriali
+
+Fonte `stories/inbound-media-rights.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+id: IM-MEDIA-001
+title: "Diritti e accessibilità dei media editoriali"
+type: story
+module: Media
+epic: "I Governance editoriale"
+status: backlog
+priority: P1
+owner: module:Media
+scope: "laravel/Modules/Media/docs/"
+created: 2026-10-15
+updated: 2026-10-15
+tags: [bmad, media, copyright, accessibility]
+qmd: "cover article event alt text diritti media"
+related: [IM-BLOG-001, IM-UI-001]
+issues: []
+discussions: []
+~~~
+
+</details>
+
+# Diritti e accessibilità dei media editoriali
+
+## Richiesta / scopo
+Come redazione voglio pubblicare cover e allegati con diritti verificati, testo alternativo utile e dimensioni adeguate.
+
+## Acceptance Criteria
+- [ ] Ogni media pubblicato ha titolarità/licenza e scadenza quando applicabile.
+- [ ] Il testo alternativo descrive lo scopo e non duplica la didascalia.
+- [ ] Immagini decorative e informative sono distinguibili.
+- [ ] Il tema non nasconde informazioni essenziali solo nell'immagine.
+
+## Tasks / Subtasks
+- [ ] Riutilizzare metadata Media esistenti.
+- [ ] Aggiornare checklist editoriale.
+- [ ] Verificare card e dettaglio nei temi.
+
+## Owned File / Module Scope
+Docs e contratti Media; nessun upload system nuovo.
+
+## Testing / Verifica
+Audit manuale alt text, diritti e responsive image.
+
+## Dipendenze
+IM-BLOG-001, IM-UI-001.
+
+
+<a id="media-convertwidget-unmatched-ignore-story-5fe0eeed6f"></a>
+
+## ConvertWidget - commento phpstan-ignore che non copre piu' nessun errore
+
+Fonte `stories/media-convertwidget-unmatched-ignore.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: ConvertWidget - commento phpstan-ignore che non copre piu' nessun errore
+status: review
+owner: Media
+created: 2026-10-29
+related:
+  - ../../../Geo/docs/stories/geo-exposed-attribute-filament-511.story.md
+~~~
+
+</details>
+
+# ConvertWidget: commento phpstan-ignore che non copre piu' nessun errore
+
+## Fase BMAD
+
+Dev, correzione di errori PHPStan dopo il pull dei sottomoduli e il `composer update -W` (2026-10-29).
+
+## Problema
+
+`app/Filament/Resources/MediaResource/Widgets/ConvertWidget.php:33`: PHPStan segnala
+`ignore.unmatchedIdentifier`. Sulla proprieta' `$view` c'e' `/** @phpstan-ignore property.defaultValue */`,
+ma quell'errore non viene piu' riportato.
+
+## Analisi
+
+- Il commento arriva dal commit upstream `af9cc1b0` (2026-10-28, messaggio ".").
+- Sopra c'e' anche `/** @var view-string */`. PHP legge solo l'ultimo docblock prima della proprieta',
+  quindi finora valeva il commento di ignore e il `@var` restava senza effetto.
+- `property.defaultValue` nasce dal controllo di Larastan sui `view-string`. Dopo l'aggiornamento
+  (Larastan da 3.13.0 a 3.13.2) il valore `media::filament.widgets.convert` e' accettato. La vista
+  esiste: `resources/views/filament/widgets/convert.blade.php`.
+- Le regole del progetto non ammettono `@phpstan-ignore` (`phpstan.neon` con `ignoreErrors` vuoto).
+
+## Decisione
+
+Si toglie la riga `/** @phpstan-ignore property.defaultValue */`. Resta `/** @var view-string */`, che
+torna a valere ed e' lo stesso tipo della proprieta' `$view` in `Filament\Widgets\Widget`.
+
+Nello stesso file Pint segnalava `ordered_imports` (gia' su HEAD): l'`use` di
+`ResolveMediaExporterAction` e' tornato in ordine alfabetico. Nessun altro cambiamento.
+
+## Verifica (2026-10-29)
+
+- `php -l` pulito, Pint passed.
+- PHPStan sull'intero progetto: **0 errori**. Togliere il commento non fa riapparire `property.defaultValue`.
+- Pest `tests/Unit/MediaGapAttackCoverageTest.php` (l'unico che usa `ConvertWidget`): 3/3.
+- PHPMD non eseguibile dopo il `composer update -W` del 2026-10-29 (vedi
+  `Quaeris/docs/stories/quaeris-tests-filament-511-islazyloaded.story.md`).
+
+## PHPMD dopo il ripristino del PHAR (2026-10-29)
+
+PHPMD 2.15.0 da `laravel/tools/phpmd.phar` (story `docs/progetto/stories/phpmd-phar-wrapper-restore.story.md`) sui file
+toccati qui, confrontati con la versione HEAD: nessun finding nuovo, nessun fatal. I finding presenti c'erano gia'.
+
+
+<a id="media-docs-conflict-marker-cleanup-story-35b6c6b1b3"></a>
+
+## media docs conflict marker cleanup 2026 09 22.story
+
+Fonte `stories/media-docs-conflict-marker-cleanup.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "media docs conflict marker cleanup 2026 09 22.story"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "media docs conflict marker cleanup 2026 09 22.story"
+issues: []
+discussions: []
+~~~
+
+</details>
+
+Testo uguale o quasi a [Story: Media — pulizia marker di conflitto residui in docs/](../argomenti/storie-aperte.md#0039-media-docs-conflict-marker-cleanup-5c540badd9), [media docs conflict marker cleanup 2026 09 22.story](#0039-media-docs-conflict-marker-cleanup-story-acb68c8c73). Originale: `git show f6c6bfbc93:laravel/Modules/Media/docs/wiki/reference/raccolta-storie-e-requisiti.md`.
+
+
+<a id="media-module-bmad-setup-story-f9ba4050a4"></a>
+
+## Media Module BMAD Setup
+
+Fonte `stories/media-module-bmad-setup.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+type: epic-story
+title: Media Module BMAD Setup
+status: ready-for-dev
+links:
+  github_issue: 0
+  module: Media
+~~~
+
+</details>
+
+# Media Module BMAD Setup
+
+## Overview
+Initial BMAD documentation setup for the Media module.
+
+## Acceptance Criteria
+- [ ] All BMAD docs created in `Modules/Media/docs/`
+- [ ] decision-log.md updated
+- [ ] PHPStan passes on Media module
+- [ ] Pint --dirty passes
+
+## Notes
+Module has 2 Controllers and 4 Service directories that may need refactoring.
+
+
+<a id="media-phpstan-swarm-pest-uses-group-fix-falsi-positivi-descr-2b5e92b8b2"></a>
+
+## Fix swarm PHPStan 2026-09-15: falsi positivi uses()/describe()- group() nei test Pest
+
+Fonte `stories/media-phpstan-swarm-pest-uses-group-fix-falsi-positivi-describe.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Fix swarm PHPStan 2026-09-15: falsi positivi uses()/describe()->group() nei test Pest"
+type: alias
+status: superseded
+canonical: "stories/media-phpstan-swarm-pest-uses-group.story.md"
+qmd: "media-phpstan-swarm-pest-uses-group-fix-falsi-positivi-describe.story alias superseded"
+~~~
+
+</details>
+
+# Fix swarm PHPStan 2026-09-15: falsi positivi uses()/describe()->group() nei test Pest
+
+Documento identico al canonico: [media-phpstan-swarm-pest-uses-group.story.md](raccolta-storie-e-requisiti-parte-a.md#media-phpstan-swarm-pest-uses-group-story-f4cf44c2fd).
+
+Canonico: `laravel/Modules/Media/docs/stories/media-phpstan-swarm-pest-uses-group.story.md`. Qui non ci sono istruzioni: seguire il file collegato.

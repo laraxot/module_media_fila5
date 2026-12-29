@@ -1,3 +1,10 @@
+---
+title: "Changelog"
+type: note
+created: 2026-07-01
+updated: 2026-12-28
+---
+
 ## [0.1.0-dev.2](https://github.com/laraxot/module_media_fila5/compare/v0.1.0-dev.1...v0.1.0-dev.2) (2026-09-15)
 
 ### Bug Fixes

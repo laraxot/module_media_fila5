@@ -99,10 +99,10 @@ class AwsTest extends XotBasePage
     {
         return [
             'tabs' => Tabs::make('aws')->tabs([
-                Tab::make('s3')->schema($this->getS3TestSchema()),
-                Tab::make('cloudfront')->schema($this->getCloudFrontTestSchema()),
-                Tab::make('iam')->schema($this->getIamTestSchema()),
-                Tab::make('full')->schema($this->getDiagnosticsSchema()),
+                Tab::make('s3')->label(Lang::string('media::aws_test.tabs.s3'))->schema($this->getS3TestSchema()),
+                Tab::make('cloudfront')->label(Lang::string('media::aws_test.tabs.cloudfront'))->schema($this->getCloudFrontTestSchema()),
+                Tab::make('iam')->label(Lang::string('media::aws_test.tabs.iam'))->schema($this->getIamTestSchema()),
+                Tab::make('full')->label(Lang::string('media::aws_test.tabs.full'))->schema($this->getDiagnosticsSchema()),
             ]),
         ];
     }
@@ -113,8 +113,8 @@ class AwsTest extends XotBasePage
     protected function getS3TestSchema(): array
     {
         return [
-            Section::make('S3 Connection Test')
-                ->description('Verify S3 bucket access and permissions')
+            Section::make(Lang::string('ui::awstest.sections.s3_connection_test.label'))
+                ->description(Lang::string('ui::awstest.sections.s3_connection_test.description'))
                 ->schema([
                     Actions::make([
                         Action::make('test_s3_connection')
@@ -122,13 +122,13 @@ class AwsTest extends XotBasePage
                             ->action('test_s3_connection'),
                         Action::make('test_s3_permissions')
                             ->label(Lang::string('ui::aws_test.test_s3_permissions'))
-                            ->color('warning')
+                            ->color('gray')
                             ->action('test_s3_permissions'),
                         Action::make('test_file_operations')
                             ->label(Lang::string('ui::aws_test.test_file_operations'))
-                            ->color('success')
+                            ->color('gray')
                             ->action('test_s3_file_operations'),
-                    ])->fullWidth(),
+                    ]),
                     TextEntry::make('s3_results')->state(fn (): string => json_encode($this->testResults['s3'] ?? [], JSON_PRETTY_PRINT))->fontFamily(FontFamily::Mono),
                 ]),
         ];
@@ -140,11 +140,11 @@ class AwsTest extends XotBasePage
     protected function getCloudFrontTestSchema(): array
     {
         return [
-            Section::make('CloudFront Test')->schema([
+            Section::make(Lang::string('ui::awstest.sections.cloudfront_test.label'))->schema([
                 TextInput::make('cloudfront_url')->default(config('filesystems.cloudfront.url')),
                 Actions::make([
                     Action::make('test_cloudfront_config')->action('test_cloud_front_config'),
-                    Action::make('test_signed_urls')->action('test_cloud_front_signed_urls'),
+                    Action::make('test_signed_urls')->color('gray')->action('test_cloud_front_signed_urls'),
                 ]),
                 TextEntry::make('cloudfront_results')->state(fn (): string => json_encode($this->testResults['cloudfront'] ?? [], JSON_PRETTY_PRINT))->fontFamily(FontFamily::Mono),
             ]),
@@ -157,11 +157,11 @@ class AwsTest extends XotBasePage
     protected function getIamTestSchema(): array
     {
         return [
-            Section::make('IAM Permissions Test')->schema([
+            Section::make(Lang::string('ui::awstest.sections.iam_permissions_test.label'))->schema([
                 TextInput::make('iam_user')->default(config('filesystems.disks.s3.key')),
                 Actions::make([
                     Action::make('test_iam_credentials')->action('test_iam_credentials'),
-                    Action::make('test_iam_policies')->color('warning')->action('test_iam_policies'),
+                    Action::make('test_iam_policies')->color('gray')->action('test_iam_policies'),
                 ]),
                 TextEntry::make('iam_results')->state(fn (): string => json_encode($this->testResults['iam'] ?? [], JSON_PRETTY_PRINT))->fontFamily(FontFamily::Mono),
             ]),
@@ -174,10 +174,9 @@ class AwsTest extends XotBasePage
     protected function getDiagnosticsSchema(): array
     {
         return [
-            Section::make('Complete Diagnostic')->schema([
+            Section::make(Lang::string('ui::awstest.sections.complete_diagnostic.label'))->schema([
                 Actions::make([
                     Action::make('run_full_diagnostic')
-                        ->color('danger')
                         ->icon('heroicon-o-bolt')
                         ->action('runFullDiagnostic'),
                 ]),
@@ -351,7 +350,7 @@ class AwsTest extends XotBasePage
             ];
 
             Notification::make()
-                ->title('S3 Permissions OK')
+                ->title(Lang::string('ui::awstest.notifications.s3_permissions_ok'))
                 ->success()
                 ->send();
         } catch (AwsException $e) {
@@ -365,7 +364,7 @@ class AwsTest extends XotBasePage
             ];
 
             Notification::make()
-                ->title('S3 Permissions Failed')
+                ->title(Lang::string('ui::awstest.notifications.s3_permissions_failed'))
                 ->danger()
                 ->body($e->getAwsErrorCode() ?? 'UnknownError')
                 ->send();
@@ -421,7 +420,7 @@ class AwsTest extends XotBasePage
                 ];
 
                 Notification::make()
-                    ->title('S3 File Operations Failed')
+                    ->title(Lang::string('ui::awstest.notifications.s3_file_operations_failed'))
                     ->danger()
                     ->body('Downloaded content does not match the uploaded content')
                     ->send();
@@ -441,7 +440,7 @@ class AwsTest extends XotBasePage
             ];
 
             Notification::make()
-                ->title('S3 File Operations OK')
+                ->title(Lang::string('ui::awstest.notifications.s3_file_operations_ok'))
                 ->success()
                 ->send();
         } catch (AwsException $e) {
@@ -455,7 +454,7 @@ class AwsTest extends XotBasePage
             ];
 
             Notification::make()
-                ->title('S3 File Operations Failed')
+                ->title(Lang::string('ui::awstest.notifications.s3_file_operations_failed'))
                 ->danger()
                 ->body($e->getAwsErrorCode() ?? 'UnknownError')
                 ->send();
@@ -485,7 +484,7 @@ class AwsTest extends XotBasePage
             ];
 
             Notification::make()
-                ->title('CloudFront Signed URLs OK')
+                ->title(Lang::string('ui::awstest.notifications.cloudfront_signed_urls_ok'))
                 ->success()
                 ->send();
         } catch (Exception $e) {
@@ -499,7 +498,7 @@ class AwsTest extends XotBasePage
             ];
 
             Notification::make()
-                ->title('CloudFront Signed URLs Failed')
+                ->title(Lang::string('ui::awstest.notifications.cloudfront_signed_urls_failed'))
                 ->danger()
                 ->send();
         }
@@ -530,7 +529,7 @@ class AwsTest extends XotBasePage
             ];
 
             Notification::make()
-                ->title('IAM Credentials OK')
+                ->title(Lang::string('ui::awstest.notifications.iam_credentials_ok'))
                 ->success()
                 ->send();
         } catch (AwsException $e) {
@@ -544,7 +543,7 @@ class AwsTest extends XotBasePage
             ];
 
             Notification::make()
-                ->title('IAM Credentials Failed')
+                ->title(Lang::string('ui::awstest.notifications.iam_credentials_failed'))
                 ->danger()
                 ->body($e->getAwsErrorCode() ?? 'UnknownError')
                 ->send();
@@ -586,7 +585,7 @@ class AwsTest extends XotBasePage
             ];
 
             Notification::make()
-                ->title('IAM Policies OK')
+                ->title(Lang::string('ui::awstest.notifications.iam_policies_ok'))
                 ->success()
                 ->send();
         } catch (AwsException $e) {
@@ -600,7 +599,7 @@ class AwsTest extends XotBasePage
             ];
 
             Notification::make()
-                ->title('IAM Policies Failed')
+                ->title(Lang::string('ui::awstest.notifications.iam_policies_failed'))
                 ->danger()
                 ->body($e->getAwsErrorCode() ?? 'UnknownError')
                 ->send();

@@ -9,9 +9,9 @@ use Modules\Media\Actions\Diagnostic\Aws\CreateFilesystemStsClientAction;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/test-credentials-action.md
+ * @see docs/contracts/diagnostic.md
  *
- * @contract docs/contracts/test-credentials-action.md
+ * @contract docs/contracts/diagnostic.md
  */
 class TestCredentialsAction
 {

@@ -5,5 +5,5 @@ declare(strict_types=1);
 /*
  * No traditional web.php routes in Media.
  * XotBaseRouteServiceProvider still loads this file — keep it present and empty.
- * Never require Modules/Xot/routes/empty.php (ADR no-shared-empty-route-file).
+ * Never replace it with a require of a shared empty file (Xot ADR 0029).
  */

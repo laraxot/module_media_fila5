@@ -15,12 +15,15 @@ use Modules\Media\Filament\Resources\TemporaryUploadResource\Pages\ListTemporary
 use Modules\Media\Models\TemporaryUpload;
 use Modules\Xot\Actions\User\ScopeRecordsToViewerAction;
 use Modules\Xot\Filament\Resources\XotBaseResource;
+use Modules\Xot\Filament\Traits\NotCreatableResourceTrait;
 use Override;
 
 // use Illuminate\Database\Eloquent\SoftDeletingScope;
 
 class TemporaryUploadResource extends XotBaseResource
 {
+    use NotCreatableResourceTrait;
+
     protected static ?string $model = TemporaryUpload::class;
 
     /**
